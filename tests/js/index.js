@@ -12,7 +12,18 @@ if (files.length === 0) {
 
 async function loadTests() {
   for (const f of files) {
-    await import(pathToFileURL(path.join(__dirname, f)).href);
+    // 未完成的顶层 await 本身不会让事件循环保持活跃；不能把剩余套件
+    // 尚未注册时的自然退出误报为通过。正常加载或显式失败都会移除监听。
+    const unfinished = () => {
+      console.error(`tests/js/index.js：测试模块尚未加载完成：${f}`);
+      process.exitCode = 1;
+    };
+    process.once("beforeExit", unfinished);
+    try {
+      await import(pathToFileURL(path.join(__dirname, f)).href);
+    } finally {
+      process.off("beforeExit", unfinished);
+    }
   }
 }
 
