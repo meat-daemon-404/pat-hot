@@ -1,121 +1,109 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-12T02:59:32.548507+00:00",
-  "weekStart": "2026-11-06",
+  "generatedAt": "2026-12-14T01:55:33.666382+00:00",
+  "weekStart": "2026-12-08",
   "windowDays": 7,
-  "windowStart": "2026-11-06",
-  "windowEnd": "2026-11-12",
-  "prevStart": "2026-10-30",
-  "prevEnd": "2026-11-05",
+  "windowStart": "2026-12-08",
+  "windowEnd": "2026-12-14",
+  "prevStart": "2026-12-01",
+  "prevEnd": "2026-12-07",
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 2569.9,
-      "lastWeek": 931.4,
-      "deltaPct": 175.9
+      "thisWeek": 1290.0,
+      "lastWeek": 637.5,
+      "deltaPct": 102.4
     },
     {
       "category": "其他",
-      "thisWeek": 1157.1,
-      "lastWeek": 1053.0,
-      "deltaPct": 9.9
+      "thisWeek": 602.9,
+      "lastWeek": 167.0,
+      "deltaPct": 261.0
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 698.7,
-      "lastWeek": 577.6,
-      "deltaPct": 21.0
+      "thisWeek": 200.2,
+      "lastWeek": 44.1,
+      "deltaPct": 354.0
     },
     {
       "category": "量子信息与计算",
-      "thisWeek": 535.0,
-      "lastWeek": 322.8,
-      "deltaPct": 65.7
-    },
-    {
-      "category": "高能与粒子物理",
-      "thisWeek": 202.7,
-      "lastWeek": 183.0,
-      "deltaPct": 10.8
+      "thisWeek": 171.7,
+      "lastWeek": 104.2,
+      "deltaPct": 64.8
     },
     {
       "category": "等离子体",
-      "thisWeek": 155.6,
-      "lastWeek": 102.0,
-      "deltaPct": 52.5
-    },
-    {
-      "category": "统计物理与软物质",
-      "thisWeek": 60.8,
+      "thisWeek": 110.3,
       "lastWeek": 0,
       "deltaPct": 100.0
     },
     {
-      "category": "原子分子与光物理",
-      "thisWeek": 37.4,
-      "lastWeek": 107.6,
-      "deltaPct": -65.2
+      "category": "高能与粒子物理",
+      "thisWeek": 49.6,
+      "lastWeek": 0,
+      "deltaPct": 100.0
     }
   ],
   "newTopics": [
     {
-      "topic_id": "656ae4e4afa6",
-      "title": "Adaptive structural fusion for dielectric constant prediction using physics-guided graph neural networks",
-      "score": 114.9,
+      "topic_id": "c119c984b67b",
+      "title": "Machine learning-assisted electrical characterization of an Au/7 wt% Gr-doped PVA/n-GaAs Schottky barrier diode with physical validation of temperature-dependent charge transport",
+      "score": 182.5,
       "days": 2
     },
     {
-      "topic_id": "6495d6c43e0a",
-      "title": "Imaging multi-particle dynamics in space and time",
-      "score": 114.8,
+      "topic_id": "3595bf9f256d",
+      "title": "A surface-scaffolded molecular qubit",
+      "score": 116.9,
+      "days": 2
+    },
+    {
+      "topic_id": "2c15f2757c30",
+      "title": "Magnetic field estimation using Gaussian process regression for interactive wireless power system design",
+      "score": 96.0,
+      "days": 2
+    },
+    {
+      "topic_id": "d38edfe86ae2",
+      "title": "Experimental demonstration of electron–photon entanglement",
+      "score": 93.2,
+      "days": 2
+    },
+    {
+      "topic_id": "1bc92e10c63d",
+      "title": "Chaotic quantum systems could make the most precise stopwatches",
+      "score": 71.1,
+      "days": 2
+    },
+    {
+      "topic_id": "39b9d1cc08c7",
+      "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
+      "score": 60.4,
       "days": 1
     },
     {
-      "topic_id": "717cb96ef60b",
-      "title": "Decoherence resilience of the non-Hermitian skin effect",
-      "score": 114.2,
+      "topic_id": "47eab95f30c6",
+      "title": "CSI-aware unequal error protection for semantic OFDM transmission",
+      "score": 60.4,
       "days": 1
     },
     {
-      "topic_id": "4b62bb46fe86",
-      "title": "Physics-inspired Potts machines of coupled oscillators for low-energy sampling and combinatorial optimization",
-      "score": 114.2,
+      "topic_id": "ea5c6fb4dff7",
+      "title": "AI helps design new materials that work in the real world",
+      "score": 60.4,
       "days": 1
     },
     {
-      "topic_id": "80633f50ae35",
-      "title": "Neutral-atom quantum features as complementary structural encodings for graph learning",
-      "score": 110.6,
+      "topic_id": "babc8450753e",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "score": 54.8,
       "days": 1
     },
     {
-      "topic_id": "c92aac0ad9c7",
-      "title": "Quantum simulation of classical RCL circuits via complexification and Schr\\\"odingerization",
-      "score": 110.5,
-      "days": 1
-    },
-    {
-      "topic_id": "8f32df5ea705",
-      "title": "Agentic AI needs a science of interaction",
-      "score": 108.5,
-      "days": 1
-    },
-    {
-      "topic_id": "5595e9386b1a",
-      "title": "Physical regimes of quartic quantum advantage in elastic media simulation",
-      "score": 107.5,
-      "days": 1
-    },
-    {
-      "topic_id": "15b7d74f8343",
-      "title": "New algorithm improves phase readout for space-based gravitational wave detection",
-      "score": 105.5,
-      "days": 1
-    },
-    {
-      "topic_id": "0269b1a75ab0",
-      "title": "Software-defined polarization-diversity continuous-variable quantum key distribution heterodyne receiver",
-      "score": 62.0,
+      "topic_id": "272a247432fa",
+      "title": "New research shows a neutrino laser is impossible",
+      "score": 35.8,
       "days": 1
     }
   ],

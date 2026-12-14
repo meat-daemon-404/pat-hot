@@ -1,202 +1,135 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-12T02:59:32.548507+00:00",
-  "weekStart": "2026-11-06",
+  "generatedAt": "2026-12-14T01:55:33.666382+00:00",
+  "weekStart": "2026-12-08",
   "windowDays": 7,
-  "windowStart": "2026-11-06",
-  "windowEnd": "2026-11-12",
-  "prevStart": "2026-10-30",
-  "prevEnd": "2026-11-05",
+  "windowStart": "2026-12-08",
+  "windowEnd": "2026-12-14",
+  "prevStart": "2026-12-01",
+  "prevEnd": "2026-12-07",
   "categoryDelta": [
     {
-      "category": "激光",
-      "thisWeek": 4640.7,
-      "lastWeek": 4709.9,
-      "deltaPct": -1.5
-    },
-    {
-      "category": "科研进展",
-      "thisWeek": 3553.2,
-      "lastWeek": 3422.0,
-      "deltaPct": 3.8
-    },
-    {
       "category": "光通信",
-      "thisWeek": 2967.0,
-      "lastWeek": 3440.2,
-      "deltaPct": -13.8
+      "thisWeek": 700.4,
+      "lastWeek": 104.1,
+      "deltaPct": 572.8
     },
     {
       "category": "产业与资本",
-      "thisWeek": 2924.3,
-      "lastWeek": 2874.4,
-      "deltaPct": 1.7
+      "thisWeek": 599.0,
+      "lastWeek": 194.8,
+      "deltaPct": 207.5
     },
     {
-      "category": "其他",
-      "thisWeek": 2508.1,
-      "lastWeek": 2809.4,
-      "deltaPct": -10.7
-    },
-    {
-      "category": "通信与算力",
-      "thisWeek": 2217.0,
-      "lastWeek": 1686.8,
-      "deltaPct": 31.4
+      "category": "科研进展",
+      "thisWeek": 558.8,
+      "lastWeek": 192.6,
+      "deltaPct": 190.1
     },
     {
       "category": "显示与面板",
-      "thisWeek": 1496.8,
-      "lastWeek": 1781.7,
-      "deltaPct": -16.0
+      "thisWeek": 536.7,
+      "lastWeek": 308.5,
+      "deltaPct": 74.0
+    },
+    {
+      "category": "其他",
+      "thisWeek": 516.9,
+      "lastWeek": 152.5,
+      "deltaPct": 239.0
+    },
+    {
+      "category": "通信与算力",
+      "thisWeek": 432.0,
+      "lastWeek": 0,
+      "deltaPct": 100.0
+    },
+    {
+      "category": "激光",
+      "thisWeek": 416.1,
+      "lastWeek": 65.4,
+      "deltaPct": 536.2
     },
     {
       "category": "光学元件与成像",
-      "thisWeek": 1324.6,
-      "lastWeek": 1659.9,
-      "deltaPct": -20.2
-    },
-    {
-      "category": "光电芯片与半导体",
-      "thisWeek": 947.9,
-      "lastWeek": 809.5,
-      "deltaPct": 17.1
+      "thisWeek": 334.1,
+      "lastWeek": 407.6,
+      "deltaPct": -18.0
     },
     {
       "category": "光传感与激光雷达",
-      "thisWeek": 424.0,
-      "lastWeek": 322.0,
-      "deltaPct": 31.7
+      "thisWeek": 153.8,
+      "lastWeek": 50.5,
+      "deltaPct": 204.6
     },
     {
-      "category": "光伏与新能源",
-      "thisWeek": 106.5,
-      "lastWeek": 0,
-      "deltaPct": 100.0
+      "category": "光电芯片与半导体",
+      "thisWeek": 149.1,
+      "lastWeek": 154.6,
+      "deltaPct": -3.6
     }
   ],
   "newTopics": [
     {
-      "topic_id": "80632c0b00ac",
-      "title": "Photonics Hot List: November 6, 2026",
-      "score": 431.6,
+      "topic_id": "ccdc523dd208",
+      "title": "Photonics Hot List: December 4, 2026",
+      "score": 308.5,
+      "days": 1
+    },
+    {
+      "topic_id": "5a760c8aedc5",
+      "title": "全国信息通信监管工作座谈会在合肥召开",
+      "score": 221.2,
+      "days": 1
+    },
+    {
+      "topic_id": "0698bac5ca93",
+      "title": "PODCAST | Expert Insights: Photonics & Data Centers",
+      "score": 168.2,
       "days": 2
     },
-    {
-      "topic_id": "98f4b8731b7a",
-      "title": "工业和信息化部召开加快新一代通信网建设发展座谈会",
-      "score": 418.4,
-      "days": 4
-    },
-    {
-      "topic_id": "0577aa38a964",
-      "title": "西藏通信管理局党组召开会议传达学习贯彻党的二十届五中全会精神",
-      "score": 366.0,
-      "days": 4
-    },
-    {
-      "topic_id": "cff3effabe29",
-      "title": "贵州通信管理局传达学习贯彻党的二十届五中全会精神",
-      "score": 238.6,
-      "days": 1
-    },
-    {
-      "topic_id": "5834db255c7d",
-      "title": "Get ready for Photonics West 2027!",
-      "score": 227.4,
-      "days": 1
-    },
-    {
-      "topic_id": "c6b7eda62a5c",
-      "title": "192线激光雷达上车!新款领克08 EM-P上市",
-      "score": 210.2,
-      "days": 1
-    },
-    {
-      "topic_id": "f6c305112941",
-      "title": "宁夏通信管理局党组开展党的二十届五中全会精神专题学习",
-      "score": 177.0,
-      "days": 1
-    },
-    {
-      "topic_id": "427b9986ec32",
-      "title": "PODCAST | Expert Insights: Photonics & Quantum Computing",
-      "score": 167.1,
-      "days": 3
-    },
-    {
-      "topic_id": "63bca5363b6b",
-      "title": "Shaping light to see deeper inside biological tissue",
-      "score": 167.0,
-      "days": 5
-    },
-    {
-      "topic_id": "0f6913c0ec4f",
-      "title": "Optical microscopy for pathological imaging: past, present, and future",
-      "score": 152.3,
-      "days": 2
-    }
-  ],
-  "sustainedTopics": [
     {
       "topic_id": "da7b21634030",
       "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
-      "days": 15,
-      "score": 2101.5
+      "score": 140.1,
+      "days": 1
+    },
+    {
+      "topic_id": "2ff82ba35c64",
+      "title": "Crystal advances will help power next-gen fusion laser systems",
+      "score": 110.6,
+      "days": 2
+    },
+    {
+      "topic_id": "0eb430647df0",
+      "title": "三部门关于印发《新一代通信网建设实施方案》的通知",
+      "score": 104.6,
+      "days": 1
     },
     {
       "topic_id": "9f8710ab3d29",
       "title": "华工科技：2026年上半年，光互联业务营收38.03亿元",
-      "days": 15,
-      "score": 1420.9
-    },
-    {
-      "topic_id": "ff9baccacead",
-      "title": "欧盟否认重新评估对美国科技巨头调查，但未来走向不明",
-      "days": 15,
-      "score": 942.0
-    },
-    {
-      "topic_id": "3db37b135ae4",
-      "title": "苹果税惹麻烦：苹果在英国面临15亿英镑集体诉讼",
-      "days": 15,
-      "score": 910.6
-    },
-    {
-      "topic_id": "8579455b5d54",
-      "title": "华为全联接大会2026全光峰会举办，F5G-A全光网加速AI普惠千行万业",
-      "days": 15,
-      "score": 773.5
-    },
-    {
-      "topic_id": "b60b7f7c9968",
-      "title": "华为全联接大会2026丨鲲鹏携手伙伴深化硬件开放与生态繁荣，共启算力产业新征程",
-      "days": 15,
-      "score": 511.5
+      "score": 102.3,
+      "days": 1
     },
     {
       "topic_id": "b0bbcd7062bb",
       "title": "广和通上半年营收37.78亿元增长1.92% 净利润同比下降71.63%",
-      "days": 14,
-      "score": 1274.0
+      "score": 91.0,
+      "days": 1
     },
     {
-      "topic_id": "5bc32d86db90",
-      "title": "大招齐发，英特尔直击网络转型",
-      "days": 13,
-      "score": 1408.4
+      "topic_id": "8579455b5d54",
+      "title": "华为全联接大会2026全光峰会举办，F5G-A全光网加速AI普惠千行万业",
+      "score": 91.0,
+      "days": 1
     },
     {
-      "topic_id": "569c89c31ce9",
-      "title": "中际旭创上半年营收417.78亿元，同比增长182.49%",
-      "days": 12,
-      "score": 577.2
-    },
-    {
-      "topic_id": "983065fbf898",
-      "title": "PODCAST: Meet Andrew Strikwerda, COMSOL",
-      "days": 10,
-      "score": 471.0
+      "topic_id": "3370dd4f3ba6",
+      "title": "Reliable space laser communications depend on more than optical power",
+      "score": 83.7,
+      "days": 1
     }
-  ]
+  ],
+  "sustainedTopics": []
 }

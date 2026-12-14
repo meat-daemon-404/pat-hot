@@ -1,124 +1,148 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-12T02:59:32.548507+00:00",
-  "weekStart": "2026-11-06",
+  "generatedAt": "2026-12-14T01:55:33.666382+00:00",
+  "weekStart": "2026-12-08",
   "windowDays": 7,
-  "windowStart": "2026-11-06",
-  "windowEnd": "2026-11-12",
-  "prevStart": "2026-10-30",
-  "prevEnd": "2026-11-05",
+  "windowStart": "2026-12-08",
+  "windowEnd": "2026-12-14",
+  "prevStart": "2026-12-01",
+  "prevEnd": "2026-12-07",
   "categoryDelta": [
     {
-      "category": "深空探测",
-      "thisWeek": 1885.3,
-      "lastWeek": 1673.1,
-      "deltaPct": 12.7
-    },
-    {
       "category": "科研进展",
-      "thisWeek": 1884.1,
-      "lastWeek": 1344.3,
-      "deltaPct": 40.2
+      "thisWeek": 1143.5,
+      "lastWeek": 296.8,
+      "deltaPct": 285.3
     },
     {
-      "category": "星系与宇宙学",
-      "thisWeek": 1247.9,
-      "lastWeek": 1015.6,
-      "deltaPct": 22.9
+      "category": "深空探测",
+      "thisWeek": 1031.1,
+      "lastWeek": 101.4,
+      "deltaPct": 916.9
     },
     {
       "category": "其他",
-      "thisWeek": 1235.6,
-      "lastWeek": 1680.1,
-      "deltaPct": -26.5
+      "thisWeek": 627.1,
+      "lastWeek": 27.7,
+      "deltaPct": 2163.9
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 1157.7,
-      "lastWeek": 891.2,
-      "deltaPct": 29.9
+      "thisWeek": 571.4,
+      "lastWeek": 200.1,
+      "deltaPct": 185.6
+    },
+    {
+      "category": "星系与宇宙学",
+      "thisWeek": 305.2,
+      "lastWeek": 43.7,
+      "deltaPct": 598.4
+    },
+    {
+      "category": "系外行星",
+      "thisWeek": 96.5,
+      "lastWeek": 0,
+      "deltaPct": 100.0
     },
     {
       "category": "太阳与空间物理",
-      "thisWeek": 217.2,
-      "lastWeek": 62.3,
-      "deltaPct": 248.6
-    },
-    {
-      "category": "引力波",
-      "thisWeek": 87.5,
-      "lastWeek": 50.0,
-      "deltaPct": 75.0
+      "thisWeek": 49.1,
+      "lastWeek": 0,
+      "deltaPct": 100.0
     }
   ],
   "newTopics": [
     {
-      "topic_id": "778d0a04316c",
-      "title": "NASA Announces $1 Million to Students for Moon Base Challenge",
-      "score": 305.0,
+      "topic_id": "8efbd78c93bb",
+      "title": "Basic Object Motion",
+      "score": 237.2,
       "days": 1
     },
     {
-      "topic_id": "2938079879ef",
-      "title": "APOD: 2026 November 10 – Saturn Behind the Moon",
-      "score": 201.0,
-      "days": 1
-    },
-    {
-      "topic_id": "92f0e29c9302",
-      "title": "Iconic first image of black hole holds up to scrutiny",
-      "score": 121.3,
+      "topic_id": "63f63b3a80b3",
+      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+      "score": 225.8,
       "days": 2
     },
     {
-      "topic_id": "d50713ff800a",
-      "title": "NASA Invites Media, Public to Join Voyager 1 One-Light Day Activities",
-      "score": 120.9,
+      "topic_id": "1b357f3f7997",
+      "title": "The nature of the Norma arm as a bar-driven star-forming shock front",
+      "score": 193.7,
+      "days": 3
+    },
+    {
+      "topic_id": "35053b8a305d",
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "score": 160.1,
+      "days": 3
+    },
+    {
+      "topic_id": "4c5ca431851a",
+      "title": "The Sky Today on Sunday, December 13: Jupiter stands still",
+      "score": 128.3,
+      "days": 3
+    },
+    {
+      "topic_id": "9af91fe4984b",
+      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "score": 120.4,
       "days": 1
     },
     {
-      "topic_id": "ee88d3278295",
-      "title": "Theory predicting an older universe without dark matter or dark energy passes key cosmological tests",
-      "score": 114.6,
-      "days": 1
-    },
-    {
-      "topic_id": "a6f5ec1eb787",
-      "title": "Curiosity Blog, Sols 5056-5062: Charging Back Up!",
-      "score": 108.5,
-      "days": 1
-    },
-    {
-      "topic_id": "8226419750b8",
-      "title": "Enhancing Gravitational Waves from Global Strings via a First-Order Phase Transition",
-      "score": 100.2,
-      "days": 1
-    },
-    {
-      "topic_id": "c2d62afd9e7a",
-      "title": "DarkMatterFM-Registry: A Machine-Readable Registry of Dark-Matter Models Extracted from the arXiv Literature",
-      "score": 97.0,
-      "days": 1
-    },
-    {
-      "topic_id": "85f38e76fa81",
-      "title": "Independent interferometric observable confirms black hole shadow in M87*",
-      "score": 97.0,
+      "topic_id": "8e7c5c5c33ae",
+      "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+      "score": 119.9,
       "days": 2
     },
     {
-      "topic_id": "a6da897a485d",
-      "title": "The edge of the Sun",
-      "score": 96.9,
+      "topic_id": "d995102510e7",
+      "title": "Roman's detailed view of a changing galaxy",
+      "score": 119.5,
       "days": 1
+    },
+    {
+      "topic_id": "5cec98a9285c",
+      "title": "Firing harpoons into a moon crater could build a giant radio telescope",
+      "score": 118.0,
+      "days": 1
+    },
+    {
+      "topic_id": "038da0526b27",
+      "title": "The Rubin Observatory and the emerging moral economy of data abundance",
+      "score": 116.8,
+      "days": 2
     }
   ],
   "sustainedTopics": [
     {
-      "topic_id": "9ce52c24f555",
+      "topic_id": "9d993d66fb0c",
+      "title": "The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them",
+      "days": 3,
+      "score": 239.6
+    },
+    {
+      "topic_id": "1b357f3f7997",
+      "title": "The nature of the Norma arm as a bar-driven star-forming shock front",
+      "days": 3,
+      "score": 193.7
+    },
+    {
+      "topic_id": "ab4e3c4e395f",
       "title": "High-orbit satellites could light the way for travel to the moon",
-      "days": 4,
-      "score": 242.8
+      "days": 3,
+      "score": 171.3
+    },
+    {
+      "topic_id": "35053b8a305d",
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "days": 3,
+      "score": 160.1
+    },
+    {
+      "topic_id": "4c5ca431851a",
+      "title": "The Sky Today on Sunday, December 13: Jupiter stands still",
+      "days": 3,
+      "score": 128.3
     }
   ]
 }

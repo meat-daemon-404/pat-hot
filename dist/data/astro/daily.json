@@ -1,10 +1,16 @@
 {
-  "generatedAt": "2026-11-12T02:59:32.548507+00:00",
-  "total": 155,
-  "last24h": 44,
-  "last7d": 100,
+  "generatedAt": "2026-12-14T01:55:33.666382+00:00",
+  "total": 145,
+  "last24h": 10,
+  "last7d": 78,
   "topicCount": 10,
   "byCategory": [
+    {
+      "category": "系外行星",
+      "total": 2,
+      "last24h": 0,
+      "last7d": 2
+    },
     {
       "category": "引力波",
       "total": 5,
@@ -13,144 +19,144 @@
     },
     {
       "category": "恒星与星际介质",
-      "total": 21,
-      "last24h": 5,
-      "last7d": 15
+      "total": 20,
+      "last24h": 2,
+      "last7d": 10
     },
     {
       "category": "星系与宇宙学",
-      "total": 12,
-      "last24h": 8,
-      "last7d": 12
+      "total": 7,
+      "last24h": 0,
+      "last7d": 5
     },
     {
       "category": "太阳与空间物理",
-      "total": 4,
-      "last24h": 1,
-      "last7d": 3
+      "total": 1,
+      "last24h": 0,
+      "last7d": 1
     },
     {
       "category": "深空探测",
-      "total": 28,
-      "last24h": 4,
-      "last7d": 17
+      "total": 33,
+      "last24h": 3,
+      "last7d": 20
     },
     {
       "category": "科研进展",
-      "total": 43,
-      "last24h": 18,
-      "last7d": 29
+      "total": 41,
+      "last24h": 2,
+      "last7d": 20
     },
     {
       "category": "其他",
-      "total": 42,
-      "last24h": 8,
-      "last7d": 24
+      "total": 36,
+      "last24h": 3,
+      "last7d": 20
     }
   ],
   "byDay": [
     {
-      "date": "2026-10-30",
+      "date": "2026-12-01",
+      "count": 0
+    },
+    {
+      "date": "2026-12-02",
+      "count": 2
+    },
+    {
+      "date": "2026-12-03",
+      "count": 2
+    },
+    {
+      "date": "2026-12-04",
+      "count": 7
+    },
+    {
+      "date": "2026-12-05",
+      "count": 0
+    },
+    {
+      "date": "2026-12-06",
+      "count": 1
+    },
+    {
+      "date": "2026-12-07",
+      "count": 2
+    },
+    {
+      "date": "2026-12-08",
       "count": 5
     },
     {
-      "date": "2026-10-31",
-      "count": 0
-    },
-    {
-      "date": "2026-11-01",
-      "count": 0
-    },
-    {
-      "date": "2026-11-02",
-      "count": 1
-    },
-    {
-      "date": "2026-11-03",
-      "count": 0
-    },
-    {
-      "date": "2026-11-04",
+      "date": "2026-12-09",
       "count": 3
     },
     {
-      "date": "2026-11-05",
-      "count": 1
+      "date": "2026-12-10",
+      "count": 10
     },
     {
-      "date": "2026-11-06",
-      "count": 6
+      "date": "2026-12-11",
+      "count": 29
     },
     {
-      "date": "2026-11-07",
-      "count": 1
+      "date": "2026-12-12",
+      "count": 20
     },
     {
-      "date": "2026-11-08",
-      "count": 0
+      "date": "2026-12-13",
+      "count": 7
     },
     {
-      "date": "2026-11-09",
+      "date": "2026-12-14",
       "count": 4
-    },
-    {
-      "date": "2026-11-10",
-      "count": 25
-    },
-    {
-      "date": "2026-11-11",
-      "count": 53
-    },
-    {
-      "date": "2026-11-12",
-      "count": 11
     }
   ],
   "bySource": [
     {
-      "source": "Nature 天文和天体物理",
-      "count": 25,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00"
-    },
-    {
       "source": "Phys.org 太空新闻",
       "count": 25,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00"
+      "latestAt": "2026-12-14T01:55:33.666382+00:00"
     },
     {
-      "source": "arXiv astro-ph.CO 论文速递",
+      "source": "Nature 天文和天体物理",
       "count": 25,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00"
+      "latestAt": "2026-12-14T01:55:33.666382+00:00"
     },
     {
       "source": "MIT News 太空探索",
       "count": 25,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00"
+      "latestAt": "2026-12-14T01:55:33.666382+00:00"
     },
     {
       "source": "Universe Today",
       "count": 15,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00"
+      "latestAt": "2026-12-14T01:55:33.666382+00:00"
     },
     {
-      "source": "NASA 快讯",
-      "count": 10,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00"
-    },
-    {
-      "source": "New Scientist 太空",
-      "count": 10,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00"
+      "source": "ESA 空间科学",
+      "count": 15,
+      "latestAt": "2026-12-14T01:55:33.666382+00:00"
     },
     {
       "source": "Astronomy Magazine",
       "count": 10,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00"
+      "latestAt": "2026-12-14T01:55:33.666382+00:00"
+    },
+    {
+      "source": "New Scientist 太空",
+      "count": 10,
+      "latestAt": "2026-12-14T01:55:33.666382+00:00"
+    },
+    {
+      "source": "NASA 快讯",
+      "count": 10,
+      "latestAt": "2026-12-14T01:55:33.666382+00:00"
     },
     {
       "source": "LIGO",
       "count": 10,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00"
+      "latestAt": "2026-12-14T01:55:33.666382+00:00"
     }
   ]
 }

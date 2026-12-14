@@ -1,452 +1,316 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-12T02:59:32.548507+00:00",
+  "generatedAt": "2026-12-14T01:55:33.666382+00:00",
   "count": 10,
   "items": [
     {
       "terms": [
-        "black",
-        "black hole",
-        "confirms",
-        "hole",
-        "image",
-        "independent",
-        "interferometric",
-        "landmark",
-        "observable",
-        "shadow",
-        "validates"
-      ],
-      "source_count": 2,
-      "signal_count": 2,
-      "sources": [
-        "Nature 天文和天体物理",
-        "Phys.org 太空新闻"
-      ],
-      "score": 42.0,
-      "latest_at": "2026-11-12T02:59:32.548507+00:00",
-      "representative": {
-        "title": "Independent interferometric observable confirms black hole shadow in M87*",
-        "url": "https://www.nature.com/articles/s41586-026-11241-9",
-        "source": "Nature 天文和天体物理",
-        "published_at": "2026-11-11T00:00:00+00:00",
-        "score": 60.4,
-        "summary": "",
-        "zh_full": "《自然·天文与天体物理》发表的一项研究，使用独立干涉观测量确认了M87*黑洞阴影的存在。该研究通过分析甚长基线干涉测量（VLBI）数据，验证了此前事件视界望远镜（EHT）合作组在2019年发布的M87*黑洞阴影图像。研究团队采用一种不依赖于传统成像方法的干涉观测量，直接检验了M87*周围辐射结构的对称性和尺寸，结果与EHT此前基于图像重建得出的结论一致。这一独立验证增强了M87*黑洞阴影观测结果的可靠性，表明该阴影并非成像处理过程中的伪影，而是真实的物理结构。该工作为今后黑洞阴影的观测研究提供了新的独立检验手段，有助于进一步约束黑洞质量、自旋及周围吸积流性质。",
-        "refs": {
-          "doi": "10.1038/s41586-026-11241-9",
-          "via": "self_meta",
-          "confidence": "verified"
-        },
-        "llm_summary": "一项新研究使用独立干涉观测量，确认了M87*黑洞阴影的存在。该结果与2019年事件视界望远镜发布的图像一致，排除了阴影是成像伪影的可能，为黑洞阴影观测提供了独立验证。",
-        "llm_reason": "独立验证黑洞阴影，增强观测可靠性",
-        "density": "高"
-      },
-      "folded_count": 1,
-      "title": "Independent interferometric observable confirms black hole shadow in M87*",
-      "id": "85f38e76fa81",
-      "links": [
-        {
-          "title": "Independent interferometric observable confirms black hole shadow in M87*",
-          "url": "https://www.nature.com/articles/s41586-026-11241-9",
-          "source": "Nature 天文和天体物理",
-          "score": 60.4,
-          "published_at": "2026-11-11T00:00:00+00:00"
-        },
-        {
-          "title": "Independent technique validates landmark M87* image",
-          "url": "https://phys.org/news/2026-11-independent-technique-validates-landmark-m87.html",
-          "source": "Phys.org 太空新闻",
-          "score": 36.6,
-          "published_at": "2026-11-12T00:00:04+00:00"
-        }
-      ],
-      "top_terms": [
-        "independent",
-        "m87",
-        "validates",
-        "landmark",
-        "image"
-      ],
-      "rank": 1,
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "heat": 42.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "black",
-        "black hole",
-        "data",
-        "holds",
-        "hole",
-        "iconic",
-        "image",
-        "proves",
-        "re-analysis",
-        "really",
-        "ring",
-        "scrutiny",
-        "shape",
-        "there"
-      ],
-      "source_count": 2,
-      "signal_count": 2,
-      "sources": [
-        "Nature 天文和天体物理",
-        "New Scientist 太空"
-      ],
-      "score": 42.0,
-      "latest_at": "2026-11-12T02:59:32.548507+00:00",
-      "representative": {
-        "title": "Iconic first image of black hole holds up to scrutiny",
-        "url": "https://www.nature.com/articles/d41586-026-03642-7",
-        "source": "Nature 天文和天体物理",
-        "published_at": "2026-11-11T00:00:00+00:00",
-        "score": 60.4,
-        "summary": "",
-        "zh_full": null,
-        "refs": {
-          "doi": "10.1038/d41586-026-03642-7",
-          "via": "self_meta",
-          "confidence": "verified"
-        },
-        "llm_score": 68.0
-      },
-      "folded_count": 1,
-      "title": "Iconic first image of black hole holds up to scrutiny",
-      "id": "92f0e29c9302",
-      "links": [
-        {
-          "title": "Re-analysis of black hole data proves iconic ring shape really is there",
-          "url": "https://www.newscientist.com/article/2598415-re-analysis-of-black-hole-data-proves-iconic-ring-shape-really-is-there/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist 太空",
-          "score": 60.9,
-          "published_at": "2026-11-11T16:00:00+00:00"
-        },
-        {
-          "title": "Iconic first image of black hole holds up to scrutiny",
-          "url": "https://www.nature.com/articles/d41586-026-03642-7",
-          "source": "Nature 天文和天体物理",
-          "score": 60.4,
-          "published_at": "2026-11-11T00:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "iconic",
-        "black",
-        "hole",
-        "image",
-        "holds"
-      ],
-      "rank": 2,
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "heat": 42.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "activities",
-        "away",
-        "discovered",
-        "epic",
-        "here",
-        "invites",
-        "join",
-        "journey",
-        "media",
-        "nasa",
-        "one-light",
-        "public",
-        "voyager"
+        "apod",
+        "brood",
+        "catching",
+        "december",
+        "fire",
+        "frost",
+        "geminid",
+        "magic",
+        "meteors",
+        "phaethon",
+        "telescopes"
       ],
       "source_count": 2,
       "signal_count": 2,
       "sources": [
         "NASA 快讯",
-        "New Scientist 太空"
+        "Universe Today"
       ],
-      "score": 42.0,
-      "latest_at": "2026-11-12T02:59:32.548507+00:00",
+      "score": 24.5,
+      "latest_at": "2026-12-14T01:55:33.666382+00:00",
       "representative": {
-        "title": "NASA Invites Media, Public to Join Voyager 1 One-Light Day Activities",
-        "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities/",
+        "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
         "source": "NASA 快讯",
-        "published_at": "2026-11-10T19:22:45+00:00",
-        "score": 60.3,
-        "summary": "Launched nearly 50 years ago in 1977, NASA’s Voyager 1 on Wednesday, Nov. 18 will have traveled one light-day from Earth, which is more than 16 billion miles (25.9 billion kilometers). Voyager 1 is the most distant human-made object, and an",
+        "published_at": "2026-12-13T05:05:00+00:00",
+        "score": 62.1,
+        "summary": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
         "zh_full": null
       },
       "folded_count": 1,
-      "title": "NASA Invites Media, Public to Join Voyager 1 One-Light Day Activities",
-      "id": "d50713ff800a",
+      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "id": "35053b8a305d",
       "links": [
         {
-          "title": "Voyager is one light day away from us. Here’s what it discovered on its epic journey",
-          "url": "https://www.newscientist.com/article/2598369-voyager-is-one-light-day-away-from-us-heres-what-it-discovered-on-its-epic-journey/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist 太空",
-          "score": 60.6,
-          "published_at": "2026-11-11T08:00:00+00:00"
+          "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+          "source": "NASA 快讯",
+          "score": 62.1,
+          "published_at": "2026-12-13T05:05:00+00:00"
         },
         {
-          "title": "NASA Invites Media, Public to Join Voyager 1 One-Light Day Activities",
-          "url": "https://www.nasa.gov/news-release/nasa-invites-media-public-to-join-voyager-1-one-light-day-activities/",
+          "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
           "source": "NASA 快讯",
-          "score": 60.3,
-          "published_at": "2026-11-10T19:22:45+00:00"
+          "score": 61.4,
+          "published_at": "2026-12-12T05:05:00+00:00"
+        },
+        {
+          "title": "From Frost to Fire: Catching the December 2026 Geminid Meteors",
+          "url": "https://www.universetoday.com/articles/from-frost-to-fire-catching-the-december-2026-geminid-meteors",
+          "source": "Universe Today",
+          "score": 36.6,
+          "published_at": "2026-12-11T12:20:00+00:00"
         }
       ],
       "top_terms": [
-        "voyager",
-        "nasa",
-        "invites",
-        "media",
-        "public"
+        "december",
+        "geminid",
+        "meteors",
+        "apod",
+        "frost"
       ],
-      "rank": 3,
-      "trend": "new",
+      "rank": 1,
+      "trend": "unknown",
       "trendPct": null,
       "badges": [],
-      "heat": 42.0,
+      "heat": 24.5,
       "status": "关注中"
     },
     {
       "terms": [
-        "calendar",
-        "comes",
-        "full",
-        "halt",
+        "advances",
+        "awards",
+        "base",
+        "blinking",
+        "captures",
+        "cloud",
+        "contract",
+        "future",
+        "heliosphere",
+        "imap",
+        "infrastructure",
+        "magellanic",
+        "mars",
         "moon",
-        "november",
-        "phases",
-        "saturn",
-        "seek",
-        "today",
-        "tuesday",
-        "two-toned",
-        "venus",
-        "wednesday",
-        "when"
-      ],
-      "source_count": 1,
-      "signal_count": 3,
-      "sources": [
-        "Astronomy Magazine"
-      ],
-      "score": 34.5,
-      "latest_at": "2026-11-12T02:59:32.548507+00:00",
-      "representative": {
-        "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-        "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
-        "source": "Astronomy Magazine",
-        "published_at": "2026-11-11T14:40:36+00:00",
-        "score": 59.0,
-        "summary": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Ear",
-        "zh_full": "满月现象发生在地球恰好位于太阳和月球之间时，此时月球面向地球的一面完全被阳光照亮。由于月球绕地球运行，阳光照射月球表面并反射回地球的角度不断变化，导致我们看到的月相随之改变。本文提供了2026年全月亮的日历，帮助读者了解何时可以观测到满月及其不同月相。",
-        "llm_summary": "满月是地球位于太阳和月球之间时，月球面向地球的一面被完全照亮。本文提供2026年满月日历，帮助读者了解满月及月相观测时间。",
-        "llm_reason": "提供2026年满月观测指南",
-        "density": "中",
-        "llm_score": 12.0
-      },
-      "folded_count": 0,
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "id": "787690f85aea",
-      "links": [
-        {
-          "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-          "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
-          "source": "Astronomy Magazine",
-          "score": 59.0,
-          "published_at": "2026-11-11T14:40:36+00:00"
-        },
-        {
-          "title": "The Sky Today on Tuesday, November 10: Seek Saturn’s two-toned moon",
-          "url": "https://www.astronomy.com/observing/the-sky-today-tuesday-november-10-2026/",
-          "source": "Astronomy Magazine",
-          "score": 58.2,
-          "published_at": "2026-11-10T09:00:00+00:00"
-        },
-        {
-          "title": "The Sky Today on Wednesday, November 11: Venus comes to a halt",
-          "url": "https://www.astronomy.com/observing/the-sky-today-wednesday-november-11-2026/",
-          "source": "Astronomy Magazine",
-          "score": 35.3,
-          "published_at": "2026-11-11T09:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "moon",
-        "sky",
-        "today",
-        "november",
-        "full"
-      ],
-      "rank": 4,
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "heat": 34.5,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "carbon",
-        "clues",
-        "come",
-        "core",
-        "earth",
-        "fate",
-        "first-of-its-kind",
-        "holds",
-        "planetary",
-        "reaches",
-        "solar",
-        "wreckage"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "Nature 天文和天体物理",
-        "Phys.org 太空新闻"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-11-12T02:59:32.548507+00:00",
-      "representative": {
-        "title": "First-of-its-kind planetary wreckage holds clues to our Solar System’s fate",
-        "url": "https://www.nature.com/articles/d41586-026-03537-7",
-        "source": "Nature 天文和天体物理",
-        "published_at": "2026-11-04T00:00:00+00:00",
-        "score": 55.7,
-        "summary": "",
-        "zh_full": "（无摘要，仅标题）Nature 报道：首次发现的这类行星残骸为太阳系的命运提供了线索。该研究聚焦于一种此前从未观测到的行星遗迹，其性质可能帮助科学家理解行星系统在恒星演化晚期如何解体，进而推测我们太阳系数十亿年后的可能结局。",
-        "refs": {
-          "doi": "10.1038/d41586-026-03537-7",
-          "via": "self_meta",
-          "confidence": "verified"
-        },
-        "llm_summary": "Nature 报道首次发现的行星残骸，为理解太阳系未来命运提供线索。",
-        "llm_reason": "行星科学重要发现",
-        "density": "中"
-      },
-      "folded_count": 1,
-      "title": "First-of-its-kind planetary wreckage holds clues to our Solar System’s fate",
-      "id": "c97a31a359d7",
-      "links": [
-        {
-          "title": "Earth's 'core carbon' may have come from the far reaches of the solar system",
-          "url": "https://phys.org/news/2026-11-earth-core-carbon-solar.html",
-          "source": "Phys.org 太空新闻",
-          "score": 60.3,
-          "published_at": "2026-11-10T21:20:01+00:00"
-        },
-        {
-          "title": "First-of-its-kind planetary wreckage holds clues to our Solar System’s fate",
-          "url": "https://www.nature.com/articles/d41586-026-03537-7",
-          "source": "Nature 天文和天体物理",
-          "score": 55.7,
-          "published_at": "2026-11-04T00:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "solar",
-        "earth",
-        "core",
-        "carbon",
-        "come"
-      ],
-      "rank": 5,
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "dark",
-        "exponential",
-        "galaxies",
-        "matter",
-        "mechanism",
-        "mysteries",
-        "probe",
-        "production",
-        "ultra-diffuse",
-        "ultra-heavy"
+        "nasa",
+        "oddball",
+        "research",
+        "reveals",
+        "roman",
+        "space",
+        "spotlight",
+        "stars",
+        "station",
+        "takes",
+        "transportation",
+        "turn"
       ],
       "source_count": 2,
       "signal_count": 1,
       "sources": [
         "Phys.org 太空新闻",
-        "arXiv astro-ph.CO 论文速递"
+        "Universe Today"
       ],
       "score": 21.0,
-      "latest_at": "2026-11-12T02:59:32.548507+00:00",
+      "latest_at": "2026-12-14T01:55:33.666382+00:00",
       "representative": {
-        "title": "Ultra-Heavy Dark Matter Through Exponential Production Mechanism",
-        "url": "https://arxiv.org/abs/2611.13842",
-        "source": "arXiv astro-ph.CO 论文速递",
-        "published_at": "2026-11-11T05:00:00+00:00",
-        "score": 47.1,
-        "summary": "arXiv:2611.13842v1 Announce Type: cross Abstract: Exponential production of dark matter has been introduced recently as one of the alternatives to the widely studied thermal production of dark matter scenarios. This non-thermal production m",
-        "zh_full": null,
-        "refs": {
-          "arxiv": "2611.13842",
-          "via": "feed_text",
-          "confidence": "verified"
-        }
+        "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+        "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
+        "source": "Phys.org 太空新闻",
+        "published_at": "2026-12-13T22:00:04+00:00",
+        "score": 64.1,
+        "summary": "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of the Large Magellanic Cloud, or LMC—a dwa",
+        "zh_full": "NASA的南希·格雷斯·罗曼太空望远镜拍摄了一张新图像，展示了大麦哲伦云中超过1000万颗像橘子一样的恒星在夜空中闪烁，如同无数萤火虫。图像中心是大麦哲伦云偏离中心的恒星“棒”。大麦哲伦云是一个围绕我们银河系运行的小矮星系。罗曼望远镜的大麦哲伦云观测图像于周一首次公开，展示了该任务将如何揭示动态宇宙。",
+        "llm_summary": "NASA的罗曼太空望远镜拍摄了新图像，展示大麦哲伦云中超过1000万颗恒星。图像中心是偏离中心的恒星“棒”。大麦哲伦云是围绕银河系运行的小矮星系。该图像于周一首次公开，展示了罗曼任务揭示动态宇宙的能力。",
+        "llm_reason": "罗曼望远镜新图像揭示大麦哲伦云",
+        "density": "高",
+        "llm_score": 32.0
       },
       "folded_count": 1,
-      "title": "Ultra-Heavy Dark Matter Through Exponential Production Mechanism",
-      "id": "454f33e8eb72",
+      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+      "id": "63f63b3a80b3",
       "links": [
         {
-          "title": "The ELT can probe ultra-diffuse galaxies and their dark matter mysteries",
-          "url": "https://phys.org/news/2026-11-elt-probe-ultra-diffuse-galaxies.html",
+          "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+          "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
           "source": "Phys.org 太空新闻",
-          "score": 59.7,
-          "published_at": "2026-11-09T23:00:12+00:00"
+          "score": 64.1,
+          "published_at": "2026-12-13T22:00:04+00:00"
         },
         {
-          "title": "Ultra-Heavy Dark Matter Through Exponential Production Mechanism",
-          "url": "https://arxiv.org/abs/2611.13842",
-          "source": "arXiv astro-ph.CO 论文速递",
-          "score": 47.1,
-          "published_at": "2026-11-11T05:00:00+00:00"
+          "title": "NASA's space station research advances future moon, Mars infrastructure",
+          "url": "https://phys.org/news/2026-12-nasa-space-station-advances-future.html",
+          "source": "Phys.org 太空新闻",
+          "score": 62.2,
+          "published_at": "2026-12-11T03:20:01+00:00"
+        },
+        {
+          "title": "NASA Awards Contract for the Moon Base's Transportation System",
+          "url": "https://www.universetoday.com/articles/nasa-awards-contract-for-the-moon-bases-transportation-system",
+          "source": "Universe Today",
+          "score": 62.2,
+          "published_at": "2026-12-11T01:39:54+00:00"
+        },
+        {
+          "title": "NASA's IMAP takes its turn in the spotlight, reveals new structures in the heliosphere",
+          "url": "https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html",
+          "source": "Phys.org 太空新闻",
+          "score": 37.3,
+          "published_at": "2026-12-11T03:00:01+00:00"
         }
       ],
       "top_terms": [
-        "ultra",
-        "dark",
-        "matter",
-        "elt",
-        "probe"
+        "nasa",
+        "moon",
+        "roman",
+        "captures",
+        "oddball"
       ],
-      "rank": 6,
-      "trend": "down",
-      "trendPct": -50.0,
+      "rank": 2,
+      "trend": "unknown",
+      "trendPct": null,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
     },
     {
       "terms": [
-        "chandra",
-        "finds",
-        "giant",
-        "impostor",
-        "likely",
-        "observatory",
-        "outbursts",
-        "repeated",
-        "source",
+        "clean",
+        "cosmos",
+        "distant",
+        "images",
+        "keeping",
+        "nasa",
+        "never",
+        "roman",
+        "seen",
+        "telescope"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "MIT News 太空探索",
+        "Phys.org 太空新闻"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-14T01:55:33.666382+00:00",
+      "representative": {
+        "title": "Keeping the cosmos clean",
+        "url": "https://news.mit.edu/2024/keeping-cosmos-clean-allan-shtofenmakher-0905",
+        "source": "MIT News 太空探索",
+        "published_at": "2024-09-05T20:55:00+00:00",
+        "score": 24.7,
+        "summary": "MIT PhD student Allan Shtofenmakher wants to keep space sustainable.",
+        "zh_full": "（无摘要，仅标题）保持宇宙清洁。",
+        "llm_summary": "（无摘要，仅标题）保持宇宙清洁。",
+        "density": "低"
+      },
+      "folded_count": 1,
+      "title": "Keeping the cosmos clean",
+      "id": "42245b0f1f84",
+      "links": [
+        {
+          "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
+          "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+          "source": "Phys.org 太空新闻",
+          "score": 61.1,
+          "published_at": "2026-12-13T22:00:01+00:00"
+        },
+        {
+          "title": "Keeping the cosmos clean",
+          "url": "https://news.mit.edu/2024/keeping-cosmos-clean-allan-shtofenmakher-0905",
+          "source": "MIT News 太空探索",
+          "score": 24.7,
+          "published_at": "2024-09-05T20:55:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "cosmos",
+        "images",
+        "nasa",
+        "roman",
+        "telescope"
+      ],
+      "rank": 3,
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "changing",
+        "detailed",
+        "galaxy",
+        "roman",
+        "view"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "Phys.org 太空新闻",
+        "Universe Today"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-14T01:55:33.666382+00:00",
+      "representative": {
+        "title": "Roman's detailed view of a changing galaxy",
+        "url": "https://phys.org/news/2026-12-roman-view-galaxy.html",
+        "source": "Phys.org 太空新闻",
+        "published_at": "2026-12-12T03:20:03+00:00",
+        "score": 59.9,
+        "summary": "The Nancy Grace Roman Space Telescope's (NGRST) first images earned all the enthusiasm they generated when they were released earlier this week. The colorful and stunning images of the Orion Nebula and the Carina Nebula Complex ignited our ",
+        "zh_full": null
+      },
+      "folded_count": 1,
+      "title": "Roman's detailed view of a changing galaxy",
+      "id": "d995102510e7",
+      "links": [
+        {
+          "title": "Roman's detailed view of a changing galaxy",
+          "url": "https://phys.org/news/2026-12-roman-view-galaxy.html",
+          "source": "Phys.org 太空新闻",
+          "score": 59.9,
+          "published_at": "2026-12-12T03:20:03+00:00"
+        },
+        {
+          "title": "The Roman's Detailed View of a Changing Galaxy",
+          "url": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
+          "source": "Universe Today",
+          "score": 59.6,
+          "published_at": "2026-12-11T17:09:18+00:00"
+        }
+      ],
+      "top_terms": [
+        "roman",
+        "detailed",
+        "view",
+        "changing",
+        "galaxy"
+      ],
+      "rank": 4,
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "alma",
+        "black",
+        "black hole",
+        "bursts",
+        "crossing",
+        "data",
+        "disk",
+        "formation",
+        "hole",
+        "holes",
+        "recurring",
         "star",
-        "supernova",
-        "unmasks",
+        "suggests",
+        "supress",
+        "trigger",
         "x-ray"
       ],
       "source_count": 2,
@@ -456,187 +320,121 @@
         "Universe Today"
       ],
       "score": 21.0,
-      "latest_at": "2026-11-12T02:59:32.548507+00:00",
+      "latest_at": "2026-12-14T01:55:33.666382+00:00",
       "representative": {
-        "title": "The Chandra X-Ray Observatory Unmasks a Supernova Impostor",
-        "url": "https://www.universetoday.com/articles/the-chandra-x-ray-observatory-unmasks-a-supernova-impostor",
+        "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+        "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
         "source": "Universe Today",
-        "published_at": "2026-11-11T16:41:55+00:00",
-        "score": 60.9,
-        "summary": "Some stars, called Luminous Blue Variables, can be confused with supernovae explosions. They exhibit similar outbursts, but unlike supernovae, which explode once and then are gone forever, these stars have periodic outbursts. New research f",
-        "zh_full": "某些被称为亮蓝变星的恒星可能被误认为超新星爆发，因为它们表现出类似的爆发，但与一次性爆炸后消失的超新星不同，这些恒星有周期性爆发。钱德拉X射线天文台的新研究发现，其中一个'超新星冒名顶替者'实际上与黑洞或中子星处于双星系统中，这解释了其周期性爆发的原因。该发现表明双星伴星的引力相互作用驱动了亮蓝变星的周期性爆发。",
-        "llm_summary": "钱德拉X射线天文台发现一颗'超新星冒名顶替者'亮蓝变星与黑洞或中子星构成双星系统，伴星引力作用解释了其周期性爆发。",
-        "llm_reason": "揭示亮蓝变星周期性爆发的双星机制",
-        "density": "高"
-      },
-      "folded_count": 1,
-      "title": "The Chandra X-Ray Observatory Unmasks a Supernova Impostor",
-      "id": "eb4c44811e08",
-      "links": [
-        {
-          "title": "The Chandra X-Ray Observatory Unmasks a Supernova Impostor",
-          "url": "https://www.universetoday.com/articles/the-chandra-x-ray-observatory-unmasks-a-supernova-impostor",
-          "source": "Universe Today",
-          "score": 60.9,
-          "published_at": "2026-11-11T16:41:55+00:00"
-        },
-        {
-          "title": "The supernova impostor: Chandra finds likely source of giant star's repeated outbursts",
-          "url": "https://phys.org/news/2026-11-supernova-impostor-chandra-source-giant.html",
-          "source": "Phys.org 太空新闻",
-          "score": 59.7,
-          "published_at": "2026-11-09T21:40:10+00:00"
-        }
-      ],
-      "top_terms": [
-        "supernova",
-        "impostor",
-        "chandra",
-        "finds",
-        "likely"
-      ],
-      "rank": 7,
-      "trend": "down",
-      "trendPct": -50.0,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "close",
-        "disappear",
-        "disappearing",
-        "enough",
-        "just",
-        "known",
-        "like",
-        "makes",
-        "neighbor",
-        "neighbour",
-        "planet",
-        "planets",
-        "sight",
-        "they",
-        "wobble"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "Phys.org 太空新闻",
-        "Universe Today"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-11-12T02:59:32.548507+00:00",
-      "representative": {
-        "title": "Planets Don't Just Disappear, But They Can Wobble Out of Sight if Their Neighbour is Close Enough",
-        "url": "https://www.universetoday.com/articles/planets-dont-just-disappear-but-they-can-wobble-out-of-sight-if-their-neighbour-is-close-enough",
-        "source": "Universe Today",
-        "published_at": "2026-11-11T13:02:29+00:00",
-        "score": 36.5,
-        "summary": "TESS watched an exoplanet about 1,000 light years away as it repeatedly transited in front of its star for seven years. But astronomers were surprised to find that the hot Jupiter disappeared. Of course, planets don't just disappear. Someth",
+        "published_at": "2026-12-12T22:33:34+00:00",
+        "score": 60.4,
+        "summary": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6,500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation.",
         "zh_full": null
       },
       "folded_count": 1,
-      "title": "Planets Don't Just Disappear, But They Can Wobble Out of Sight if Their Neighbour is Close Enough",
-      "id": "2bea71cef95f",
+      "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+      "id": "8e7c5c5c33ae",
       "links": [
         {
-          "title": "Planets Don't Just Disappear, But They Can Wobble Out of Sight if Their Neighbour is Close Enough",
-          "url": "https://www.universetoday.com/articles/planets-dont-just-disappear-but-they-can-wobble-out-of-sight-if-their-neighbour-is-close-enough",
+          "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
+          "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
           "source": "Universe Today",
-          "score": 36.5,
-          "published_at": "2026-11-11T13:02:29+00:00"
+          "score": 60.4,
+          "published_at": "2026-12-12T22:33:34+00:00"
         },
         {
-          "title": "First known 'disappearing planet' has a neighbor that makes it wobble like a top",
-          "url": "https://phys.org/news/2026-11-planet-neighbor.html",
+          "title": "A star crossing a black hole's gas disk may trigger recurring X-ray bursts",
+          "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
           "source": "Phys.org 太空新闻",
-          "score": 35.8,
-          "published_at": "2026-11-09T21:20:20+00:00"
+          "score": 59.5,
+          "published_at": "2026-12-11T14:20:04+00:00"
         }
       ],
       "top_terms": [
-        "wobble",
-        "known",
-        "disappearing",
-        "planet",
-        "neighbor"
+        "star",
+        "black",
+        "crossing",
+        "hole",
+        "gas"
       ],
-      "rank": 8,
-      "trend": "down",
-      "trendPct": -50.0,
+      "rank": 5,
+      "trend": "unknown",
+      "trendPct": null,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
     },
     {
       "terms": [
-        "enceladus",
-        "formed",
-        "freeze",
-        "grains",
-        "high-orbit",
-        "moon",
-        "outermost",
-        "plumes",
-        "ring",
-        "salty",
-        "satellites",
-        "saturn",
-        "slow",
-        "travel"
+        "autotune",
+        "constraints",
+        "detectors",
+        "glitch",
+        "gravitational",
+        "gravitational wave",
+        "pulsar",
+        "signals",
+        "spacecraft",
+        "surf",
+        "vela",
+        "wave",
+        "waves"
       ],
       "source_count": 2,
       "signal_count": 1,
       "sources": [
-        "MIT News 太空探索",
-        "Nature 天文和天体物理"
+        "LIGO",
+        "Universe Today"
       ],
       "score": 21.0,
-      "latest_at": "2026-11-12T02:59:32.548507+00:00",
+      "latest_at": "2026-12-14T01:55:33.666382+00:00",
       "representative": {
-        "title": "High-orbit satellites could light the way for travel to the moon",
-        "url": "https://news.mit.edu/2026/high-orbit-satellites-could-light-way-for-travel-to-moon-0810",
-        "source": "MIT News 太空探索",
-        "published_at": "2026-08-10T18:10:00+00:00",
-        "score": 41.2,
-        "summary": "Acting as cooperative optical beacons, the satellites could provide GPS-like navigation and communications support for spacecraft operating across cislunar space.",
-        "zh_full": "（无摘要，仅标题）",
-        "llm_summary": "（无摘要，仅标题）",
-        "density": "低"
+        "title": "Gravitational wave detectors can now ‘autotune’ their signals",
+        "url": "https://ligo.org/gravitational-wave-detectors-can-now-autotune-their-signals/",
+        "source": "LIGO",
+        "published_at": "2026-05-13T01:34:22+00:00",
+        "score": 42.7,
+        "summary": "The LIGO–Virgo–KAGRA (LVK) detector network has a new trick up its sleeve to improve the instruments’ sensitivity to gravitational waves: it’s called Astrophysical Calibration and it plays a role similar to auto-tune in music production. Wh",
+        "zh_full": "LIGO–Virgo–KAGRA（LVK）探测器网络推出了一项名为“天体物理校准”（Astrophysical Calibration）的新方法，用于提升仪器对引力波的灵敏度。该方法的作用类似于音乐制作中的自动调音（auto-tune）。当引力波穿过地球时，LIGO、Virgo 和 KAGRA 探测器处于待命状态以探测信号，但摘要在此处截断，未进一步说明该方法的具体实现细节、校准对象或已取得的量化结果。",
+        "llm_summary": "LVK 探测器网络引入“天体物理校准”方法，以提升对引力波的灵敏度，其作用被类比为音乐制作中的自动调音。摘要未提供具体技术细节或结果。",
+        "llm_reason": "引力波探测灵敏度提升新方法",
+        "density": "中"
       },
       "folded_count": 1,
-      "title": "High-orbit satellites could light the way for travel to the moon",
-      "id": "6f1402db89bf",
+      "title": "Gravitational wave detectors can now ‘autotune’ their signals",
+      "id": "471376f0b22c",
       "links": [
         {
-          "title": "Salty grains in Saturn’s outermost ring formed from the slow freeze of plumes from the moon Enceladus",
-          "url": "https://www.nature.com/articles/d41586-026-03489-y",
-          "source": "Nature 天文和天体物理",
-          "score": 60.4,
-          "published_at": "2026-11-11T00:00:00+00:00"
+          "title": "Could a Spacecraft Surf Its Own Gravitational Waves?",
+          "url": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves",
+          "source": "Universe Today",
+          "score": 62.3,
+          "published_at": "2026-12-13T13:23:41+00:00"
         },
         {
-          "title": "High-orbit satellites could light the way for travel to the moon",
-          "url": "https://news.mit.edu/2026/high-orbit-satellites-could-light-way-for-travel-to-moon-0810",
-          "source": "MIT News 太空探索",
-          "score": 41.2,
-          "published_at": "2026-08-10T18:10:00+00:00"
+          "title": "Gravitational wave detectors can now ‘autotune’ their signals",
+          "url": "https://ligo.org/gravitational-wave-detectors-can-now-autotune-their-signals/",
+          "source": "LIGO",
+          "score": 42.7,
+          "published_at": "2026-05-13T01:34:22+00:00"
+        },
+        {
+          "title": "Constraints on gravitational waves from the 2024 Vela pulsar glitch",
+          "url": "https://ligo.org/constraints-on-gravitational-waves-from-the-2024-vela-pulsar-glitch/",
+          "source": "LIGO",
+          "score": 42.7,
+          "published_at": "2026-02-25T04:06:26+00:00"
         }
       ],
       "top_terms": [
-        "moon",
-        "salty",
-        "grains",
-        "saturn",
-        "outermost"
+        "gravitational",
+        "waves",
+        "spacecraft",
+        "surf",
+        "own"
       ],
-      "digest": "土星最外层环中的盐粒是由土卫二喷流缓慢冻结形成的。研究人员分析卡西尼号数据发现，这些盐粒的化学成分与土卫二地下海洋喷出的冰粒一致，表明环中的盐分直接来自该卫星的冰喷流。这一发现为土卫二海洋物质向土星环系统输送提供了直接证据。",
-      "digestTitle": "土星最外层环盐粒源自土卫二冰喷流",
-      "rank": 9,
-      "trend": "flat",
-      "trendPct": 0.0,
+      "rank": 6,
+      "trend": "unknown",
+      "trendPct": null,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -644,64 +442,283 @@
     {
       "terms": [
         "atmosphere",
-        "gravitational",
-        "moon",
-        "nasa",
-        "origins",
-        "reveal",
-        "scientists",
-        "tenuous",
-        "waves",
-        "worlds"
+        "clipper",
+        "discovered",
+        "earth",
+        "earth-sized",
+        "europa",
+        "goodbye",
+        "hello",
+        "lack",
+        "parting",
+        "planet",
+        "shots"
       ],
       "source_count": 2,
-      "signal_count": 1,
+      "signal_count": 0,
       "sources": [
         "MIT News 太空探索",
-        "NASA 快讯"
+        "Phys.org 太空新闻"
       ],
-      "score": 21.0,
-      "latest_at": "2026-11-12T02:59:32.548507+00:00",
+      "score": 0.0,
+      "latest_at": "2026-12-14T01:55:33.666382+00:00",
       "representative": {
-        "title": "NASA Scientists Show How Gravitational Waves Can Reveal New Worlds",
-        "url": "https://science.nasa.gov/missions/lisa/gravitational-waves-can-reveal-new-worlds/",
-        "source": "NASA 快讯",
-        "published_at": "2026-11-10T16:00:26+00:00",
-        "score": 60.2,
-        "summary": "The LISA (Laser Interferometer Space Antenna) observatory, now in development, will detect gravitational waves, the tiny ripples in space-time caused by orbiting masses. Now two studies led by NASA astrophysicists show in new detail how LIS",
-        "zh_full": null
+        "title": "Newly discovered Earth-sized planet may lack an atmosphere",
+        "url": "https://news.mit.edu/2024/newly-discovered-earth-sized-planet-may-lack-atmosphere-0515",
+        "source": "MIT News 太空探索",
+        "published_at": "2024-05-15T09:00:00+00:00",
+        "score": 24.7,
+        "summary": "Circling a cold, Jupiter-sized star, the new world could offer an unobstructed view of its surface composition and history.",
+        "zh_full": "（无摘要，仅标题）",
+        "llm_summary": "（无摘要，仅标题）",
+        "density": "低"
       },
       "folded_count": 1,
-      "title": "NASA Scientists Show How Gravitational Waves Can Reveal New Worlds",
-      "id": "d83fc4b78949",
+      "title": "Newly discovered Earth-sized planet may lack an atmosphere",
+      "id": "cf97eb514cc6",
       "links": [
         {
-          "title": "NASA Scientists Show How Gravitational Waves Can Reveal New Worlds",
-          "url": "https://science.nasa.gov/missions/lisa/gravitational-waves-can-reveal-new-worlds/",
-          "source": "NASA 快讯",
-          "score": 60.2,
-          "published_at": "2026-11-10T16:00:26+00:00"
+          "title": "Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet",
+          "url": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
+          "source": "Phys.org 太空新闻",
+          "score": 35.8,
+          "published_at": "2026-12-11T21:40:02+00:00"
         },
         {
-          "title": "Scientists pin down the origins of the moon’s tenuous atmosphere",
-          "url": "https://news.mit.edu/2024/scientists-pin-down-moons-tenuous-atmosphere-origins-0802",
+          "title": "Newly discovered Earth-sized planet may lack an atmosphere",
+          "url": "https://news.mit.edu/2024/newly-discovered-earth-sized-planet-may-lack-atmosphere-0515",
           "source": "MIT News 太空探索",
-          "score": 41.2,
-          "published_at": "2024-08-02T18:00:00+00:00"
+          "score": 24.7,
+          "published_at": "2024-05-15T09:00:00+00:00"
         }
       ],
       "top_terms": [
-        "scientists",
+        "earth",
+        "planet",
+        "hello",
+        "goodbye",
+        "europa"
+      ],
+      "rank": 7,
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "heat": 0.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "abundance",
+        "asteroid",
+        "data",
+        "economy",
+        "identify",
+        "moral",
+        "observatory",
+        "prospects",
+        "rubin",
+        "sleuths"
+      ],
+      "source_count": 2,
+      "signal_count": 0,
+      "sources": [
+        "Nature 天文和天体物理",
+        "Phys.org 太空新闻"
+      ],
+      "score": 0.0,
+      "latest_at": "2026-12-14T01:55:33.666382+00:00",
+      "representative": {
+        "title": "The Rubin Observatory and the emerging moral economy of data abundance",
+        "url": "https://www.nature.com/articles/s42254-026-01009-5",
+        "source": "Nature 天文和天体物理",
+        "published_at": "2026-12-08T00:00:00+00:00",
+        "score": 57.1,
+        "summary": "",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s42254-026-01009-5",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "The Rubin Observatory and the emerging moral economy of data abundance",
+      "id": "038da0526b27",
+      "links": [
+        {
+          "title": "Asteroid sleuths identify 6,200 new prospects in Rubin Observatory data",
+          "url": "https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html",
+          "source": "Phys.org 太空新闻",
+          "score": 59.7,
+          "published_at": "2026-12-11T21:00:06+00:00"
+        },
+        {
+          "title": "The Rubin Observatory and the emerging moral economy of data abundance",
+          "url": "https://www.nature.com/articles/s42254-026-01009-5",
+          "source": "Nature 天文和天体物理",
+          "score": 57.1,
+          "published_at": "2026-12-08T00:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "rubin",
+        "observatory",
+        "data",
+        "asteroid",
+        "sleuths"
+      ],
+      "rank": 8,
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "heat": 0.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "artemis",
+        "during",
+        "find",
+        "geologist",
+        "hidden",
+        "historic",
+        "history",
+        "mission",
+        "moon",
         "nasa",
-        "gravitational",
-        "waves",
-        "reveal"
+        "patterns",
+        "reveal",
+        "rock",
+        "rock-star",
+        "scientists",
+        "sparked"
+      ],
+      "source_count": 2,
+      "signal_count": 0,
+      "sources": [
+        "Nature 天文和天体物理",
+        "Phys.org 太空新闻"
+      ],
+      "score": 0.0,
+      "latest_at": "2026-12-14T01:55:33.666382+00:00",
+      "representative": {
+        "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+        "url": "https://www.nature.com/articles/d41586-026-03733-5",
+        "source": "Nature 天文和天体物理",
+        "published_at": "2026-12-07T00:00:00+00:00",
+        "score": 56.4,
+        "summary": "",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/d41586-026-03733-5",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+      "id": "6829825e361c",
+      "links": [
+        {
+          "title": "Rock patterns on moon reveal hidden history, scientists find",
+          "url": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html",
+          "source": "Phys.org 太空新闻",
+          "score": 59.5,
+          "published_at": "2026-12-11T14:20:06+00:00"
+        },
+        {
+          "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+          "url": "https://www.nature.com/articles/d41586-026-03733-5",
+          "source": "Nature 天文和天体物理",
+          "score": 56.4,
+          "published_at": "2026-12-07T00:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "rock",
+        "moon",
+        "patterns",
+        "reveal",
+        "hidden"
+      ],
+      "rank": 9,
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "heat": 0.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "brown",
+        "companion",
+        "cosmic",
+        "dwarf",
+        "explosion",
+        "faintest",
+        "likely",
+        "pairing",
+        "partial",
+        "produced",
+        "rare",
+        "star",
+        "start",
+        "supernova",
+        "white"
+      ],
+      "source_count": 2,
+      "signal_count": 0,
+      "sources": [
+        "Nature 天文和天体物理",
+        "Phys.org 太空新闻"
+      ],
+      "score": 0.0,
+      "latest_at": "2026-12-14T01:55:33.666382+00:00",
+      "representative": {
+        "title": "A partial explosion of a white dwarf star produced the faintest supernova",
+        "url": "https://www.nature.com/articles/s41550-026-03026-x",
+        "source": "Nature 天文和天体物理",
+        "published_at": "2026-12-03T00:00:00+00:00",
+        "score": 53.8,
+        "summary": "",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s41550-026-03026-x",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "A partial explosion of a white dwarf star produced the faintest supernova",
+      "id": "be0663a1f59e",
+      "links": [
+        {
+          "title": "In rare cosmic pairing, a white dwarf's companion was likely a brown dwarf from the start",
+          "url": "https://phys.org/news/2026-12-rare-cosmic-pairing-white-dwarf.html",
+          "source": "Phys.org 太空新闻",
+          "score": 59.4,
+          "published_at": "2026-12-11T10:00:01+00:00"
+        },
+        {
+          "title": "A partial explosion of a white dwarf star produced the faintest supernova",
+          "url": "https://www.nature.com/articles/s41550-026-03026-x",
+          "source": "Nature 天文和天体物理",
+          "score": 53.8,
+          "published_at": "2026-12-03T00:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "dwarf",
+        "white",
+        "rare",
+        "cosmic",
+        "pairing"
       ],
       "rank": 10,
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "unknown",
+      "trendPct": null,
       "badges": [],
-      "heat": 21.0,
+      "heat": 0.0,
       "status": "关注中"
     }
   ]

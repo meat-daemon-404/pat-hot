@@ -1,401 +1,354 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-12T02:59:32.548507+00:00",
+  "generatedAt": "2026-12-14T01:55:33.666382+00:00",
   "count": 10,
   "items": [
     {
-      "id": "9a85e6043bd7",
-      "title": "Double-quantum enhanced coherent control and magnetic sensing of spin defects in hexagonal boron nitride",
-      "status": "关注中",
-      "heat": 42.0,
-      "sourceCount": 2,
-      "signalCount": 2,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00",
-      "sources": [
-        "Phys.org 物理新闻",
-        "arXiv quant-ph 论文速递"
-      ],
-      "links": [
-        {
-          "title": "Double-quantum enhanced coherent control and magnetic sensing of spin defects in hexagonal boron nitride",
-          "url": "https://arxiv.org/abs/2611.13447",
-          "source": "arXiv quant-ph 论文速递",
-          "score": 47.1,
-          "published_at": "2026-11-11T05:00:00+00:00"
-        },
-        {
-          "title": "III-nitride device integrates sensing and memory for in-sensor computing",
-          "url": "https://phys.org/news/2026-11-iii-nitride-device-memory-sensor.html",
-          "source": "Phys.org 物理新闻",
-          "score": 36.5,
-          "published_at": "2026-11-11T13:40:09+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "arxiv": "2611.13447",
-        "via": "feed_text",
-        "confidence": "verified"
-      }
-    },
-    {
-      "id": "947c945cac16",
-      "title": "Quantized memory of measurement records near the light cone of quantum circuits",
-      "status": "关注中",
-      "heat": 42.0,
-      "sourceCount": 2,
-      "signalCount": 2,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00",
-      "sources": [
-        "Phys.org 物理新闻",
-        "arXiv quant-ph 论文速递"
-      ],
-      "links": [
-        {
-          "title": "Quantized memory of measurement records near the light cone of quantum circuits",
-          "url": "https://arxiv.org/abs/2611.13175",
-          "source": "arXiv quant-ph 论文速递",
-          "score": 47.1,
-          "published_at": "2026-11-11T05:00:00+00:00"
-        },
-        {
-          "title": "Classical–quantum light interactions could make complex quantum behavior easier to simulate",
-          "url": "https://phys.org/news/2026-11-classicalquantum-interactions-complex-quantum-behavior.html",
-          "source": "Phys.org 物理新闻",
-          "score": 36.2,
-          "published_at": "2026-11-10T21:30:01+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "arxiv": "2611.13175",
-        "via": "feed_text",
-        "confidence": "verified"
-      }
-    },
-    {
-      "id": "15b7d74f8343",
-      "title": "New algorithm improves phase readout for space-based gravitational wave detection",
-      "status": "关注中",
-      "heat": 34.5,
-      "sourceCount": 1,
-      "signalCount": 3,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00",
-      "sources": [
-        "Phys.org 物理新闻"
-      ],
-      "links": [
-        {
-          "title": "New algorithm improves phase readout for space-based gravitational wave detection",
-          "url": "https://phys.org/news/2026-11-algorithm-phase-readout-space-based.html",
-          "source": "Phys.org 物理新闻",
-          "score": 35.4,
-          "published_at": "2026-11-11T13:20:08+00:00"
-        },
-        {
-          "title": "Scientists discover new way to control magnetic waves for future quantum technologies",
-          "url": "https://phys.org/news/2026-11-scientists-magnetic-future-quantum-technologies.html",
-          "source": "Phys.org 物理新闻",
-          "score": 35.1,
-          "published_at": "2026-11-10T21:40:02+00:00"
-        },
-        {
-          "title": "Changing magnetic dimensionality boosts spin-wave frequency in Cr₂₋δTe₂",
-          "url": "https://phys.org/news/2026-11-magnetic-dimensionality-boosts-frequency-crte.html",
-          "source": "Phys.org 物理新闻",
-          "score": 35.0,
-          "published_at": "2026-11-10T16:00:05+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "035c0c309874",
-      "title": "Quantum simulation of real-time bosonic dynamics with binary and unary position encodings on superconducting and trapped-ion processors",
-      "status": "关注中",
-      "heat": 34.5,
-      "sourceCount": 1,
-      "signalCount": 3,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00",
-      "sources": [
-        "arXiv quant-ph 论文速递"
-      ],
-      "links": [
-        {
-          "title": "Quantum simulation of real-time bosonic dynamics with binary and unary position encodings on superconducting and trapped-ion processors",
-          "url": "https://arxiv.org/abs/2611.13079",
-          "source": "arXiv quant-ph 论文速递",
-          "score": 45.2,
-          "published_at": "2026-11-11T05:00:00+00:00"
-        },
-        {
-          "title": "Exceptional points in non-Markovian quantum-state diffusion: From coefficient dynamics to state signatures",
-          "url": "https://arxiv.org/abs/2611.13221",
-          "source": "arXiv quant-ph 论文速递",
-          "score": 45.2,
-          "published_at": "2026-11-11T05:00:00+00:00"
-        },
-        {
-          "title": "Sample complexity of learning fermionic and bosonic Gaussian states with single-copy and entangled measurements",
-          "url": "https://arxiv.org/abs/2611.13428",
-          "source": "arXiv quant-ph 论文速递",
-          "score": 45.2,
-          "published_at": "2026-11-11T05:00:00+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "arxiv": "2611.13079",
-        "via": "feed_text",
-        "confidence": "verified"
-      }
-    },
-    {
-      "id": "4056a1504cfe",
-      "title": "Observation of prethermal dynamical phase transitions and resonant melting",
+      "id": "2c15f2757c30",
+      "title": "Magnetic field estimation using Gaussian process regression for interactive wireless power system design",
       "status": "关注中",
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00",
-      "sources": [
-        "Nature 量子物理",
-        "Phys.org 物理新闻"
-      ],
-      "links": [
-        {
-          "title": "Superconducting vortices provide experimental evidence that clogging is a phase transition",
-          "url": "https://phys.org/news/2026-11-superconducting-vortices-experimental-evidence-clogging.html",
-          "source": "Phys.org 物理新闻",
-          "score": 61.1,
-          "published_at": "2026-11-11T23:00:05+00:00"
-        },
-        {
-          "title": "Observation of prethermal dynamical phase transitions and resonant melting",
-          "url": "https://www.nature.com/articles/s41586-026-11225-9",
-          "source": "Nature 量子物理",
-          "score": 55.8,
-          "published_at": "2026-11-04T00:00:00+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s41586-026-11225-9",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
-    },
-    {
-      "id": "489551c4ab1f",
-      "title": "On the hunt for dark matter",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00",
-      "sources": [
-        "MIT News 物理",
-        "Phys.org 物理新闻"
-      ],
-      "links": [
-        {
-          "title": "LHC collaboration presents first result in the hunt for 'quirks'",
-          "url": "https://phys.org/news/2026-11-lhc-collaboration-result-quirks.html",
-          "source": "Phys.org 物理新闻",
-          "score": 60.2,
-          "published_at": "2026-11-10T16:50:01+00:00"
-        },
-        {
-          "title": "On the hunt for dark matter",
-          "url": "https://news.mit.edu/2026/hunt-dark-matter-jessica-fry-0811",
-          "source": "MIT News 物理",
-          "score": 41.2,
-          "published_at": "2026-08-11T04:00:00+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": "LHC国际合作组公布了搜寻奇异夸克团（quirks）的首批实验结果，未发现此类假设粒子的存在迹象。奇异夸克团是理论物理学家提出的假想粒子，可能解释引力与其它三种基本力之间的巨大差异。该结果基于对碰撞数据的分析，设定了新的排除界限，但未证实该粒子的存在。",
-      "digestTitle": "LHC首次搜寻奇异夸克团结果公布"
-    },
-    {
-      "id": "7eaf22780504",
-      "title": "MIT projects selected for funding under US Department of Energy’s Genesis Mission",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00",
-      "sources": [
-        "MIT News 物理",
-        "Phys.org 物理新闻"
-      ],
-      "links": [
-        {
-          "title": "MIT projects selected for funding under US Department of Energy’s Genesis Mission",
-          "url": "https://news.mit.edu/2026/mit-projects-selected-funding-under-doe-genesis-mission-0723",
-          "source": "MIT News 物理",
-          "score": 41.2,
-          "published_at": "2026-07-23T12:00:00+00:00"
-        },
-        {
-          "title": "Quantum could solve AI energy drain, says tech founder",
-          "url": "https://phys.org/news/2026-11-quantum-ai-energy-tech-founder.html",
-          "source": "Phys.org 物理新闻",
-          "score": 36.0,
-          "published_at": "2026-11-10T11:12:30+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "a856d40b6647",
-      "title": "Structural and electronic properties of oxygen deficient HfO2-x thin films: from insulator to metal",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00",
+      "latestAt": "2026-12-14T01:55:33.666382+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Phys.org 物理新闻"
       ],
       "links": [
         {
-          "title": "Structural and electronic properties of oxygen deficient HfO2-x thin films: from insulator to metal",
-          "url": "https://www.nature.com/articles/s41598-026-68628-x",
+          "title": "Magnetic field estimation using Gaussian process regression for interactive wireless power system design",
+          "url": "https://www.nature.com/articles/s44172-026-00833-y",
           "source": "Nature Physics 学科聚合",
           "score": 60.4,
-          "published_at": "2026-11-11T00:00:00+00:00"
+          "published_at": "2026-12-13T00:00:00+00:00"
         },
         {
-          "title": "Light reflecting within thin films can masquerade as molecular signals in perovskite solar materials",
-          "url": "https://phys.org/news/2026-11-thin-masquerade-molecular-perovskite-solar.html",
+          "title": "A chemical strategy for controlling magnetic orientation in solid-state materials",
+          "url": "https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html",
           "source": "Phys.org 物理新闻",
-          "score": 35.8,
-          "published_at": "2026-11-09T22:00:14+00:00"
+          "score": 35.6,
+          "published_at": "2026-12-11T10:00:04+00:00"
         }
       ],
-      "trend": "down",
-      "trendPct": -50.0,
+      "trend": "unknown",
+      "trendPct": null,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s41598-026-68628-x",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digestTitle": null
     },
     {
-      "id": "6c1a0addc536",
-      "title": "Single photon reflection from a quantum dot in a waveguide",
+      "id": "39b9d1cc08c7",
+      "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
       "status": "关注中",
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00",
+      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "sources": [
+        "MIT News 物理",
+        "Nature Physics 学科聚合"
+      ],
+      "links": [
+        {
+          "title": "Beam steering in coaxial slot array antenna based on plasma technology",
+          "url": "https://www.nature.com/articles/s41598-026-84031-y",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.4,
+          "published_at": "2026-12-13T00:00:00+00:00"
+        },
+        {
+          "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
+          "url": "https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105",
+          "source": "MIT News 物理",
+          "score": 41.2,
+          "published_at": "2026-11-05T16:20:00+00:00"
+        }
+      ],
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "47eab95f30c6",
+      "title": "CSI-aware unequal error protection for semantic OFDM transmission",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-14T01:55:33.666382+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Nature 量子物理"
       ],
       "links": [
         {
-          "title": "Single photon reflection from a quantum dot in a waveguide",
-          "url": "https://www.nature.com/articles/s41467-026-78984-x",
+          "title": "CSI-aware unequal error protection for semantic OFDM transmission",
+          "url": "https://www.nature.com/articles/s41598-026-83726-6",
           "source": "Nature Physics 学科聚合",
-          "score": 61.9,
-          "published_at": "2026-11-11T00:00:00+00:00"
+          "score": 60.4,
+          "published_at": "2026-12-13T00:00:00+00:00"
         },
         {
-          "title": "Bright and pure single-photon source in silicon by nanoscale positioning of a color center in a microcavity",
-          "url": "https://www.nature.com/articles/s41467-026-78809-x",
+          "title": "Directional codes for quantum LDPC error correction on square and hexagonal grid architectures",
+          "url": "https://www.nature.com/articles/s41467-026-79572-9",
           "source": "Nature 量子物理",
-          "score": 52.6,
-          "published_at": "2026-10-28T00:00:00+00:00"
-        },
-        {
-          "title": "A single-molecule spin–photon interface",
-          "url": "https://www.nature.com/articles/s41586-026-11147-6",
-          "source": "Nature 量子物理",
-          "score": 52.6,
-          "published_at": "2026-10-28T00:00:00+00:00"
+          "score": 48.4,
+          "published_at": "2026-11-25T00:00:00+00:00"
         }
       ],
-      "trend": "new",
+      "trend": "unknown",
       "trendPct": null,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s41467-026-78984-x",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digestTitle": null
     },
     {
-      "id": "8ea65f889d0b",
-      "title": "Kinematic Quantum Geometry",
+      "id": "ea5c6fb4dff7",
+      "title": "AI helps design new materials that work in the real world",
       "status": "关注中",
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-11-12T02:59:32.548507+00:00",
+      "latestAt": "2026-12-14T01:55:33.666382+00:00",
       "sources": [
-        "Nature 量子物理",
-        "arXiv quant-ph 论文速递"
+        "MIT News 物理",
+        "Nature Physics 学科聚合"
       ],
       "links": [
         {
-          "title": "A sublattice polarimeter to probe the quantum geometry of synthetic photonic lattices",
-          "url": "https://www.nature.com/articles/s41467-026-78322-1",
-          "source": "Nature 量子物理",
-          "score": 55.8,
-          "published_at": "2026-11-04T00:00:00+00:00"
+          "title": "First-principles Floquet analysis from real-time propagation",
+          "url": "https://www.nature.com/articles/s41524-026-02412-3",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.4,
+          "published_at": "2026-12-13T00:00:00+00:00"
         },
         {
-          "title": "Kinematic Quantum Geometry",
-          "url": "https://arxiv.org/abs/2611.13089",
-          "source": "arXiv quant-ph 论文速递",
-          "score": 47.1,
-          "published_at": "2026-11-11T05:00:00+00:00"
+          "title": "AI helps design new materials that work in the real world",
+          "url": "https://news.mit.edu/2026/ai-helps-design-new-materials-that-work-in-real-world-0826",
+          "source": "MIT News 物理",
+          "score": 37.1,
+          "published_at": "2026-08-26T09:00:00+00:00"
         }
       ],
-      "trend": "new",
+      "trend": "unknown",
       "trendPct": null,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "arxiv": "2611.13089",
-        "via": "feed_text",
-        "confidence": "verified"
-      }
+      "digestTitle": null
+    },
+    {
+      "id": "272a247432fa",
+      "title": "New research shows a neutrino laser is impossible",
+      "status": "关注中",
+      "heat": 0.0,
+      "sourceCount": 2,
+      "signalCount": 0,
+      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "sources": [
+        "MIT News 物理",
+        "Phys.org 物理新闻"
+      ],
+      "links": [
+        {
+          "title": "New research shows a neutrino laser is impossible",
+          "url": "https://news.mit.edu/2026/new-research-shows-neutrino-laser-impossible-0902",
+          "source": "MIT News 物理",
+          "score": 41.2,
+          "published_at": "2026-09-02T14:00:00+00:00"
+        },
+        {
+          "title": "Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation",
+          "url": "https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html",
+          "source": "Phys.org 物理新闻",
+          "score": 35.8,
+          "published_at": "2026-12-11T20:40:08+00:00"
+        }
+      ],
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "1bc92e10c63d",
+      "title": "Chaotic quantum systems could make the most precise stopwatches",
+      "status": "关注中",
+      "heat": 0.0,
+      "sourceCount": 2,
+      "signalCount": 0,
+      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "sources": [
+        "New Scientist 物理",
+        "Phys.org 物理新闻"
+      ],
+      "links": [
+        {
+          "title": "Chaotic quantum systems could make the most precise stopwatches",
+          "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
+          "source": "Phys.org 物理新闻",
+          "score": 35.8,
+          "published_at": "2026-12-11T20:20:06+00:00"
+        },
+        {
+          "title": "Quantum stopwatch could be powered by chaos",
+          "url": "https://www.newscientist.com/article/2602767-quantum-stopwatch-could-be-powered-by-chaos/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist 物理",
+          "score": 35.3,
+          "published_at": "2026-12-10T11:20:46+00:00"
+        }
+      ],
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "3595bf9f256d",
+      "title": "A surface-scaffolded molecular qubit",
+      "status": "关注中",
+      "heat": 0.0,
+      "sourceCount": 2,
+      "signalCount": 0,
+      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "sources": [
+        "Nature 量子物理",
+        "Phys.org 物理新闻"
+      ],
+      "links": [
+        {
+          "title": "The surface qubit: New quantum sensor gets closer to its targets",
+          "url": "https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html",
+          "source": "Phys.org 物理新闻",
+          "score": 59.1,
+          "published_at": "2026-12-10T22:30:01+00:00"
+        },
+        {
+          "title": "A surface-scaffolded molecular qubit",
+          "url": "https://www.nature.com/articles/s41565-026-02324-9",
+          "source": "Nature 量子物理",
+          "score": 57.8,
+          "published_at": "2026-12-09T00:00:00+00:00"
+        }
+      ],
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "6725bc337b21",
+      "title": "Distributing entanglement between semiconductor qubit registers using a shared-control shuttling link",
+      "status": "关注中",
+      "heat": 0.0,
+      "sourceCount": 2,
+      "signalCount": 0,
+      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "sources": [
+        "Nature 量子物理",
+        "Phys.org 物理新闻"
+      ],
+      "links": [
+        {
+          "title": "Distributing entanglement between semiconductor qubit registers using a shared-control shuttling link",
+          "url": "https://www.nature.com/articles/s41565-026-02319-6",
+          "source": "Nature 量子物理",
+          "score": 54.4,
+          "published_at": "2026-12-04T00:00:00+00:00"
+        },
+        {
+          "title": "Silicon-related semiconductor shows unusual quantum effects",
+          "url": "https://phys.org/news/2026-12-silicon-semiconductor-unusual-quantum-effects.html",
+          "source": "Phys.org 物理新闻",
+          "score": 35.4,
+          "published_at": "2026-12-10T21:20:03+00:00"
+        }
+      ],
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "d38edfe86ae2",
+      "title": "Experimental demonstration of electron–photon entanglement",
+      "status": "关注中",
+      "heat": 0.0,
+      "sourceCount": 2,
+      "signalCount": 0,
+      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "sources": [
+        "Nature 量子物理",
+        "Phys.org 物理新闻"
+      ],
+      "links": [
+        {
+          "title": "Experimental demonstration of electron–photon entanglement",
+          "url": "https://www.nature.com/articles/s41567-026-03506-x",
+          "source": "Nature 量子物理",
+          "score": 57.8,
+          "published_at": "2026-12-09T00:00:00+00:00"
+        },
+        {
+          "title": "Electron microscope produces images of an object the electrons have never seen using trick of quantum entanglement",
+          "url": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
+          "source": "Phys.org 物理新闻",
+          "score": 35.4,
+          "published_at": "2026-12-10T20:20:07+00:00"
+        }
+      ],
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "c119c984b67b",
+      "title": "Machine learning-assisted electrical characterization of an Au/7 wt% Gr-doped PVA/n-GaAs Schottky barrier diode with physical validation of temperature-dependent charge transport",
+      "status": "关注中",
+      "heat": 0.0,
+      "sourceCount": 2,
+      "signalCount": 0,
+      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "sources": [
+        "Nature Physics 学科聚合",
+        "Nature 量子物理"
+      ],
+      "links": [
+        {
+          "title": "Machine learning-assisted electrical characterization of an Au/7 wt% Gr-doped PVA/n-GaAs Schottky barrier diode with physical validation of temperature-dependent charge transport",
+          "url": "https://www.nature.com/articles/s41598-026-76130-7",
+          "source": "Nature Physics 学科聚合",
+          "score": 61.3,
+          "published_at": "2026-12-12T00:00:00+00:00"
+        },
+        {
+          "title": "Comparative evaluation of advanced machine learning tools for thermodynamic optimization and electromagnetic performance of nanocrystalline soft magnetic alloys",
+          "url": "https://www.nature.com/articles/s41598-026-77390-z",
+          "source": "Nature Physics 学科聚合",
+          "score": 61.3,
+          "published_at": "2026-12-12T00:00:00+00:00"
+        },
+        {
+          "title": "Discovering quantum phenomena with interpretable machine learning",
+          "url": "https://www.nature.com/articles/s42005-026-02977-x",
+          "source": "Nature 量子物理",
+          "score": 59.9,
+          "published_at": "2026-12-10T00:00:00+00:00"
+        }
+      ],
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
     }
   ]
 }
