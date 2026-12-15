@@ -1,40 +1,144 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T01:55:33.666382+00:00",
+  "generatedAt": "2026-12-15T07:40:44.960120+00:00",
   "count": 10,
   "items": [
     {
-      "id": "35053b8a305d",
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "id": "119fc8fa83cb",
+      "title": "Chinese probe collects sample from rocky asteroid—so what's next?",
+      "status": "关注中",
+      "heat": 42.0,
+      "sourceCount": 2,
+      "signalCount": 2,
+      "latestAt": "2026-12-15T07:40:44.960120+00:00",
+      "sources": [
+        "Phys.org 太空新闻",
+        "Universe Today"
+      ],
+      "links": [
+        {
+          "title": "Chinese probe collects sample from rocky asteroid—so what's next?",
+          "url": "https://phys.org/news/2026-12-chinese-probe-sample-rocky-asteroid.html",
+          "source": "Phys.org 太空新闻",
+          "score": 61.0,
+          "published_at": "2026-12-15T01:40:03+00:00"
+        },
+        {
+          "title": "A New Framework to Probe Short-Lived Phase of Binary Stars",
+          "url": "https://www.universetoday.com/articles/a-new-framework-to-probe-short-lived-phase-of-binary-stars",
+          "source": "Universe Today",
+          "score": 60.2,
+          "published_at": "2026-12-13T19:44:00+00:00"
+        }
+      ],
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "95ccb434514e",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "status": "发酵中",
+      "heat": 35.3,
+      "sourceCount": 3,
+      "signalCount": 2,
+      "latestAt": "2026-12-15T07:40:44.960120+00:00",
+      "sources": [
+        "NASA 快讯",
+        "Phys.org 太空新闻",
+        "Universe Today"
+      ],
+      "links": [
+        {
+          "title": "NASA Invites Media to Boeing’s Starliner Launch",
+          "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+          "source": "NASA 快讯",
+          "score": 68.7,
+          "published_at": "2026-12-14T21:57:22+00:00"
+        },
+        {
+          "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+          "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
+          "source": "Phys.org 太空新闻",
+          "score": 68.1,
+          "published_at": "2026-12-13T22:00:04+00:00"
+        },
+        {
+          "title": "NASA's space station research advances future moon, Mars infrastructure",
+          "url": "https://phys.org/news/2026-12-nasa-space-station-advances-future.html",
+          "source": "Phys.org 太空新闻",
+          "score": 66.2,
+          "published_at": "2026-12-11T03:20:01+00:00"
+        },
+        {
+          "title": "NASA Awards Contract for the Moon Base's Transportation System",
+          "url": "https://www.universetoday.com/articles/nasa-awards-contract-for-the-moon-bases-transportation-system",
+          "source": "Universe Today",
+          "score": 66.2,
+          "published_at": "2026-12-11T01:39:54+00:00"
+        },
+        {
+          "title": "NASA's IMAP takes its turn in the spotlight, reveals new structures in the heliosphere",
+          "url": "https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html",
+          "source": "Phys.org 太空新闻",
+          "score": 39.7,
+          "published_at": "2026-12-11T03:00:01+00:00"
+        }
+      ],
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "a1734cd8f777",
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
       "status": "关注中",
       "heat": 24.5,
       "sourceCount": 2,
       "signalCount": 2,
-      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "latestAt": "2026-12-15T07:40:44.960120+00:00",
       "sources": [
         "NASA 快讯",
         "Universe Today"
       ],
       "links": [
         {
+          "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+          "source": "NASA 快讯",
+          "score": 65.6,
+          "published_at": "2026-12-15T05:05:00+00:00"
+        },
+        {
+          "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+          "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+          "source": "NASA 快讯",
+          "score": 64.9,
+          "published_at": "2026-12-14T05:05:00+00:00"
+        },
+        {
           "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
           "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
           "source": "NASA 快讯",
-          "score": 62.1,
+          "score": 64.3,
           "published_at": "2026-12-13T05:05:00+00:00"
         },
         {
           "title": "APOD: 2026 December 12 – Phaethon’s Brood",
           "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
           "source": "NASA 快讯",
-          "score": 61.4,
+          "score": 63.6,
           "published_at": "2026-12-12T05:05:00+00:00"
         },
         {
           "title": "From Frost to Fire: Catching the December 2026 Geminid Meteors",
           "url": "https://www.universetoday.com/articles/from-frost-to-fire-catching-the-december-2026-geminid-meteors",
           "source": "Universe Today",
-          "score": 36.6,
+          "score": 37.9,
           "published_at": "2026-12-11T12:20:00+00:00"
         }
       ],
@@ -45,80 +149,31 @@
       "digestTitle": null
     },
     {
-      "id": "63f63b3a80b3",
-      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+      "id": "b2c60b9d63ba",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
       "status": "关注中",
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "latestAt": "2026-12-15T07:40:44.960120+00:00",
       "sources": [
-        "Phys.org 太空新闻",
-        "Universe Today"
-      ],
-      "links": [
-        {
-          "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
-          "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
-          "source": "Phys.org 太空新闻",
-          "score": 64.1,
-          "published_at": "2026-12-13T22:00:04+00:00"
-        },
-        {
-          "title": "NASA's space station research advances future moon, Mars infrastructure",
-          "url": "https://phys.org/news/2026-12-nasa-space-station-advances-future.html",
-          "source": "Phys.org 太空新闻",
-          "score": 62.2,
-          "published_at": "2026-12-11T03:20:01+00:00"
-        },
-        {
-          "title": "NASA Awards Contract for the Moon Base's Transportation System",
-          "url": "https://www.universetoday.com/articles/nasa-awards-contract-for-the-moon-bases-transportation-system",
-          "source": "Universe Today",
-          "score": 62.2,
-          "published_at": "2026-12-11T01:39:54+00:00"
-        },
-        {
-          "title": "NASA's IMAP takes its turn in the spotlight, reveals new structures in the heliosphere",
-          "url": "https://phys.org/news/2026-12-nasa-imap-spotlight-reveals-heliosphere.html",
-          "source": "Phys.org 太空新闻",
-          "score": 37.3,
-          "published_at": "2026-12-11T03:00:01+00:00"
-        }
-      ],
-      "trend": "unknown",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null,
-      "llmScore": 32.0
-    },
-    {
-      "id": "42245b0f1f84",
-      "title": "Keeping the cosmos clean",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-14T01:55:33.666382+00:00",
-      "sources": [
-        "MIT News 太空探索",
+        "ESA 空间科学",
         "Phys.org 太空新闻"
       ],
       "links": [
         {
-          "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
-          "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
+          "title": "This galaxy has lots of gas but refuses to form stars",
+          "url": "https://phys.org/news/2026-12-galaxy-lots-gas-stars.html",
           "source": "Phys.org 太空新闻",
           "score": 61.1,
-          "published_at": "2026-12-13T22:00:01+00:00"
+          "published_at": "2026-12-15T03:40:04+00:00"
         },
         {
-          "title": "Keeping the cosmos clean",
-          "url": "https://news.mit.edu/2024/keeping-cosmos-clean-allan-shtofenmakher-0905",
-          "source": "MIT News 太空探索",
-          "score": 24.7,
-          "published_at": "2024-09-05T20:55:00+00:00"
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+          "source": "ESA 空间科学",
+          "score": 52.5,
+          "published_at": "2026-12-02T09:00:00+00:00"
         }
       ],
       "trend": "unknown",
@@ -128,92 +183,24 @@
       "digestTitle": null
     },
     {
-      "id": "d995102510e7",
-      "title": "Roman's detailed view of a changing galaxy",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-14T01:55:33.666382+00:00",
-      "sources": [
-        "Phys.org 太空新闻",
-        "Universe Today"
-      ],
-      "links": [
-        {
-          "title": "Roman's detailed view of a changing galaxy",
-          "url": "https://phys.org/news/2026-12-roman-view-galaxy.html",
-          "source": "Phys.org 太空新闻",
-          "score": 59.9,
-          "published_at": "2026-12-12T03:20:03+00:00"
-        },
-        {
-          "title": "The Roman's Detailed View of a Changing Galaxy",
-          "url": "https://www.universetoday.com/articles/the-romans-detailed-view-of-a-changing-galaxy",
-          "source": "Universe Today",
-          "score": 59.6,
-          "published_at": "2026-12-11T17:09:18+00:00"
-        }
-      ],
-      "trend": "unknown",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "8e7c5c5c33ae",
-      "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-14T01:55:33.666382+00:00",
-      "sources": [
-        "Phys.org 太空新闻",
-        "Universe Today"
-      ],
-      "links": [
-        {
-          "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
-          "url": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
-          "source": "Universe Today",
-          "score": 60.4,
-          "published_at": "2026-12-12T22:33:34+00:00"
-        },
-        {
-          "title": "A star crossing a black hole's gas disk may trigger recurring X-ray bursts",
-          "url": "https://phys.org/news/2026-12-star-black-hole-gas-disk.html",
-          "source": "Phys.org 太空新闻",
-          "score": 59.5,
-          "published_at": "2026-12-11T14:20:04+00:00"
-        }
-      ],
-      "trend": "unknown",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "471376f0b22c",
+      "id": "7973dbb4dae1",
       "title": "Gravitational wave detectors can now ‘autotune’ their signals",
       "status": "关注中",
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "latestAt": "2026-12-15T07:40:44.960120+00:00",
       "sources": [
         "LIGO",
-        "Universe Today"
+        "Phys.org 太空新闻"
       ],
       "links": [
         {
-          "title": "Could a Spacecraft Surf Its Own Gravitational Waves?",
-          "url": "https://www.universetoday.com/articles/could-a-spacecraft-surf-its-own-gravitational-waves",
-          "source": "Universe Today",
+          "title": "Could a spacecraft surf its own gravitational waves?",
+          "url": "https://phys.org/news/2026-12-spacecraft-surf-gravitational.html",
+          "source": "Phys.org 太空新闻",
           "score": 62.3,
-          "published_at": "2026-12-13T13:23:41+00:00"
+          "published_at": "2026-12-14T18:00:03+00:00"
         },
         {
           "title": "Gravitational wave detectors can now ‘autotune’ their signals",
@@ -237,31 +224,31 @@
       "digestTitle": null
     },
     {
-      "id": "cf97eb514cc6",
-      "title": "Newly discovered Earth-sized planet may lack an atmosphere",
+      "id": "42245b0f1f84",
+      "title": "Keeping the cosmos clean",
       "status": "关注中",
-      "heat": 0.0,
+      "heat": 21.0,
       "sourceCount": 2,
-      "signalCount": 0,
-      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "signalCount": 1,
+      "latestAt": "2026-12-15T07:40:44.960120+00:00",
       "sources": [
         "MIT News 太空探索",
         "Phys.org 太空新闻"
       ],
       "links": [
         {
-          "title": "Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet",
-          "url": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
+          "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
+          "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html",
           "source": "Phys.org 太空新闻",
-          "score": 35.8,
-          "published_at": "2026-12-11T21:40:02+00:00"
+          "score": 60.2,
+          "published_at": "2026-12-13T22:00:01+00:00"
         },
         {
-          "title": "Newly discovered Earth-sized planet may lack an atmosphere",
-          "url": "https://news.mit.edu/2024/newly-discovered-earth-sized-planet-may-lack-atmosphere-0515",
+          "title": "Keeping the cosmos clean",
+          "url": "https://news.mit.edu/2024/keeping-cosmos-clean-allan-shtofenmakher-0905",
           "source": "MIT News 太空探索",
-          "score": 24.7,
-          "published_at": "2024-05-15T09:00:00+00:00"
+          "score": 22.2,
+          "published_at": "2024-09-05T20:55:00+00:00"
         }
       ],
       "trend": "unknown",
@@ -271,121 +258,140 @@
       "digestTitle": null
     },
     {
-      "id": "038da0526b27",
-      "title": "The Rubin Observatory and the emerging moral economy of data abundance",
+      "id": "f9a4fd7a4db6",
+      "title": "Astronomers have found something weird at the edge of our solar system",
       "status": "关注中",
-      "heat": 0.0,
+      "heat": 21.0,
       "sourceCount": 2,
-      "signalCount": 0,
-      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "signalCount": 1,
+      "latestAt": "2026-12-15T07:40:44.960120+00:00",
       "sources": [
-        "Nature 天文和天体物理",
-        "Phys.org 太空新闻"
+        "New Scientist 太空",
+        "Universe Today"
       ],
       "links": [
         {
-          "title": "Asteroid sleuths identify 6,200 new prospects in Rubin Observatory data",
-          "url": "https://phys.org/news/2026-12-asteroid-sleuths-prospects-rubin-observatory.html",
-          "source": "Phys.org 太空新闻",
-          "score": 59.7,
-          "published_at": "2026-12-11T21:00:06+00:00"
+          "title": "Astronomers have found something weird at the edge of our solar system",
+          "url": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist 太空",
+          "score": 58.0,
+          "published_at": "2026-12-10T13:00:00+00:00"
         },
         {
-          "title": "The Rubin Observatory and the emerging moral economy of data abundance",
-          "url": "https://www.nature.com/articles/s42254-026-01009-5",
-          "source": "Nature 天文和天体物理",
-          "score": 57.1,
-          "published_at": "2026-12-08T00:00:00+00:00"
+          "title": "The Rise of Astrosociology: The Human Condition and AI Stress Tools in Space",
+          "url": "https://www.universetoday.com/articles/the-rise-of-astrosociology-the-human-condition-and-ai-stress-tools-in-space",
+          "source": "Universe Today",
+          "score": 36.6,
+          "published_at": "2026-12-15T00:32:31+00:00"
         }
       ],
       "trend": "unknown",
       "trendPct": null,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s42254-026-01009-5",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digestTitle": null
     },
     {
-      "id": "6829825e361c",
-      "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+      "id": "292423ad27b7",
+      "title": "Ten years later, LIGO is a black-hole hunting machine",
       "status": "关注中",
-      "heat": 0.0,
+      "heat": 21.0,
       "sourceCount": 2,
-      "signalCount": 0,
-      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "signalCount": 1,
+      "latestAt": "2026-12-15T07:40:44.960120+00:00",
       "sources": [
-        "Nature 天文和天体物理",
-        "Phys.org 太空新闻"
+        "LIGO",
+        "Universe Today"
       ],
       "links": [
         {
-          "title": "Rock patterns on moon reveal hidden history, scientists find",
-          "url": "https://phys.org/news/2026-12-patterns-moon-reveal-hidden-history.html",
-          "source": "Phys.org 太空新闻",
-          "score": 59.5,
-          "published_at": "2026-12-11T14:20:06+00:00"
+          "title": "Ten years later, LIGO is a black-hole hunting machine",
+          "url": "https://ligo.org/ten-years-later-ligo-is-a-black-hole-hunting-machine/",
+          "source": "LIGO",
+          "score": 41.2,
+          "published_at": "2025-09-10T15:00:21+00:00"
         },
         {
-          "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
-          "url": "https://www.nature.com/articles/d41586-026-03733-5",
-          "source": "Nature 天文和天体物理",
-          "score": 56.4,
-          "published_at": "2026-12-07T00:00:00+00:00"
+          "title": "Hunting Hidden Black Holes With Space-Based Atomic Clocks",
+          "url": "https://www.universetoday.com/articles/hunting-hidden-black-holes-with-space-based-atomic-clocks",
+          "source": "Universe Today",
+          "score": 36.5,
+          "published_at": "2026-12-14T21:28:05+00:00"
         }
       ],
       "trend": "unknown",
       "trendPct": null,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/d41586-026-03733-5",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digestTitle": null
     },
     {
-      "id": "be0663a1f59e",
-      "title": "A partial explosion of a white dwarf star produced the faintest supernova",
+      "id": "2cc78bfa3033",
+      "title": "Euclid breaks own quasar record by 40 million years",
       "status": "关注中",
-      "heat": 0.0,
+      "heat": 21.0,
       "sourceCount": 2,
-      "signalCount": 0,
-      "latestAt": "2026-12-14T01:55:33.666382+00:00",
+      "signalCount": 1,
+      "latestAt": "2026-12-15T07:40:44.960120+00:00",
       "sources": [
-        "Nature 天文和天体物理",
-        "Phys.org 太空新闻"
+        "ESA 空间科学",
+        "Nature 天文和天体物理"
       ],
       "links": [
         {
-          "title": "In rare cosmic pairing, a white dwarf's companion was likely a brown dwarf from the start",
-          "url": "https://phys.org/news/2026-12-rare-cosmic-pairing-white-dwarf.html",
-          "source": "Phys.org 太空新闻",
-          "score": 59.4,
-          "published_at": "2026-12-11T10:00:01+00:00"
+          "title": "The quasar frontier",
+          "url": "https://www.nature.com/articles/s41550-026-03056-5",
+          "source": "Nature 天文和天体物理",
+          "score": 60.3,
+          "published_at": "2026-12-14T00:00:00+00:00"
         },
         {
-          "title": "A partial explosion of a white dwarf star produced the faintest supernova",
-          "url": "https://www.nature.com/articles/s41550-026-03026-x",
-          "source": "Nature 天文和天体物理",
-          "score": 53.8,
-          "published_at": "2026-12-03T00:00:00+00:00"
+          "title": "Euclid breaks own quasar record by 40 million years",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years",
+          "source": "ESA 空间科学",
+          "score": 47.2,
+          "published_at": "2026-11-24T08:00:00+00:00"
         }
       ],
       "trend": "unknown",
       "trendPct": null,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s41550-026-03026-x",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digestTitle": null
+    },
+    {
+      "id": "4c27c0955248",
+      "title": "NASA Data to Discovery Challenge",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-15T07:40:44.960120+00:00",
+      "sources": [
+        "ESA 空间科学",
+        "NASA 快讯"
+      ],
+      "links": [
+        {
+          "title": "NASA Data to Discovery Challenge",
+          "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+          "source": "NASA 快讯",
+          "score": 60.7,
+          "published_at": "2026-12-14T14:44:48+00:00"
+        },
+        {
+          "title": "Meet the winners of Plato’s Find-a-New-Earth Art Challenge",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/plato/meet-the-winners-of-plato-s-find-a-new-earth-art-challenge",
+          "source": "ESA 空间科学",
+          "score": 47.2,
+          "published_at": "2026-11-24T10:21:57+00:00"
+        }
+      ],
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
     }
   ]
 }

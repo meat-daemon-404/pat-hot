@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T01:55:33.666382+00:00",
-  "weekStart": "2026-12-08",
+  "generatedAt": "2026-12-15T07:40:44.960120+00:00",
+  "weekStart": "2026-12-09",
   "windowDays": 7,
-  "windowStart": "2026-12-08",
-  "windowEnd": "2026-12-14",
-  "prevStart": "2026-12-01",
-  "prevEnd": "2026-12-07",
+  "windowStart": "2026-12-09",
+  "windowEnd": "2026-12-15",
+  "prevStart": "2026-12-02",
+  "prevEnd": "2026-12-08",
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 1143.5,
-      "lastWeek": 296.8,
-      "deltaPct": 285.3
+      "thisWeek": 1504.0,
+      "lastWeek": 478.0,
+      "deltaPct": 214.6
     },
     {
       "category": "深空探测",
-      "thisWeek": 1031.1,
+      "thisWeek": 1388.1,
       "lastWeek": 101.4,
-      "deltaPct": 916.9
+      "deltaPct": 1268.9
     },
     {
       "category": "其他",
-      "thisWeek": 627.1,
+      "thisWeek": 952.7,
       "lastWeek": 27.7,
-      "deltaPct": 2163.9
+      "deltaPct": 3339.4
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 571.4,
-      "lastWeek": 200.1,
-      "deltaPct": 185.6
+      "thisWeek": 646.6,
+      "lastWeek": 263.8,
+      "deltaPct": 145.1
     },
     {
       "category": "星系与宇宙学",
@@ -40,9 +40,9 @@
     },
     {
       "category": "系外行星",
-      "thisWeek": 96.5,
-      "lastWeek": 0,
-      "deltaPct": 100.0
+      "thisWeek": 49.3,
+      "lastWeek": 47.2,
+      "deltaPct": 4.4
     },
     {
       "category": "太阳与空间物理",
@@ -61,14 +61,8 @@
     {
       "topic_id": "63f63b3a80b3",
       "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
-      "score": 225.8,
-      "days": 2
-    },
-    {
-      "topic_id": "1b357f3f7997",
-      "title": "The nature of the Norma arm as a bar-driven star-forming shock front",
-      "score": 193.7,
-      "days": 3
+      "score": 161.7,
+      "days": 1
     },
     {
       "topic_id": "35053b8a305d",
@@ -77,10 +71,28 @@
       "days": 3
     },
     {
+      "topic_id": "95ccb434514e",
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "score": 136.8,
+      "days": 2
+    },
+    {
+      "topic_id": "a1734cd8f777",
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "score": 130.5,
+      "days": 2
+    },
+    {
       "topic_id": "4c5ca431851a",
       "title": "The Sky Today on Sunday, December 13: Jupiter stands still",
       "score": 128.3,
       "days": 3
+    },
+    {
+      "topic_id": "119fc8fa83cb",
+      "title": "Chinese probe collects sample from rocky asteroid—so what's next?",
+      "score": 121.2,
+      "days": 2
     },
     {
       "topic_id": "9af91fe4984b",
@@ -99,18 +111,6 @@
       "title": "Roman's detailed view of a changing galaxy",
       "score": 119.5,
       "days": 1
-    },
-    {
-      "topic_id": "5cec98a9285c",
-      "title": "Firing harpoons into a moon crater could build a giant radio telescope",
-      "score": 118.0,
-      "days": 1
-    },
-    {
-      "topic_id": "038da0526b27",
-      "title": "The Rubin Observatory and the emerging moral economy of data abundance",
-      "score": 116.8,
-      "days": 2
     }
   ],
   "sustainedTopics": [
@@ -125,12 +125,6 @@
       "title": "The nature of the Norma arm as a bar-driven star-forming shock front",
       "days": 3,
       "score": 193.7
-    },
-    {
-      "topic_id": "ab4e3c4e395f",
-      "title": "High-orbit satellites could light the way for travel to the moon",
-      "days": 3,
-      "score": 171.3
     },
     {
       "topic_id": "35053b8a305d",

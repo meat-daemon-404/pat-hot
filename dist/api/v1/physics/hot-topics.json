@@ -1,199 +1,246 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T01:55:33.666382+00:00",
+  "generatedAt": "2026-12-15T07:40:44.960120+00:00",
   "count": 10,
   "items": [
     {
       "terms": [
-        "chemical",
-        "controlling",
-        "estimation",
-        "field",
-        "gaussian",
-        "interactive",
-        "magnetic",
-        "orientation",
+        "alternative",
+        "antiferroelectricity",
+        "evolution",
+        "first-order",
+        "local",
+        "moving",
+        "objects",
+        "polarization",
+        "preservation",
         "process",
-        "regression",
-        "solid-state",
-        "strategy",
-        "wireless"
+        "speckle"
       ],
       "source_count": 2,
-      "signal_count": 1,
+      "signal_count": 2,
       "sources": [
         "Nature Physics 学科聚合",
         "Phys.org 物理新闻"
       ],
-      "score": 21.0,
-      "latest_at": "2026-12-14T01:55:33.666382+00:00",
+      "score": 42.0,
+      "latest_at": "2026-12-15T07:40:44.960120+00:00",
       "representative": {
-        "title": "Magnetic field estimation using Gaussian process regression for interactive wireless power system design",
-        "url": "https://www.nature.com/articles/s44172-026-00833-y",
+        "title": "Local order preservation in speckle evolution of moving objects",
+        "url": "https://www.nature.com/articles/s41467-026-79993-6",
         "source": "Nature Physics 学科聚合",
-        "published_at": "2026-12-13T00:00:00+00:00",
-        "score": 60.4,
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "score": 60.3,
         "summary": "",
-        "zh_full": null
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s41467-026-79993-6",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
       },
       "folded_count": 1,
-      "title": "Magnetic field estimation using Gaussian process regression for interactive wireless power system design",
-      "id": "2c15f2757c30",
+      "title": "Local order preservation in speckle evolution of moving objects",
+      "id": "74c62ceb3353",
       "links": [
         {
-          "title": "Magnetic field estimation using Gaussian process regression for interactive wireless power system design",
-          "url": "https://www.nature.com/articles/s44172-026-00833-y",
+          "title": "Local order preservation in speckle evolution of moving objects",
+          "url": "https://www.nature.com/articles/s41467-026-79993-6",
           "source": "Nature Physics 学科聚合",
-          "score": 60.4,
-          "published_at": "2026-12-13T00:00:00+00:00"
+          "score": 60.3,
+          "published_at": "2026-12-14T00:00:00+00:00"
         },
         {
-          "title": "A chemical strategy for controlling magnetic orientation in solid-state materials",
-          "url": "https://phys.org/news/2026-12-chemical-strategy-magnetic-solid-state.html",
+          "title": "A first-order polarization process as an alternative to antiferroelectricity",
+          "url": "https://phys.org/news/2026-12-polarization-alternative-antiferroelectricity.html",
           "source": "Phys.org 物理新闻",
-          "score": 35.6,
-          "published_at": "2026-12-11T10:00:04+00:00"
+          "score": 36.6,
+          "published_at": "2026-12-15T00:20:03+00:00"
         }
       ],
       "top_terms": [
-        "magnetic",
-        "field",
-        "estimation",
-        "gaussian",
-        "process"
+        "polarization",
+        "process",
+        "alternative",
+        "antiferroelectricity",
+        "local"
       ],
       "rank": 1,
       "trend": "unknown",
       "trendPct": null,
       "badges": [],
-      "heat": 21.0,
+      "heat": 42.0,
       "status": "关注中"
     },
     {
       "terms": [
-        "antenna",
-        "array",
-        "beam",
-        "coaxial",
-        "fluid",
-        "pinning",
-        "plasma",
-        "quark-gluon",
-        "slot",
-        "steering",
-        "universe"
+        "arrest",
+        "bulk",
+        "created",
+        "crystal",
+        "crystals",
+        "dicke",
+        "emerges",
+        "flowing",
+        "glass-like",
+        "ground",
+        "light-resilient",
+        "liquid",
+        "magnetic",
+        "motion",
+        "optomechanical",
+        "piezoelectric",
+        "quantum",
+        "quasi-two-dimensional",
+        "seen",
+        "sideways",
+        "simulation",
+        "state",
+        "topological",
+        "topological-defect-mediated",
+        "two-dimensional",
+        "unusual",
+        "viscoelastic",
+        "vortices"
       ],
-      "source_count": 2,
-      "signal_count": 1,
+      "source_count": 3,
+      "signal_count": 3,
       "sources": [
-        "MIT News 物理",
-        "Nature Physics 学科聚合"
+        "Nature Physics 学科聚合",
+        "Nature 量子物理",
+        "Phys.org 物理新闻"
       ],
-      "score": 21.0,
-      "latest_at": "2026-12-14T01:55:33.666382+00:00",
+      "score": 38.8,
+      "latest_at": "2026-12-15T07:40:44.960120+00:00",
       "representative": {
-        "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
-        "url": "https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105",
-        "source": "MIT News 物理",
-        "published_at": "2026-11-05T16:20:00+00:00",
-        "score": 41.2,
-        "summary": "A new method picks up where Einstein left off, to predict how particles move through fluid under extreme conditions.",
-        "zh_full": "麻省理工学院（MIT）新闻发布的一项研究介绍了一种新方法，该方法接续了爱因斯坦的未竟工作，用于预测粒子在极端条件下流体中的运动行为。这项研究聚焦于夸克-胶子等离子体——宇宙中最早出现的流体。在宇宙大爆炸后的极短瞬间，物质以夸克和胶子等离子体的形式存在，这是一种具有极低黏度的奇特流体。爱因斯坦曾提出描述粒子在流体中运动的框架，但该理论在极端相对论性条件下存在局限。新方法扩展了爱因斯坦的理论，使其能够适用于夸克-胶子等离子体这类极端条件下的流体。通过这一新方法，研究人员可以更精确地预测粒子在夸克-胶子等离子体中的运动轨迹和扩散行为。这一进展对于理解早期宇宙的演化以及高能重离子碰撞实验中产生的物质状态具有重要意义。研究团队表示，该方法不仅适用于夸克-胶子等离子体，还可能应用于其他极端条件下的流体系统，如中子星内部物质。"
+        "title": "Topological-defect-mediated glass-like viscoelastic arrest in a quasi-two-dimensional crystal",
+        "url": "https://www.nature.com/articles/s42005-026-02962-4",
+        "source": "Nature Physics 学科聚合",
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "score": 68.1,
+        "summary": "",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s42005-026-02962-4",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
       },
-      "folded_count": 1,
-      "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
-      "id": "39b9d1cc08c7",
+      "folded_count": 2,
+      "title": "Topological-defect-mediated glass-like viscoelastic arrest in a quasi-two-dimensional crystal",
+      "id": "40457e4d0225",
       "links": [
         {
-          "title": "Beam steering in coaxial slot array antenna based on plasma technology",
-          "url": "https://www.nature.com/articles/s41598-026-84031-y",
-          "source": "Nature Physics 学科聚合",
-          "score": 60.4,
-          "published_at": "2026-12-13T00:00:00+00:00"
+          "title": "Topological vortices in bulk piezoelectric crystals created for the first time",
+          "url": "https://phys.org/news/2026-12-topological-vortices-bulk-piezoelectric-crystals.html",
+          "source": "Phys.org 物理新闻",
+          "score": 68.7,
+          "published_at": "2026-12-14T20:20:02+00:00"
         },
         {
-          "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
-          "url": "https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105",
-          "source": "MIT News 物理",
+          "title": "Topological-defect-mediated glass-like viscoelastic arrest in a quasi-two-dimensional crystal",
+          "url": "https://www.nature.com/articles/s42005-026-02962-4",
+          "source": "Nature Physics 学科聚合",
+          "score": 68.1,
+          "published_at": "2026-12-14T00:00:00+00:00"
+        },
+        {
+          "title": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
+          "url": "https://www.nature.com/articles/s41586-026-11346-1",
+          "source": "Nature 量子物理",
+          "score": 60.1,
+          "published_at": "2026-12-02T00:00:00+00:00"
+        },
+        {
+          "title": "Optomechanical crystal in light-resilient quantum ground state",
+          "url": "https://www.nature.com/articles/s41467-026-79092-6",
+          "source": "Nature 量子物理",
+          "score": 60.1,
+          "published_at": "2026-12-02T00:00:00+00:00"
+        },
+        {
+          "title": "Unusual sideways motion seen in magnetic materials emerges in flowing liquid crystals",
+          "url": "https://phys.org/news/2026-12-unusual-sideways-motion-magnetic-materials.html",
+          "source": "Phys.org 物理新闻",
           "score": 41.2,
-          "published_at": "2026-11-05T16:20:00+00:00"
+          "published_at": "2026-12-14T19:00:06+00:00"
         }
       ],
       "top_terms": [
-        "plasma",
-        "beam",
-        "steering",
-        "coaxial",
-        "slot"
+        "crystal",
+        "topological",
+        "crystals",
+        "dimensional",
+        "quantum"
       ],
       "rank": 2,
       "trend": "unknown",
       "trendPct": null,
       "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
+      "heat": 38.8,
+      "status": "发酵中"
     },
     {
       "terms": [
-        "architectures",
-        "codes",
-        "correction",
-        "csi-aware",
-        "directional",
-        "error",
-        "grid",
-        "hexagonal",
-        "ldpc",
-        "ofdm",
-        "protection",
+        "nitride",
+        "optical",
+        "photonic",
+        "platform",
         "quantum",
-        "semantic",
-        "square",
-        "transmission",
-        "unequal"
+        "reconfigurable",
+        "reprogram",
+        "state",
+        "uses",
+        "v-on-silicon",
+        "wafer-scale"
       ],
       "source_count": 2,
       "signal_count": 1,
       "sources": [
-        "Nature Physics 学科聚合",
-        "Nature 量子物理"
+        "Nature 量子物理",
+        "Phys.org 物理新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-14T01:55:33.666382+00:00",
+      "latest_at": "2026-12-15T07:40:44.960120+00:00",
       "representative": {
-        "title": "CSI-aware unequal error protection for semantic OFDM transmission",
-        "url": "https://www.nature.com/articles/s41598-026-83726-6",
-        "source": "Nature Physics 学科聚合",
-        "published_at": "2026-12-13T00:00:00+00:00",
-        "score": 60.4,
+        "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
+        "url": "https://www.nature.com/articles/s41586-026-11355-0",
+        "source": "Nature 量子物理",
+        "published_at": "2026-12-02T00:00:00+00:00",
+        "score": 52.3,
         "summary": "",
-        "zh_full": null
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s41586-026-11355-0",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
       },
       "folded_count": 1,
-      "title": "CSI-aware unequal error protection for semantic OFDM transmission",
-      "id": "47eab95f30c6",
+      "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
+      "id": "adb14abc65a7",
       "links": [
         {
-          "title": "CSI-aware unequal error protection for semantic OFDM transmission",
-          "url": "https://www.nature.com/articles/s41598-026-83726-6",
-          "source": "Nature Physics 学科聚合",
-          "score": 60.4,
-          "published_at": "2026-12-13T00:00:00+00:00"
+          "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
+          "url": "https://www.nature.com/articles/s41586-026-11355-0",
+          "source": "Nature 量子物理",
+          "score": 52.3,
+          "published_at": "2026-12-02T00:00:00+00:00"
         },
         {
-          "title": "Directional codes for quantum LDPC error correction on square and hexagonal grid architectures",
-          "url": "https://www.nature.com/articles/s41467-026-79572-9",
-          "source": "Nature 量子物理",
-          "score": 48.4,
-          "published_at": "2026-11-25T00:00:00+00:00"
+          "title": "Reconfigurable photonic device uses light to reprogram its own optical state",
+          "url": "https://phys.org/news/2026-12-reconfigurable-photonic-device-reprogram-optical.html",
+          "source": "Phys.org 物理新闻",
+          "score": 36.5,
+          "published_at": "2026-12-14T21:20:02+00:00"
         }
       ],
       "top_terms": [
-        "error",
-        "csi",
-        "aware",
-        "unequal",
-        "protection"
+        "photonic",
+        "reconfigurable",
+        "uses",
+        "reprogram",
+        "own"
       ],
       "rank": 3,
       "trend": "unknown",
@@ -204,58 +251,207 @@
     },
     {
       "terms": [
-        "first-principles",
-        "floquet",
-        "propagation",
-        "real",
-        "real-time",
-        "work",
-        "world"
+        "atoms",
+        "cobalt",
+        "currents",
+        "evidence",
+        "flaw",
+        "loop",
+        "major",
+        "metal",
+        "quantum",
+        "theory",
+        "ultracold",
+        "uncover",
+        "unravel"
       ],
       "source_count": 2,
       "signal_count": 1,
       "sources": [
-        "MIT News 物理",
-        "Nature Physics 学科聚合"
+        "New Scientist 物理",
+        "Phys.org 物理新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-14T01:55:33.666382+00:00",
+      "latest_at": "2026-12-15T07:40:44.960120+00:00",
       "representative": {
-        "title": "AI helps design new materials that work in the real world",
-        "url": "https://news.mit.edu/2026/ai-helps-design-new-materials-that-work-in-real-world-0826",
-        "source": "MIT News 物理",
-        "published_at": "2026-08-26T09:00:00+00:00",
-        "score": 37.1,
-        "summary": "The “CrysVCD” tool developed at MIT could cut the huge amounts of time and money spent on screening out chemically unstable designs.",
-        "zh_full": "（无摘要，仅标题）"
+        "title": "Ultracold atoms could help unravel a major flaw in quantum theory",
+        "url": "https://www.newscientist.com/article/2600718-ultracold-atoms-could-help-unravel-a-major-flaw-in-quantum-theory/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
+        "source": "New Scientist 物理",
+        "published_at": "2026-11-26T12:00:00+00:00",
+        "score": 48.6,
+        "summary": "Standard quantum theory struggles to predict how long a particle will take to get from one place to another, but an experiment with ultracold atoms could help rule out some interpretations",
+        "zh_full": null
       },
       "folded_count": 1,
-      "title": "AI helps design new materials that work in the real world",
-      "id": "ea5c6fb4dff7",
+      "title": "Ultracold atoms could help unravel a major flaw in quantum theory",
+      "id": "356caf6f1706",
       "links": [
         {
-          "title": "First-principles Floquet analysis from real-time propagation",
-          "url": "https://www.nature.com/articles/s41524-026-02412-3",
-          "source": "Nature Physics 学科聚合",
-          "score": 60.4,
-          "published_at": "2026-12-13T00:00:00+00:00"
+          "title": "Ultracold atoms could help unravel a major flaw in quantum theory",
+          "url": "https://www.newscientist.com/article/2600718-ultracold-atoms-could-help-unravel-a-major-flaw-in-quantum-theory/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist 物理",
+          "score": 48.6,
+          "published_at": "2026-11-26T12:00:00+00:00"
         },
         {
-          "title": "AI helps design new materials that work in the real world",
-          "url": "https://news.mit.edu/2026/ai-helps-design-new-materials-that-work-in-real-world-0826",
-          "source": "MIT News 物理",
-          "score": 37.1,
-          "published_at": "2026-08-26T09:00:00+00:00"
+          "title": "Cobalt atoms uncover new evidence for loop currents in a quantum metal",
+          "url": "https://phys.org/news/2026-12-cobalt-atoms-uncover-evidence-loop.html",
+          "source": "Phys.org 物理新闻",
+          "score": 36.4,
+          "published_at": "2026-12-14T16:20:01+00:00"
         }
       ],
       "top_terms": [
-        "real",
-        "principles",
-        "floquet",
-        "propagation",
-        "work"
+        "atoms",
+        "quantum",
+        "cobalt",
+        "uncover",
+        "evidence"
       ],
       "rank": 4,
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "codes",
+        "correction",
+        "distribution",
+        "error",
+        "fault-tolerant",
+        "flag",
+        "measurement-device-independent",
+        "modular",
+        "noisy",
+        "non-gaussian",
+        "origin",
+        "preparation",
+        "quantum"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "Nature Physics 学科聚合",
+        "Nature 量子物理"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-15T07:40:44.960120+00:00",
+      "representative": {
+        "title": "Fault-tolerant measurement-device-independent quantum key distribution with noisy non-Gaussian error correction",
+        "url": "https://www.nature.com/articles/s41534-026-01442-5",
+        "source": "Nature Physics 学科聚合",
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "score": 60.3,
+        "summary": "",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s41534-026-01442-5",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "Fault-tolerant measurement-device-independent quantum key distribution with noisy non-Gaussian error correction",
+      "id": "cd4f5c4377ad",
+      "links": [
+        {
+          "title": "Fault-tolerant measurement-device-independent quantum key distribution with noisy non-Gaussian error correction",
+          "url": "https://www.nature.com/articles/s41534-026-01442-5",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.3,
+          "published_at": "2026-12-14T00:00:00+00:00"
+        },
+        {
+          "title": "Flag at origin: a modular fault-tolerant preparation for CSS codes",
+          "url": "https://www.nature.com/articles/s41467-026-79483-9",
+          "source": "Nature 量子物理",
+          "score": 53.0,
+          "published_at": "2026-12-03T00:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "fault",
+        "tolerant",
+        "measurement",
+        "independent",
+        "quantum"
+      ],
+      "rank": 5,
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "array",
+        "author",
+        "computing",
+        "confined-hydrogel",
+        "correction",
+        "crossbar",
+        "fluidic",
+        "memristor",
+        "neuromorphic",
+        "noise",
+        "quantum",
+        "rejection",
+        "skyrmions",
+        "topological"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "Nature Physics 学科聚合",
+        "Nature 量子物理"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-15T07:40:44.960120+00:00",
+      "representative": {
+        "title": "Author Correction: Confined-hydrogel fluidic memristor crossbar array for neuromorphic computing",
+        "url": "https://www.nature.com/articles/s41467-026-81059-6",
+        "source": "Nature Physics 学科聚合",
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "score": 60.3,
+        "summary": "",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s41467-026-81059-6",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "Author Correction: Confined-hydrogel fluidic memristor crossbar array for neuromorphic computing",
+      "id": "8928da7937a4",
+      "links": [
+        {
+          "title": "Author Correction: Confined-hydrogel fluidic memristor crossbar array for neuromorphic computing",
+          "url": "https://www.nature.com/articles/s41467-026-81059-6",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.3,
+          "published_at": "2026-12-14T00:00:00+00:00"
+        },
+        {
+          "title": "Author Correction: Topological rejection of noise by quantum skyrmions",
+          "url": "https://www.nature.com/articles/s41467-026-80004-x",
+          "source": "Nature 量子物理",
+          "score": 53.0,
+          "published_at": "2026-12-03T00:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "author",
+        "correction",
+        "confined",
+        "hydrogel",
+        "fluidic"
+      ],
+      "rank": 6,
       "trend": "unknown",
       "trendPct": null,
       "badges": [],
@@ -283,7 +479,7 @@
         "Phys.org 物理新闻"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-14T01:55:33.666382+00:00",
+      "latest_at": "2026-12-15T07:40:44.960120+00:00",
       "representative": {
         "title": "New research shows a neutrino laser is impossible",
         "url": "https://news.mit.edu/2026/new-research-shows-neutrino-laser-impossible-0902",
@@ -291,7 +487,7 @@
         "published_at": "2026-09-02T14:00:00+00:00",
         "score": 41.2,
         "summary": "Due to physical and fundamental limitations, an earlier proposal for producing laserlike beams of neutrinos cannot be achieved, scientists report.",
-        "zh_full": "据MIT News报道，科学家报告称，由于物理和根本性限制，此前关于产生类似激光的中微子束的提案无法实现。这项新研究表明，中微子激光是不可能的。"
+        "zh_full": null
       },
       "folded_count": 1,
       "title": "New research shows a neutrino laser is impossible",
@@ -308,18 +504,88 @@
           "title": "Antiferromagnetic orders show distinct ultrafast spin dynamics under laser excitation",
           "url": "https://phys.org/news/2026-12-antiferromagnetic-distinct-ultrafast-dynamics-laser.html",
           "source": "Phys.org 物理新闻",
-          "score": 35.8,
+          "score": 35.3,
           "published_at": "2026-12-11T20:40:08+00:00"
         }
       ],
       "top_terms": [
         "laser",
-        "research",
-        "neutrino",
-        "impossible",
-        "antiferromagnetic"
+        "antiferromagnetic",
+        "orders",
+        "distinct",
+        "ultrafast"
       ],
-      "rank": 5,
+      "rank": 7,
+      "trend": "unknown",
+      "trendPct": null,
+      "badges": [],
+      "heat": 0.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "below",
+        "cools",
+        "electrons",
+        "entanglement",
+        "free",
+        "gain",
+        "graphene",
+        "kelvin",
+        "photons",
+        "quantum",
+        "simulated",
+        "speed"
+      ],
+      "source_count": 2,
+      "signal_count": 0,
+      "sources": [
+        "Nature 量子物理",
+        "Phys.org 物理新闻"
+      ],
+      "score": 0.0,
+      "latest_at": "2026-12-15T07:40:44.960120+00:00",
+      "representative": {
+        "title": "Observation of quantum entanglement between free electrons and photons",
+        "url": "https://www.nature.com/articles/s41567-026-03508-9",
+        "source": "Nature 量子物理",
+        "published_at": "2026-12-09T00:00:00+00:00",
+        "score": 57.0,
+        "summary": "",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s41567-026-03508-9",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "Observation of quantum entanglement between free electrons and photons",
+      "id": "17a82649bc97",
+      "links": [
+        {
+          "title": "Electrons gain a speed limit as simulated graphene cools below 10 kelvin",
+          "url": "https://phys.org/news/2026-12-electrons-gain-limit-simulated-graphene.html",
+          "source": "Phys.org 物理新闻",
+          "score": 58.9,
+          "published_at": "2026-12-11T20:40:06+00:00"
+        },
+        {
+          "title": "Observation of quantum entanglement between free electrons and photons",
+          "url": "https://www.nature.com/articles/s41567-026-03508-9",
+          "source": "Nature 量子物理",
+          "score": 57.0,
+          "published_at": "2026-12-09T00:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "electrons",
+        "gain",
+        "speed",
+        "simulated",
+        "graphene"
+      ],
+      "rank": 8,
       "trend": "unknown",
       "trendPct": null,
       "badges": [],
@@ -344,13 +610,13 @@
         "Phys.org 物理新闻"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-14T01:55:33.666382+00:00",
+      "latest_at": "2026-12-15T07:40:44.960120+00:00",
       "representative": {
         "title": "Chaotic quantum systems could make the most precise stopwatches",
         "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
         "source": "Phys.org 物理新闻",
         "published_at": "2026-12-11T20:20:06+00:00",
-        "score": 35.8,
+        "score": 35.3,
         "summary": "When many particles in a quantum system are interacting with one another, information that starts out in one area can spread through the rest of the system. Before long, it becomes extremely difficult to recover the information from any one",
         "zh_full": null
       },
@@ -362,14 +628,14 @@
           "title": "Chaotic quantum systems could make the most precise stopwatches",
           "url": "https://phys.org/news/2026-12-chaotic-quantum-precise-stopwatches.html",
           "source": "Phys.org 物理新闻",
-          "score": 35.8,
+          "score": 35.3,
           "published_at": "2026-12-11T20:20:06+00:00"
         },
         {
           "title": "Quantum stopwatch could be powered by chaos",
           "url": "https://www.newscientist.com/article/2602767-quantum-stopwatch-could-be-powered-by-chaos/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 物理",
-          "score": 35.3,
+          "score": 34.8,
           "published_at": "2026-12-10T11:20:46+00:00"
         }
       ],
@@ -380,199 +646,6 @@
         "precise",
         "stopwatches"
       ],
-      "rank": 6,
-      "trend": "unknown",
-      "trendPct": null,
-      "badges": [],
-      "heat": 0.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "closer",
-        "gets",
-        "molecular",
-        "quantum",
-        "qubit",
-        "sensor",
-        "surface",
-        "surface-scaffolded",
-        "targets"
-      ],
-      "source_count": 2,
-      "signal_count": 0,
-      "sources": [
-        "Nature 量子物理",
-        "Phys.org 物理新闻"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-14T01:55:33.666382+00:00",
-      "representative": {
-        "title": "A surface-scaffolded molecular qubit",
-        "url": "https://www.nature.com/articles/s41565-026-02324-9",
-        "source": "Nature 量子物理",
-        "published_at": "2026-12-09T00:00:00+00:00",
-        "score": 57.8,
-        "summary": "",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "A surface-scaffolded molecular qubit",
-      "id": "3595bf9f256d",
-      "links": [
-        {
-          "title": "The surface qubit: New quantum sensor gets closer to its targets",
-          "url": "https://phys.org/news/2026-12-surface-qubit-quantum-sensor-closer.html",
-          "source": "Phys.org 物理新闻",
-          "score": 59.1,
-          "published_at": "2026-12-10T22:30:01+00:00"
-        },
-        {
-          "title": "A surface-scaffolded molecular qubit",
-          "url": "https://www.nature.com/articles/s41565-026-02324-9",
-          "source": "Nature 量子物理",
-          "score": 57.8,
-          "published_at": "2026-12-09T00:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "surface",
-        "qubit",
-        "quantum",
-        "sensor",
-        "gets"
-      ],
-      "rank": 7,
-      "trend": "unknown",
-      "trendPct": null,
-      "badges": [],
-      "heat": 0.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "distributing",
-        "effects",
-        "entanglement",
-        "link",
-        "quantum",
-        "qubit",
-        "registers",
-        "semiconductor",
-        "shared-control",
-        "shuttling",
-        "silicon-related",
-        "unusual"
-      ],
-      "source_count": 2,
-      "signal_count": 0,
-      "sources": [
-        "Nature 量子物理",
-        "Phys.org 物理新闻"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-14T01:55:33.666382+00:00",
-      "representative": {
-        "title": "Distributing entanglement between semiconductor qubit registers using a shared-control shuttling link",
-        "url": "https://www.nature.com/articles/s41565-026-02319-6",
-        "source": "Nature 量子物理",
-        "published_at": "2026-12-04T00:00:00+00:00",
-        "score": 54.4,
-        "summary": "",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "Distributing entanglement between semiconductor qubit registers using a shared-control shuttling link",
-      "id": "6725bc337b21",
-      "links": [
-        {
-          "title": "Distributing entanglement between semiconductor qubit registers using a shared-control shuttling link",
-          "url": "https://www.nature.com/articles/s41565-026-02319-6",
-          "source": "Nature 量子物理",
-          "score": 54.4,
-          "published_at": "2026-12-04T00:00:00+00:00"
-        },
-        {
-          "title": "Silicon-related semiconductor shows unusual quantum effects",
-          "url": "https://phys.org/news/2026-12-silicon-semiconductor-unusual-quantum-effects.html",
-          "source": "Phys.org 物理新闻",
-          "score": 35.4,
-          "published_at": "2026-12-10T21:20:03+00:00"
-        }
-      ],
-      "top_terms": [
-        "semiconductor",
-        "distributing",
-        "entanglement",
-        "qubit",
-        "registers"
-      ],
-      "rank": 8,
-      "trend": "unknown",
-      "trendPct": null,
-      "badges": [],
-      "heat": 0.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "demonstration",
-        "electrons",
-        "entanglement",
-        "experimental",
-        "images",
-        "microscope",
-        "never",
-        "object",
-        "photon",
-        "produces",
-        "quantum",
-        "seen",
-        "trick"
-      ],
-      "source_count": 2,
-      "signal_count": 0,
-      "sources": [
-        "Nature 量子物理",
-        "Phys.org 物理新闻"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-14T01:55:33.666382+00:00",
-      "representative": {
-        "title": "Experimental demonstration of electron–photon entanglement",
-        "url": "https://www.nature.com/articles/s41567-026-03506-x",
-        "source": "Nature 量子物理",
-        "published_at": "2026-12-09T00:00:00+00:00",
-        "score": 57.8,
-        "summary": "",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "Experimental demonstration of electron–photon entanglement",
-      "id": "d38edfe86ae2",
-      "links": [
-        {
-          "title": "Experimental demonstration of electron–photon entanglement",
-          "url": "https://www.nature.com/articles/s41567-026-03506-x",
-          "source": "Nature 量子物理",
-          "score": 57.8,
-          "published_at": "2026-12-09T00:00:00+00:00"
-        },
-        {
-          "title": "Electron microscope produces images of an object the electrons have never seen using trick of quantum entanglement",
-          "url": "https://phys.org/news/2026-12-electron-microscope-images-electrons-quantum.html",
-          "source": "Phys.org 物理新闻",
-          "score": 35.4,
-          "published_at": "2026-12-10T20:20:07+00:00"
-        }
-      ],
-      "top_terms": [
-        "entanglement",
-        "experimental",
-        "demonstration",
-        "photon",
-        "microscope"
-      ],
       "rank": 9,
       "trend": "unknown",
       "trendPct": null,
@@ -582,83 +655,60 @@
     },
     {
       "terms": [
-        "alloys",
-        "barrier",
-        "characterization",
-        "charge",
-        "diode",
-        "discovering",
-        "electrical",
-        "electromagnetic",
-        "evaluation",
-        "gr-doped",
-        "interpretable",
-        "learning-assisted",
-        "machine",
-        "magnetic",
-        "n-gaas",
-        "nanocrystalline",
-        "optimization",
-        "phenomena",
-        "physical",
-        "quantum",
-        "schottky",
-        "soft",
-        "temperature-dependent",
-        "thermodynamic",
-        "tools",
-        "transport",
-        "validation"
+        "antenna",
+        "array",
+        "beam",
+        "coaxial",
+        "fluid",
+        "pinning",
+        "plasma",
+        "quark-gluon",
+        "slot",
+        "steering",
+        "universe"
       ],
       "source_count": 2,
       "signal_count": 0,
       "sources": [
-        "Nature Physics 学科聚合",
-        "Nature 量子物理"
+        "MIT News 物理",
+        "Nature Physics 学科聚合"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-14T01:55:33.666382+00:00",
+      "latest_at": "2026-12-15T07:40:44.960120+00:00",
       "representative": {
-        "title": "Machine learning-assisted electrical characterization of an Au/7 wt% Gr-doped PVA/n-GaAs Schottky barrier diode with physical validation of temperature-dependent charge transport",
-        "url": "https://www.nature.com/articles/s41598-026-76130-7",
-        "source": "Nature Physics 学科聚合",
-        "published_at": "2026-12-12T00:00:00+00:00",
-        "score": 61.3,
-        "summary": "",
+        "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
+        "url": "https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105",
+        "source": "MIT News 物理",
+        "published_at": "2026-11-05T16:20:00+00:00",
+        "score": 41.2,
+        "summary": "A new method picks up where Einstein left off, to predict how particles move through fluid under extreme conditions.",
         "zh_full": null
       },
       "folded_count": 1,
-      "title": "Machine learning-assisted electrical characterization of an Au/7 wt% Gr-doped PVA/n-GaAs Schottky barrier diode with physical validation of temperature-dependent charge transport",
-      "id": "c119c984b67b",
+      "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
+      "id": "39b9d1cc08c7",
       "links": [
         {
-          "title": "Machine learning-assisted electrical characterization of an Au/7 wt% Gr-doped PVA/n-GaAs Schottky barrier diode with physical validation of temperature-dependent charge transport",
-          "url": "https://www.nature.com/articles/s41598-026-76130-7",
+          "title": "Beam steering in coaxial slot array antenna based on plasma technology",
+          "url": "https://www.nature.com/articles/s41598-026-84031-y",
           "source": "Nature Physics 学科聚合",
-          "score": 61.3,
-          "published_at": "2026-12-12T00:00:00+00:00"
+          "score": 59.6,
+          "published_at": "2026-12-13T00:00:00+00:00"
         },
         {
-          "title": "Comparative evaluation of advanced machine learning tools for thermodynamic optimization and electromagnetic performance of nanocrystalline soft magnetic alloys",
-          "url": "https://www.nature.com/articles/s41598-026-77390-z",
-          "source": "Nature Physics 学科聚合",
-          "score": 61.3,
-          "published_at": "2026-12-12T00:00:00+00:00"
-        },
-        {
-          "title": "Discovering quantum phenomena with interpretable machine learning",
-          "url": "https://www.nature.com/articles/s42005-026-02977-x",
-          "source": "Nature 量子物理",
-          "score": 59.9,
-          "published_at": "2026-12-10T00:00:00+00:00"
+          "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
+          "url": "https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105",
+          "source": "MIT News 物理",
+          "score": 41.2,
+          "published_at": "2026-11-05T16:20:00+00:00"
         }
       ],
       "top_terms": [
-        "machine",
-        "assisted",
-        "electrical",
-        "characterization",
-        "doped"
+        "plasma",
+        "beam",
+        "steering",
+        "coaxial",
+        "slot"
       ],
       "rank": 10,
       "trend": "unknown",
