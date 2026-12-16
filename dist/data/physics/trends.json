@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T07:40:44.960120+00:00",
-  "weekStart": "2026-12-09",
+  "generatedAt": "2026-12-16T04:46:34.079312+00:00",
+  "weekStart": "2026-12-10",
   "windowDays": 7,
-  "windowStart": "2026-12-09",
-  "windowEnd": "2026-12-15",
-  "prevStart": "2026-12-02",
-  "prevEnd": "2026-12-08",
+  "windowStart": "2026-12-10",
+  "windowEnd": "2026-12-16",
+  "prevStart": "2026-12-03",
+  "prevEnd": "2026-12-09",
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 1960.6,
-      "lastWeek": 637.5,
-      "deltaPct": 207.5
+      "thisWeek": 2102.2,
+      "lastWeek": 702.9,
+      "deltaPct": 199.1
     },
     {
       "category": "其他",
-      "thisWeek": 937.3,
-      "lastWeek": 167.0,
-      "deltaPct": 461.3
+      "thisWeek": 1174.2,
+      "lastWeek": 110.9,
+      "deltaPct": 958.8
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 387.6,
+      "thisWeek": 382.2,
       "lastWeek": 44.1,
-      "deltaPct": 778.9
+      "deltaPct": 766.7
     },
     {
       "category": "量子信息与计算",
-      "thisWeek": 171.7,
-      "lastWeek": 104.2,
-      "deltaPct": 64.8
+      "thisWeek": 170.2,
+      "lastWeek": 167.0,
+      "deltaPct": 1.9
     },
     {
       "category": "等离子体",
@@ -53,45 +53,33 @@
       "days": 2
     },
     {
-      "topic_id": "40457e4d0225",
-      "title": "Topological-defect-mediated glass-like viscoelastic arrest in a quasi-two-dimensional crystal",
-      "score": 178.0,
-      "days": 2
-    },
-    {
-      "topic_id": "3595bf9f256d",
-      "title": "A surface-scaffolded molecular qubit",
-      "score": 116.9,
-      "days": 2
-    },
-    {
-      "topic_id": "6efb95497e0a",
-      "title": "Conservative Caputo subdiffusion on evolving surfaces with mixed short-time asymptotics of geodesic moments",
-      "score": 115.2,
-      "days": 1
-    },
-    {
       "topic_id": "62974bd45649",
       "title": "Single-shot four-dimensional light-field imaging with a monolithic broadband achromatic metalens array",
       "score": 114.0,
       "days": 1
     },
     {
-      "topic_id": "74c62ceb3353",
-      "title": "Local order preservation in speckle evolution of moving objects",
-      "score": 96.9,
-      "days": 2
+      "topic_id": "d1e6883b90eb",
+      "title": "Electromagnetic 2D MEMS scan module with reinforcement rim supported dual micromirrors and adaptive resonant driving for LiDAR applications",
+      "score": 114.0,
+      "days": 1
+    },
+    {
+      "topic_id": "6efb95497e0a",
+      "title": "Conservative Caputo subdiffusion on evolving surfaces with mixed short-time asymptotics of geodesic moments",
+      "score": 114.0,
+      "days": 1
+    },
+    {
+      "topic_id": "c66d3d4a28db",
+      "title": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
+      "score": 101.2,
+      "days": 1
     },
     {
       "topic_id": "2c15f2757c30",
       "title": "Magnetic field estimation using Gaussian process regression for interactive wireless power system design",
       "score": 96.0,
-      "days": 2
-    },
-    {
-      "topic_id": "d38edfe86ae2",
-      "title": "Experimental demonstration of electron–photon entanglement",
-      "score": 93.2,
       "days": 2
     },
     {
@@ -101,9 +89,21 @@
       "days": 2
     },
     {
-      "topic_id": "39b9d1cc08c7",
-      "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
-      "score": 60.4,
+      "topic_id": "9d4425c60e2f",
+      "title": "Light and mechanical activation work together to break ferrocene nanohoops",
+      "score": 68.7,
+      "days": 2
+    },
+    {
+      "topic_id": "40457e4d0225",
+      "title": "Topological-defect-mediated glass-like viscoelastic arrest in a quasi-two-dimensional crystal",
+      "score": 68.1,
+      "days": 1
+    },
+    {
+      "topic_id": "682b409e83b9",
+      "title": "Reflections on the work of J. J. Thomson, who discovered electrons",
+      "score": 61.9,
       "days": 1
     }
   ],

@@ -1,54 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T07:40:44.960120+00:00",
-  "weekStart": "2026-12-09",
+  "generatedAt": "2026-12-16T04:46:34.079312+00:00",
+  "weekStart": "2026-12-10",
   "windowDays": 7,
-  "windowStart": "2026-12-09",
-  "windowEnd": "2026-12-15",
-  "prevStart": "2026-12-02",
-  "prevEnd": "2026-12-08",
+  "windowStart": "2026-12-10",
+  "windowEnd": "2026-12-16",
+  "prevStart": "2026-12-03",
+  "prevEnd": "2026-12-09",
   "categoryDelta": [
     {
-      "category": "科研进展",
-      "thisWeek": 1504.0,
-      "lastWeek": 478.0,
-      "deltaPct": 214.6
+      "category": "深空探测",
+      "thisWeek": 1551.0,
+      "lastWeek": 101.4,
+      "deltaPct": 1429.6
     },
     {
-      "category": "深空探测",
-      "thisWeek": 1388.1,
-      "lastWeek": 101.4,
-      "deltaPct": 1268.9
+      "category": "科研进展",
+      "thisWeek": 1482.8,
+      "lastWeek": 591.6,
+      "deltaPct": 150.6
     },
     {
       "category": "其他",
-      "thisWeek": 952.7,
+      "thisWeek": 1152.3,
       "lastWeek": 27.7,
-      "deltaPct": 3339.4
+      "deltaPct": 4059.9
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 646.6,
+      "thisWeek": 756.0,
       "lastWeek": 263.8,
-      "deltaPct": 145.1
+      "deltaPct": 186.6
     },
     {
       "category": "星系与宇宙学",
-      "thisWeek": 305.2,
-      "lastWeek": 43.7,
-      "deltaPct": 598.4
+      "thisWeek": 413.6,
+      "lastWeek": 0,
+      "deltaPct": 100.0
+    },
+    {
+      "category": "太阳与空间物理",
+      "thisWeek": 109.9,
+      "lastWeek": 0,
+      "deltaPct": 100.0
     },
     {
       "category": "系外行星",
       "thisWeek": 49.3,
       "lastWeek": 47.2,
       "deltaPct": 4.4
-    },
-    {
-      "category": "太阳与空间物理",
-      "thisWeek": 49.1,
-      "lastWeek": 0,
-      "deltaPct": 100.0
     }
   ],
   "newTopics": [
@@ -71,28 +71,16 @@
       "days": 3
     },
     {
-      "topic_id": "95ccb434514e",
-      "title": "NASA Invites Media to Boeing’s Starliner Launch",
-      "score": 136.8,
-      "days": 2
-    },
-    {
-      "topic_id": "a1734cd8f777",
-      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-      "score": 130.5,
-      "days": 2
-    },
-    {
       "topic_id": "4c5ca431851a",
       "title": "The Sky Today on Sunday, December 13: Jupiter stands still",
       "score": 128.3,
       "days": 3
     },
     {
-      "topic_id": "119fc8fa83cb",
-      "title": "Chinese probe collects sample from rocky asteroid—so what's next?",
-      "score": 121.2,
-      "days": 2
+      "topic_id": "1a2e20f52ed4",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "score": 121.9,
+      "days": 1
     },
     {
       "topic_id": "9af91fe4984b",
@@ -110,6 +98,18 @@
       "topic_id": "d995102510e7",
       "title": "Roman's detailed view of a changing galaxy",
       "score": 119.5,
+      "days": 1
+    },
+    {
+      "topic_id": "5cec98a9285c",
+      "title": "Firing harpoons into a moon crater could build a giant radio telescope",
+      "score": 118.0,
+      "days": 1
+    },
+    {
+      "topic_id": "395f152f15c4",
+      "title": "Is it possible to see meteors on Mars?",
+      "score": 114.6,
       "days": 1
     }
   ],
