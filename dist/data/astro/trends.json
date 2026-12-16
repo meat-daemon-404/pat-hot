@@ -1,57 +1,69 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T04:46:34.079312+00:00",
-  "weekStart": "2026-12-10",
+  "generatedAt": "2026-12-16T19:57:07.899280+00:00",
+  "weekStart": "2026-12-11",
   "windowDays": 7,
-  "windowStart": "2026-12-10",
-  "windowEnd": "2026-12-16",
-  "prevStart": "2026-12-03",
-  "prevEnd": "2026-12-09",
+  "windowStart": "2026-12-11",
+  "windowEnd": "2026-12-17",
+  "prevStart": "2026-12-04",
+  "prevEnd": "2026-12-10",
   "categoryDelta": [
     {
-      "category": "深空探测",
-      "thisWeek": 1551.0,
-      "lastWeek": 101.4,
-      "deltaPct": 1429.6
+      "category": "科研进展",
+      "thisWeek": 1822.4,
+      "lastWeek": 700.6,
+      "deltaPct": 160.1
     },
     {
-      "category": "科研进展",
-      "thisWeek": 1482.8,
-      "lastWeek": 591.6,
-      "deltaPct": 150.6
+      "category": "深空探测",
+      "thisWeek": 1486.1,
+      "lastWeek": 220.0,
+      "deltaPct": 575.5
     },
     {
       "category": "其他",
-      "thisWeek": 1152.3,
-      "lastWeek": 27.7,
-      "deltaPct": 4059.9
+      "thisWeek": 1290.2,
+      "lastWeek": 127.4,
+      "deltaPct": 912.7
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 756.0,
-      "lastWeek": 263.8,
-      "deltaPct": 186.6
+      "thisWeek": 844.8,
+      "lastWeek": 230.5,
+      "deltaPct": 266.5
     },
     {
       "category": "星系与宇宙学",
-      "thisWeek": 413.6,
-      "lastWeek": 0,
-      "deltaPct": 100.0
-    },
-    {
-      "category": "太阳与空间物理",
-      "thisWeek": 109.9,
-      "lastWeek": 0,
-      "deltaPct": 100.0
+      "thisWeek": 409.7,
+      "lastWeek": 58.4,
+      "deltaPct": 601.5
     },
     {
       "category": "系外行星",
-      "thisWeek": 49.3,
+      "thisWeek": 269.6,
       "lastWeek": 47.2,
-      "deltaPct": 4.4
+      "deltaPct": 471.2
+    },
+    {
+      "category": "太阳与空间物理",
+      "thisWeek": 134.5,
+      "lastWeek": 49.1,
+      "deltaPct": 173.9
+    },
+    {
+      "category": "引力波",
+      "thisWeek": 60.9,
+      "lastWeek": 0,
+      "deltaPct": 100.0
     }
   ],
   "newTopics": [
+    {
+      "topic_id": "6f17878f5c20",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "score": 294.0,
+      "days": 2
+    },
     {
       "topic_id": "8efbd78c93bb",
       "title": "Basic Object Motion",
@@ -77,15 +89,9 @@
       "days": 3
     },
     {
-      "topic_id": "1a2e20f52ed4",
-      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-      "score": 121.9,
-      "days": 1
-    },
-    {
-      "topic_id": "9af91fe4984b",
-      "title": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-      "score": 120.4,
+      "topic_id": "9c32edbe5691",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "score": 121.5,
       "days": 1
     },
     {
@@ -107,19 +113,13 @@
       "days": 1
     },
     {
-      "topic_id": "395f152f15c4",
-      "title": "Is it possible to see meteors on Mars?",
-      "score": 114.6,
+      "topic_id": "1a2e20f52ed4",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "score": 115.0,
       "days": 1
     }
   ],
   "sustainedTopics": [
-    {
-      "topic_id": "9d993d66fb0c",
-      "title": "The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them",
-      "days": 3,
-      "score": 239.6
-    },
     {
       "topic_id": "1b357f3f7997",
       "title": "The nature of the Norma arm as a bar-driven star-forming shock front",

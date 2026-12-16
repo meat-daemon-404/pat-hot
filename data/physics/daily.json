@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-16T04:46:34.079312+00:00",
-  "total": 114,
-  "last24h": 14,
-  "last7d": 64,
-  "topicCount": 9,
+  "generatedAt": "2026-12-16T19:57:07.899280+00:00",
+  "total": 115,
+  "last24h": 44,
+  "last7d": 65,
+  "topicCount": 10,
   "byCategory": [
     {
       "category": "量子信息与计算",
-      "total": 6,
+      "total": 4,
       "last24h": 0,
-      "last7d": 3
+      "last7d": 0
     },
     {
       "category": "高能与粒子物理",
-      "total": 5,
+      "total": 4,
       "last24h": 0,
       "last7d": 1
     },
     {
       "category": "凝聚态物理",
-      "total": 3,
-      "last24h": 0,
-      "last7d": 1
+      "total": 8,
+      "last24h": 6,
+      "last7d": 6
     },
     {
       "category": "等离子体",
@@ -31,25 +31,21 @@
     },
     {
       "category": "科研进展",
-      "total": 66,
-      "last24h": 2,
-      "last7d": 31
+      "total": 63,
+      "last24h": 21,
+      "last7d": 27
     },
     {
       "category": "其他",
-      "total": 33,
-      "last24h": 12,
-      "last7d": 27
+      "total": 35,
+      "last24h": 17,
+      "last7d": 30
     }
   ],
   "byDay": [
     {
-      "date": "2026-12-03",
-      "count": 5
-    },
-    {
       "date": "2026-12-04",
-      "count": 4
+      "count": 3
     },
     {
       "date": "2026-12-05",
@@ -93,43 +89,47 @@
     },
     {
       "date": "2026-12-15",
-      "count": 39
+      "count": 4
     },
     {
       "date": "2026-12-16",
-      "count": 12
+      "count": 40
+    },
+    {
+      "date": "2026-12-17",
+      "count": 11
     }
   ],
   "bySource": [
     {
-      "source": "Phys.org 物理新闻",
-      "count": 25,
-      "latestAt": "2026-12-16T04:46:34.079312+00:00"
-    },
-    {
       "source": "Nature Physics 学科聚合",
       "count": 25,
-      "latestAt": "2026-12-16T04:46:34.079312+00:00"
+      "latestAt": "2026-12-16T19:57:07.899280+00:00"
+    },
+    {
+      "source": "Nature 量子物理",
+      "count": 25,
+      "latestAt": "2026-12-16T19:57:07.899280+00:00"
     },
     {
       "source": "MIT News 物理",
       "count": 25,
-      "latestAt": "2026-12-16T04:46:34.079312+00:00"
+      "latestAt": "2026-12-16T19:57:07.899280+00:00"
     },
     {
-      "source": "Nature 量子物理",
-      "count": 24,
-      "latestAt": "2026-12-16T04:46:34.079312+00:00"
+      "source": "Phys.org 物理新闻",
+      "count": 25,
+      "latestAt": "2026-12-16T19:57:07.899280+00:00"
     },
     {
       "source": "New Scientist 物理",
       "count": 10,
-      "latestAt": "2026-12-16T04:46:34.079312+00:00"
+      "latestAt": "2026-12-16T19:57:07.899280+00:00"
     },
     {
       "source": "Quanta Magazine",
       "count": 5,
-      "latestAt": "2026-12-16T04:46:34.079312+00:00"
+      "latestAt": "2026-12-16T19:57:07.899280+00:00"
     }
   ]
 }

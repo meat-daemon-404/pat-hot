@@ -1,83 +1,120 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T04:46:34.079312+00:00",
+  "generatedAt": "2026-12-16T19:57:07.899280+00:00",
   "count": 10,
   "items": [
     {
       "terms": [
-        "apod",
-        "best",
-        "catch",
-        "cetus",
-        "december",
-        "filaments",
-        "meteor",
-        "monday",
-        "rotating",
-        "shower",
-        "slides",
-        "today",
-        "tuesday",
-        "vesta"
+        "aids",
+        "alien",
+        "analogue",
+        "atmosphere",
+        "clipper",
+        "discovered",
+        "distant",
+        "earth",
+        "earth-sized",
+        "europa",
+        "exoplanet",
+        "find",
+        "glint",
+        "goodbye",
+        "habitable",
+        "hello",
+        "hunt",
+        "lack",
+        "nasa",
+        "ocean",
+        "oceans",
+        "other",
+        "parting",
+        "planet",
+        "planets",
+        "s-eye",
+        "search",
+        "seas",
+        "shining",
+        "shots",
+        "solar",
+        "spacecraft",
+        "spectral",
+        "spotting",
+        "view",
+        "world"
       ],
-      "source_count": 2,
-      "signal_count": 3,
+      "source_count": 4,
+      "signal_count": 4,
       "sources": [
-        "Astronomy Magazine",
-        "NASA 快讯"
+        "MIT News 太空探索",
+        "NASA 快讯",
+        "Nature 天文和天体物理",
+        "Phys.org 太空新闻"
       ],
-      "score": 45.5,
-      "latest_at": "2026-12-16T04:46:34.079312+00:00",
+      "score": 51.5,
+      "latest_at": "2026-12-16T19:57:07.899280+00:00",
       "representative": {
-        "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-        "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+        "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+        "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
         "source": "NASA 快讯",
-        "published_at": "2026-12-15T05:05:00+00:00",
-        "score": 62.0,
-        "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
-        "zh_full": null
+        "published_at": "2026-12-16T16:00:54+00:00",
+        "score": 73.7,
+        "summary": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s astero",
+        "zh_full": null,
+        "llm_score": 51.0
       },
-      "folded_count": 1,
-      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-      "id": "f7d3f3abff5d",
+      "folded_count": 3,
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "id": "6f17878f5c20",
       "links": [
         {
-          "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+          "title": "Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint",
+          "url": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html",
+          "source": "Phys.org 太空新闻",
+          "score": 73.7,
+          "published_at": "2026-12-16T16:00:28+00:00"
+        },
+        {
+          "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+          "url": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
           "source": "NASA 快讯",
-          "score": 62.0,
-          "published_at": "2026-12-15T05:05:00+00:00"
+          "score": 73.7,
+          "published_at": "2026-12-16T16:00:54+00:00"
         },
         {
-          "title": "The Sky Today on Tuesday, December 15: Vesta slides through Cetus",
-          "url": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-15-2026/",
-          "source": "Astronomy Magazine",
-          "score": 37.3,
-          "published_at": "2026-12-15T09:00:00+00:00"
+          "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
+          "url": "https://www.nature.com/articles/d41586-026-03857-8",
+          "source": "Nature 天文和天体物理",
+          "score": 73.3,
+          "published_at": "2026-12-16T00:00:00+00:00"
         },
         {
-          "title": "The Sky Today on Monday, December 14: Catch the year’s best meteor shower",
-          "url": "https://www.astronomy.com/observing/the-sky-today-monday-december-14-2026/",
-          "source": "Astronomy Magazine",
-          "score": 36.9,
-          "published_at": "2026-12-14T09:00:00+00:00"
+          "title": "Spectral observations of Earth as a habitable exoplanet analogue",
+          "url": "https://www.nature.com/articles/s41586-026-11395-6",
+          "source": "Nature 天文和天体物理",
+          "score": 73.3,
+          "published_at": "2026-12-16T00:00:00+00:00"
+        },
+        {
+          "title": "Hello, Earth, goodbye, Earth. The Europa Clipper's parting shots of our planet",
+          "url": "https://phys.org/news/2026-12-earth-goodbye-europa-clipper-shots.html",
+          "source": "Phys.org 太空新闻",
+          "score": 42.3,
+          "published_at": "2026-12-11T21:40:02+00:00"
         }
       ],
       "top_terms": [
-        "december",
-        "sky",
-        "today",
-        "apod",
-        "filaments"
+        "earth",
+        "habitable",
+        "aids",
+        "our",
+        "planet"
       ],
       "rank": 1,
-      "trend": "up",
-      "trendPct": 85.7,
-      "badges": [
-        "rising"
-      ],
-      "heat": 45.5,
-      "status": "关注中"
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 51.5,
+      "status": "发酵中"
     },
     {
       "terms": [
@@ -107,15 +144,18 @@
         "Phys.org 太空新闻"
       ],
       "score": 42.0,
-      "latest_at": "2026-12-16T04:46:34.079312+00:00",
+      "latest_at": "2026-12-16T19:57:07.899280+00:00",
       "representative": {
         "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
         "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
         "source": "NASA 快讯",
         "published_at": "2026-12-15T18:21:41+00:00",
-        "score": 60.9,
+        "score": 60.5,
         "summary": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft t",
-        "zh_full": null
+        "zh_full": "摘要说明，该通告于2026年12月15日更新，以更正国际空间站上龙飞船对接口的数量。国际空间站上的四名宇航员将于12月21日（周一）将他们的龙飞船转移到空间站的另一个对接端口，以便为即将到来的航天器操作腾出和谐号实验舱的前向端口。",
+        "llm_summary": "国际空间站上的四名宇航员将于12月21日将龙飞船转移至另一对接端口，以腾出和谐号实验舱的前向端口供后续航天器使用。该通告已于2026年12月15日更新以更正对接端口数量。",
+        "llm_reason": "空间站对接操作安排",
+        "density": "中"
       },
       "folded_count": 1,
       "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
@@ -125,14 +165,14 @@
           "title": "NASA is narrowing down potential sites for its lunar return—here's how space agencies decide where to land",
           "url": "https://phys.org/news/2026-12-nasa-narrowing-potential-sites-lunar.html",
           "source": "Phys.org 太空新闻",
-          "score": 61.0,
+          "score": 60.6,
           "published_at": "2026-12-15T22:50:01+00:00"
         },
         {
           "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
           "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
           "source": "NASA 快讯",
-          "score": 60.9,
+          "score": 60.5,
           "published_at": "2026-12-15T18:21:41+00:00"
         }
       ],
@@ -144,6 +184,88 @@
         "sites"
       ],
       "rank": 2,
+      "trend": "flat",
+      "trendPct": 0.0,
+      "badges": [],
+      "heat": 42.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "accreting",
+        "aromatic",
+        "benzonitrile",
+        "carbon",
+        "chemistry",
+        "core",
+        "detect",
+        "detection",
+        "finding",
+        "importance",
+        "molecule",
+        "prestellar",
+        "radio",
+        "sensitive"
+      ],
+      "source_count": 2,
+      "signal_count": 2,
+      "sources": [
+        "Nature 天文和天体物理",
+        "Universe Today"
+      ],
+      "score": 42.0,
+      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "representative": {
+        "title": "Sensitive radio observations detect aromatic chemistry in an accreting prestellar core",
+        "url": "https://www.nature.com/articles/s41550-026-03022-1",
+        "source": "Nature 天文和天体物理",
+        "published_at": "2026-12-16T00:00:00+00:00",
+        "score": 62.1,
+        "summary": "",
+        "zh_full": "灵敏的射电观测在吸积的恒星形成前核中检测到了芳香族化学。",
+        "refs": {
+          "doi": "10.1038/s41550-026-03022-1",
+          "via": "self_meta",
+          "confidence": "verified"
+        },
+        "llm_summary": "一项研究通过灵敏的射电观测，在吸积的恒星形成前核中发现了芳香族化学物质的存在。",
+        "llm_reason": "揭示恒星形成前核中的化学组成",
+        "density": "中"
+      },
+      "folded_count": 1,
+      "title": "Sensitive radio observations detect aromatic chemistry in an accreting prestellar core",
+      "id": "306c181d22d4",
+      "links": [
+        {
+          "title": "Sensitive radio observations detect aromatic chemistry in an accreting prestellar core",
+          "url": "https://www.nature.com/articles/s41550-026-03022-1",
+          "source": "Nature 天文和天体物理",
+          "score": 62.1,
+          "published_at": "2026-12-16T00:00:00+00:00"
+        },
+        {
+          "title": "Detection of the aromatic molecule benzonitrile towards an accreting prestellar core",
+          "url": "https://www.nature.com/articles/s41550-026-03023-0",
+          "source": "Nature 天文和天体物理",
+          "score": 57.4,
+          "published_at": "2026-12-09T00:00:00+00:00"
+        },
+        {
+          "title": "The Importance of Finding Carbon in a Prestellar Core",
+          "url": "https://www.universetoday.com/articles/the-importance-of-finding-carbon-in-a-prestellar-core",
+          "source": "Universe Today",
+          "score": 37.5,
+          "published_at": "2026-12-16T16:37:19+00:00"
+        }
+      ],
+      "top_terms": [
+        "prestellar",
+        "core",
+        "aromatic",
+        "accreting",
+        "importance"
+      ],
+      "rank": 3,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -170,33 +292,37 @@
         "Universe Today"
       ],
       "score": 42.0,
-      "latest_at": "2026-12-16T04:46:34.079312+00:00",
+      "latest_at": "2026-12-16T19:57:07.899280+00:00",
       "representative": {
-        "title": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
-        "url": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon",
-        "source": "Universe Today",
-        "published_at": "2026-12-15T19:42:00+00:00",
-        "score": 60.9,
-        "summary": "Nothing seems to spur on astronomical interest more than an out-sized ‘supermoon’ rising. The good news is, we’re currently in the second act of a triple cycle of Full Moons occurring near perigee next week. Perigee marks the Moon’s closest",
-        "zh_full": null
+        "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+        "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
+        "source": "Astronomy Magazine",
+        "published_at": "2026-12-16T13:30:54+00:00",
+        "score": 61.0,
+        "summary": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Ear",
+        "zh_full": "满月现象发生在地球恰好位于太阳和月球之间时，此时月球面向地球的一面完全被阳光照亮。由于月球绕地球运行，阳光照射月球表面并反射回地球的角度不断变化，导致我们看到的月相随之改变。本文提供了2026年全月亮的日历，帮助读者了解何时可以观测到满月及其不同月相。",
+        "llm_summary": "满月是地球位于太阳和月球之间时，月球面向地球的一面被完全照亮。本文提供2026年满月日历，帮助读者了解满月及月相观测时间。",
+        "llm_reason": "提供2026年满月观测指南",
+        "density": "中",
+        "llm_score": 12.0
       },
       "folded_count": 1,
-      "title": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
-      "id": "d15883889e60",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "id": "9c32edbe5691",
       "links": [
-        {
-          "title": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
-          "url": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon",
-          "source": "Universe Today",
-          "score": 60.9,
-          "published_at": "2026-12-15T19:42:00+00:00"
-        },
         {
           "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
           "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
           "source": "Astronomy Magazine",
-          "score": 60.0,
-          "published_at": "2026-12-14T12:30:11+00:00"
+          "score": 61.0,
+          "published_at": "2026-12-16T13:30:54+00:00"
+        },
+        {
+          "title": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
+          "url": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon",
+          "source": "Universe Today",
+          "score": 60.5,
+          "published_at": "2026-12-15T19:42:00+00:00"
         }
       ],
       "top_terms": [
@@ -206,11 +332,166 @@
         "long",
         "night"
       ],
-      "rank": 3,
+      "rank": 4,
       "trend": "new",
       "trendPct": null,
       "badges": [],
       "heat": 42.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "advancing",
+        "allocate",
+        "embarks",
+        "europe",
+        "european",
+        "europeans",
+        "funds",
+        "historic",
+        "human",
+        "move",
+        "prodex",
+        "program",
+        "programme",
+        "science",
+        "space",
+        "spaceflight"
+      ],
+      "source_count": 3,
+      "signal_count": 2,
+      "sources": [
+        "ESA 空间科学",
+        "Nature 天文和天体物理",
+        "Phys.org 太空新闻"
+      ],
+      "score": 35.3,
+      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "representative": {
+        "title": "Prodex at 40: advancing European space science",
+        "url": "https://www.esa.int/articles/prodex-at-40-advancing-european-space-science",
+        "source": "ESA 空间科学",
+        "published_at": "2026-11-17T12:03:28+00:00",
+        "score": 46.4,
+        "summary": "For forty years, Prodex, the European Space Agency’s Programme for the Development of Scientific Experiments, has turned the scientific ambitions of its Participating States into instruments and experiments flown in space.",
+        "zh_full": null
+      },
+      "folded_count": 2,
+      "title": "Prodex at 40: advancing European space science",
+      "id": "716cab40e26e",
+      "links": [
+        {
+          "title": "Europe embarks on human spaceflight programme in ‘historic’ move",
+          "url": "https://www.nature.com/articles/d41586-026-04137-1",
+          "source": "Nature 天文和天体物理",
+          "score": 65.4,
+          "published_at": "2026-12-16T00:00:00+00:00"
+        },
+        {
+          "title": "Prodex at 40: advancing European space science",
+          "url": "https://www.esa.int/articles/prodex-at-40-advancing-european-space-science",
+          "source": "ESA 空间科学",
+          "score": 46.4,
+          "published_at": "2026-11-17T12:03:28+00:00"
+        },
+        {
+          "title": "Europeans allocate first funds for own space program",
+          "url": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
+          "source": "Phys.org 太空新闻",
+          "score": 39.0,
+          "published_at": "2026-12-15T11:00:01+00:00"
+        }
+      ],
+      "top_terms": [
+        "space",
+        "europeans",
+        "allocate",
+        "funds",
+        "own"
+      ],
+      "rank": 5,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 35.3,
+      "status": "发酵中"
+    },
+    {
+      "terms": [
+        "cetus",
+        "december",
+        "display",
+        "giant",
+        "high-orbit",
+        "moon",
+        "moons",
+        "satellites",
+        "slides",
+        "today",
+        "travel",
+        "tuesday",
+        "vesta",
+        "wednesday"
+      ],
+      "source_count": 2,
+      "signal_count": 2,
+      "sources": [
+        "Astronomy Magazine",
+        "MIT News 太空探索"
+      ],
+      "score": 24.5,
+      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "representative": {
+        "title": "High-orbit satellites could light the way for travel to the moon",
+        "url": "https://news.mit.edu/2026/high-orbit-satellites-could-light-way-for-travel-to-moon-0810",
+        "source": "MIT News 太空探索",
+        "published_at": "2026-08-10T18:10:00+00:00",
+        "score": 42.7,
+        "summary": "Acting as cooperative optical beacons, the satellites could provide GPS-like navigation and communications support for spacecraft operating across cislunar space.",
+        "zh_full": "（无摘要，仅标题）",
+        "llm_summary": "（无摘要，仅标题）",
+        "density": "低"
+      },
+      "folded_count": 1,
+      "title": "High-orbit satellites could light the way for travel to the moon",
+      "id": "a3c5138124c7",
+      "links": [
+        {
+          "title": "High-orbit satellites could light the way for travel to the moon",
+          "url": "https://news.mit.edu/2026/high-orbit-satellites-could-light-way-for-travel-to-moon-0810",
+          "source": "MIT News 太空探索",
+          "score": 42.7,
+          "published_at": "2026-08-10T18:10:00+00:00"
+        },
+        {
+          "title": "The Sky Today on Wednesday, December 16: Gas giant moons on display",
+          "url": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-16-2026/",
+          "source": "Astronomy Magazine",
+          "score": 37.4,
+          "published_at": "2026-12-16T09:00:00+00:00"
+        },
+        {
+          "title": "The Sky Today on Tuesday, December 15: Vesta slides through Cetus",
+          "url": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-15-2026/",
+          "source": "Astronomy Magazine",
+          "score": 37.0,
+          "published_at": "2026-12-15T09:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "sky",
+        "today",
+        "december",
+        "wednesday",
+        "gas"
+      ],
+      "rank": 6,
+      "trend": "up",
+      "trendPct": 16.7,
+      "badges": [
+        "rising"
+      ],
+      "heat": 24.5,
       "status": "关注中"
     },
     {
@@ -236,15 +517,18 @@
         "Phys.org 太空新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T04:46:34.079312+00:00",
+      "latest_at": "2026-12-16T19:57:07.899280+00:00",
       "representative": {
         "title": "Hubble reveals the darker side of star formation",
         "url": "https://phys.org/news/2026-12-hubble-reveals-darker-side-star.html",
         "source": "Phys.org 太空新闻",
         "published_at": "2026-12-15T21:40:06+00:00",
-        "score": 62.5,
+        "score": 62.0,
         "summary": "This new image from the NASA/ESA Hubble Space Telescope features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan), and it's inhabited by two re",
-        "zh_full": null
+        "zh_full": "NASA/ESA哈勃空间望远镜的新图像展示了一个罕见的恒星形成地点。这个黑暗且多尘的场景位于天鹅座，图像中两颗明亮恒星的上方和右侧有两个显著的气体和尘埃聚集区。",
+        "llm_summary": "哈勃空间望远镜拍摄到天鹅座中一个罕见的恒星形成区域，图像显示了两个显著的气体和尘埃聚集区。",
+        "llm_reason": "哈勃望远镜揭示罕见恒星形成场景",
+        "density": "中"
       },
       "folded_count": 1,
       "title": "Hubble reveals the darker side of star formation",
@@ -254,21 +538,21 @@
           "title": "Hubble reveals the darker side of star formation",
           "url": "https://phys.org/news/2026-12-hubble-reveals-darker-side-star.html",
           "source": "Phys.org 太空新闻",
-          "score": 62.5,
+          "score": 62.0,
           "published_at": "2026-12-15T21:40:06+00:00"
         },
         {
           "title": "Dark matter could be heating up stars at the centre of our galaxy",
           "url": "https://www.newscientist.com/article/2603392-dark-matter-could-be-heating-up-stars-at-the-centre-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 太空",
-          "score": 58.3,
+          "score": 57.9,
           "published_at": "2026-12-09T17:00:00+00:00"
         },
         {
           "title": "A galaxy with no stars could tell us what dark matter is",
           "url": "https://www.newscientist.com/article/2602760-a-galaxy-with-no-stars-could-tell-us-what-dark-matter-is/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 太空",
-          "score": 57.4,
+          "score": 57.0,
           "published_at": "2026-12-08T09:00:00+00:00"
         }
       ],
@@ -279,141 +563,7 @@
         "galaxy",
         "hubble"
       ],
-      "rank": 4,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "allocate",
-        "economy",
-        "europeans",
-        "funds",
-        "guide",
-        "next",
-        "program",
-        "space"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "MIT News 太空探索",
-        "Phys.org 太空新闻"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-16T04:46:34.079312+00:00",
-      "representative": {
-        "title": "The next generation’s guide to the new space economy",
-        "url": "https://news.mit.edu/2026/guide-to-new-space-economy-1002",
-        "source": "MIT News 太空探索",
-        "published_at": "2026-10-02T14:50:00+00:00",
-        "score": 24.7,
-        "summary": "An industry report published by students in an MIT aerospace entrepreneurship class lays out guidance for aspiring space leaders and investors.",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "The next generation’s guide to the new space economy",
-      "id": "acf0e323866a",
-      "links": [
-        {
-          "title": "Europeans allocate first funds for own space program",
-          "url": "https://phys.org/news/2026-12-europeans-allocate-funds-space.html",
-          "source": "Phys.org 太空新闻",
-          "score": 36.4,
-          "published_at": "2026-12-15T11:00:01+00:00"
-        },
-        {
-          "title": "The next generation’s guide to the new space economy",
-          "url": "https://news.mit.edu/2026/guide-to-new-space-economy-1002",
-          "source": "MIT News 太空探索",
-          "score": 24.7,
-          "published_at": "2026-10-02T14:50:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "space",
-        "europeans",
-        "allocate",
-        "funds",
-        "own"
-      ],
-      "rank": 5,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "autotune",
-        "constraints",
-        "detectors",
-        "glitch",
-        "gravitational",
-        "gravitational wave",
-        "pulsar",
-        "signals",
-        "spacecraft",
-        "surf",
-        "vela",
-        "wave",
-        "waves"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "LIGO",
-        "Phys.org 太空新闻"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-16T04:46:34.079312+00:00",
-      "representative": {
-        "title": "Gravitational wave detectors can now ‘autotune’ their signals",
-        "url": "https://ligo.org/gravitational-wave-detectors-can-now-autotune-their-signals/",
-        "source": "LIGO",
-        "published_at": "2026-05-13T01:34:22+00:00",
-        "score": 42.7,
-        "summary": "The LIGO–Virgo–KAGRA (LVK) detector network has a new trick up its sleeve to improve the instruments’ sensitivity to gravitational waves: it’s called Astrophysical Calibration and it plays a role similar to auto-tune in music production. Wh",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "Gravitational wave detectors can now ‘autotune’ their signals",
-      "id": "7973dbb4dae1",
-      "links": [
-        {
-          "title": "Could a spacecraft surf its own gravitational waves?",
-          "url": "https://phys.org/news/2026-12-spacecraft-surf-gravitational.html",
-          "source": "Phys.org 太空新闻",
-          "score": 61.7,
-          "published_at": "2026-12-14T18:00:03+00:00"
-        },
-        {
-          "title": "Gravitational wave detectors can now ‘autotune’ their signals",
-          "url": "https://ligo.org/gravitational-wave-detectors-can-now-autotune-their-signals/",
-          "source": "LIGO",
-          "score": 42.7,
-          "published_at": "2026-05-13T01:34:22+00:00"
-        },
-        {
-          "title": "Constraints on gravitational waves from the 2024 Vela pulsar glitch",
-          "url": "https://ligo.org/constraints-on-gravitational-waves-from-the-2024-vela-pulsar-glitch/",
-          "source": "LIGO",
-          "score": 42.7,
-          "published_at": "2026-02-25T04:06:26+00:00"
-        }
-      ],
-      "top_terms": [
-        "gravitational",
-        "waves",
-        "spacecraft",
-        "surf",
-        "own"
-      ],
-      "rank": 6,
+      "rank": 7,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -422,124 +572,63 @@
     },
     {
       "terms": [
-        "blinking",
-        "boeing",
-        "captures",
-        "cloud",
-        "invites",
-        "launch",
-        "magellanic",
-        "media",
-        "nasa",
-        "oddball",
-        "roman",
-        "starliner",
-        "stars"
+        "astronomers",
+        "astrosociology",
+        "condition",
+        "edge",
+        "found",
+        "human",
+        "rise",
+        "solar",
+        "something",
+        "space",
+        "stress",
+        "tools",
+        "weird"
       ],
       "source_count": 2,
       "signal_count": 1,
       "sources": [
-        "NASA 快讯",
+        "New Scientist 太空",
         "Phys.org 太空新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T04:46:34.079312+00:00",
+      "latest_at": "2026-12-16T19:57:07.899280+00:00",
       "representative": {
-        "title": "NASA Invites Media to Boeing’s Starliner Launch",
-        "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-        "source": "NASA 快讯",
-        "published_at": "2026-12-14T21:57:22+00:00",
-        "score": 60.3,
-        "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering",
-        "zh_full": null
+        "title": "Astronomers have found something weird at the edge of our solar system",
+        "url": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+        "source": "New Scientist 太空",
+        "published_at": "2026-12-10T13:00:00+00:00",
+        "score": 57.0,
+        "summary": "NASA’s IMAP satellite has been mapping the edge of our solar system for only six months, and it’s already found odd, wispy structures there that we’ve never spotted before",
+        "zh_full": null,
+        "llm_score": 52.0
       },
       "folded_count": 1,
-      "title": "NASA Invites Media to Boeing’s Starliner Launch",
-      "id": "df017052516a",
+      "title": "Astronomers have found something weird at the edge of our solar system",
+      "id": "f980bb6da97f",
       "links": [
         {
-          "title": "NASA Invites Media to Boeing’s Starliner Launch",
-          "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-          "source": "NASA 快讯",
-          "score": 60.3,
-          "published_at": "2026-12-14T21:57:22+00:00"
+          "title": "Astronomers have found something weird at the edge of our solar system",
+          "url": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist 太空",
+          "score": 57.0,
+          "published_at": "2026-12-10T13:00:00+00:00"
         },
         {
-          "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
-          "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html",
+          "title": "The rise of astrosociology: The human condition and AI stress tools in space",
+          "url": "https://phys.org/news/2026-12-astrosociology-human-condition-ai-stress.html",
           "source": "Phys.org 太空新闻",
-          "score": 59.6,
-          "published_at": "2026-12-13T22:00:04+00:00"
+          "score": 36.3,
+          "published_at": "2026-12-15T18:00:05+00:00"
         }
       ],
       "top_terms": [
-        "nasa",
-        "roman",
-        "captures",
-        "oddball",
-        "stars"
-      ],
-      "rank": 7,
-      "trend": "down",
-      "trendPct": -40.5,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "center",
-        "data",
-        "detect",
-        "high-orbit",
-        "moon",
-        "pollution",
-        "satellites",
-        "space",
-        "travel"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "MIT News 太空探索",
-        "Universe Today"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-16T04:46:34.079312+00:00",
-      "representative": {
-        "title": "High-orbit satellites could light the way for travel to the moon",
-        "url": "https://news.mit.edu/2026/high-orbit-satellites-could-light-way-for-travel-to-moon-0810",
-        "source": "MIT News 太空探索",
-        "published_at": "2026-08-10T18:10:00+00:00",
-        "score": 41.2,
-        "summary": "Acting as cooperative optical beacons, the satellites could provide GPS-like navigation and communications support for spacecraft operating across cislunar space.",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "High-orbit satellites could light the way for travel to the moon",
-      "id": "e1bae1f0aa96",
-      "links": [
-        {
-          "title": "High-orbit satellites could light the way for travel to the moon",
-          "url": "https://news.mit.edu/2026/high-orbit-satellites-could-light-way-for-travel-to-moon-0810",
-          "source": "MIT News 太空探索",
-          "score": 41.2,
-          "published_at": "2026-08-10T18:10:00+00:00"
-        },
-        {
-          "title": "Satellites Can Detect AI Data Center Pollution From Space",
-          "url": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
-          "source": "Universe Today",
-          "score": 36.5,
-          "published_at": "2026-12-15T18:05:22+00:00"
-        }
-      ],
-      "top_terms": [
-        "satellites",
-        "detect",
-        "data",
-        "center",
-        "pollution"
+        "rise",
+        "astrosociology",
+        "human",
+        "condition",
+        "stress"
       ],
       "rank": 8,
       "trend": "new",
@@ -550,121 +639,120 @@
     },
     {
       "terms": [
-        "atomic",
-        "black",
-        "black-hole",
-        "clocks",
-        "hidden",
-        "holes",
-        "hunting",
-        "later",
-        "ligo",
-        "machine",
-        "space-based"
+        "bang",
+        "billion",
+        "gaia",
+        "galaxy",
+        "nearly",
+        "pristine",
+        "two-billion-star",
+        "unveils"
       ],
       "source_count": 2,
       "signal_count": 1,
       "sources": [
-        "LIGO",
-        "Universe Today"
+        "ESA 空间科学",
+        "Nature 天文和天体物理"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T04:46:34.079312+00:00",
+      "latest_at": "2026-12-16T19:57:07.899280+00:00",
       "representative": {
-        "title": "Ten years later, LIGO is a black-hole hunting machine",
-        "url": "https://ligo.org/ten-years-later-ligo-is-a-black-hole-hunting-machine/",
-        "source": "LIGO",
-        "published_at": "2025-09-10T15:00:21+00:00",
-        "score": 41.2,
-        "summary": "This story first appeared on Caltech News. LIGO, Virgo, and KAGRA celebrate anniversary, announce verification of Stephen Hawking’s black hole area theorem On September 14, 2015, a signal arrived on Earth, carrying information about a pair ",
+        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "source": "ESA 空间科学",
+        "published_at": "2026-12-02T09:00:00+00:00",
+        "score": 51.5,
+        "summary": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ bl",
         "zh_full": null
       },
       "folded_count": 1,
-      "title": "Ten years later, LIGO is a black-hole hunting machine",
-      "id": "292423ad27b7",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "id": "273d61d51547",
       "links": [
         {
-          "title": "Ten years later, LIGO is a black-hole hunting machine",
-          "url": "https://ligo.org/ten-years-later-ligo-is-a-black-hole-hunting-machine/",
-          "source": "LIGO",
-          "score": 41.2,
-          "published_at": "2025-09-10T15:00:21+00:00"
+          "title": "Nearly pristine gas in a galaxy one billion years after the Big Bang",
+          "url": "https://www.nature.com/articles/s41586-026-11349-y",
+          "source": "Nature 天文和天体物理",
+          "score": 60.6,
+          "published_at": "2026-12-16T00:00:00+00:00"
         },
         {
-          "title": "Hunting Hidden Black Holes With Space-Based Atomic Clocks",
-          "url": "https://www.universetoday.com/articles/hunting-hidden-black-holes-with-space-based-atomic-clocks",
-          "source": "Universe Today",
-          "score": 36.2,
-          "published_at": "2026-12-14T21:28:05+00:00"
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+          "source": "ESA 空间科学",
+          "score": 51.5,
+          "published_at": "2026-12-02T09:00:00+00:00"
         }
       ],
       "top_terms": [
-        "hunting",
-        "black",
-        "hidden",
-        "holes",
-        "space"
+        "galaxy",
+        "billion",
+        "nearly",
+        "pristine",
+        "gas"
       ],
       "rank": 9,
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
     },
     {
       "terms": [
-        "catching",
-        "december",
-        "fire",
-        "frost",
-        "geminid",
-        "mars",
-        "meteors",
-        "possible"
+        "barnard",
+        "birth",
+        "edward",
+        "planetary",
+        "rebirth"
       ],
       "source_count": 2,
       "signal_count": 1,
       "sources": [
         "Astronomy Magazine",
-        "Universe Today"
+        "Nature 天文和天体物理"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T04:46:34.079312+00:00",
+      "latest_at": "2026-12-16T19:57:07.899280+00:00",
       "representative": {
-        "title": "Is it possible to see meteors on Mars?",
-        "url": "https://www.astronomy.com/science/is-it-possible-to-see-meteors-on-mars/",
-        "source": "Astronomy Magazine",
-        "published_at": "2026-12-14T14:00:00+00:00",
-        "score": 60.1,
-        "summary": "Is it possible to see meteors on Mars, or is the atmosphere too thin? Allan BurgerPassaic, New Jersey We use the term meteor to refer to the effect produced when material from space enters a planet’s atmosphere. Friction between the air and",
-        "zh_full": null
+        "title": "The birth and rebirth of planetary systems",
+        "url": "https://www.nature.com/articles/s41550-026-03058-3",
+        "source": "Nature 天文和天体物理",
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "score": 59.3,
+        "summary": "",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s41550-026-03058-3",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
       },
       "folded_count": 1,
-      "title": "Is it possible to see meteors on Mars?",
-      "id": "7c494d723d6e",
+      "title": "The birth and rebirth of planetary systems",
+      "id": "849920a1d9d5",
       "links": [
         {
-          "title": "Is it possible to see meteors on Mars?",
-          "url": "https://www.astronomy.com/science/is-it-possible-to-see-meteors-on-mars/",
-          "source": "Astronomy Magazine",
-          "score": 60.1,
-          "published_at": "2026-12-14T14:00:00+00:00"
+          "title": "The birth and rebirth of planetary systems",
+          "url": "https://www.nature.com/articles/s41550-026-03058-3",
+          "source": "Nature 天文和天体物理",
+          "score": 59.3,
+          "published_at": "2026-12-14T00:00:00+00:00"
         },
         {
-          "title": "From Frost to Fire: Catching the December 2026 Geminid Meteors",
-          "url": "https://www.universetoday.com/articles/from-frost-to-fire-catching-the-december-2026-geminid-meteors",
-          "source": "Universe Today",
-          "score": 34.8,
-          "published_at": "2026-12-11T12:20:00+00:00"
+          "title": "Dec. 16, 1857: The birth of Edward E. Barnard",
+          "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-16-1857-the-birth-of-edward-e-barnard/",
+          "source": "Astronomy Magazine",
+          "score": 36.6,
+          "published_at": "2026-12-16T14:00:00+00:00"
         }
       ],
       "top_terms": [
-        "meteors",
-        "frost",
-        "fire",
-        "catching",
-        "december"
+        "birth",
+        "rebirth",
+        "planetary",
+        "dec",
+        "edward"
       ],
       "rank": 10,
       "trend": "new",

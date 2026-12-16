@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T04:46:34.079312+00:00",
-  "weekStart": "2026-12-10",
+  "generatedAt": "2026-12-16T19:57:07.899280+00:00",
+  "weekStart": "2026-12-11",
   "windowDays": 7,
-  "windowStart": "2026-12-10",
-  "windowEnd": "2026-12-16",
-  "prevStart": "2026-12-03",
-  "prevEnd": "2026-12-09",
+  "windowStart": "2026-12-11",
+  "windowEnd": "2026-12-17",
+  "prevStart": "2026-12-04",
+  "prevEnd": "2026-12-10",
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 2102.2,
-      "lastWeek": 702.9,
-      "deltaPct": 199.1
+      "thisWeek": 2283.8,
+      "lastWeek": 677.4,
+      "deltaPct": 237.1
     },
     {
       "category": "其他",
-      "thisWeek": 1174.2,
-      "lastWeek": 110.9,
-      "deltaPct": 958.8
+      "thisWeek": 1399.3,
+      "lastWeek": 146.2,
+      "deltaPct": 857.1
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 382.2,
-      "lastWeek": 44.1,
-      "deltaPct": 766.7
+      "thisWeek": 702.0,
+      "lastWeek": 0,
+      "deltaPct": 100.0
     },
     {
       "category": "量子信息与计算",
@@ -47,9 +47,9 @@
   ],
   "newTopics": [
     {
-      "topic_id": "c119c984b67b",
-      "title": "Machine learning-assisted electrical characterization of an Au/7 wt% Gr-doped PVA/n-GaAs Schottky barrier diode with physical validation of temperature-dependent charge transport",
-      "score": 182.5,
+      "topic_id": "3216f5269a07",
+      "title": "Superconductors achieve temperature milestone after decades",
+      "score": 121.7,
       "days": 2
     },
     {
@@ -71,6 +71,12 @@
       "days": 1
     },
     {
+      "topic_id": "d95f815bc85e",
+      "title": "Electron ‘ripples’ used to image altermagnetism",
+      "score": 108.9,
+      "days": 1
+    },
+    {
       "topic_id": "c66d3d4a28db",
       "title": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
       "score": 101.2,
@@ -83,18 +89,6 @@
       "days": 2
     },
     {
-      "topic_id": "1bc92e10c63d",
-      "title": "Chaotic quantum systems could make the most precise stopwatches",
-      "score": 71.1,
-      "days": 2
-    },
-    {
-      "topic_id": "9d4425c60e2f",
-      "title": "Light and mechanical activation work together to break ferrocene nanohoops",
-      "score": 68.7,
-      "days": 2
-    },
-    {
       "topic_id": "40457e4d0225",
       "title": "Topological-defect-mediated glass-like viscoelastic arrest in a quasi-two-dimensional crystal",
       "score": 68.1,
@@ -104,6 +98,12 @@
       "topic_id": "682b409e83b9",
       "title": "Reflections on the work of J. J. Thomson, who discovered electrons",
       "score": 61.9,
+      "days": 1
+    },
+    {
+      "topic_id": "64d385bf0d84",
+      "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl3",
+      "score": 60.6,
       "days": 1
     }
   ],

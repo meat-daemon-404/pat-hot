@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T04:46:34.079312+00:00",
+  "generatedAt": "2026-12-16T19:57:07.899280+00:00",
   "channel": "tech",
   "count": 8,
   "items": [
+    {
+      "id": "af7617674c24",
+      "title": "Non-reciprocal quantum photon-pair source with chiral ferroelectric nematics",
+      "channel": "tech",
+      "source": "Nature Photonics",
+      "url": "https://www.nature.com/articles/s41566-026-02071-2",
+      "doi": "10.1038/s41566-026-02071-2",
+      "arxiv": null,
+      "via": "feed_text",
+      "confidence": "verified",
+      "category": "科研进展",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "selected": true
+    },
     {
       "id": "cd66a35ad4ee",
       "title": "Optically reconfigurable canalization of exciton–polaritons in a non-hyperbolic perovskite",
@@ -33,20 +47,6 @@
       "selected": true
     },
     {
-      "id": "14f9be7c6584",
-      "title": "Buckling bands in a Mott insulator",
-      "channel": "tech",
-      "source": "Nature Photonics",
-      "url": "https://www.nature.com/articles/s41566-026-02059-y",
-      "doi": "10.1038/s41566-026-02059-y",
-      "arxiv": null,
-      "via": "feed_text",
-      "confidence": "verified",
-      "category": "科研进展",
-      "published_at": "2026-12-08T00:00:00+00:00",
-      "selected": true
-    },
-    {
       "id": "a06130ef8c0d",
       "title": "Dynamic saturable absorber for low-pump-power, high-pulse-power mid-infrared <i>Q</i>-switched fibre lasers",
       "channel": "tech",
@@ -72,6 +72,20 @@
       "confidence": "verified",
       "category": "科研进展",
       "published_at": "2026-12-02T00:00:00+00:00",
+      "selected": true
+    },
+    {
+      "id": "14f9be7c6584",
+      "title": "Buckling bands in a Mott insulator",
+      "channel": "tech",
+      "source": "Nature Photonics",
+      "url": "https://www.nature.com/articles/s41566-026-02059-y",
+      "doi": "10.1038/s41566-026-02059-y",
+      "arxiv": null,
+      "via": "feed_text",
+      "confidence": "verified",
+      "category": "科研进展",
+      "published_at": "2026-12-08T00:00:00+00:00",
       "selected": false
     },
     {
@@ -99,20 +113,6 @@
       "via": "feed_text",
       "confidence": "verified",
       "category": "光传感与激光雷达",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "selected": false
-    },
-    {
-      "id": "a1bf82621784",
-      "title": "Integrated optical processing aids sensing",
-      "channel": "tech",
-      "source": "Nature Photonics",
-      "url": "https://www.nature.com/articles/s41566-026-02049-0",
-      "doi": "10.1038/s41566-026-02049-0",
-      "arxiv": null,
-      "via": "feed_text",
-      "confidence": "verified",
-      "category": "科研进展",
       "published_at": "2026-11-30T00:00:00+00:00",
       "selected": false
     }
