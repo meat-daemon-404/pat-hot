@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:57:07.899280+00:00",
+  "generatedAt": "2026-12-17T02:24:24.788231+00:00",
   "count": 10,
   "items": [
     {
@@ -11,7 +11,7 @@
         "C114中国通信网_通信财经"
       ],
       "score": 34.5,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
         "url": "https://www.c114.com.cn/news/123/a1315966.html",
@@ -69,7 +69,7 @@
         "工信部要闻"
       ],
       "score": 34.5,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "江西通信管理局党组传达学习贯彻全国信息通信监管工作座谈会精神",
         "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_96e0943ad41b4128bcbc22d09c4b4458.html",
@@ -127,8 +127,8 @@
         "传达"
       ],
       "rank": 2,
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 34.5,
       "status": "关注中"
@@ -151,7 +151,7 @@
         "YouTube·SPIETV"
       ],
       "score": 24.5,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "Photonics Hot List: December 4, 2026",
         "url": "https://www.laserfocusworld.com/resources/video/55422793/photonics-hot-list-december-4-2026",
@@ -235,13 +235,13 @@
         "YouTube·Photonics Media"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "Researchers propose real-time laser control for 3D printing inside living tissue",
         "url": "https://phys.org/news/2026-12-real-laser-3d-tissue.html",
         "source": "Phys.org 物理新闻",
         "published_at": "2026-12-16T17:20:08+00:00",
-        "score": 56.6,
+        "score": 56.4,
         "summary": "Medical implants are typically manufactured before being surgically inserted into the body. In the future, some of them could be fabricated directly within living tissue using laser light. Although experimental studies have demonstrated the",
         "zh_full": null
       },
@@ -253,14 +253,14 @@
           "title": "Researchers propose real-time laser control for 3D printing inside living tissue",
           "url": "https://phys.org/news/2026-12-real-laser-3d-tissue.html",
           "source": "Phys.org 物理新闻",
-          "score": 56.6,
+          "score": 56.4,
           "published_at": "2026-12-16T17:20:08+00:00"
         },
         {
           "title": "Researchers Add Heater to Boost Laser Beam Control",
           "url": "https://www.youtube.com/shorts/krf9PpbUCxI",
           "source": "YouTube·Photonics Media",
-          "score": 55.2,
+          "score": 55.0,
           "published_at": "2026-12-14T14:00:31+00:00"
         }
       ],
@@ -272,6 +272,60 @@
         "printing"
       ],
       "rank": 4,
+      "trend": "flat",
+      "trendPct": 0.0,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "激光"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "C114中国通信网_通信财经",
+        "COEMA 中国光电子行业协会"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
+      "representative": {
+        "title": "前三季度营收超78亿！激光巨头净利激增214%",
+        "url": "https://www.coema.org.cn/industry/202611/5900.html",
+        "source": "COEMA 中国光电子行业协会",
+        "published_at": "2026-11",
+        "score": 45.7,
+        "summary": "",
+        "zh_full": null
+      },
+      "folded_count": 1,
+      "title": "前三季度营收超78亿！激光巨头净利激增214%",
+      "id": "c20a3b3e4e88",
+      "links": [
+        {
+          "title": "频准激光上半年营收2.56亿元增42.13% 净利润增24.58%",
+          "url": "https://www.c114.com.cn/news/123/a1316461.html",
+          "source": "C114中国通信网_通信财经",
+          "score": 60.2,
+          "published_at": null
+        },
+        {
+          "title": "前三季度营收超78亿！激光巨头净利激增214%",
+          "url": "https://www.coema.org.cn/industry/202611/5900.html",
+          "source": "COEMA 中国光电子行业协会",
+          "score": 45.7,
+          "published_at": "2026-11"
+        }
+      ],
+      "top_terms": [
+        "激光",
+        "营收",
+        "净利",
+        "频准激光上半年营收",
+        "频准"
+      ],
+      "rank": 5,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -297,7 +351,7 @@
         "Laser Focus World"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "Optical system requirements for AI-enabled defense imaging",
         "url": "https://www.laserfocusworld.com/optics/article/55419928/ophir-an-mks-brand-optical-system-requirements-for-ai-enabled-defense-imaging",
@@ -322,7 +376,7 @@
           "title": "AI Is Giving Optical Computing Another Shot",
           "url": "https://spectrum.ieee.org/optical-computing-ai",
           "source": "IEEE Spectrum（关键词过滤）",
-          "score": 41.7,
+          "score": 41.5,
           "published_at": "2026-11-17T14:00:03+00:00"
         }
       ],
@@ -333,9 +387,9 @@
         "defense",
         "imaging"
       ],
-      "rank": 5,
-      "trend": "new",
-      "trendPct": null,
+      "rank": 6,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -360,7 +414,7 @@
         "YouTube·Photonics Media"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "Photonic integration: Advanced packaging enables next-gen applications",
         "url": "https://www.laserfocusworld.com/optics/article/55423429/nhanced-semiconductors-a-qci-company-photonic-integration-advanced-packaging-enables-next-gen-applications",
@@ -378,7 +432,7 @@
           "title": "LLNL, Interia Enterprise Team Up on Next-Gen Fusion Laser",
           "url": "https://www.youtube.com/shorts/SR9SEiao9nM",
           "source": "YouTube·Photonics Media",
-          "score": 53.1,
+          "score": 52.9,
           "published_at": "2026-12-11T10:00:17+00:00"
         },
         {
@@ -396,9 +450,9 @@
         "integration",
         "packaging"
       ],
-      "rank": 6,
-      "trend": "new",
-      "trendPct": null,
+      "rank": 7,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -425,7 +479,7 @@
         "YouTube·Photonics Media"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "Deployable quantum computing: A gate-based photonic path beyond cryogenics",
         "url": "https://www.laserfocusworld.com/quantum/article/55423343/deployable-quantum-computing-a-gate-based-photonic-path-beyond-cryogenics",
@@ -450,7 +504,7 @@
           "title": "Photonic Solutions for Quantum Computers - With Klea Dhimitri, Hamamatsu",
           "url": "https://www.youtube.com/watch?v=N2ijPa41nl8",
           "source": "YouTube·Photonics Media",
-          "score": 41.7,
+          "score": 41.5,
           "published_at": "2026-11-24T10:00:29+00:00"
         }
       ],
@@ -461,7 +515,7 @@
         "computing",
         "gate"
       ],
-      "rank": 7,
+      "rank": 8,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -494,7 +548,7 @@
         "YouTube·Photonics Media"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
         "url": "https://www.laserfocusworld.com/lasers-sources/article/55423809/beacon-photonics-emerges-from-stealth-with-foundry-made-chipscale-lasers",
@@ -519,14 +573,14 @@
           "title": "Photonic Chip Sorts Partially Coherent Light into Clear, Discrete Beams",
           "url": "https://www.youtube.com/shorts/TFgszS3-blg",
           "source": "YouTube·Photonics Media",
-          "score": 49.9,
+          "score": 49.7,
           "published_at": "2026-12-04T10:00:34+00:00"
         },
         {
           "title": "Thankful for Photonics!",
           "url": "https://www.youtube.com/watch?v=yA_LBj3RbQw",
           "source": "YouTube·Photonics Media",
-          "score": 43.9,
+          "score": 43.7,
           "published_at": "2026-11-25T10:00:39+00:00"
         }
       ],
@@ -537,7 +591,7 @@
         "stealth",
         "foundry"
       ],
-      "rank": 8,
+      "rank": 9,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -567,7 +621,7 @@
         "Physics World（关键词过滤）"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "AI feature detection designed for routine microscopic inspection",
         "url": "https://www.laserfocusworld.com/detectors-imaging/article/55419964/leica-microsystems-gmbh-ai-feature-detection-designed-for-routine-microscopic-inspection",
@@ -602,80 +656,6 @@
         "detection",
         "routine",
         "microscopic"
-      ],
-      "rank": 9,
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "centers",
-        "commerce",
-        "data",
-        "dept",
-        "expert",
-        "focus",
-        "globalfoundries",
-        "increases",
-        "insights",
-        "lands",
-        "photonics",
-        "podcast",
-        "silicon",
-        "silicon photonics"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "Laser Focus World",
-        "YouTube·Photonics Media"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
-      "representative": {
-        "title": "PODCAST | Expert Insights: Photonics & Data Centers",
-        "url": "https://www.laserfocusworld.com/executive-forum/podcast/55419800/podcast-expert-insights-photonics-data-centers",
-        "source": "Laser Focus World",
-        "published_at": null,
-        "score": 57.2,
-        "summary": "This episode of Following the Photons: A Photonics Podcast covers the role of photonics and optics in data centers.",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "PODCAST | Expert Insights: Photonics & Data Centers",
-      "id": "0698bac5ca93",
-      "links": [
-        {
-          "title": "PODCAST | Expert Insights: Photonics & Data Centers",
-          "url": "https://www.laserfocusworld.com/executive-forum/podcast/55419800/podcast-expert-insights-photonics-data-centers",
-          "source": "Laser Focus World",
-          "score": 57.2,
-          "published_at": null
-        },
-        {
-          "title": "GlobalFoundries Lands $300M From Dept. of Commerce for Silicon Photonics",
-          "url": "https://www.youtube.com/watch?v=S4PXc8yEU18",
-          "source": "YouTube·Photonics Media",
-          "score": 53.9,
-          "published_at": "2026-12-10T10:00:35+00:00"
-        },
-        {
-          "title": "GlobalFoundries' Increases Focus on Photonics",
-          "url": "https://www.youtube.com/watch?v=1yQboHV0g9w",
-          "source": "YouTube·Photonics Media",
-          "score": 53.4,
-          "published_at": "2026-12-09T17:29:47+00:00"
-        }
-      ],
-      "top_terms": [
-        "photonics",
-        "globalfoundries",
-        "podcast",
-        "expert",
-        "insights"
       ],
       "rank": 10,
       "trend": "flat",

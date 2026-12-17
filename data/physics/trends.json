@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:57:07.899280+00:00",
+  "generatedAt": "2026-12-17T02:24:24.788231+00:00",
   "weekStart": "2026-12-11",
   "windowDays": 7,
   "windowStart": "2026-12-11",
@@ -10,19 +10,25 @@
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 2283.8,
+      "thisWeek": 2405.5,
       "lastWeek": 677.4,
-      "deltaPct": 237.1
+      "deltaPct": 255.1
     },
     {
       "category": "其他",
-      "thisWeek": 1399.3,
+      "thisWeek": 1391.8,
       "lastWeek": 146.2,
-      "deltaPct": 857.1
+      "deltaPct": 852.0
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 702.0,
+      "thisWeek": 833.2,
+      "lastWeek": 0,
+      "deltaPct": 100.0
+    },
+    {
+      "category": "等离子体",
+      "thisWeek": 171.3,
       "lastWeek": 0,
       "deltaPct": 100.0
     },
@@ -33,23 +39,23 @@
       "deltaPct": 1.9
     },
     {
-      "category": "等离子体",
-      "thisWeek": 110.3,
-      "lastWeek": 0,
-      "deltaPct": 100.0
-    },
-    {
       "category": "高能与粒子物理",
-      "thisWeek": 49.6,
+      "thisWeek": 110.7,
       "lastWeek": 0,
       "deltaPct": 100.0
     }
   ],
   "newTopics": [
     {
-      "topic_id": "3216f5269a07",
+      "topic_id": "99c87579981f",
       "title": "Superconductors achieve temperature milestone after decades",
-      "score": 121.7,
+      "score": 196.9,
+      "days": 2
+    },
+    {
+      "topic_id": "cdc388406d9b",
+      "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+      "score": 115.5,
       "days": 2
     },
     {
@@ -71,9 +77,9 @@
       "days": 1
     },
     {
-      "topic_id": "d95f815bc85e",
-      "title": "Electron ‘ripples’ used to image altermagnetism",
-      "score": 108.9,
+      "topic_id": "d7e3570f275f",
+      "title": "Analysis of an efficient sixth-order cubic B-spline collocation method for numerical solution of the viscous Burgers’ equation",
+      "score": 108.5,
       "days": 1
     },
     {
@@ -98,12 +104,6 @@
       "topic_id": "682b409e83b9",
       "title": "Reflections on the work of J. J. Thomson, who discovered electrons",
       "score": 61.9,
-      "days": 1
-    },
-    {
-      "topic_id": "64d385bf0d84",
-      "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl3",
-      "score": 60.6,
       "days": 1
     }
   ],

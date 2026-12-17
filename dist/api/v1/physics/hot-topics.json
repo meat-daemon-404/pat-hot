@@ -1,33 +1,39 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:57:07.899280+00:00",
+  "generatedAt": "2026-12-17T02:24:24.788231+00:00",
   "count": 10,
   "items": [
     {
       "terms": [
+        "cooperation",
         "decades",
         "discovered",
+        "high-temperature",
         "highest",
+        "layer",
         "milestone",
+        "superconductivity",
         "superconductor",
         "superconductors",
         "temperature",
+        "virtuous",
         "works"
       ],
-      "source_count": 2,
-      "signal_count": 2,
+      "source_count": 3,
+      "signal_count": 3,
       "sources": [
         "Nature Physics 学科聚合",
-        "New Scientist 物理"
+        "New Scientist 物理",
+        "Phys.org 物理新闻"
       ],
-      "score": 42.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "score": 53.0,
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "Superconductors achieve temperature milestone after decades",
         "url": "https://www.nature.com/articles/d41586-026-04102-y",
         "source": "Nature Physics 学科聚合",
         "published_at": "2026-12-16T00:00:00+00:00",
-        "score": 60.6,
+        "score": 65.3,
         "summary": "",
         "zh_full": null,
         "refs": {
@@ -36,37 +42,254 @@
           "confidence": "verified"
         }
       },
-      "folded_count": 1,
+      "folded_count": 2,
       "title": "Superconductors achieve temperature milestone after decades",
-      "id": "3216f5269a07",
+      "id": "99c87579981f",
       "links": [
+        {
+          "title": "High-temperature superconductivity: A virtuous cooperation in 3-layer systems",
+          "url": "https://phys.org/news/2026-12-high-temperature-superconductivity-virtuous-cooperation.html",
+          "source": "Phys.org 物理新闻",
+          "score": 65.9,
+          "published_at": "2026-12-16T22:00:03+00:00"
+        },
         {
           "title": "Superconductor discovered that works at highest temperature yet",
           "url": "https://www.newscientist.com/article/2604891-superconductor-discovered-that-works-at-highest-temperature-yet/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 物理",
-          "score": 61.1,
+          "score": 65.7,
           "published_at": "2026-12-16T16:00:00+00:00"
         },
         {
           "title": "Superconductors achieve temperature milestone after decades",
           "url": "https://www.nature.com/articles/d41586-026-04102-y",
           "source": "Nature Physics 学科聚合",
-          "score": 60.6,
+          "score": 65.3,
           "published_at": "2026-12-16T00:00:00+00:00"
         }
       ],
       "top_terms": [
         "temperature",
-        "superconductors",
-        "milestone",
-        "decades",
-        "superconductor"
+        "superconductivity",
+        "virtuous",
+        "cooperation",
+        "layer"
       ],
       "rank": 1,
+      "trend": "up",
+      "trendPct": 26.2,
+      "badges": [
+        "rising"
+      ],
+      "heat": 53.0,
+      "status": "发酵中"
+    },
+    {
+      "terms": [
+        "confirmed",
+        "experiments",
+        "high-pressure",
+        "hydrides",
+        "near",
+        "observed",
+        "point",
+        "superconductivity",
+        "ultra-high-pressure"
+      ],
+      "source_count": 2,
+      "signal_count": 2,
+      "sources": [
+        "Nature Physics 学科聚合",
+        "Phys.org 物理新闻"
+      ],
+      "score": 42.0,
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
+      "representative": {
+        "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+        "url": "https://www.nature.com/articles/d41586-026-03861-y",
+        "source": "Nature Physics 学科聚合",
+        "published_at": "2026-12-16T00:00:00+00:00",
+        "score": 60.4,
+        "summary": "",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/d41586-026-03861-y",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+      "id": "cdc388406d9b",
+      "links": [
+        {
+          "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+          "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html",
+          "source": "Phys.org 物理新闻",
+          "score": 61.1,
+          "published_at": "2026-12-16T23:40:04+00:00"
+        },
+        {
+          "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+          "url": "https://www.nature.com/articles/d41586-026-03861-y",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.4,
+          "published_at": "2026-12-16T00:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "superconductivity",
+        "pressure",
+        "hydrides",
+        "confirmed",
+        "near"
+      ],
+      "rank": 2,
+      "trend": "up",
+      "trendPct": 100.0,
+      "badges": [
+        "rising"
+      ],
+      "heat": 42.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "atom",
+        "bath",
+        "directional",
+        "dynamics",
+        "emission",
+        "experiments",
+        "giant",
+        "high-density",
+        "low-energy",
+        "neutrons",
+        "particle",
+        "physics",
+        "source",
+        "structured",
+        "superstrong",
+        "supersun",
+        "ultracold"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "Nature 量子物理",
+        "Phys.org 物理新闻"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
+      "representative": {
+        "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+        "url": "https://www.nature.com/articles/s41567-026-03481-3",
+        "source": "Nature 量子物理",
+        "published_at": "2026-12-03T00:00:00+00:00",
+        "score": 51.8,
+        "summary": "",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s41567-026-03481-3",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+      "id": "0cdc7b5b1d28",
+      "links": [
+        {
+          "title": "SuperSUN: A high-density source of ultracold neutrons for low-energy particle physics experiments",
+          "url": "https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html",
+          "source": "Phys.org 物理新闻",
+          "score": 61.1,
+          "published_at": "2026-12-16T23:00:03+00:00"
+        },
+        {
+          "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+          "url": "https://www.nature.com/articles/s41567-026-03481-3",
+          "source": "Nature 量子物理",
+          "score": 51.8,
+          "published_at": "2026-12-03T00:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "supersun",
+        "density",
+        "source",
+        "ultracold",
+        "neutrons"
+      ],
+      "rank": 3,
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "heat": 42.0,
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "fluid",
+        "frontier",
+        "fusion",
+        "pinning",
+        "plasma",
+        "quark-gluon",
+        "secret",
+        "self-heating",
+        "shines",
+        "supercomputer",
+        "universe"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "MIT News 物理",
+        "Phys.org 物理新闻"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
+      "representative": {
+        "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
+        "url": "https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105",
+        "source": "MIT News 物理",
+        "published_at": "2026-11-05T16:20:00+00:00",
+        "score": 41.2,
+        "summary": "A new method picks up where Einstein left off, to predict how particles move through fluid under extreme conditions.",
+        "zh_full": null
+      },
+      "folded_count": 1,
+      "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
+      "id": "b0a0676e9633",
+      "links": [
+        {
+          "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma",
+          "url": "https://phys.org/news/2026-12-frontier-supercomputer-secret-fusion-plasma.html",
+          "source": "Phys.org 物理新闻",
+          "score": 61.0,
+          "published_at": "2026-12-16T20:40:01+00:00"
+        },
+        {
+          "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
+          "url": "https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105",
+          "source": "MIT News 物理",
+          "score": 41.2,
+          "published_at": "2026-11-05T16:20:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "plasma",
+        "frontier",
+        "supercomputer",
+        "shines",
+        "secret"
+      ],
+      "rank": 4,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
       "status": "关注中"
     },
     {
@@ -86,13 +309,13 @@
         "Phys.org 物理新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "Quantum automated learning",
         "url": "https://www.nature.com/articles/s41467-026-79780-3",
         "source": "Nature 量子物理",
         "published_at": "2026-12-03T00:00:00+00:00",
-        "score": 51.9,
+        "score": 51.8,
         "summary": "",
         "zh_full": null,
         "refs": {
@@ -109,14 +332,14 @@
           "title": "Quantum automated learning",
           "url": "https://www.nature.com/articles/s41467-026-79780-3",
           "source": "Nature 量子物理",
-          "score": 51.9,
+          "score": 51.8,
           "published_at": "2026-12-03T00:00:00+00:00"
         },
         {
           "title": "Rapid, automated cooling system speeds neutron experiments",
           "url": "https://phys.org/news/2026-12-rapid-automated-cooling-neutron.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.7,
+          "score": 36.6,
           "published_at": "2026-12-16T18:50:04+00:00"
         }
       ],
@@ -127,9 +350,9 @@
         "speeds",
         "neutron"
       ],
-      "rank": 2,
-      "trend": "new",
-      "trendPct": null,
+      "rank": 5,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -154,7 +377,7 @@
         "Phys.org 物理新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "New research shows a neutrino laser is impossible",
         "url": "https://news.mit.edu/2026/new-research-shows-neutrino-laser-impossible-0902",
@@ -179,7 +402,7 @@
           "title": "Researchers propose real-time laser control for 3D printing inside living tissue",
           "url": "https://phys.org/news/2026-12-real-laser-3d-tissue.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.7,
+          "score": 36.5,
           "published_at": "2026-12-16T17:20:08+00:00"
         }
       ],
@@ -190,68 +413,78 @@
         "real",
         "printing"
       ],
-      "rank": 3,
-      "trend": "new",
-      "trendPct": null,
+      "rank": 6,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
     },
     {
       "terms": [
-        "activation",
-        "ferrocene",
-        "mechanical",
-        "nanohoops",
-        "real",
-        "together",
-        "work",
-        "world"
+        "angular",
+        "beams",
+        "digitize",
+        "entangled",
+        "momentum",
+        "optical",
+        "orbital",
+        "photons",
+        "random",
+        "spatiotemporal",
+        "transverse",
+        "twisted",
+        "vortex"
       ],
       "source_count": 2,
       "signal_count": 1,
       "sources": [
-        "MIT News 物理",
-        "Phys.org 物理新闻"
+        "Nature Physics 学科聚合",
+        "Nature 量子物理"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
-        "title": "AI helps design new materials that work in the real world",
-        "url": "https://news.mit.edu/2026/ai-helps-design-new-materials-that-work-in-real-world-0826",
-        "source": "MIT News 物理",
-        "published_at": "2026-08-26T09:00:00+00:00",
-        "score": 41.2,
-        "summary": "The “CrysVCD” tool developed at MIT could cut the huge amounts of time and money spent on screening out chemically unstable designs.",
-        "zh_full": null
+        "title": "Transverse orbital angular momentum of twisted spatiotemporal optical vortex random beams",
+        "url": "https://www.nature.com/articles/s41598-026-72337-w",
+        "source": "Nature Physics 学科聚合",
+        "published_at": "2026-12-17T00:00:00+00:00",
+        "score": 61.1,
+        "summary": "",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s41598-026-72337-w",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
       },
       "folded_count": 1,
-      "title": "AI helps design new materials that work in the real world",
-      "id": "2a6d5e8bd729",
+      "title": "Transverse orbital angular momentum of twisted spatiotemporal optical vortex random beams",
+      "id": "a4664136111e",
       "links": [
         {
-          "title": "AI helps design new materials that work in the real world",
-          "url": "https://news.mit.edu/2026/ai-helps-design-new-materials-that-work-in-real-world-0826",
-          "source": "MIT News 物理",
-          "score": 41.2,
-          "published_at": "2026-08-26T09:00:00+00:00"
+          "title": "Transverse orbital angular momentum of twisted spatiotemporal optical vortex random beams",
+          "url": "https://www.nature.com/articles/s41598-026-72337-w",
+          "source": "Nature Physics 学科聚合",
+          "score": 61.1,
+          "published_at": "2026-12-17T00:00:00+00:00"
         },
         {
-          "title": "Light and mechanical activation work together to break ferrocene nanohoops",
-          "url": "https://phys.org/news/2026-12-mechanical-ferrocene-nanohoops.html",
-          "source": "Phys.org 物理新闻",
-          "score": 36.3,
-          "published_at": "2026-12-15T17:00:08+00:00"
+          "title": "Entangled photons digitize optical phase",
+          "url": "https://www.nature.com/articles/s41566-026-02061-4",
+          "source": "Nature 量子物理",
+          "score": 49.8,
+          "published_at": "2026-11-30T00:00:00+00:00"
         }
       ],
       "top_terms": [
-        "work",
-        "mechanical",
-        "activation",
-        "together",
-        "ferrocene"
+        "optical",
+        "transverse",
+        "orbital",
+        "angular",
+        "momentum"
       ],
-      "rank": 4,
+      "rank": 7,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -282,13 +515,13 @@
         "Nature 量子物理"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl3",
         "url": "https://www.nature.com/articles/s41586-026-11526-z",
         "source": "Nature Physics 学科聚合",
         "published_at": "2026-12-16T00:00:00+00:00",
-        "score": 60.6,
+        "score": 60.4,
         "summary": "",
         "zh_full": null,
         "refs": {
@@ -305,14 +538,14 @@
           "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl3",
           "url": "https://www.nature.com/articles/s41586-026-11526-z",
           "source": "Nature Physics 学科聚合",
-          "score": 60.6,
+          "score": 60.4,
           "published_at": "2026-12-16T00:00:00+00:00"
         },
         {
           "title": "Author Correction: Topological rejection of noise by quantum skyrmions",
           "url": "https://www.nature.com/articles/s41467-026-80004-x",
           "source": "Nature 量子物理",
-          "score": 51.9,
+          "score": 51.8,
           "published_at": "2026-12-03T00:00:00+00:00"
         }
       ],
@@ -323,9 +556,9 @@
         "phonon",
         "viscosity"
       ],
-      "rank": 5,
-      "trend": "new",
-      "trendPct": null,
+      "rank": 8,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -350,13 +583,13 @@
         "New Scientist 物理"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "Adaptive quantum-classical scheduling reduces makespan in distributed systems",
         "url": "https://www.nature.com/articles/s41598-026-83545-9",
         "source": "Nature Physics 学科聚合",
         "published_at": "2026-12-16T00:00:00+00:00",
-        "score": 60.6,
+        "score": 60.4,
         "summary": "",
         "zh_full": null,
         "refs": {
@@ -373,14 +606,14 @@
           "title": "Adaptive quantum-classical scheduling reduces makespan in distributed systems",
           "url": "https://www.nature.com/articles/s41598-026-83545-9",
           "source": "Nature Physics 学科聚合",
-          "score": 60.6,
+          "score": 60.4,
           "published_at": "2026-12-16T00:00:00+00:00"
         },
         {
           "title": "Quantum and classical physics may not be that different, after all",
           "url": "https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 物理",
-          "score": 33.0,
+          "score": 32.9,
           "published_at": "2026-12-07T15:00:00+00:00"
         }
       ],
@@ -391,9 +624,9 @@
         "scheduling",
         "reduces"
       ],
-      "rank": 6,
-      "trend": "new",
-      "trendPct": null,
+      "rank": 9,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -421,13 +654,13 @@
         "Nature 量子物理"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
+      "latest_at": "2026-12-17T02:24:24.788231+00:00",
       "representative": {
         "title": "DIVIDE: a framework for learning from independent multi-mechanism data using deep encoders and Gaussian processes",
         "url": "https://www.nature.com/articles/s41524-026-02264-x",
         "source": "Nature Physics 学科聚合",
         "published_at": "2026-12-16T00:00:00+00:00",
-        "score": 60.6,
+        "score": 60.4,
         "summary": "",
         "zh_full": null,
         "refs": {
@@ -444,14 +677,14 @@
           "title": "DIVIDE: a framework for learning from independent multi-mechanism data using deep encoders and Gaussian processes",
           "url": "https://www.nature.com/articles/s41524-026-02264-x",
           "source": "Nature Physics 学科聚合",
-          "score": 60.6,
+          "score": 60.4,
           "published_at": "2026-12-16T00:00:00+00:00"
         },
         {
           "title": "Discovering quantum phenomena with interpretable machine learning",
           "url": "https://www.nature.com/articles/s42005-026-02977-x",
           "source": "Nature 量子物理",
-          "score": 56.6,
+          "score": 56.4,
           "published_at": "2026-12-10T00:00:00+00:00"
         }
       ],
@@ -462,210 +695,11 @@
         "data",
         "deep"
       ],
-      "rank": 7,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "experiments",
-        "observed",
-        "particles",
-        "quantum",
-        "seen",
-        "simulator",
-        "superconductivity",
-        "ultra-high-pressure"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "Nature Physics 学科聚合",
-        "New Scientist 物理"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
-      "representative": {
-        "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
-        "url": "https://www.nature.com/articles/d41586-026-03861-y",
-        "source": "Nature Physics 学科聚合",
-        "published_at": "2026-12-16T00:00:00+00:00",
-        "score": 60.6,
-        "summary": "",
-        "zh_full": null,
-        "refs": {
-          "doi": "10.1038/d41586-026-03861-y",
-          "via": "self_meta",
-          "confidence": "verified"
-        }
-      },
-      "folded_count": 1,
-      "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
-      "id": "cb34826ab71a",
-      "links": [
-        {
-          "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
-          "url": "https://www.nature.com/articles/d41586-026-03861-y",
-          "source": "Nature Physics 学科聚合",
-          "score": 60.6,
-          "published_at": "2026-12-16T00:00:00+00:00"
-        },
-        {
-          "title": "Particles not seen before have been observed in a quantum simulator",
-          "url": "https://www.newscientist.com/article/2600979-particles-not-seen-before-have-been-observed-in-a-quantum-simulator/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist 物理",
-          "score": 28.9,
-          "published_at": "2026-11-27T09:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "observed",
-        "superconductivity",
-        "ultra",
-        "pressure",
-        "experiments"
-      ],
-      "rank": 8,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "analog",
-        "computation",
-        "nitride",
-        "noise",
-        "photonic",
-        "platform",
-        "programmable-photonic",
-        "quantum",
-        "v-on-silicon",
-        "wafer-scale"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "Nature Physics 学科聚合",
-        "Nature 量子物理"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
-      "representative": {
-        "title": "Noise in the analog programmable-photonic computation model",
-        "url": "https://www.nature.com/articles/s41467-026-80548-y",
-        "source": "Nature Physics 学科聚合",
-        "published_at": "2026-12-16T00:00:00+00:00",
-        "score": 60.6,
-        "summary": "",
-        "zh_full": null,
-        "refs": {
-          "doi": "10.1038/s41467-026-80548-y",
-          "via": "self_meta",
-          "confidence": "verified"
-        }
-      },
-      "folded_count": 1,
-      "title": "Noise in the analog programmable-photonic computation model",
-      "id": "f0d82de25fc9",
-      "links": [
-        {
-          "title": "Noise in the analog programmable-photonic computation model",
-          "url": "https://www.nature.com/articles/s41467-026-80548-y",
-          "source": "Nature Physics 学科聚合",
-          "score": 60.6,
-          "published_at": "2026-12-16T00:00:00+00:00"
-        },
-        {
-          "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
-          "url": "https://www.nature.com/articles/s41586-026-11355-0",
-          "source": "Nature 量子物理",
-          "score": 51.3,
-          "published_at": "2026-12-02T00:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "photonic",
-        "noise",
-        "analog",
-        "computation",
-        "wafer"
-      ],
-      "rank": 9,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "approaching",
-        "conditional",
-        "largest",
-        "mechanical",
-        "object",
-        "oscillator",
-        "physicists",
-        "quantum",
-        "regime",
-        "squeeze",
-        "squeezing",
-        "state"
-      ],
-      "source_count": 2,
-      "signal_count": 0,
-      "sources": [
-        "MIT News 物理",
-        "Nature 量子物理"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-16T19:57:07.899280+00:00",
-      "representative": {
-        "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-        "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
-        "source": "MIT News 物理",
-        "published_at": "2026-12-07T10:00:00+00:00",
-        "score": 54.9,
-        "summary": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-      "id": "5f55409acb52",
-      "links": [
-        {
-          "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-          "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
-          "source": "MIT News 物理",
-          "score": 54.9,
-          "published_at": "2026-12-07T10:00:00+00:00"
-        },
-        {
-          "title": "Conditional squeezing of a mechanical oscillator approaching the quantum regime",
-          "url": "https://www.nature.com/articles/s41567-026-03537-4",
-          "source": "Nature 量子物理",
-          "score": 54.6,
-          "published_at": "2026-12-07T00:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "approaching",
-        "quantum",
-        "conditional",
-        "squeezing",
-        "mechanical"
-      ],
       "rank": 10,
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
-      "heat": 0.0,
+      "heat": 21.0,
       "status": "关注中"
     }
   ]
