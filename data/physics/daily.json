@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-17T02:24:24.788231+00:00",
-  "total": 115,
-  "last24h": 27,
-  "last7d": 63,
+  "generatedAt": "2026-12-17T16:34:23.148220+00:00",
+  "total": 113,
+  "last24h": 37,
+  "last7d": 62,
   "topicCount": 10,
   "byCategory": [
     {
@@ -19,9 +19,9 @@
     },
     {
       "category": "凝聚态物理",
-      "total": 8,
-      "last24h": 4,
-      "last7d": 6
+      "total": 10,
+      "last24h": 6,
+      "last7d": 8
     },
     {
       "category": "等离子体",
@@ -31,22 +31,18 @@
     },
     {
       "category": "科研进展",
-      "total": 65,
-      "last24h": 2,
-      "last7d": 27
+      "total": 61,
+      "last24h": 12,
+      "last7d": 25
     },
     {
       "category": "其他",
       "total": 31,
-      "last24h": 19,
-      "last7d": 26
+      "last24h": 17,
+      "last7d": 25
     }
   ],
   "byDay": [
-    {
-      "date": "2026-12-04",
-      "count": 3
-    },
     {
       "date": "2026-12-05",
       "count": 1
@@ -69,7 +65,7 @@
     },
     {
       "date": "2026-12-10",
-      "count": 5
+      "count": 4
     },
     {
       "date": "2026-12-11",
@@ -93,43 +89,47 @@
     },
     {
       "date": "2026-12-16",
-      "count": 32
+      "count": 15
     },
     {
       "date": "2026-12-17",
-      "count": 22
+      "count": 39
+    },
+    {
+      "date": "2026-12-18",
+      "count": 0
     }
   ],
   "bySource": [
     {
       "source": "Phys.org 物理新闻",
       "count": 25,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00"
+      "latestAt": "2026-12-17T16:34:23.148220+00:00"
     },
     {
       "source": "Nature Physics 学科聚合",
       "count": 25,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00"
+      "latestAt": "2026-12-17T16:34:23.148220+00:00"
     },
     {
       "source": "Nature 量子物理",
-      "count": 25,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00"
+      "count": 24,
+      "latestAt": "2026-12-17T16:34:23.148220+00:00"
     },
     {
       "source": "MIT News 物理",
-      "count": 25,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00"
+      "count": 24,
+      "latestAt": "2026-12-17T16:34:23.148220+00:00"
     },
     {
       "source": "New Scientist 物理",
       "count": 10,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00"
+      "latestAt": "2026-12-17T16:34:23.148220+00:00"
     },
     {
       "source": "Quanta Magazine",
       "count": 5,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00"
+      "latestAt": "2026-12-17T16:34:23.148220+00:00"
     }
   ]
 }

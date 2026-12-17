@@ -1,121 +1,181 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T02:24:24.788231+00:00",
+  "generatedAt": "2026-12-17T16:34:23.148220+00:00",
   "count": 10,
   "items": [
     {
-      "terms": [],
-      "source_count": 1,
-      "signal_count": 3,
-      "sources": [
-        "C114中国通信网_通信财经"
+      "terms": [
+        "cpo"
       ],
-      "score": 34.5,
-      "latest_at": "2026-12-17T02:24:24.788231+00:00",
+      "source_count": 2,
+      "signal_count": 2,
+      "sources": [
+        "C114中国通信网_通信财经",
+        "LEDinside 中文"
+      ],
+      "score": 42.0,
+      "latest_at": "2026-12-17T16:34:23.148220+00:00",
       "representative": {
-        "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
-        "url": "https://www.c114.com.cn/news/123/a1315966.html",
+        "title": "天孚通信2026年上半年净利润12.04亿元，同比增长33.92%",
+        "url": "https://www.c114.com.cn/news/123/a1315895.html",
         "source": "C114中国通信网_通信财经",
         "published_at": null,
-        "score": 46.7,
-        "summary": "光迅科技2026年上半年营收66.10亿元、净利5.82亿元，同比大增；全球光器件市占率稳居前列，AI驱动下数通光模块需求旺盛。",
-        "zh_full": null
+        "score": 48.1,
+        "summary": "天孚通信2026年上半年营收28.28亿元、净利12.04亿元，分别增长15.15%和33.92%，受益于AI驱动的光器件需求增长及垂直整合与技术平台优势。",
+        "zh_full": "天孚通信2026年上半年实现营业收入28.28亿元，同比增长15.15%；实现净利润12.04亿元，同比增长33.92%。业绩增长主要受益于AI驱动的光器件需求增长，以及公司在垂直整合与技术平台方面的优势。",
+        "llm_summary": "天孚通信2026年上半年营收28.28亿元、净利12.04亿元，分别增长15.15%和33.92%。增长动力来自AI带动的光器件需求，以及公司垂直整合与技术平台优势。",
+        "llm_reason": "AI光器件需求驱动业绩高增",
+        "density": "高"
       },
-      "folded_count": 0,
-      "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
-      "id": "da7b21634030",
+      "folded_count": 1,
+      "title": "天孚通信2026年上半年净利润12.04亿元，同比增长33.92%",
+      "id": "2c994f9283f0",
       "links": [
         {
-          "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
-          "url": "https://www.c114.com.cn/news/123/a1315966.html",
-          "source": "C114中国通信网_通信财经",
-          "score": 46.7,
-          "published_at": null
+          "title": "天孚通信：CPO配套产品已进入批量交付阶段",
+          "url": "https://www.ledinside.cn/news/20261217-63307.html",
+          "source": "LEDinside 中文",
+          "score": 69.5,
+          "published_at": "2026-12-17"
         },
         {
           "title": "天孚通信2026年上半年净利润12.04亿元，同比增长33.92%",
           "url": "https://www.c114.com.cn/news/123/a1315895.html",
           "source": "C114中国通信网_通信财经",
-          "score": 46.7,
-          "published_at": null
-        },
-        {
-          "title": "光库科技2026年上半年净利润1.48亿元，同比增长186.09%",
-          "url": "https://www.c114.com.cn/news/123/a1315809.html",
-          "source": "C114中国通信网_通信财经",
-          "score": 46.7,
+          "score": 48.1,
           "published_at": null
         }
       ],
       "top_terms": [
-        "亿元",
-        "年上半年净利润",
-        "年上",
-        "上半",
-        "半年"
+        "天孚通信",
+        "天孚",
+        "孚通",
+        "通信",
+        "亿元"
       ],
       "rank": 1,
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
-      "heat": 34.5,
+      "heat": 42.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "advance",
+        "beacon",
+        "chipscale",
+        "emerges",
+        "foundry-made",
+        "lasers",
+        "photonics",
+        "quantum",
+        "semiconductor",
+        "several",
+        "startups",
+        "stealth"
+      ],
+      "source_count": 2,
+      "signal_count": 2,
+      "sources": [
+        "Laser Focus World",
+        "YouTube·Photonics Media"
+      ],
+      "score": 42.0,
+      "latest_at": "2026-12-17T16:34:23.148220+00:00",
+      "representative": {
+        "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
+        "url": "https://www.laserfocusworld.com/lasers-sources/article/55423809/beacon-photonics-emerges-from-stealth-with-foundry-made-chipscale-lasers",
+        "source": "Laser Focus World",
+        "published_at": null,
+        "score": 55.7,
+        "summary": "Gordon Keeler, cofounder and CEO of Beacon Photonics, introduces the startup and shares details about how they’re scaling precision lasers and targeting AI, quantum, and defense applications.",
+        "zh_full": null,
+        "llm_score": 37.5
+      },
+      "folded_count": 1,
+      "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
+      "id": "cb28319c64a2",
+      "links": [
+        {
+          "title": "Semiconductor Lasers Advance Quantum, Several Startups Emerging From Stealth",
+          "url": "https://www.youtube.com/watch?v=x8UYSJO129c",
+          "source": "YouTube·Photonics Media",
+          "score": 56.5,
+          "published_at": "2026-12-17T10:00:25+00:00"
+        },
+        {
+          "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
+          "url": "https://www.laserfocusworld.com/lasers-sources/article/55423809/beacon-photonics-emerges-from-stealth-with-foundry-made-chipscale-lasers",
+          "source": "Laser Focus World",
+          "score": 55.7,
+          "published_at": null
+        }
+      ],
+      "top_terms": [
+        "lasers",
+        "stealth",
+        "semiconductor",
+        "advance",
+        "quantum"
+      ],
+      "rank": 2,
+      "trend": "up",
+      "trendPct": 100.0,
+      "badges": [
+        "rising"
+      ],
+      "heat": 42.0,
       "status": "关注中"
     },
     {
       "terms": [],
       "source_count": 1,
-      "signal_count": 5,
+      "signal_count": 4,
       "sources": [
         "工信部要闻"
       ],
       "score": 34.5,
-      "latest_at": "2026-12-17T02:24:24.788231+00:00",
+      "latest_at": "2026-12-17T16:34:23.148220+00:00",
       "representative": {
         "title": "江西通信管理局党组传达学习贯彻全国信息通信监管工作座谈会精神",
         "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_96e0943ad41b4128bcbc22d09c4b4458.html",
         "source": "工信部要闻",
         "published_at": null,
-        "score": 56.8,
+        "score": 55.3,
         "summary": "",
         "zh_full": null
       },
       "folded_count": 0,
       "title": "江西通信管理局党组传达学习贯彻全国信息通信监管工作座谈会精神",
-      "id": "331872909fde",
+      "id": "08edb5f88a68",
       "links": [
         {
           "title": "江西通信管理局党组传达学习贯彻全国信息通信监管工作座谈会精神",
           "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_96e0943ad41b4128bcbc22d09c4b4458.html",
           "source": "工信部要闻",
-          "score": 56.8,
+          "score": 55.3,
           "published_at": null
         },
         {
           "title": "河南通信管理局传达学习全国信息通信监管工作座谈会精神",
           "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_deed2cb4a26a463d8ec14d5ade2b49a2.html",
           "source": "工信部要闻",
-          "score": 56.8,
+          "score": 55.3,
           "published_at": null
         },
         {
           "title": "湖北通信管理局召开党组（扩大）会议 传达学习全国信息通信监管工作座谈会精神",
           "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_9ad62a01c2244b1dbf426f28b3fd272a.html",
           "source": "工信部要闻",
-          "score": 56.8,
+          "score": 55.3,
           "published_at": null
         },
         {
           "title": "江苏通信管理局召开会议 传达学习全国信息通信监管工作座谈会精神",
           "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_995eb9ff42764e39a769c628ea27b8a7.html",
           "source": "工信部要闻",
-          "score": 56.8,
-          "published_at": null
-        },
-        {
-          "title": "广西通信管理局传达学习全国信息通信监管工作座谈会精神",
-          "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_5baf0e3791dc44c997bbccfd63c17f1e.html",
-          "source": "工信部要闻",
-          "score": 56.8,
+          "score": 55.3,
           "published_at": null
         }
       ],
@@ -126,7 +186,7 @@
         "理局",
         "传达"
       ],
-      "rank": 2,
+      "rank": 3,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -151,7 +211,7 @@
         "YouTube·SPIETV"
       ],
       "score": 24.5,
-      "latest_at": "2026-12-17T02:24:24.788231+00:00",
+      "latest_at": "2026-12-17T16:34:23.148220+00:00",
       "representative": {
         "title": "Photonics Hot List: December 4, 2026",
         "url": "https://www.laserfocusworld.com/resources/video/55422793/photonics-hot-list-december-4-2026",
@@ -159,7 +219,11 @@
         "published_at": null,
         "score": 60.2,
         "summary": "In this episode: A detection system counts from zero to 9,000+ individual photons, the latest photonics business moves, and ultrafast photoacoustics enables optical diagnostics of opaque materials.",
-        "zh_full": null
+        "zh_full": "《Laser Focus World》于2026年12月4日发布了光子学热点列表。本期内容包括：一个检测系统能够从零计数到9000多个单个光子；最新的光子学商业动态；以及超快光声技术如何实现不透明材料的光学诊断。",
+        "llm_summary": "《Laser Focus World》发布了2026年12月4日的光子学热点列表。本期重点介绍了一个能计数9000多个单个光子的检测系统，以及超快光声技术在诊断不透明材料方面的应用。此外，还涵盖了最新的光子学商业动态。",
+        "llm_reason": "光子学热点与商业动态",
+        "density": "中",
+        "llm_score": 23.5
       },
       "folded_count": 1,
       "title": "Photonics Hot List: December 4, 2026",
@@ -190,7 +254,7 @@
           "title": "Get ready for Photonics West 2027!",
           "url": "https://www.laserfocusworld.com/resources/article/55417555/get-ready-for-photonics-west-2027",
           "source": "Laser Focus World",
-          "score": 60.2,
+          "score": 54.2,
           "published_at": null
         },
         {
@@ -208,7 +272,7 @@
         "west",
         "december"
       ],
-      "rank": 3,
+      "rank": 4,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -235,13 +299,13 @@
         "YouTube·Photonics Media"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-17T02:24:24.788231+00:00",
+      "latest_at": "2026-12-17T16:34:23.148220+00:00",
       "representative": {
         "title": "Researchers propose real-time laser control for 3D printing inside living tissue",
         "url": "https://phys.org/news/2026-12-real-laser-3d-tissue.html",
         "source": "Phys.org 物理新闻",
         "published_at": "2026-12-16T17:20:08+00:00",
-        "score": 56.4,
+        "score": 56.0,
         "summary": "Medical implants are typically manufactured before being surgically inserted into the body. In the future, some of them could be fabricated directly within living tissue using laser light. Although experimental studies have demonstrated the",
         "zh_full": null
       },
@@ -253,14 +317,14 @@
           "title": "Researchers propose real-time laser control for 3D printing inside living tissue",
           "url": "https://phys.org/news/2026-12-real-laser-3d-tissue.html",
           "source": "Phys.org 物理新闻",
-          "score": 56.4,
+          "score": 56.0,
           "published_at": "2026-12-16T17:20:08+00:00"
         },
         {
           "title": "Researchers Add Heater to Boost Laser Beam Control",
           "url": "https://www.youtube.com/shorts/krf9PpbUCxI",
           "source": "YouTube·Photonics Media",
-          "score": 55.0,
+          "score": 54.6,
           "published_at": "2026-12-14T14:00:31+00:00"
         }
       ],
@@ -271,7 +335,7 @@
         "real",
         "printing"
       ],
-      "rank": 4,
+      "rank": 5,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -289,7 +353,7 @@
         "COEMA 中国光电子行业协会"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-17T02:24:24.788231+00:00",
+      "latest_at": "2026-12-17T16:34:23.148220+00:00",
       "representative": {
         "title": "前三季度营收超78亿！激光巨头净利激增214%",
         "url": "https://www.coema.org.cn/industry/202611/5900.html",
@@ -325,9 +389,9 @@
         "频准激光上半年营收",
         "频准"
       ],
-      "rank": 5,
-      "trend": "new",
-      "trendPct": null,
+      "rank": 6,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -351,7 +415,7 @@
         "Laser Focus World"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-17T02:24:24.788231+00:00",
+      "latest_at": "2026-12-17T16:34:23.148220+00:00",
       "representative": {
         "title": "Optical system requirements for AI-enabled defense imaging",
         "url": "https://www.laserfocusworld.com/optics/article/55419928/ophir-an-mks-brand-optical-system-requirements-for-ai-enabled-defense-imaging",
@@ -376,7 +440,7 @@
           "title": "AI Is Giving Optical Computing Another Shot",
           "url": "https://spectrum.ieee.org/optical-computing-ai",
           "source": "IEEE Spectrum（关键词过滤）",
-          "score": 41.5,
+          "score": 41.2,
           "published_at": "2026-11-17T14:00:03+00:00"
         }
       ],
@@ -387,7 +451,7 @@
         "defense",
         "imaging"
       ],
-      "rank": 6,
+      "rank": 7,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -414,7 +478,7 @@
         "YouTube·Photonics Media"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-17T02:24:24.788231+00:00",
+      "latest_at": "2026-12-17T16:34:23.148220+00:00",
       "representative": {
         "title": "Photonic integration: Advanced packaging enables next-gen applications",
         "url": "https://www.laserfocusworld.com/optics/article/55423429/nhanced-semiconductors-a-qci-company-photonic-integration-advanced-packaging-enables-next-gen-applications",
@@ -432,7 +496,7 @@
           "title": "LLNL, Interia Enterprise Team Up on Next-Gen Fusion Laser",
           "url": "https://www.youtube.com/shorts/SR9SEiao9nM",
           "source": "YouTube·Photonics Media",
-          "score": 52.9,
+          "score": 52.5,
           "published_at": "2026-12-11T10:00:17+00:00"
         },
         {
@@ -446,11 +510,11 @@
       "top_terms": [
         "next",
         "gen",
-        "photonic",
-        "integration",
-        "packaging"
+        "llnl",
+        "interia",
+        "enterprise"
       ],
-      "rank": 7,
+      "rank": 8,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -479,7 +543,7 @@
         "YouTube·Photonics Media"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-17T02:24:24.788231+00:00",
+      "latest_at": "2026-12-17T16:34:23.148220+00:00",
       "representative": {
         "title": "Deployable quantum computing: A gate-based photonic path beyond cryogenics",
         "url": "https://www.laserfocusworld.com/quantum/article/55423343/deployable-quantum-computing-a-gate-based-photonic-path-beyond-cryogenics",
@@ -504,7 +568,7 @@
           "title": "Photonic Solutions for Quantum Computers - With Klea Dhimitri, Hamamatsu",
           "url": "https://www.youtube.com/watch?v=N2ijPa41nl8",
           "source": "YouTube·Photonics Media",
-          "score": 41.5,
+          "score": 41.1,
           "published_at": "2026-11-24T10:00:29+00:00"
         }
       ],
@@ -514,82 +578,6 @@
         "deployable",
         "computing",
         "gate"
-      ],
-      "rank": 8,
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "beacon",
-        "beams",
-        "chip",
-        "chipscale",
-        "clear",
-        "coherent",
-        "discrete",
-        "emerges",
-        "foundry-made",
-        "lasers",
-        "partially",
-        "photonic",
-        "photonics",
-        "sorts",
-        "stealth",
-        "thankful"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "Laser Focus World",
-        "YouTube·Photonics Media"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-17T02:24:24.788231+00:00",
-      "representative": {
-        "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
-        "url": "https://www.laserfocusworld.com/lasers-sources/article/55423809/beacon-photonics-emerges-from-stealth-with-foundry-made-chipscale-lasers",
-        "source": "Laser Focus World",
-        "published_at": null,
-        "score": 57.2,
-        "summary": "Gordon Keeler, cofounder and CEO of Beacon Photonics, introduces the startup and shares details about how they’re scaling precision lasers and targeting AI, quantum, and defense applications.",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
-      "id": "c3e0fac5a239",
-      "links": [
-        {
-          "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
-          "url": "https://www.laserfocusworld.com/lasers-sources/article/55423809/beacon-photonics-emerges-from-stealth-with-foundry-made-chipscale-lasers",
-          "source": "Laser Focus World",
-          "score": 57.2,
-          "published_at": null
-        },
-        {
-          "title": "Photonic Chip Sorts Partially Coherent Light into Clear, Discrete Beams",
-          "url": "https://www.youtube.com/shorts/TFgszS3-blg",
-          "source": "YouTube·Photonics Media",
-          "score": 49.7,
-          "published_at": "2026-12-04T10:00:34+00:00"
-        },
-        {
-          "title": "Thankful for Photonics!",
-          "url": "https://www.youtube.com/watch?v=yA_LBj3RbQw",
-          "source": "YouTube·Photonics Media",
-          "score": 43.7,
-          "published_at": "2026-11-25T10:00:39+00:00"
-        }
-      ],
-      "top_terms": [
-        "photonics",
-        "beacon",
-        "emerges",
-        "stealth",
-        "foundry"
       ],
       "rank": 9,
       "trend": "flat",
@@ -621,7 +609,7 @@
         "Physics World（关键词过滤）"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-17T02:24:24.788231+00:00",
+      "latest_at": "2026-12-17T16:34:23.148220+00:00",
       "representative": {
         "title": "AI feature detection designed for routine microscopic inspection",
         "url": "https://www.laserfocusworld.com/detectors-imaging/article/55419964/leica-microsystems-gmbh-ai-feature-detection-designed-for-routine-microscopic-inspection",

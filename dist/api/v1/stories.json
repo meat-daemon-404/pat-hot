@@ -1,56 +1,87 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T02:24:24.788231+00:00",
+  "generatedAt": "2026-12-17T16:34:23.148220+00:00",
   "count": 10,
   "items": [
     {
-      "id": "da7b21634030",
-      "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
+      "id": "2c994f9283f0",
+      "title": "天孚通信2026年上半年净利润12.04亿元，同比增长33.92%",
       "status": "关注中",
-      "heat": 34.5,
-      "sourceCount": 1,
-      "signalCount": 3,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "heat": 42.0,
+      "sourceCount": 2,
+      "signalCount": 2,
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
-        "C114中国通信网_通信财经"
+        "C114中国通信网_通信财经",
+        "LEDinside 中文"
       ],
       "links": [
         {
-          "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
-          "url": "https://www.c114.com.cn/news/123/a1315966.html",
-          "source": "C114中国通信网_通信财经",
-          "score": 46.7,
-          "published_at": null
+          "title": "天孚通信：CPO配套产品已进入批量交付阶段",
+          "url": "https://www.ledinside.cn/news/20261217-63307.html",
+          "source": "LEDinside 中文",
+          "score": 69.5,
+          "published_at": "2026-12-17"
         },
         {
           "title": "天孚通信2026年上半年净利润12.04亿元，同比增长33.92%",
           "url": "https://www.c114.com.cn/news/123/a1315895.html",
           "source": "C114中国通信网_通信财经",
-          "score": 46.7,
-          "published_at": null
-        },
-        {
-          "title": "光库科技2026年上半年净利润1.48亿元，同比增长186.09%",
-          "url": "https://www.c114.com.cn/news/123/a1315809.html",
-          "source": "C114中国通信网_通信财经",
-          "score": 46.7,
+          "score": 48.1,
           "published_at": null
         }
       ],
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
       "digest": null,
       "digestTitle": null
     },
     {
-      "id": "331872909fde",
+      "id": "cb28319c64a2",
+      "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
+      "status": "关注中",
+      "heat": 42.0,
+      "sourceCount": 2,
+      "signalCount": 2,
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
+      "sources": [
+        "Laser Focus World",
+        "YouTube·Photonics Media"
+      ],
+      "links": [
+        {
+          "title": "Semiconductor Lasers Advance Quantum, Several Startups Emerging From Stealth",
+          "url": "https://www.youtube.com/watch?v=x8UYSJO129c",
+          "source": "YouTube·Photonics Media",
+          "score": 56.5,
+          "published_at": "2026-12-17T10:00:25+00:00"
+        },
+        {
+          "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
+          "url": "https://www.laserfocusworld.com/lasers-sources/article/55423809/beacon-photonics-emerges-from-stealth-with-foundry-made-chipscale-lasers",
+          "source": "Laser Focus World",
+          "score": 55.7,
+          "published_at": null
+        }
+      ],
+      "trend": "up",
+      "trendPct": 100.0,
+      "badges": [
+        "rising"
+      ],
+      "digest": null,
+      "digestTitle": null,
+      "llmScore": 37.5
+    },
+    {
+      "id": "08edb5f88a68",
       "title": "江西通信管理局党组传达学习贯彻全国信息通信监管工作座谈会精神",
       "status": "关注中",
       "heat": 34.5,
       "sourceCount": 1,
-      "signalCount": 5,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "signalCount": 4,
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "工信部要闻"
       ],
@@ -59,35 +90,28 @@
           "title": "江西通信管理局党组传达学习贯彻全国信息通信监管工作座谈会精神",
           "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_96e0943ad41b4128bcbc22d09c4b4458.html",
           "source": "工信部要闻",
-          "score": 56.8,
+          "score": 55.3,
           "published_at": null
         },
         {
           "title": "河南通信管理局传达学习全国信息通信监管工作座谈会精神",
           "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_deed2cb4a26a463d8ec14d5ade2b49a2.html",
           "source": "工信部要闻",
-          "score": 56.8,
+          "score": 55.3,
           "published_at": null
         },
         {
           "title": "湖北通信管理局召开党组（扩大）会议 传达学习全国信息通信监管工作座谈会精神",
           "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_9ad62a01c2244b1dbf426f28b3fd272a.html",
           "source": "工信部要闻",
-          "score": 56.8,
+          "score": 55.3,
           "published_at": null
         },
         {
           "title": "江苏通信管理局召开会议 传达学习全国信息通信监管工作座谈会精神",
           "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_995eb9ff42764e39a769c628ea27b8a7.html",
           "source": "工信部要闻",
-          "score": 56.8,
-          "published_at": null
-        },
-        {
-          "title": "广西通信管理局传达学习全国信息通信监管工作座谈会精神",
-          "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_5baf0e3791dc44c997bbccfd63c17f1e.html",
-          "source": "工信部要闻",
-          "score": 56.8,
+          "score": 55.3,
           "published_at": null
         }
       ],
@@ -104,7 +128,7 @@
       "heat": 24.5,
       "sourceCount": 2,
       "signalCount": 4,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "Laser Focus World",
         "YouTube·SPIETV"
@@ -135,7 +159,7 @@
           "title": "Get ready for Photonics West 2027!",
           "url": "https://www.laserfocusworld.com/resources/article/55417555/get-ready-for-photonics-west-2027",
           "source": "Laser Focus World",
-          "score": 60.2,
+          "score": 54.2,
           "published_at": null
         },
         {
@@ -150,7 +174,8 @@
       "trendPct": 0.0,
       "badges": [],
       "digest": null,
-      "digestTitle": null
+      "digestTitle": null,
+      "llmScore": 23.5
     },
     {
       "id": "5ecbce66c52f",
@@ -159,7 +184,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "Phys.org 物理新闻",
         "YouTube·Photonics Media"
@@ -169,14 +194,14 @@
           "title": "Researchers propose real-time laser control for 3D printing inside living tissue",
           "url": "https://phys.org/news/2026-12-real-laser-3d-tissue.html",
           "source": "Phys.org 物理新闻",
-          "score": 56.4,
+          "score": 56.0,
           "published_at": "2026-12-16T17:20:08+00:00"
         },
         {
           "title": "Researchers Add Heater to Boost Laser Beam Control",
           "url": "https://www.youtube.com/shorts/krf9PpbUCxI",
           "source": "YouTube·Photonics Media",
-          "score": 55.0,
+          "score": 54.6,
           "published_at": "2026-12-14T14:00:31+00:00"
         }
       ],
@@ -193,7 +218,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "C114中国通信网_通信财经",
         "COEMA 中国光电子行业协会"
@@ -214,8 +239,8 @@
           "published_at": "2026-11"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null
@@ -227,7 +252,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "IEEE Spectrum（关键词过滤）",
         "Laser Focus World"
@@ -244,7 +269,7 @@
           "title": "AI Is Giving Optical Computing Another Shot",
           "url": "https://spectrum.ieee.org/optical-computing-ai",
           "source": "IEEE Spectrum（关键词过滤）",
-          "score": 41.5,
+          "score": 41.2,
           "published_at": "2026-11-17T14:00:03+00:00"
         }
       ],
@@ -261,7 +286,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "Laser Focus World",
         "YouTube·Photonics Media"
@@ -271,7 +296,7 @@
           "title": "LLNL, Interia Enterprise Team Up on Next-Gen Fusion Laser",
           "url": "https://www.youtube.com/shorts/SR9SEiao9nM",
           "source": "YouTube·Photonics Media",
-          "score": 52.9,
+          "score": 52.5,
           "published_at": "2026-12-11T10:00:17+00:00"
         },
         {
@@ -295,7 +320,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "Laser Focus World",
         "YouTube·Photonics Media"
@@ -312,49 +337,8 @@
           "title": "Photonic Solutions for Quantum Computers - With Klea Dhimitri, Hamamatsu",
           "url": "https://www.youtube.com/watch?v=N2ijPa41nl8",
           "source": "YouTube·Photonics Media",
-          "score": 41.5,
+          "score": 41.1,
           "published_at": "2026-11-24T10:00:29+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "c3e0fac5a239",
-      "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
-      "sources": [
-        "Laser Focus World",
-        "YouTube·Photonics Media"
-      ],
-      "links": [
-        {
-          "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
-          "url": "https://www.laserfocusworld.com/lasers-sources/article/55423809/beacon-photonics-emerges-from-stealth-with-foundry-made-chipscale-lasers",
-          "source": "Laser Focus World",
-          "score": 57.2,
-          "published_at": null
-        },
-        {
-          "title": "Photonic Chip Sorts Partially Coherent Light into Clear, Discrete Beams",
-          "url": "https://www.youtube.com/shorts/TFgszS3-blg",
-          "source": "YouTube·Photonics Media",
-          "score": 49.7,
-          "published_at": "2026-12-04T10:00:34+00:00"
-        },
-        {
-          "title": "Thankful for Photonics!",
-          "url": "https://www.youtube.com/watch?v=yA_LBj3RbQw",
-          "source": "YouTube·Photonics Media",
-          "score": 43.7,
-          "published_at": "2026-11-25T10:00:39+00:00"
         }
       ],
       "trend": "flat",
@@ -370,7 +354,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "Laser Focus World",
         "Physics World（关键词过滤）"

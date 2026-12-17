@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T02:24:24.788231+00:00",
+  "generatedAt": "2026-12-17T16:34:23.148220+00:00",
   "count": 10,
   "items": [
     {
@@ -10,7 +10,7 @@
       "heat": 53.0,
       "sourceCount": 3,
       "signalCount": 3,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "New Scientist 物理",
@@ -21,45 +21,95 @@
           "title": "High-temperature superconductivity: A virtuous cooperation in 3-layer systems",
           "url": "https://phys.org/news/2026-12-high-temperature-superconductivity-virtuous-cooperation.html",
           "source": "Phys.org 物理新闻",
-          "score": 65.9,
+          "score": 65.5,
           "published_at": "2026-12-16T22:00:03+00:00"
         },
         {
           "title": "Superconductor discovered that works at highest temperature yet",
           "url": "https://www.newscientist.com/article/2604891-superconductor-discovered-that-works-at-highest-temperature-yet/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 物理",
-          "score": 65.7,
+          "score": 65.3,
           "published_at": "2026-12-16T16:00:00+00:00"
         },
         {
           "title": "Superconductors achieve temperature milestone after decades",
           "url": "https://www.nature.com/articles/d41586-026-04102-y",
           "source": "Nature Physics 学科聚合",
-          "score": 65.3,
+          "score": 64.9,
           "published_at": "2026-12-16T00:00:00+00:00"
         }
       ],
-      "trend": "up",
-      "trendPct": 26.2,
-      "badges": [
-        "rising"
-      ],
+      "trend": "flat",
+      "trendPct": 0.0,
+      "badges": [],
       "digest": null,
       "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/d41586-026-04102-y",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "llmScore": 51.0
     },
     {
-      "id": "cdc388406d9b",
-      "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
+      "id": "c7a212de725c",
+      "title": "Magnetism and superconductivity in 3D nanostructures grown by focused electron and ion beams",
+      "status": "发酵中",
+      "heat": 42.3,
+      "sourceCount": 3,
+      "signalCount": 4,
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
+      "sources": [
+        "Nature Physics 学科聚合",
+        "Nature 量子物理",
+        "Phys.org 物理新闻"
+      ],
+      "links": [
+        {
+          "title": "SuperSUN: A high-density source of ultracold neutrons for low-energy particle physics experiments",
+          "url": "https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html",
+          "source": "Phys.org 物理新闻",
+          "score": 68.5,
+          "published_at": "2026-12-16T23:00:03+00:00"
+        },
+        {
+          "title": "Magnetism and superconductivity in 3D nanostructures grown by focused electron and ion beams",
+          "url": "https://www.nature.com/articles/s42254-026-01014-8",
+          "source": "Nature Physics 学科聚合",
+          "score": 68.5,
+          "published_at": "2026-12-17T00:00:00+00:00"
+        },
+        {
+          "title": "Author Correction: Ultrahigh-power-density flexible piezoelectric energy harvester based on freestanding ferroelectric oxide thin films",
+          "url": "https://www.nature.com/articles/s41467-026-79814-w",
+          "source": "Nature Physics 学科聚合",
+          "score": 68.5,
+          "published_at": "2026-12-17T00:00:00+00:00"
+        },
+        {
+          "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+          "url": "https://www.nature.com/articles/s41567-026-03481-3",
+          "source": "Nature 量子物理",
+          "score": 59.2,
+          "published_at": "2026-12-03T00:00:00+00:00"
+        },
+        {
+          "title": "Near-perfect cerium oxide nanosheets assembled into ordered films conduct electricity far better",
+          "url": "https://phys.org/news/2026-12-cerium-oxide-nanosheets-electricity.html",
+          "source": "Phys.org 物理新闻",
+          "score": 41.1,
+          "published_at": "2026-12-16T21:50:01+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "3e5d4a8ed4e5",
+      "title": "Interplay of pressure, modulation, and disorder in the superconductivity of AuAgTe4",
       "status": "关注中",
       "heat": 42.0,
       "sourceCount": 2,
       "signalCount": 2,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Phys.org 物理新闻"
@@ -69,68 +119,65 @@
           "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
           "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html",
           "source": "Phys.org 物理新闻",
-          "score": 61.1,
+          "score": 60.7,
           "published_at": "2026-12-16T23:40:04+00:00"
         },
         {
-          "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
-          "url": "https://www.nature.com/articles/d41586-026-03861-y",
+          "title": "Interplay of pressure, modulation, and disorder in the superconductivity of AuAgTe4",
+          "url": "https://www.nature.com/articles/s41535-026-00967-4",
           "source": "Nature Physics 学科聚合",
-          "score": 60.4,
-          "published_at": "2026-12-16T00:00:00+00:00"
-        }
-      ],
-      "trend": "up",
-      "trendPct": 100.0,
-      "badges": [
-        "rising"
-      ],
-      "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/d41586-026-03861-y",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
-    },
-    {
-      "id": "0cdc7b5b1d28",
-      "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
-      "sources": [
-        "Nature 量子物理",
-        "Phys.org 物理新闻"
-      ],
-      "links": [
-        {
-          "title": "SuperSUN: A high-density source of ultracold neutrons for low-energy particle physics experiments",
-          "url": "https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html",
-          "source": "Phys.org 物理新闻",
-          "score": 61.1,
-          "published_at": "2026-12-16T23:00:03+00:00"
-        },
-        {
-          "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
-          "url": "https://www.nature.com/articles/s41567-026-03481-3",
-          "source": "Nature 量子物理",
-          "score": 51.8,
-          "published_at": "2026-12-03T00:00:00+00:00"
+          "score": 60.7,
+          "published_at": "2026-12-17T00:00:00+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s41567-026-03481-3",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digestTitle": null
+    },
+    {
+      "id": "0cbdaff660bc",
+      "title": "New research shows a neutrino laser is impossible",
+      "status": "关注中",
+      "heat": 24.5,
+      "sourceCount": 2,
+      "signalCount": 2,
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
+      "sources": [
+        "MIT News 物理",
+        "Phys.org 物理新闻"
+      ],
+      "links": [
+        {
+          "title": "New research shows a neutrino laser is impossible",
+          "url": "https://news.mit.edu/2026/new-research-shows-neutrino-laser-impossible-0902",
+          "source": "MIT News 物理",
+          "score": 42.7,
+          "published_at": "2026-09-02T14:00:00+00:00"
+        },
+        {
+          "title": "New research shows quantum contextuality on large scale",
+          "url": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html",
+          "source": "Phys.org 物理新闻",
+          "score": 37.6,
+          "published_at": "2026-12-17T14:40:03+00:00"
+        },
+        {
+          "title": "Researchers propose real-time laser control for 3D printing inside living tissue",
+          "url": "https://phys.org/news/2026-12-real-laser-3d-tissue.html",
+          "source": "Phys.org 物理新闻",
+          "score": 37.2,
+          "published_at": "2026-12-16T17:20:08+00:00"
+        }
+      ],
+      "trend": "up",
+      "trendPct": 16.7,
+      "badges": [
+        "rising"
+      ],
+      "digest": null,
+      "digestTitle": null
     },
     {
       "id": "b0a0676e9633",
@@ -139,7 +186,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "MIT News 物理",
         "Phys.org 物理新闻"
@@ -149,7 +196,7 @@
           "title": "Frontier supercomputer shines new light on the secret to self-heating fusion plasma",
           "url": "https://phys.org/news/2026-12-frontier-supercomputer-secret-fusion-plasma.html",
           "source": "Phys.org 物理新闻",
-          "score": 61.0,
+          "score": 60.6,
           "published_at": "2026-12-16T20:40:01+00:00"
         },
         {
@@ -160,8 +207,8 @@
           "published_at": "2026-11-05T16:20:00+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null
@@ -173,7 +220,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "Nature 量子物理",
         "Phys.org 物理新闻"
@@ -183,54 +230,15 @@
           "title": "Quantum automated learning",
           "url": "https://www.nature.com/articles/s41467-026-79780-3",
           "source": "Nature 量子物理",
-          "score": 51.8,
+          "score": 51.4,
           "published_at": "2026-12-03T00:00:00+00:00"
         },
         {
           "title": "Rapid, automated cooling system speeds neutron experiments",
           "url": "https://phys.org/news/2026-12-rapid-automated-cooling-neutron.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.6,
+          "score": 36.3,
           "published_at": "2026-12-16T18:50:04+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s41467-026-79780-3",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
-    },
-    {
-      "id": "9a16baad9efe",
-      "title": "New research shows a neutrino laser is impossible",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
-      "sources": [
-        "MIT News 物理",
-        "Phys.org 物理新闻"
-      ],
-      "links": [
-        {
-          "title": "New research shows a neutrino laser is impossible",
-          "url": "https://news.mit.edu/2026/new-research-shows-neutrino-laser-impossible-0902",
-          "source": "MIT News 物理",
-          "score": 41.2,
-          "published_at": "2026-09-02T14:00:00+00:00"
-        },
-        {
-          "title": "Researchers propose real-time laser control for 3D printing inside living tissue",
-          "url": "https://phys.org/news/2026-12-real-laser-3d-tissue.html",
-          "source": "Phys.org 物理新闻",
-          "score": 36.5,
-          "published_at": "2026-12-16T17:20:08+00:00"
         }
       ],
       "trend": "flat",
@@ -240,13 +248,48 @@
       "digestTitle": null
     },
     {
-      "id": "a4664136111e",
+      "id": "7515c6d62702",
+      "title": "From Earth, a new view of the universe",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
+      "sources": [
+        "MIT News 物理",
+        "Nature Physics 学科聚合"
+      ],
+      "links": [
+        {
+          "title": "Orbital differentiation in a rare earth ion near half filling",
+          "url": "https://www.nature.com/articles/s41598-026-78151-8",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.7,
+          "published_at": "2026-12-17T00:00:00+00:00"
+        },
+        {
+          "title": "From Earth, a new view of the universe",
+          "url": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
+          "source": "MIT News 物理",
+          "score": 57.2,
+          "published_at": "2026-12-11T18:55:00+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null,
+      "llmScore": 28.0
+    },
+    {
+      "id": "d0d807fa6fb2",
       "title": "Transverse orbital angular momentum of twisted spatiotemporal optical vortex random beams",
       "status": "关注中",
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Nature 量子物理"
@@ -256,27 +299,22 @@
           "title": "Transverse orbital angular momentum of twisted spatiotemporal optical vortex random beams",
           "url": "https://www.nature.com/articles/s41598-026-72337-w",
           "source": "Nature Physics 学科聚合",
-          "score": 61.1,
+          "score": 60.7,
           "published_at": "2026-12-17T00:00:00+00:00"
         },
         {
-          "title": "Entangled photons digitize optical phase",
-          "url": "https://www.nature.com/articles/s41566-026-02061-4",
+          "title": "Optically addressable molecular spin ensembles on two-dimensional hexagonal boron nitride",
+          "url": "https://www.nature.com/articles/s41565-026-02321-y",
           "source": "Nature 量子物理",
-          "score": 49.8,
-          "published_at": "2026-11-30T00:00:00+00:00"
+          "score": 55.4,
+          "published_at": "2026-12-09T00:00:00+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s41598-026-72337-w",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digestTitle": null
     },
     {
       "id": "64d385bf0d84",
@@ -285,7 +323,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Nature 量子物理"
@@ -295,14 +333,14 @@
           "title": "Author Correction: Phonon Hall viscosity and the intrinsic thermal Hall effect of α-RuCl3",
           "url": "https://www.nature.com/articles/s41586-026-11526-z",
           "source": "Nature Physics 学科聚合",
-          "score": 60.4,
+          "score": 60.0,
           "published_at": "2026-12-16T00:00:00+00:00"
         },
         {
           "title": "Author Correction: Topological rejection of noise by quantum skyrmions",
           "url": "https://www.nature.com/articles/s41467-026-80004-x",
           "source": "Nature 量子物理",
-          "score": 51.8,
+          "score": 51.4,
           "published_at": "2026-12-03T00:00:00+00:00"
         }
       ],
@@ -310,12 +348,7 @@
       "trendPct": 0.0,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s41586-026-11526-z",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digestTitle": null
     },
     {
       "id": "fb1f6db4a50d",
@@ -324,7 +357,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
+      "latestAt": "2026-12-17T16:34:23.148220+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "New Scientist 物理"
@@ -334,14 +367,14 @@
           "title": "Adaptive quantum-classical scheduling reduces makespan in distributed systems",
           "url": "https://www.nature.com/articles/s41598-026-83545-9",
           "source": "Nature Physics 学科聚合",
-          "score": 60.4,
+          "score": 60.0,
           "published_at": "2026-12-16T00:00:00+00:00"
         },
         {
           "title": "Quantum and classical physics may not be that different, after all",
           "url": "https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 物理",
-          "score": 32.9,
+          "score": 32.7,
           "published_at": "2026-12-07T15:00:00+00:00"
         }
       ],
@@ -349,51 +382,7 @@
       "trendPct": 0.0,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s41598-026-83545-9",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
-    },
-    {
-      "id": "112479762bb3",
-      "title": "DIVIDE: a framework for learning from independent multi-mechanism data using deep encoders and Gaussian processes",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-17T02:24:24.788231+00:00",
-      "sources": [
-        "Nature Physics 学科聚合",
-        "Nature 量子物理"
-      ],
-      "links": [
-        {
-          "title": "DIVIDE: a framework for learning from independent multi-mechanism data using deep encoders and Gaussian processes",
-          "url": "https://www.nature.com/articles/s41524-026-02264-x",
-          "source": "Nature Physics 学科聚合",
-          "score": 60.4,
-          "published_at": "2026-12-16T00:00:00+00:00"
-        },
-        {
-          "title": "Discovering quantum phenomena with interpretable machine learning",
-          "url": "https://www.nature.com/articles/s42005-026-02977-x",
-          "source": "Nature 量子物理",
-          "score": 56.4,
-          "published_at": "2026-12-10T00:00:00+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s41524-026-02264-x",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digestTitle": null
     }
   ]
 }

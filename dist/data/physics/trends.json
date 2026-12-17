@@ -1,62 +1,74 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T02:24:24.788231+00:00",
-  "weekStart": "2026-12-11",
+  "generatedAt": "2026-12-17T16:34:23.148220+00:00",
+  "weekStart": "2026-12-12",
   "windowDays": 7,
-  "windowStart": "2026-12-11",
-  "windowEnd": "2026-12-17",
-  "prevStart": "2026-12-04",
-  "prevEnd": "2026-12-10",
+  "windowStart": "2026-12-12",
+  "windowEnd": "2026-12-18",
+  "prevStart": "2026-12-05",
+  "prevEnd": "2026-12-11",
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 2405.5,
-      "lastWeek": 677.4,
-      "deltaPct": 255.1
+      "thisWeek": 2579.2,
+      "lastWeek": 729.7,
+      "deltaPct": 253.5
     },
     {
       "category": "其他",
-      "thisWeek": 1391.8,
-      "lastWeek": 146.2,
-      "deltaPct": 852.0
+      "thisWeek": 1184.8,
+      "lastWeek": 374.0,
+      "deltaPct": 216.8
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 833.2,
+      "thisWeek": 1023.2,
       "lastWeek": 0,
       "deltaPct": 100.0
     },
     {
       "category": "等离子体",
-      "thisWeek": 171.3,
-      "lastWeek": 0,
-      "deltaPct": 100.0
+      "thisWeek": 121.0,
+      "lastWeek": 49.9,
+      "deltaPct": 142.5
     },
     {
       "category": "量子信息与计算",
-      "thisWeek": 170.2,
-      "lastWeek": 167.0,
-      "deltaPct": 1.9
+      "thisWeek": 111.1,
+      "lastWeek": 171.7,
+      "deltaPct": -35.3
     },
     {
       "category": "高能与粒子物理",
-      "thisWeek": 110.7,
-      "lastWeek": 0,
-      "deltaPct": 100.0
+      "thisWeek": 68.5,
+      "lastWeek": 49.6,
+      "deltaPct": 38.1
     }
   ],
   "newTopics": [
     {
+      "topic_id": "c7a212de725c",
+      "title": "Magnetism and superconductivity in 3D nanostructures grown by focused electron and ion beams",
+      "score": 246.6,
+      "days": 1
+    },
+    {
       "topic_id": "99c87579981f",
       "title": "Superconductors achieve temperature milestone after decades",
-      "score": 196.9,
+      "score": 196.1,
       "days": 2
     },
     {
-      "topic_id": "cdc388406d9b",
-      "title": "Superconductivity around 0 °C observed in ultra-high-pressure experiments",
-      "score": 115.5,
-      "days": 2
+      "topic_id": "3e5d4a8ed4e5",
+      "title": "Interplay of pressure, modulation, and disorder in the superconductivity of AuAgTe4",
+      "score": 115.3,
+      "days": 1
+    },
+    {
+      "topic_id": "25cf26225063",
+      "title": "Fluctuation engineering in cavity quantum materials",
+      "score": 114.8,
+      "days": 1
     },
     {
       "topic_id": "62974bd45649",
@@ -89,21 +101,9 @@
       "days": 1
     },
     {
-      "topic_id": "2c15f2757c30",
-      "title": "Magnetic field estimation using Gaussian process regression for interactive wireless power system design",
-      "score": 96.0,
-      "days": 2
-    },
-    {
-      "topic_id": "40457e4d0225",
-      "title": "Topological-defect-mediated glass-like viscoelastic arrest in a quasi-two-dimensional crystal",
-      "score": 68.1,
-      "days": 1
-    },
-    {
-      "topic_id": "682b409e83b9",
-      "title": "Reflections on the work of J. J. Thomson, who discovered electrons",
-      "score": 61.9,
+      "topic_id": "0cbdaff660bc",
+      "title": "New research shows a neutrino laser is impossible",
+      "score": 74.8,
       "days": 1
     }
   ],

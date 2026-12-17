@@ -1,54 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T02:24:24.788231+00:00",
-  "weekStart": "2026-12-11",
+  "generatedAt": "2026-12-17T16:34:23.148220+00:00",
+  "weekStart": "2026-12-12",
   "windowDays": 7,
-  "windowStart": "2026-12-11",
-  "windowEnd": "2026-12-17",
-  "prevStart": "2026-12-04",
-  "prevEnd": "2026-12-10",
+  "windowStart": "2026-12-12",
+  "windowEnd": "2026-12-18",
+  "prevStart": "2026-12-05",
+  "prevEnd": "2026-12-11",
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 1886.3,
-      "lastWeek": 700.6,
-      "deltaPct": 169.2
-    },
-    {
-      "category": "深空探测",
-      "thisWeek": 1477.3,
-      "lastWeek": 220.0,
-      "deltaPct": 571.5
+      "thisWeek": 1894.6,
+      "lastWeek": 620.4,
+      "deltaPct": 205.4
     },
     {
       "category": "其他",
-      "thisWeek": 1436.6,
-      "lastWeek": 127.4,
-      "deltaPct": 1027.6
+      "thisWeek": 1264.8,
+      "lastWeek": 402.0,
+      "deltaPct": 214.6
+    },
+    {
+      "category": "深空探测",
+      "thisWeek": 1114.7,
+      "lastWeek": 654.5,
+      "deltaPct": 70.3
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 905.1,
-      "lastWeek": 230.5,
-      "deltaPct": 292.7
+      "thisWeek": 806.9,
+      "lastWeek": 395.6,
+      "deltaPct": 104.0
     },
     {
       "category": "星系与宇宙学",
-      "thisWeek": 409.6,
-      "lastWeek": 58.4,
-      "deltaPct": 601.4
+      "thisWeek": 282.3,
+      "lastWeek": 185.7,
+      "deltaPct": 52.0
     },
     {
       "category": "系外行星",
-      "thisWeek": 279.0,
-      "lastWeek": 47.2,
-      "deltaPct": 491.1
+      "thisWeek": 224.4,
+      "lastWeek": 96.5,
+      "deltaPct": 132.5
     },
     {
       "category": "太阳与空间物理",
-      "thisWeek": 198.7,
+      "thisWeek": 193.1,
       "lastWeek": 49.1,
-      "deltaPct": 304.7
+      "deltaPct": 293.3
     },
     {
       "category": "引力波",
@@ -59,12 +59,6 @@
   ],
   "newTopics": [
     {
-      "topic_id": "eb32797427a0",
-      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-      "score": 306.6,
-      "days": 2
-    },
-    {
       "topic_id": "8efbd78c93bb",
       "title": "Basic Object Motion",
       "score": 237.2,
@@ -73,32 +67,20 @@
     {
       "topic_id": "36757798a933",
       "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "score": 170.3,
+      "score": 235.9,
       "days": 2
     },
     {
-      "topic_id": "63f63b3a80b3",
-      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
-      "score": 161.7,
+      "topic_id": "eb32797427a0",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "score": 152.8,
       "days": 1
     },
     {
-      "topic_id": "35053b8a305d",
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-      "score": 160.1,
-      "days": 3
-    },
-    {
-      "topic_id": "4c5ca431851a",
-      "title": "The Sky Today on Sunday, December 13: Jupiter stands still",
-      "score": 128.3,
-      "days": 3
-    },
-    {
-      "topic_id": "8e7c5c5c33ae",
-      "title": "ALMA Data Suggests Black Holes May Not Supress Star Formation After All",
-      "score": 119.9,
-      "days": 2
+      "topic_id": "8441d61044a2",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "score": 143.2,
+      "days": 1
     },
     {
       "topic_id": "d995102510e7",
@@ -107,16 +89,34 @@
       "days": 1
     },
     {
-      "topic_id": "5cec98a9285c",
-      "title": "Firing harpoons into a moon crater could build a giant radio telescope",
-      "score": 118.0,
-      "days": 1
-    },
-    {
       "topic_id": "395f152f15c4",
       "title": "Is it possible to see meteors on Mars?",
       "score": 114.6,
       "days": 1
+    },
+    {
+      "topic_id": "c0c452f2ecad",
+      "title": "A massive galaxy cluster discovered in the early universe sets a new distance record",
+      "score": 114.5,
+      "days": 1
+    },
+    {
+      "topic_id": "ba78231d9621",
+      "title": "Aircraft Motion – Newton’s first law",
+      "score": 112.6,
+      "days": 1
+    },
+    {
+      "topic_id": "f7d3f3abff5d",
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "score": 99.3,
+      "days": 1
+    },
+    {
+      "topic_id": "306c181d22d4",
+      "title": "Sensitive radio observations detect aromatic chemistry in an accreting prestellar core",
+      "score": 99.1,
+      "days": 2
     }
   ],
   "sustainedTopics": [
