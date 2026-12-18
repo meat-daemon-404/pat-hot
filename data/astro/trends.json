@@ -1,79 +1,67 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T01:32:06.352791+00:00",
-  "weekStart": "2026-12-12",
+  "generatedAt": "2026-12-18T16:16:03.990793+00:00",
+  "weekStart": "2026-12-13",
   "windowDays": 7,
-  "windowStart": "2026-12-12",
-  "windowEnd": "2026-12-18",
-  "prevStart": "2026-12-05",
-  "prevEnd": "2026-12-11",
+  "windowStart": "2026-12-13",
+  "windowEnd": "2026-12-19",
+  "prevStart": "2026-12-06",
+  "prevEnd": "2026-12-12",
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 2046.7,
-      "lastWeek": 620.4,
-      "deltaPct": 229.9
+      "thisWeek": 1851.4,
+      "lastWeek": 1081.6,
+      "deltaPct": 71.2
     },
     {
       "category": "其他",
-      "thisWeek": 1453.4,
-      "lastWeek": 402.0,
-      "deltaPct": 261.5
+      "thisWeek": 1414.3,
+      "lastWeek": 562.9,
+      "deltaPct": 151.3
     },
     {
       "category": "深空探测",
-      "thisWeek": 1413.9,
-      "lastWeek": 654.5,
-      "deltaPct": 116.0
+      "thisWeek": 1304.3,
+      "lastWeek": 915.1,
+      "deltaPct": 42.5
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 917.9,
+      "thisWeek": 975.4,
       "lastWeek": 395.6,
-      "deltaPct": 132.0
-    },
-    {
-      "category": "星系与宇宙学",
-      "thisWeek": 282.3,
-      "lastWeek": 185.7,
-      "deltaPct": 52.0
+      "deltaPct": 146.6
     },
     {
       "category": "太阳与空间物理",
-      "thisWeek": 248.6,
+      "thisWeek": 293.3,
       "lastWeek": 49.1,
-      "deltaPct": 406.3
+      "deltaPct": 497.4
     },
     {
       "category": "系外行星",
-      "thisWeek": 221.7,
+      "thisWeek": 218.3,
       "lastWeek": 96.5,
-      "deltaPct": 129.7
+      "deltaPct": 126.2
+    },
+    {
+      "category": "星系与宇宙学",
+      "thisWeek": 162.8,
+      "lastWeek": 305.2,
+      "deltaPct": -46.7
     },
     {
       "category": "引力波",
-      "thisWeek": 119.8,
+      "thisWeek": 119.4,
       "lastWeek": 0,
       "deltaPct": 100.0
     }
   ],
   "newTopics": [
     {
-      "topic_id": "8efbd78c93bb",
-      "title": "Basic Object Motion",
-      "score": 237.2,
-      "days": 1
-    },
-    {
       "topic_id": "36757798a933",
       "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
       "score": 235.5,
-      "days": 2
-    },
-    {
-      "topic_id": "8b17cfe78f66",
-      "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
-      "score": 206.0,
       "days": 2
     },
     {
@@ -83,16 +71,16 @@
       "days": 1
     },
     {
-      "topic_id": "746392094185",
-      "title": "This Moon rock could be long-sought piece of lunar mantle",
-      "score": 121.5,
-      "days": 2
+      "topic_id": "3e3b5de41395",
+      "title": "The Sky Today on Friday, December 18: Titan scoots south of Saturn",
+      "score": 140.7,
+      "days": 1
     },
     {
-      "topic_id": "d995102510e7",
-      "title": "Roman's detailed view of a changing galaxy",
-      "score": 119.5,
-      "days": 1
+      "topic_id": "746392094185",
+      "title": "This Moon rock could be long-sought piece of lunar mantle",
+      "score": 121.1,
+      "days": 2
     },
     {
       "topic_id": "395f152f15c4",
@@ -107,15 +95,27 @@
       "days": 1
     },
     {
-      "topic_id": "ba78231d9621",
-      "title": "Aircraft Motion – Newton’s first law",
-      "score": 112.6,
-      "days": 1
-    },
-    {
       "topic_id": "f7d3f3abff5d",
       "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
       "score": 99.3,
+      "days": 1
+    },
+    {
+      "topic_id": "306c181d22d4",
+      "title": "Sensitive radio observations detect aromatic chemistry in an accreting prestellar core",
+      "score": 98.9,
+      "days": 2
+    },
+    {
+      "topic_id": "c459343a060c",
+      "title": "Semiconductor technology heads into space aboard new European weather satellite",
+      "score": 72.5,
+      "days": 2
+    },
+    {
+      "topic_id": "24c1f07c124f",
+      "title": "Hubble reveals the darker side of star formation",
+      "score": 70.8,
       "days": 1
     }
   ],

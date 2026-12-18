@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T01:32:06.352791+00:00",
+  "generatedAt": "2026-12-18T16:16:03.990793+00:00",
   "channel": "tech",
   "count": 8,
   "items": [
+    {
+      "id": "c27deda01bc3",
+      "title": "Three-dimensional perovskite integration for monolithic vertically stacked optoelectronic devices",
+      "channel": "tech",
+      "source": "Nature Photonics",
+      "url": "https://www.nature.com/articles/s41566-026-02064-1",
+      "doi": "10.1038/s41566-026-02064-1",
+      "arxiv": null,
+      "via": "feed_text",
+      "confidence": "verified",
+      "category": "科研进展",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "selected": true
+    },
     {
       "id": "af7617674c24",
       "title": "Non-reciprocal quantum photon-pair source with chiral ferroelectric nematics",
@@ -100,20 +114,6 @@
       "confidence": "verified",
       "category": "光电芯片与半导体",
       "published_at": "2026-12-02T00:00:00+00:00",
-      "selected": false
-    },
-    {
-      "id": "49343a52f288",
-      "title": "Polarimetric LiDAR from a telecom modem",
-      "channel": "tech",
-      "source": "Nature Photonics",
-      "url": "https://www.nature.com/articles/s41566-026-02062-3",
-      "doi": "10.1038/s41566-026-02062-3",
-      "arxiv": null,
-      "via": "feed_text",
-      "confidence": "verified",
-      "category": "光传感与激光雷达",
-      "published_at": "2026-11-30T00:00:00+00:00",
       "selected": false
     }
   ]

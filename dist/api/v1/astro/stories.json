@@ -1,41 +1,56 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T01:32:06.352791+00:00",
+  "generatedAt": "2026-12-18T16:16:03.990793+00:00",
   "count": 10,
   "items": [
     {
-      "id": "08919439b2d8",
-      "title": "100 new gravitational signals from LIGO, Virgo, and KAGRA challenge our understanding of the universe",
+      "id": "3e3b5de41395",
+      "title": "The Sky Today on Friday, December 18: Titan scoots south of Saturn",
       "status": "关注中",
-      "heat": 42.0,
+      "heat": 45.5,
       "sourceCount": 2,
-      "signalCount": 2,
-      "latestAt": "2026-12-18T01:32:06.352791+00:00",
+      "signalCount": 4,
+      "latestAt": "2026-12-18T16:16:03.990793+00:00",
       "sources": [
-        "LIGO",
+        "Astronomy Magazine",
         "Phys.org 太空新闻"
       ],
       "links": [
         {
-          "title": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals",
-          "url": "https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html",
-          "source": "Phys.org 太空新闻",
-          "score": 60.9,
-          "published_at": "2026-12-17T17:20:06+00:00"
+          "title": "The Sky Today on Friday, December 18: Titan scoots south of Saturn",
+          "url": "https://www.astronomy.com/observing/the-sky-today-friday-december-18-2026/",
+          "source": "Astronomy Magazine",
+          "score": 64.0,
+          "published_at": "2026-12-18T09:00:00+00:00"
         },
         {
-          "title": "100 new gravitational signals from LIGO, Virgo, and KAGRA challenge our understanding of the universe",
-          "url": "https://ligo.org/100-new-gravitational-signals-from-ligo-virgo-and-kagra-challenge-our-understanding-of-the-universe/",
-          "source": "LIGO",
-          "score": 60.1,
-          "published_at": "2026-12-16T11:00:18+00:00"
+          "title": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there",
+          "url": "https://phys.org/news/2026-12-peak-darkness-winter-solstice-monday.html",
+          "source": "Phys.org 太空新闻",
+          "score": 38.4,
+          "published_at": "2026-12-18T10:20:01+00:00"
+        },
+        {
+          "title": "The Sky This Week from December 18 to 25: The winter solstice",
+          "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/",
+          "source": "Astronomy Magazine",
+          "score": 38.3,
+          "published_at": "2026-12-18T06:00:00+00:00"
+        },
+        {
+          "title": "The Sky Today on Thursday, December 17: The Charioteer’s brightest cluster",
+          "url": "https://www.astronomy.com/observing/the-sky-today-thursday-december-17-2026/",
+          "source": "Astronomy Magazine",
+          "score": 38.0,
+          "published_at": "2026-12-17T09:00:00+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
       "digest": null,
-      "digestTitle": null
+      "digestTitle": null,
+      "llmScore": 11.0
     },
     {
       "id": "746392094185",
@@ -44,7 +59,7 @@
       "heat": 42.0,
       "sourceCount": 2,
       "signalCount": 2,
-      "latestAt": "2026-12-18T01:32:06.352791+00:00",
+      "latestAt": "2026-12-18T16:16:03.990793+00:00",
       "sources": [
         "Nature 天文和天体物理",
         "New Scientist 太空"
@@ -54,85 +69,25 @@
           "title": "Japan’s moon lander has found a rock from the lunar mantle for the first time",
           "url": "https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 太空",
-          "score": 61.0,
+          "score": 60.6,
           "published_at": "2026-12-17T19:00:00+00:00"
         },
         {
           "title": "This Moon rock could be long-sought piece of lunar mantle",
           "url": "https://www.nature.com/articles/d41586-026-04158-w",
           "source": "Nature 天文和天体物理",
-          "score": 60.5,
+          "score": 60.0,
           "published_at": "2026-12-17T00:00:00+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null,
+      "llmScore": 22.5,
       "refs": {
         "doi": "10.1038/d41586-026-04158-w",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
-    },
-    {
-      "id": "8b17cfe78f66",
-      "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
-      "status": "发酵中",
-      "heat": 38.8,
-      "sourceCount": 3,
-      "signalCount": 3,
-      "latestAt": "2026-12-18T01:32:06.352791+00:00",
-      "sources": [
-        "Nature 天文和天体物理",
-        "Phys.org 太空新闻",
-        "Universe Today"
-      ],
-      "links": [
-        {
-          "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
-          "url": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
-          "source": "Phys.org 太空新闻",
-          "score": 69.0,
-          "published_at": "2026-12-18T00:40:06+00:00"
-        },
-        {
-          "title": "Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search",
-          "url": "https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
-          "source": "Universe Today",
-          "score": 68.9,
-          "published_at": "2026-12-17T22:08:52+00:00"
-        },
-        {
-          "title": "Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint",
-          "url": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html",
-          "source": "Phys.org 太空新闻",
-          "score": 68.1,
-          "published_at": "2026-12-16T16:00:28+00:00"
-        },
-        {
-          "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
-          "url": "https://www.nature.com/articles/d41586-026-03857-8",
-          "source": "Nature 天文和天体物理",
-          "score": 67.6,
-          "published_at": "2026-12-16T00:00:00+00:00"
-        },
-        {
-          "title": "Spectral observations of Earth as a habitable exoplanet analogue",
-          "url": "https://www.nature.com/articles/s41586-026-11395-6",
-          "source": "Nature 天文和天体物理",
-          "score": 67.6,
-          "published_at": "2026-12-16T00:00:00+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/d41586-026-03857-8",
         "via": "self_meta",
         "confidence": "verified"
       }
@@ -144,7 +99,7 @@
       "heat": 35.3,
       "sourceCount": 3,
       "signalCount": 2,
-      "latestAt": "2026-12-18T01:32:06.352791+00:00",
+      "latestAt": "2026-12-18T16:16:03.990793+00:00",
       "sources": [
         "Astronomy Magazine",
         "Phys.org 太空新闻",
@@ -155,29 +110,76 @@
           "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
           "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
           "source": "Astronomy Magazine",
-          "score": 65.6,
+          "score": 65.2,
           "published_at": "2026-12-17T13:04:28+00:00"
         },
         {
           "title": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
           "url": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon",
           "source": "Universe Today",
-          "score": 64.5,
+          "score": 64.1,
           "published_at": "2026-12-15T19:42:00+00:00"
         },
         {
           "title": "Before you wish on a star, check out December's supermoon",
           "url": "https://phys.org/news/2026-12-star-december-supermoon.html",
           "source": "Phys.org 太空新闻",
-          "score": 39.2,
+          "score": 38.9,
           "published_at": "2026-12-17T00:40:06+00:00"
         }
       ],
-      "trend": "down",
-      "trendPct": -33.4,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
-      "digestTitle": null
+      "digestTitle": null,
+      "llmScore": 12.0
+    },
+    {
+      "id": "38e45c03bf24",
+      "title": "Light from a lonely planet hints at a trio of exomoons",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-18T16:16:03.990793+00:00",
+      "sources": [
+        "Nature 天文和天体物理",
+        "Phys.org 太空新闻"
+      ],
+      "links": [
+        {
+          "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
+          "url": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
+          "source": "Phys.org 太空新闻",
+          "score": 62.2,
+          "published_at": "2026-12-18T00:40:06+00:00"
+        },
+        {
+          "title": "Light from a lonely planet hints at a trio of exomoons",
+          "url": "https://www.nature.com/articles/d41586-026-04075-y",
+          "source": "Nature 天文和天体物理",
+          "score": 60.9,
+          "published_at": "2026-12-16T00:00:00+00:00"
+        },
+        {
+          "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
+          "url": "https://www.nature.com/articles/d41586-026-03857-8",
+          "source": "Nature 天文和天体物理",
+          "score": 60.9,
+          "published_at": "2026-12-16T00:00:00+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null,
+      "refs": {
+        "doi": "10.1038/d41586-026-04075-y",
+        "via": "self_meta",
+        "confidence": "verified"
+      }
     },
     {
       "id": "2b8704767d06",
@@ -186,7 +188,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-18T01:32:06.352791+00:00",
+      "latestAt": "2026-12-18T16:16:03.990793+00:00",
       "sources": [
         "New Scientist 太空",
         "Phys.org 太空新闻"
@@ -196,19 +198,19 @@
           "title": "A black hole with a smooth center can still be unstable inside at its inner horizon",
           "url": "https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html",
           "source": "Phys.org 太空新闻",
-          "score": 61.1,
+          "score": 60.7,
           "published_at": "2026-12-17T23:00:01+00:00"
         },
         {
           "title": "The smallest thing in the universe could be a black hole",
           "url": "https://www.newscientist.com/article/2604035-the-smallest-thing-in-the-universe-could-be-a-black-hole/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 太空",
-          "score": 59.4,
+          "score": 59.0,
           "published_at": "2026-12-15T09:00:00+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null
@@ -220,7 +222,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-18T01:32:06.352791+00:00",
+      "latestAt": "2026-12-18T16:16:03.990793+00:00",
       "sources": [
         "MIT News 太空探索",
         "Phys.org 太空新闻"
@@ -230,7 +232,7 @@
           "title": "Let that zinc in: How the moon may have lost its light elements without a giant impact",
           "url": "https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html",
           "source": "Phys.org 太空新闻",
-          "score": 61.1,
+          "score": 60.7,
           "published_at": "2026-12-17T22:20:03+00:00"
         },
         {
@@ -241,8 +243,8 @@
           "published_at": "2024-08-02T18:00:00+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null
@@ -254,7 +256,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-18T01:32:06.352791+00:00",
+      "latestAt": "2026-12-18T16:16:03.990793+00:00",
       "sources": [
         "Nature 天文和天体物理",
         "Phys.org 太空新闻"
@@ -264,15 +266,90 @@
           "title": "Extending the pulsar radio population through quantum vacuum Cherenkov emission",
           "url": "https://www.nature.com/articles/s42005-026-02967-z",
           "source": "Nature 天文和天体物理",
-          "score": 59.1,
+          "score": 58.7,
           "published_at": "2026-12-15T00:00:00+00:00"
         },
         {
           "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
           "url": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
           "source": "Phys.org 太空新闻",
-          "score": 36.6,
+          "score": 36.4,
           "published_at": "2026-12-17T22:10:01+00:00"
+        }
+      ],
+      "trend": "flat",
+      "trendPct": 0.0,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null,
+      "llmScore": 12.0,
+      "refs": {
+        "doi": "10.1038/s42005-026-02967-z",
+        "via": "self_meta",
+        "confidence": "verified"
+      }
+    },
+    {
+      "id": "08919439b2d8",
+      "title": "100 new gravitational signals from LIGO, Virgo, and KAGRA challenge our understanding of the universe",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-18T16:16:03.990793+00:00",
+      "sources": [
+        "LIGO",
+        "Phys.org 太空新闻"
+      ],
+      "links": [
+        {
+          "title": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals",
+          "url": "https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html",
+          "source": "Phys.org 太空新闻",
+          "score": 60.5,
+          "published_at": "2026-12-17T17:20:06+00:00"
+        },
+        {
+          "title": "100 new gravitational signals from LIGO, Virgo, and KAGRA challenge our understanding of the universe",
+          "url": "https://ligo.org/100-new-gravitational-signals-from-ligo-virgo-and-kagra-challenge-our-understanding-of-the-universe/",
+          "source": "LIGO",
+          "score": 59.7,
+          "published_at": "2026-12-16T11:00:18+00:00"
+        }
+      ],
+      "trend": "down",
+      "trendPct": -50.0,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null,
+      "llmScore": 58.0
+    },
+    {
+      "id": "6d60a8791d04",
+      "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-18T16:16:03.990793+00:00",
+      "sources": [
+        "Nature 天文和天体物理",
+        "Phys.org 太空新闻"
+      ],
+      "links": [
+        {
+          "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+          "url": "https://www.nature.com/articles/d41586-026-03733-5",
+          "source": "Nature 天文和天体物理",
+          "score": 53.4,
+          "published_at": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "title": "NASA's Hubble catches an exploding star",
+          "url": "https://phys.org/news/2026-12-nasa-hubble-star.html",
+          "source": "Phys.org 太空新闻",
+          "score": 36.0,
+          "published_at": "2026-12-16T21:00:07+00:00"
         }
       ],
       "trend": "new",
@@ -281,78 +358,10 @@
       "digest": null,
       "digestTitle": null,
       "refs": {
-        "doi": "10.1038/s42005-026-02967-z",
+        "doi": "10.1038/d41586-026-03733-5",
         "via": "self_meta",
         "confidence": "verified"
       }
-    },
-    {
-      "id": "c459343a060c",
-      "title": "Semiconductor technology heads into space aboard new European weather satellite",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-18T01:32:06.352791+00:00",
-      "sources": [
-        "Phys.org 太空新闻",
-        "Universe Today"
-      ],
-      "links": [
-        {
-          "title": "Semiconductor technology heads into space aboard new European weather satellite",
-          "url": "https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html",
-          "source": "Phys.org 太空新闻",
-          "score": 36.3,
-          "published_at": "2026-12-16T23:10:02+00:00"
-        },
-        {
-          "title": "Satellites Can Detect AI Data Center Pollution From Space",
-          "url": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
-          "source": "Universe Today",
-          "score": 35.8,
-          "published_at": "2026-12-15T18:05:22+00:00"
-        }
-      ],
-      "trend": "down",
-      "trendPct": -50.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "67fc6a9d95c9",
-      "title": "The Hubble Probes a Dark Nebula and Finds frEGGs",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-18T01:32:06.352791+00:00",
-      "sources": [
-        "Phys.org 太空新闻",
-        "Universe Today"
-      ],
-      "links": [
-        {
-          "title": "The Hubble Probes a Dark Nebula and Finds frEGGs",
-          "url": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs",
-          "source": "Universe Today",
-          "score": 60.9,
-          "published_at": "2026-12-17T15:50:43+00:00"
-        },
-        {
-          "title": "Hubble reveals the darker side of star formation",
-          "url": "https://phys.org/news/2026-12-hubble-reveals-darker-side-star.html",
-          "source": "Phys.org 太空新闻",
-          "score": 59.7,
-          "published_at": "2026-12-15T21:40:06+00:00"
-        }
-      ],
-      "trend": "down",
-      "trendPct": -50.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
     },
     {
       "id": "e84dd9a94e6a",
@@ -361,7 +370,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-18T01:32:06.352791+00:00",
+      "latestAt": "2026-12-18T16:16:03.990793+00:00",
       "sources": [
         "MIT News 太空探索",
         "Universe Today"
@@ -371,7 +380,7 @@
           "title": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
           "url": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
           "source": "Universe Today",
-          "score": 36.6,
+          "score": 36.4,
           "published_at": "2026-12-17T20:39:47+00:00"
         },
         {
@@ -382,8 +391,8 @@
           "published_at": "2024-05-15T09:00:00+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null
