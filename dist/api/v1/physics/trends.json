@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T16:34:23.148220+00:00",
+  "generatedAt": "2026-12-18T01:32:06.352791+00:00",
   "weekStart": "2026-12-12",
   "windowDays": 7,
   "windowStart": "2026-12-12",
@@ -10,64 +10,70 @@
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 2579.2,
+      "thisWeek": 2695.0,
       "lastWeek": 729.7,
-      "deltaPct": 253.5
+      "deltaPct": 269.3
     },
     {
       "category": "其他",
-      "thisWeek": 1184.8,
+      "thisWeek": 1493.1,
       "lastWeek": 374.0,
-      "deltaPct": 216.8
+      "deltaPct": 299.2
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 1023.2,
+      "thisWeek": 1175.6,
       "lastWeek": 0,
       "deltaPct": 100.0
     },
     {
-      "category": "等离子体",
-      "thisWeek": 121.0,
-      "lastWeek": 49.9,
-      "deltaPct": 142.5
-    },
-    {
       "category": "量子信息与计算",
-      "thisWeek": 111.1,
+      "thisWeek": 240.4,
       "lastWeek": 171.7,
-      "deltaPct": -35.3
+      "deltaPct": 40.0
     },
     {
       "category": "高能与粒子物理",
-      "thisWeek": 68.5,
+      "thisWeek": 127.8,
       "lastWeek": 49.6,
-      "deltaPct": 38.1
+      "deltaPct": 157.7
+    },
+    {
+      "category": "等离子体",
+      "thisWeek": 120.8,
+      "lastWeek": 49.9,
+      "deltaPct": 142.1
+    },
+    {
+      "category": "原子分子与光物理",
+      "thisWeek": 37.4,
+      "lastWeek": 0,
+      "deltaPct": 100.0
     }
   ],
   "newTopics": [
     {
-      "topic_id": "c7a212de725c",
-      "title": "Magnetism and superconductivity in 3D nanostructures grown by focused electron and ion beams",
-      "score": 246.6,
+      "topic_id": "973b4767b7f4",
+      "title": "Perfect spin nonreciprocity in gated superconducting altermagnetic heterostructures",
+      "score": 200.4,
       "days": 1
     },
     {
-      "topic_id": "99c87579981f",
-      "title": "Superconductors achieve temperature milestone after decades",
-      "score": 196.1,
-      "days": 2
+      "topic_id": "604b79a9f4df",
+      "title": "High-temperature superconductivity: A virtuous cooperation in 3-layer systems",
+      "score": 120.6,
+      "days": 1
     },
     {
       "topic_id": "3e5d4a8ed4e5",
       "title": "Interplay of pressure, modulation, and disorder in the superconductivity of AuAgTe4",
-      "score": 115.3,
+      "score": 114.9,
       "days": 1
     },
     {
       "topic_id": "25cf26225063",
       "title": "Fluctuation engineering in cavity quantum materials",
-      "score": 114.8,
+      "score": 114.2,
       "days": 1
     },
     {
@@ -101,10 +107,10 @@
       "days": 1
     },
     {
-      "topic_id": "0cbdaff660bc",
-      "title": "New research shows a neutrino laser is impossible",
-      "score": 74.8,
-      "days": 1
+      "topic_id": "687d48c02102",
+      "title": "3D imaging of the biphoton spatiotemporal wave packet",
+      "score": 91.1,
+      "days": 2
     }
   ],
   "sustainedTopics": []

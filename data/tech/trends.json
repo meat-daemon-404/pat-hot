@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T16:34:23.148220+00:00",
+  "generatedAt": "2026-12-18T01:32:06.352791+00:00",
   "weekStart": "2026-12-12",
   "windowDays": 7,
   "windowStart": "2026-12-12",
@@ -10,49 +10,49 @@
   "categoryDelta": [
     {
       "category": "产业与资本",
-      "thisWeek": 1937.0,
+      "thisWeek": 1936.8,
       "lastWeek": 231.4,
-      "deltaPct": 737.1
-    },
-    {
-      "category": "其他",
-      "thisWeek": 1780.1,
-      "lastWeek": 256.3,
-      "deltaPct": 594.5
+      "deltaPct": 737.0
     },
     {
       "category": "科研进展",
-      "thisWeek": 1631.4,
+      "thisWeek": 1780.8,
       "lastWeek": 291.6,
-      "deltaPct": 459.5
+      "deltaPct": 510.7
+    },
+    {
+      "category": "其他",
+      "thisWeek": 1779.3,
+      "lastWeek": 256.3,
+      "deltaPct": 594.2
     },
     {
       "category": "光通信",
-      "thisWeek": 1438.7,
+      "thisWeek": 1438.4,
       "lastWeek": 227.4,
-      "deltaPct": 532.7
+      "deltaPct": 532.5
     },
     {
       "category": "激光",
-      "thisWeek": 1073.6,
+      "thisWeek": 1119.8,
       "lastWeek": 174.3,
-      "deltaPct": 515.9
+      "deltaPct": 542.5
     },
     {
       "category": "显示与面板",
-      "thisWeek": 1073.2,
+      "thisWeek": 1072.6,
       "lastWeek": 490.7,
-      "deltaPct": 118.7
+      "deltaPct": 118.6
     },
     {
       "category": "光学元件与成像",
-      "thisWeek": 975.7,
+      "thisWeek": 1022.6,
       "lastWeek": 150.1,
-      "deltaPct": 550.0
+      "deltaPct": 581.3
     },
     {
       "category": "通信与算力",
-      "thisWeek": 924.6,
+      "thisWeek": 937.2,
       "lastWeek": 0,
       "deltaPct": 100.0
     },
@@ -113,6 +113,12 @@
       "days": 1
     },
     {
+      "topic_id": "5bc32d86db90",
+      "title": "大招齐发，英特尔直击网络转型",
+      "score": 284.0,
+      "days": 3
+    },
+    {
       "topic_id": "3db37b135ae4",
       "title": "苹果税惹麻烦：苹果在英国面临15亿英镑集体诉讼",
       "score": 251.2,
@@ -128,12 +134,6 @@
       "topic_id": "33c8f551a076",
       "title": "Photonics Hot List: December 4, 2026",
       "score": 234.8,
-      "days": 1
-    },
-    {
-      "topic_id": "08edb5f88a68",
-      "title": "江西通信管理局党组传达学习贯彻全国信息通信监管工作座谈会精神",
-      "score": 221.2,
       "days": 1
     }
   ],
@@ -191,6 +191,12 @@
       "title": "Reliable space laser communications depend on more than optical power",
       "days": 4,
       "score": 240.6
+    },
+    {
+      "topic_id": "5bc32d86db90",
+      "title": "大招齐发，英特尔直击网络转型",
+      "days": 3,
+      "score": 284.0
     }
   ]
 }
