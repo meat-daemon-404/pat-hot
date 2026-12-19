@@ -1,8 +1,99 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T16:16:03.990793+00:00",
+  "generatedAt": "2026-12-19T01:18:48.766985+00:00",
   "count": 10,
   "items": [
+    {
+      "terms": [
+        "ancient",
+        "clues",
+        "details",
+        "evidence",
+        "form",
+        "formation",
+        "formed",
+        "galaxy",
+        "groups",
+        "hasten",
+        "lots",
+        "refuses",
+        "seem",
+        "some",
+        "stacks",
+        "star",
+        "stars",
+        "universe",
+        "webb"
+      ],
+      "source_count": 3,
+      "signal_count": 3,
+      "sources": [
+        "ESA 空间科学",
+        "Phys.org 太空新闻",
+        "Universe Today"
+      ],
+      "score": 53.0,
+      "latest_at": "2026-12-19T01:18:48.766985+00:00",
+      "representative": {
+        "title": "Evidence stacks up: Webb details some of first stars to form",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+        "source": "ESA 空间科学",
+        "published_at": "2026-12-18T13:00:00+00:00",
+        "score": 67.2,
+        "summary": "Astronomers have long theorised that vast, 'leftover' primordial gas clouds – made of hydrogen and helium – hung out, undisturbed, for hundreds of millions of years after the Big Bang. Only later did these clouds collapse to form their own ",
+        "zh_full": "天文学家长期理论认为，大爆炸后数亿年间，由氢和氦组成的巨大原始气体云一直未被扰动地存在，之后才坍缩形成恒星。如今，NASA/ESA/CSA詹姆斯·韦伯空间望远镜首次提供了支持这一理论的证据。研究人员发现，Hebe是一个原始星系，存在于宇宙仅4.4亿岁时，其中包含大量类似宇宙中最早形成的恒星的恒星。这一发现为理解早期宇宙恒星形成过程提供了重要线索。",
+        "llm_summary": "詹姆斯·韦伯空间望远镜首次证实了天文学家关于原始气体云的理论。研究发现，在宇宙仅4.4亿岁时存在的Hebe星系中，包含大量类似宇宙最早形成的恒星的恒星。这为理解早期宇宙恒星形成提供了关键证据。",
+        "llm_reason": "韦伯望远镜首次证实早期恒星形成理论",
+        "density": "高",
+        "llm_score": 50.0
+      },
+      "folded_count": 2,
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "id": "fe11ca3b1380",
+      "links": [
+        {
+          "title": "Galaxy Groups Seem to Hasten the End of Star Formation",
+          "url": "https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation",
+          "source": "Universe Today",
+          "score": 67.3,
+          "published_at": "2026-12-18T17:28:26+00:00"
+        },
+        {
+          "title": "Ancient galaxy offers clues to how the universe's first stars formed",
+          "url": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html",
+          "source": "Phys.org 太空新闻",
+          "score": 67.2,
+          "published_at": "2026-12-18T16:20:04+00:00"
+        },
+        {
+          "title": "Evidence stacks up: Webb details some of first stars to form",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "source": "ESA 空间科学",
+          "score": 67.2,
+          "published_at": "2026-12-18T13:00:00+00:00"
+        },
+        {
+          "title": "This Galaxy Has Lots of Gas, But Refuses to Form Stars",
+          "url": "https://www.universetoday.com/articles/this-galaxy-has-lots-of-gas-but-refuses-to-form-stars",
+          "source": "Universe Today",
+          "score": 64.6,
+          "published_at": "2026-12-14T16:16:36+00:00"
+        }
+      ],
+      "top_terms": [
+        "galaxy",
+        "stars",
+        "form",
+        "ancient",
+        "clues"
+      ],
+      "rank": 1,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 53.0,
+      "status": "发酵中"
+    },
     {
       "terms": [
         "arrives",
@@ -34,15 +125,17 @@
         "Phys.org 太空新闻"
       ],
       "score": 45.5,
-      "latest_at": "2026-12-18T16:16:03.990793+00:00",
+      "latest_at": "2026-12-19T01:18:48.766985+00:00",
       "representative": {
         "title": "The Sky Today on Friday, December 18: Titan scoots south of Saturn",
         "url": "https://www.astronomy.com/observing/the-sky-today-friday-december-18-2026/",
         "source": "Astronomy Magazine",
         "published_at": "2026-12-18T09:00:00+00:00",
-        "score": 64.0,
+        "score": 63.7,
         "summary": "Looking for a sky event this week? Check out our full Sky This Week column. December 17: The Charioteer’s brightest cluster The Moon passes 7° north of Saturn at 5 A.M. EST, although neither is visible at that time. Instead, let’s view the ",
-        "zh_full": null,
+        "zh_full": "（无摘要，仅标题）",
+        "llm_summary": "标题提及土星卫星泰坦在12月18日位于土星南方，但无摘要提供具体细节。",
+        "density": "低",
         "llm_score": 11.0
       },
       "folded_count": 1,
@@ -53,28 +146,28 @@
           "title": "The Sky Today on Friday, December 18: Titan scoots south of Saturn",
           "url": "https://www.astronomy.com/observing/the-sky-today-friday-december-18-2026/",
           "source": "Astronomy Magazine",
-          "score": 64.0,
+          "score": 63.7,
           "published_at": "2026-12-18T09:00:00+00:00"
         },
         {
           "title": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there",
           "url": "https://phys.org/news/2026-12-peak-darkness-winter-solstice-monday.html",
           "source": "Phys.org 太空新闻",
-          "score": 38.4,
+          "score": 38.2,
           "published_at": "2026-12-18T10:20:01+00:00"
         },
         {
           "title": "The Sky This Week from December 18 to 25: The winter solstice",
           "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/",
           "source": "Astronomy Magazine",
-          "score": 38.3,
+          "score": 38.2,
           "published_at": "2026-12-18T06:00:00+00:00"
         },
         {
           "title": "The Sky Today on Thursday, December 17: The Charioteer’s brightest cluster",
           "url": "https://www.astronomy.com/observing/the-sky-today-thursday-december-17-2026/",
           "source": "Astronomy Magazine",
-          "score": 38.0,
+          "score": 37.8,
           "published_at": "2026-12-17T09:00:00+00:00"
         }
       ],
@@ -85,239 +178,332 @@
         "solstice",
         "today"
       ],
-      "rank": 1,
-      "trend": "new",
-      "trendPct": null,
+      "rank": 2,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 45.5,
       "status": "关注中"
     },
     {
       "terms": [
-        "found",
-        "japan",
-        "lander",
-        "long-sought",
-        "lunar",
-        "mantle",
-        "moon",
-        "piece",
-        "rock"
+        "astronomy",
+        "communications",
+        "gravity",
+        "loop",
+        "nasa",
+        "physics",
+        "quantum",
+        "shaped",
+        "skies",
+        "takes"
       ],
       "source_count": 2,
       "signal_count": 2,
       "sources": [
-        "Nature 天文和天体物理",
-        "New Scientist 太空"
+        "NASA 快讯",
+        "Phys.org 太空新闻"
       ],
       "score": 42.0,
-      "latest_at": "2026-12-18T16:16:03.990793+00:00",
+      "latest_at": "2026-12-19T01:18:48.766985+00:00",
       "representative": {
-        "title": "This Moon rock could be long-sought piece of lunar mantle",
-        "url": "https://www.nature.com/articles/d41586-026-04158-w",
-        "source": "Nature 天文和天体物理",
-        "published_at": "2026-12-17T00:00:00+00:00",
-        "score": 60.0,
-        "summary": "",
+        "title": "NASA Takes Quantum Communications to Skies",
+        "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+        "source": "NASA 快讯",
+        "published_at": "2026-12-18T19:22:10+00:00",
+        "score": 61.0,
+        "summary": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted",
         "zh_full": null,
-        "refs": {
-          "doi": "10.1038/d41586-026-04158-w",
-          "via": "self_meta",
-          "confidence": "verified"
-        },
-        "llm_score": 22.5
+        "llm_score": 42.0
       },
       "folded_count": 1,
-      "title": "This Moon rock could be long-sought piece of lunar mantle",
-      "id": "746392094185",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "id": "99562c487ab8",
       "links": [
         {
-          "title": "Japan’s moon lander has found a rock from the lunar mantle for the first time",
-          "url": "https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist 太空",
-          "score": 60.6,
-          "published_at": "2026-12-17T19:00:00+00:00"
+          "title": "NASA Takes Quantum Communications to Skies",
+          "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+          "source": "NASA 快讯",
+          "score": 61.0,
+          "published_at": "2026-12-18T19:22:10+00:00"
         },
         {
-          "title": "This Moon rock could be long-sought piece of lunar mantle",
-          "url": "https://www.nature.com/articles/d41586-026-04158-w",
-          "source": "Nature 天文和天体物理",
-          "score": 60.0,
-          "published_at": "2026-12-17T00:00:00+00:00"
+          "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
+          "url": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
+          "source": "Phys.org 太空新闻",
+          "score": 36.2,
+          "published_at": "2026-12-17T22:10:01+00:00"
         }
       ],
       "top_terms": [
-        "moon",
-        "rock",
-        "lunar",
-        "mantle",
-        "long"
+        "quantum",
+        "loop",
+        "gravity",
+        "shaped",
+        "astronomy"
       ],
-      "rank": 2,
-      "trend": "flat",
-      "trendPct": 0.0,
+      "rank": 3,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
       "heat": 42.0,
       "status": "关注中"
     },
     {
       "terms": [
-        "calendar",
-        "check",
-        "december",
-        "full",
-        "long",
+        "evolution",
+        "found",
+        "japan",
+        "lander",
+        "long-sought",
+        "lunar",
+        "mantle",
+        "mantle-crust",
         "moon",
-        "night",
-        "phases",
-        "rounds",
-        "star",
-        "super",
-        "supermoon",
-        "when",
-        "wish",
-        "yule"
+        "piece",
+        "reveal",
+        "rock",
+        "rocks"
       ],
       "source_count": 3,
       "signal_count": 2,
       "sources": [
-        "Astronomy Magazine",
-        "Phys.org 太空新闻",
-        "Universe Today"
+        "Nature 天文和天体物理",
+        "New Scientist 太空",
+        "Phys.org 太空新闻"
       ],
       "score": 35.3,
-      "latest_at": "2026-12-18T16:16:03.990793+00:00",
+      "latest_at": "2026-12-19T01:18:48.766985+00:00",
       "representative": {
-        "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-        "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
-        "source": "Astronomy Magazine",
-        "published_at": "2026-12-17T13:04:28+00:00",
-        "score": 65.2,
-        "summary": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Ear",
-        "zh_full": "满月现象发生在地球恰好位于太阳和月球之间时，此时月球面向地球的一面完全被阳光照亮。由于月球绕地球运行，阳光照射月球表面并反射回地球的角度不断变化，导致我们看到的月相随之改变。本文提供了2026年全月亮的日历，帮助读者了解何时可以观测到满月及其不同月相。",
-        "llm_summary": "满月是地球位于太阳和月球之间时，月球面向地球的一面被完全照亮。本文提供2026年满月日历，帮助读者了解满月及月相观测时间。",
-        "llm_reason": "提供2026年满月观测指南",
-        "density": "中",
-        "llm_score": 12.0
+        "title": "This Moon rock could be long-sought piece of lunar mantle",
+        "url": "https://www.nature.com/articles/d41586-026-04158-w",
+        "source": "Nature 天文和天体物理",
+        "published_at": "2026-12-17T00:00:00+00:00",
+        "score": 64.6,
+        "summary": "",
+        "zh_full": "（无摘要，仅标题）",
+        "refs": {
+          "doi": "10.1038/d41586-026-04158-w",
+          "via": "self_meta",
+          "confidence": "verified"
+        },
+        "llm_summary": "标题提及一块月球岩石可能是长期寻找的月幔碎片，但无摘要提供具体细节。",
+        "density": "低",
+        "llm_score": 22.5
       },
       "folded_count": 2,
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "id": "36757798a933",
+      "title": "This Moon rock could be long-sought piece of lunar mantle",
+      "id": "ab9240038b31",
       "links": [
         {
-          "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-          "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
-          "source": "Astronomy Magazine",
-          "score": 65.2,
-          "published_at": "2026-12-17T13:04:28+00:00"
-        },
-        {
-          "title": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
-          "url": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon",
-          "source": "Universe Today",
-          "score": 64.1,
-          "published_at": "2026-12-15T19:42:00+00:00"
-        },
-        {
-          "title": "Before you wish on a star, check out December's supermoon",
-          "url": "https://phys.org/news/2026-12-star-december-supermoon.html",
+          "title": "Rocks found by Japan's lunar lander help to reveal the moon's mantle-crust evolution",
+          "url": "https://phys.org/news/2026-12-japan-lunar-lander-reveal-moon.html",
           "source": "Phys.org 太空新闻",
-          "score": 38.9,
-          "published_at": "2026-12-17T00:40:06+00:00"
+          "score": 65.8,
+          "published_at": "2026-12-18T18:30:01+00:00"
+        },
+        {
+          "title": "Japan’s moon lander has found a rock from the lunar mantle for the first time",
+          "url": "https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist 太空",
+          "score": 65.2,
+          "published_at": "2026-12-17T19:00:00+00:00"
+        },
+        {
+          "title": "This Moon rock could be long-sought piece of lunar mantle",
+          "url": "https://www.nature.com/articles/d41586-026-04158-w",
+          "source": "Nature 天文和天体物理",
+          "score": 64.6,
+          "published_at": "2026-12-17T00:00:00+00:00"
         }
       ],
       "top_terms": [
+        "lunar",
         "moon",
-        "full",
-        "you",
-        "wish",
-        "star"
+        "mantle",
+        "found",
+        "japan"
       ],
-      "rank": 3,
-      "trend": "flat",
-      "trendPct": 0.0,
+      "rank": 4,
+      "trend": "down",
+      "trendPct": -16.0,
       "badges": [],
       "heat": 35.3,
       "status": "发酵中"
     },
     {
       "terms": [
+        "aids",
         "alien",
+        "analogue",
         "earth",
         "exomoons",
+        "exoplanet",
         "find",
+        "glint",
         "habitable",
-        "hints",
         "life",
-        "lonely",
         "look",
+        "observatory",
+        "ocean",
         "orbit",
         "other",
         "places",
-        "planet",
         "planets",
         "s-eye",
+        "search",
+        "seas",
         "solar",
+        "spacecraft",
+        "spectral",
+        "spotting",
         "thought",
-        "trio",
-        "view"
+        "view",
+        "worlds"
       ],
-      "source_count": 2,
-      "signal_count": 1,
+      "source_count": 3,
+      "signal_count": 2,
       "sources": [
         "Nature 天文和天体物理",
-        "Phys.org 太空新闻"
+        "Phys.org 太空新闻",
+        "Universe Today"
       ],
-      "score": 21.0,
-      "latest_at": "2026-12-18T16:16:03.990793+00:00",
+      "score": 35.3,
+      "latest_at": "2026-12-19T01:18:48.766985+00:00",
       "representative": {
-        "title": "Light from a lonely planet hints at a trio of exomoons",
-        "url": "https://www.nature.com/articles/d41586-026-04075-y",
+        "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
+        "url": "https://www.nature.com/articles/d41586-026-03857-8",
         "source": "Nature 天文和天体物理",
         "published_at": "2026-12-16T00:00:00+00:00",
-        "score": 60.9,
+        "score": 67.0,
         "summary": "",
-        "zh_full": null,
+        "zh_full": "（无摘要，仅标题）",
         "refs": {
-          "doi": "10.1038/d41586-026-04075-y",
+          "doi": "10.1038/d41586-026-03857-8",
           "via": "self_meta",
           "confidence": "verified"
-        }
+        },
+        "llm_summary": "（无摘要，仅标题）",
+        "density": "低",
+        "llm_score": 29.0
       },
-      "folded_count": 1,
-      "title": "Light from a lonely planet hints at a trio of exomoons",
-      "id": "38e45c03bf24",
+      "folded_count": 2,
+      "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
+      "id": "8b17cfe78f66",
       "links": [
         {
           "title": "'Exomoons' thought to orbit planets beyond the solar system could be places to look for alien life",
           "url": "https://phys.org/news/2026-12-exomoons-thought-orbit-planets-solar.html",
           "source": "Phys.org 太空新闻",
-          "score": 62.2,
+          "score": 68.3,
           "published_at": "2026-12-18T00:40:06+00:00"
         },
         {
-          "title": "Light from a lonely planet hints at a trio of exomoons",
-          "url": "https://www.nature.com/articles/d41586-026-04075-y",
-          "source": "Nature 天文和天体物理",
-          "score": 60.9,
-          "published_at": "2026-12-16T00:00:00+00:00"
+          "title": "Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search",
+          "url": "https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
+          "source": "Universe Today",
+          "score": 68.2,
+          "published_at": "2026-12-17T22:08:52+00:00"
+        },
+        {
+          "title": "Spacecraft aids in search for seas beyond our solar system by spotting Earth's ocean glint",
+          "url": "https://phys.org/news/2026-12-spacecraft-aids-seas-solar-earth.html",
+          "source": "Phys.org 太空新闻",
+          "score": 67.4,
+          "published_at": "2026-12-16T16:00:28+00:00"
         },
         {
           "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
           "url": "https://www.nature.com/articles/d41586-026-03857-8",
           "source": "Nature 天文和天体物理",
-          "score": 60.9,
+          "score": 67.0,
+          "published_at": "2026-12-16T00:00:00+00:00"
+        },
+        {
+          "title": "Spectral observations of Earth as a habitable exoplanet analogue",
+          "url": "https://www.nature.com/articles/s41586-026-11395-6",
+          "source": "Nature 天文和天体物理",
+          "score": 67.0,
           "published_at": "2026-12-16T00:00:00+00:00"
         }
       ],
       "top_terms": [
-        "exomoons",
+        "earth",
+        "habitable",
         "planets",
-        "alien",
-        "thought",
-        "orbit"
+        "solar",
+        "alien"
       ],
-      "rank": 4,
+      "rank": 5,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 35.3,
+      "status": "发酵中"
+    },
+    {
+      "terms": [
+        "dune",
+        "earth",
+        "future",
+        "innovation",
+        "mission-driven",
+        "missions",
+        "moon",
+        "move",
+        "space",
+        "splash",
+        "support",
+        "supporting",
+        "worms"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "MIT News 太空探索",
+        "Phys.org 太空新闻"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-19T01:18:48.766985+00:00",
+      "representative": {
+        "title": "Supporting mission-driven space innovation, for Earth and beyond",
+        "url": "https://news.mit.edu/2025/supporting-mission-driven-space-innovation-aurelia-institute-0710",
+        "source": "MIT News 太空探索",
+        "published_at": "2025-07-10T04:00:00+00:00",
+        "score": 24.7,
+        "summary": "Aurelia Institute, founded by a team from MIT, serves as a research lab, an education and outreach center, and a policy hub for the space industry.",
+        "zh_full": "MIT News 太空探索栏目介绍，由 MIT 团队创立的 Aurelia Institute 作为太空产业的研究实验室、教育与外展中心以及政策枢纽，支持以任务为导向的太空创新，服务地球及更远的目标。该机构整合研究、教育与政策功能，推动太空领域创新。",
+        "llm_summary": "MIT 团队创立的 Aurelia Institute 作为研究实验室、教育外展中心与政策枢纽，支持以任务为导向的太空创新，服务地球及更远目标。",
+        "llm_reason": "太空产业机构介绍",
+        "density": "中"
+      },
+      "folded_count": 1,
+      "title": "Supporting mission-driven space innovation, for Earth and beyond",
+      "id": "b10d4f620271",
+      "links": [
+        {
+          "title": "Move over, 'Dune 3': Space worms splash down to support future moon missions",
+          "url": "https://phys.org/news/2026-12-dune-space-worms-splash-future.html",
+          "source": "Phys.org 太空新闻",
+          "score": 61.0,
+          "published_at": "2026-12-18T18:20:03+00:00"
+        },
+        {
+          "title": "Supporting mission-driven space innovation, for Earth and beyond",
+          "url": "https://news.mit.edu/2025/supporting-mission-driven-space-innovation-aurelia-institute-0710",
+          "source": "MIT News 太空探索",
+          "score": 24.7,
+          "published_at": "2025-07-10T04:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "space",
+        "move",
+        "dune",
+        "worms",
+        "splash"
+      ],
+      "rank": 6,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -346,13 +532,13 @@
         "Phys.org 太空新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-18T16:16:03.990793+00:00",
+      "latest_at": "2026-12-19T01:18:48.766985+00:00",
       "representative": {
         "title": "A black hole with a smooth center can still be unstable inside at its inner horizon",
         "url": "https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html",
         "source": "Phys.org 太空新闻",
         "published_at": "2026-12-17T23:00:01+00:00",
-        "score": 60.7,
+        "score": 60.4,
         "summary": "Can a black hole have a smooth center and still fall apart inside? In Einstein's general relativity, a black hole hides a singularity where curvature runs to infinity and the theory fails. Many quantum-gravity proposals replace that point w",
         "zh_full": "在爱因斯坦广义相对论中，黑洞隐藏着一个曲率趋向无穷大的奇点，导致理论失效。许多量子引力提案用平滑核心取代该点，形成正则黑洞。在发表于《物理学年刊》的论文中，作者与同事Davide Batic测试了一个弦论启发的例子，从中心到视界进行了检验。他们的回答是一个警告：平滑中心通过了曲率和路径测试，但除非超越静态几何的物理改变了辐射的行为，否则内部仍然不稳定。",
         "llm_summary": "研究探讨了具有平滑中心而非奇点的黑洞内部稳定性问题。作者与同事在《物理学年刊》发表的研究表明，尽管平滑核心通过了曲率和路径测试，但黑洞内部仍然不稳定，除非有新的物理机制改变辐射行为。",
@@ -367,14 +553,14 @@
           "title": "A black hole with a smooth center can still be unstable inside at its inner horizon",
           "url": "https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html",
           "source": "Phys.org 太空新闻",
-          "score": 60.7,
+          "score": 60.4,
           "published_at": "2026-12-17T23:00:01+00:00"
         },
         {
           "title": "The smallest thing in the universe could be a black hole",
           "url": "https://www.newscientist.com/article/2604035-the-smallest-thing-in-the-universe-could-be-a-black-hole/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 太空",
-          "score": 59.0,
+          "score": 58.7,
           "published_at": "2026-12-15T09:00:00+00:00"
         }
       ],
@@ -385,7 +571,7 @@
         "center",
         "still"
       ],
-      "rank": 5,
+      "rank": 7,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -412,7 +598,7 @@
         "Phys.org 太空新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-18T16:16:03.990793+00:00",
+      "latest_at": "2026-12-19T01:18:48.766985+00:00",
       "representative": {
         "title": "Scientists pin down the origins of the moon’s tenuous atmosphere",
         "url": "https://news.mit.edu/2024/scientists-pin-down-moons-tenuous-atmosphere-origins-0802",
@@ -432,7 +618,7 @@
           "title": "Let that zinc in: How the moon may have lost its light elements without a giant impact",
           "url": "https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html",
           "source": "Phys.org 太空新闻",
-          "score": 60.7,
+          "score": 60.4,
           "published_at": "2026-12-17T22:20:03+00:00"
         },
         {
@@ -450,79 +636,7 @@
         "lost",
         "elements"
       ],
-      "rank": 6,
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "astronomy",
-        "cherenkov",
-        "emission",
-        "extending",
-        "gravity",
-        "loop",
-        "physics",
-        "population",
-        "pulsar",
-        "quantum",
-        "radio",
-        "shaped",
-        "vacuum"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "Nature 天文和天体物理",
-        "Phys.org 太空新闻"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-18T16:16:03.990793+00:00",
-      "representative": {
-        "title": "Extending the pulsar radio population through quantum vacuum Cherenkov emission",
-        "url": "https://www.nature.com/articles/s42005-026-02967-z",
-        "source": "Nature 天文和天体物理",
-        "published_at": "2026-12-15T00:00:00+00:00",
-        "score": 58.7,
-        "summary": "",
-        "zh_full": null,
-        "refs": {
-          "doi": "10.1038/s42005-026-02967-z",
-          "via": "self_meta",
-          "confidence": "verified"
-        },
-        "llm_score": 12.0
-      },
-      "folded_count": 1,
-      "title": "Extending the pulsar radio population through quantum vacuum Cherenkov emission",
-      "id": "360d41cb3bdb",
-      "links": [
-        {
-          "title": "Extending the pulsar radio population through quantum vacuum Cherenkov emission",
-          "url": "https://www.nature.com/articles/s42005-026-02967-z",
-          "source": "Nature 天文和天体物理",
-          "score": 58.7,
-          "published_at": "2026-12-15T00:00:00+00:00"
-        },
-        {
-          "title": "Q&A: How 40 years of loop quantum gravity have shaped astronomy and physics",
-          "url": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html",
-          "source": "Phys.org 太空新闻",
-          "score": 36.4,
-          "published_at": "2026-12-17T22:10:01+00:00"
-        }
-      ],
-      "top_terms": [
-        "quantum",
-        "loop",
-        "gravity",
-        "shaped",
-        "astronomy"
-      ],
-      "rank": 7,
+      "rank": 8,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -550,13 +664,13 @@
         "Phys.org 太空新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-18T16:16:03.990793+00:00",
+      "latest_at": "2026-12-19T01:18:48.766985+00:00",
       "representative": {
         "title": "100 new gravitational signals from LIGO, Virgo, and KAGRA challenge our understanding of the universe",
         "url": "https://ligo.org/100-new-gravitational-signals-from-ligo-virgo-and-kagra-challenge-our-understanding-of-the-universe/",
         "source": "LIGO",
         "published_at": "2026-12-16T11:00:18+00:00",
-        "score": 59.7,
+        "score": 59.4,
         "summary": "The analysis of data from the fourth (and most productive) observation campaign of the LIGO, Virgo, and KAGRA gravitational wave detectors has been completed: 100 newly confirmed events bring the total number of gravitational signals observ",
         "zh_full": "LIGO、Virgo和KAGRA引力波探测器第四次（也是成果最丰硕的）观测活动的数据分析工作已经完成。此次分析确认了100个新事件，使迄今为止观测到的引力波信号总数接近500个。这些新数据标志着重大的科学与技术里程碑，其中Virgo探测器发挥了重要作用。",
         "llm_summary": "LIGO、Virgo和KAGRA引力波探测器完成了第四次观测活动的数据分析。此次分析确认了100个新事件，使观测到的引力波信号总数接近500个。这一成果被视为重大的科学与技术里程碑，Virgo探测器在其中发挥了作用。",
@@ -572,14 +686,14 @@
           "title": "LIGO, Virgo and KAGRA detect nearly 500 gravitational-wave signals",
           "url": "https://phys.org/news/2026-12-ligo-virgo-kagra-gravitational.html",
           "source": "Phys.org 太空新闻",
-          "score": 60.5,
+          "score": 60.3,
           "published_at": "2026-12-17T17:20:06+00:00"
         },
         {
           "title": "100 new gravitational signals from LIGO, Virgo, and KAGRA challenge our understanding of the universe",
           "url": "https://ligo.org/100-new-gravitational-signals-from-ligo-virgo-and-kagra-challenge-our-understanding-of-the-universe/",
           "source": "LIGO",
-          "score": 59.7,
+          "score": 59.4,
           "published_at": "2026-12-16T11:00:18+00:00"
         }
       ],
@@ -590,80 +704,9 @@
         "gravitational",
         "signals"
       ],
-      "rank": 8,
-      "trend": "down",
-      "trendPct": -50.0,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "artemis",
-        "catches",
-        "during",
-        "exploding",
-        "geologist",
-        "historic",
-        "hubble",
-        "mission",
-        "moon",
-        "nasa",
-        "rock-star",
-        "sparked",
-        "star"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "Nature 天文和天体物理",
-        "Phys.org 太空新闻"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-18T16:16:03.990793+00:00",
-      "representative": {
-        "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
-        "url": "https://www.nature.com/articles/d41586-026-03733-5",
-        "source": "Nature 天文和天体物理",
-        "published_at": "2026-12-07T00:00:00+00:00",
-        "score": 53.4,
-        "summary": "",
-        "zh_full": null,
-        "refs": {
-          "doi": "10.1038/d41586-026-03733-5",
-          "via": "self_meta",
-          "confidence": "verified"
-        }
-      },
-      "folded_count": 1,
-      "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
-      "id": "6d60a8791d04",
-      "links": [
-        {
-          "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
-          "url": "https://www.nature.com/articles/d41586-026-03733-5",
-          "source": "Nature 天文和天体物理",
-          "score": 53.4,
-          "published_at": "2026-12-07T00:00:00+00:00"
-        },
-        {
-          "title": "NASA's Hubble catches an exploding star",
-          "url": "https://phys.org/news/2026-12-nasa-hubble-star.html",
-          "source": "Phys.org 太空新闻",
-          "score": 36.0,
-          "published_at": "2026-12-16T21:00:07+00:00"
-        }
-      ],
-      "top_terms": [
-        "nasa",
-        "star",
-        "hubble",
-        "catches",
-        "exploding"
-      ],
       "rank": 9,
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -689,7 +732,7 @@
         "Universe Today"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-18T16:16:03.990793+00:00",
+      "latest_at": "2026-12-19T01:18:48.766985+00:00",
       "representative": {
         "title": "Newly discovered Earth-sized planet may lack an atmosphere",
         "url": "https://news.mit.edu/2024/newly-discovered-earth-sized-planet-may-lack-atmosphere-0515",
@@ -709,7 +752,7 @@
           "title": "Most Small Near-Earth Asteroids Are Spinning Wildly Fast",
           "url": "https://www.universetoday.com/articles/most-small-near-earth-asteroids-are-spinning-wildly-fast",
           "source": "Universe Today",
-          "score": 36.4,
+          "score": 36.2,
           "published_at": "2026-12-17T20:39:47+00:00"
         },
         {

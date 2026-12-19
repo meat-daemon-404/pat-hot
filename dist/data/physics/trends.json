@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T16:16:03.990793+00:00",
+  "generatedAt": "2026-12-19T01:18:48.766985+00:00",
   "weekStart": "2026-12-13",
   "windowDays": 7,
   "windowStart": "2026-12-13",
@@ -10,21 +10,21 @@
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 2577.6,
+      "thisWeek": 2565.6,
       "lastWeek": 1162.6,
-      "deltaPct": 121.7
+      "deltaPct": 120.7
     },
     {
       "category": "其他",
-      "thisWeek": 1241.5,
+      "thisWeek": 1536.5,
       "lastWeek": 598.3,
-      "deltaPct": 107.5
+      "deltaPct": 156.8
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 975.0,
+      "thisWeek": 1020.2,
       "lastWeek": 200.2,
-      "deltaPct": 387.0
+      "deltaPct": 409.6
     },
     {
       "category": "量子信息与计算",
@@ -34,15 +34,21 @@
     },
     {
       "category": "高能与粒子物理",
-      "thisWeek": 188.1,
+      "thisWeek": 181.6,
       "lastWeek": 49.6,
-      "deltaPct": 279.2
+      "deltaPct": 266.1
     },
     {
       "category": "等离子体",
-      "thisWeek": 172.5,
+      "thisWeek": 172.2,
       "lastWeek": 49.9,
-      "deltaPct": 245.7
+      "deltaPct": 245.1
+    },
+    {
+      "category": "统计物理与软物质",
+      "thisWeek": 54.5,
+      "lastWeek": 0,
+      "deltaPct": 100.0
     },
     {
       "category": "原子分子与光物理",
@@ -59,12 +65,6 @@
       "days": 1
     },
     {
-      "topic_id": "471801a55fbc",
-      "title": "Probing ultralight dark matter at the mega-planck scale with the thorium nuclear clock",
-      "score": 121.3,
-      "days": 1
-    },
-    {
       "topic_id": "604b79a9f4df",
       "title": "High-temperature superconductivity: A virtuous cooperation in 3-layer systems",
       "score": 120.6,
@@ -74,6 +74,12 @@
       "topic_id": "3e5d4a8ed4e5",
       "title": "Interplay of pressure, modulation, and disorder in the superconductivity of AuAgTe4",
       "score": 114.9,
+      "days": 1
+    },
+    {
+      "topic_id": "471801a55fbc",
+      "title": "Probing ultralight dark matter at the mega-planck scale with the thorium nuclear clock",
+      "score": 114.8,
       "days": 1
     },
     {
@@ -109,7 +115,7 @@
     {
       "topic_id": "48c6d41eda5c",
       "title": "Physics-informed neural operator for warm-starting background-decomposed and preconditioned PSFD: enabling scalable 3-D EUV mask simulation",
-      "score": 103.4,
+      "score": 102.8,
       "days": 1
     }
   ],

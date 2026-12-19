@@ -1,8 +1,53 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T16:16:03.990793+00:00",
-  "count": 113,
+  "generatedAt": "2026-12-19T01:18:48.766985+00:00",
+  "count": 131,
   "items": [
+    {
+      "id": "b8c802650420",
+      "title": "Dynamic pulse shaping via combined voltage and angular tuning in LiNbO₃-based one-dimensional photonic crystals",
+      "url": "https://www.nature.com/articles/s41598-026-84136-4",
+      "channel": "physics",
+      "source": "Nature Physics 学科聚合",
+      "source_base": "Nature Physics 学科聚合",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": null,
+      "keywords": [
+        "angular",
+        "combined",
+        "crystals",
+        "dynamic",
+        "linbo",
+        "one-dimensional",
+        "photonic",
+        "pulse",
+        "shaping",
+        "tuning",
+        "voltage"
+      ],
+      "biz": null,
+      "score": 55.8,
+      "convergence": 0.333,
+      "topic_id": "3e35e622a33e",
+      "topic_title": "Dynamic pulse shaping via combined voltage and angular tuning in LiNbO₃-based one-dimensional photonic crystals",
+      "refs": {
+        "doi": "10.1038/s41598-026-84136-4",
+        "via": "self_meta",
+        "confidence": "verified"
+      },
+      "zh_full": "（无摘要，仅标题）",
+      "llm_summary": "（无摘要，仅标题）",
+      "density": "低",
+      "links": {
+        "original": "https://www.nature.com/articles/s41598-026-84136-4"
+      },
+      "tier": "official",
+      "selected": true,
+      "role": "科研"
+    },
     {
       "id": "9f3054a29a41",
       "title": "Experimental observation of the operational quantum speed limit",
@@ -13,7 +58,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "experimental",
@@ -22,7 +67,7 @@
         "speed"
       ],
       "biz": null,
-      "score": 62.2,
+      "score": 55.8,
       "convergence": 0.333,
       "topic_id": "bf32426c7e1c",
       "topic_title": "Experimental observation of the operational quantum speed limit",
@@ -34,127 +79,15 @@
       "llm_score": 46.5,
       "llm_score_a": 55.0,
       "llm_score_b": 38.0,
+      "zh_full": "（无摘要，仅标题）",
+      "llm_summary": "（无摘要，仅标题）",
+      "density": "低",
       "links": {
         "original": "https://www.nature.com/articles/s41534-026-01448-z"
       },
       "tier": "official",
       "selected": false,
       "role": "科研"
-    },
-    {
-      "id": "75c413c773ac",
-      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "url": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html",
-      "channel": "physics",
-      "source": "Phys.org 物理新闻",
-      "source_base": "Phys.org 物理新闻",
-      "source_type": "rss",
-      "category": "凝聚态物理",
-      "published_at": "2026-12-16T23:40:04+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "Materials that conduct electricity at room temperature without electrical resistance could revolutionize energy transmission, quantum technologies and many other technical applications. Typically, this phenomenon—known as superconductivity—occurs well below ambient temperature.",
-      "keywords": [
-        "confirmed",
-        "high-pressure",
-        "hydrides",
-        "near",
-        "point",
-        "superconductivity"
-      ],
-      "biz": null,
-      "score": 61.5,
-      "convergence": 0.333,
-      "topic_id": "f881de2708f1",
-      "topic_title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "zh_full": "能够在室温下无电阻导电的材料有望彻底改变能源传输、量子技术以及众多其他技术应用。通常，这种被称为超导性的现象发生在远低于环境温度的条件下。",
-      "llm_summary": "该资讯指出，能在室温下无电阻导电的材料有望彻底改变能源传输、量子技术以及众多其他技术应用。通常，这种被称为超导性的现象发生在远低于环境温度的条件下。",
-      "llm_reason": "室温超导应用前景",
-      "density": "中",
-      "llm_score": 46.5,
-      "llm_score_a": 55.0,
-      "llm_score_b": 38.0,
-      "links": {
-        "original": "https://phys.org/news/2026-12-superconductivity-high-pressure-hydrides-ice.html"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "b1fe5a7e915a",
-      "title": "High-temperature superconductivity: A virtuous cooperation in 3-layer systems",
-      "url": "https://phys.org/news/2026-12-high-temperature-superconductivity-virtuous-cooperation.html",
-      "channel": "physics",
-      "source": "Phys.org 物理新闻",
-      "source_base": "Phys.org 物理新闻",
-      "source_type": "rss",
-      "category": "凝聚态物理",
-      "published_at": "2026-12-16T22:00:03+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "Far enough apart to retain their individual properties, yet close enough to interact positively—this delicate balance between layers, based on a kind of \"one for all and all for one\" at the atomic scale, could be the key to promoting high-temperature superconductivity in materials with a three-layer structure. Each layer would provide the others with an essential component, enhancing the superconducting properties of the system as a whole. This is the finding of a new study published in Nature Communications, resulting from a collaboration between a theoretical and an experimental research group, led respectively by scientists at SISSA and the University of British Columbia.",
-      "keywords": [
-        "cooperation",
-        "high-temperature",
-        "layer",
-        "superconductivity",
-        "virtuous"
-      ],
-      "biz": null,
-      "score": 61.5,
-      "convergence": 0.333,
-      "topic_id": "f881de2708f1",
-      "topic_title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "zh_full": "在原子尺度上，各层之间保持一种“一人为大家，大家为一人”的微妙平衡，既足够远以保留各自特性，又足够近以产生积极相互作用，这可能是促进三层结构材料高温超导性的关键。每一层都会为其他层提供关键成分，从而增强整个系统的超导性能。这是发表在《自然·通讯》上的一项新研究的发现，该研究由一个理论研究组和一个实验研究组合作完成。",
-      "llm_summary": "一项发表在《自然·通讯》上的新研究发现，三层结构材料中各层之间保持微妙平衡——既足够远以保留各自特性，又足够近以产生积极相互作用——可能是促进高温超导性的关键。每一层为其他层提供关键成分，从而增强整个系统的超导性能。该研究由一个理论组和一个实验组合作完成。",
-      "llm_reason": "揭示三层结构高温超导新机制",
-      "density": "高",
-      "llm_score": 39.0,
-      "llm_score_a": 48.0,
-      "llm_score_b": 30.0,
-      "links": {
-        "original": "https://phys.org/news/2026-12-high-temperature-superconductivity-virtuous-cooperation.html"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "58d946dcf616",
-      "title": "Superconductor discovered that works at highest temperature yet",
-      "url": "https://www.newscientist.com/article/2604891-superconductor-discovered-that-works-at-highest-temperature-yet/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
-      "channel": "physics",
-      "source": "New Scientist 物理",
-      "source_base": "New Scientist 物理",
-      "source_type": "rss",
-      "category": "凝聚态物理",
-      "published_at": "2026-12-16T16:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "A compound made from hydrogen, lanthanum and scandium conducts electricity perfectly at temperatures close to the freezing temperature of water",
-      "keywords": [
-        "discovered",
-        "highest",
-        "superconductor",
-        "temperature",
-        "works"
-      ],
-      "biz": null,
-      "score": 61.3,
-      "convergence": 0.333,
-      "topic_id": "f881de2708f1",
-      "topic_title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-      "zh_full": "据New Scientist报道，科学家发现了一种在迄今最高温度下工作的超导体。该化合物由氢、镧和钪组成，在接近水的冰点温度下即可实现完美导电。这一发现意味着超导现象可以在相对较高的温度区间实现，为超导材料的研究与应用提供了新的方向。",
-      "llm_summary": "New Scientist报道，由氢、镧和钪组成的化合物在接近水的冰点温度下实现完美导电，是迄今在最高温度下工作的超导体。该发现为超导材料研究提供了新方向。",
-      "llm_reason": "报道最高温超导新发现",
-      "density": "高",
-      "llm_score": 63.5,
-      "llm_score_a": 72.0,
-      "llm_score_b": 55.0,
-      "links": {
-        "original": "https://www.newscientist.com/article/2604891-superconductor-discovered-that-works-at-highest-temperature-yet/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "媒体"
     },
     {
       "id": "37ded3330881",
@@ -166,7 +99,7 @@
       "source_type": "rss",
       "category": "高能与粒子物理",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "clock",
@@ -180,7 +113,7 @@
         "ultralight"
       ],
       "biz": null,
-      "score": 60.7,
+      "score": 54.5,
       "convergence": 0.333,
       "topic_id": "471801a55fbc",
       "topic_title": "Probing ultralight dark matter at the mega-planck scale with the thorium nuclear clock",
@@ -189,91 +122,103 @@
         "via": "self_meta",
         "confidence": "verified"
       },
+      "zh_full": "（无摘要，仅标题）",
+      "llm_summary": "（无摘要，仅标题）",
+      "density": "低",
       "links": {
         "original": "https://www.nature.com/articles/s41467-026-79638-8"
-      },
-      "tier": "official",
-      "selected": true,
-      "role": "科研"
-    },
-    {
-      "id": "7df7d4fb0123",
-      "title": "N-bit ferroelectric tunnel junctions via all‑van‑der‑Waals stacking",
-      "url": "https://www.nature.com/articles/s41524-026-02450-x",
-      "channel": "physics",
-      "source": "Nature Physics 学科聚合",
-      "source_base": "Nature Physics 学科聚合",
-      "source_type": "rss",
-      "category": "凝聚态物理",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
-      "keywords": [
-        "ferroelectric",
-        "junctions",
-        "n-bit",
-        "stacking",
-        "tunnel",
-        "waals"
-      ],
-      "biz": null,
-      "score": 60.7,
-      "convergence": 0.333,
-      "topic_id": "f0a8cb9447f9",
-      "topic_title": "N-bit ferroelectric tunnel junctions via all‑van‑der‑Waals stacking",
-      "refs": {
-        "doi": "10.1038/s41524-026-02450-x",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
-      "llm_score": 41.5,
-      "llm_score_a": 48.0,
-      "llm_score_b": 35.0,
-      "links": {
-        "original": "https://www.nature.com/articles/s41524-026-02450-x"
       },
       "tier": "official",
       "selected": false,
       "role": "科研"
     },
     {
-      "id": "36dfcc62c571",
-      "title": "Acoustic cavity engineering of coherent tunable terahertz emission in multiferroic BiFeO₃",
-      "url": "https://www.nature.com/articles/s41467-026-81244-7",
+      "id": "9eebbdbe8a42",
+      "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "url": "https://www.nature.com/articles/s41586-026-11410-w",
       "channel": "physics",
       "source": "Nature Physics 学科聚合",
       "source_base": "Nature Physics 学科聚合",
       "source_type": "rss",
-      "category": "科研进展",
+      "category": "凝聚态物理",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
-        "acoustic",
-        "bifeo",
-        "cavity",
-        "coherent",
-        "emission",
-        "engineering",
-        "multiferroic",
-        "terahertz",
-        "tunable"
+        "author",
+        "correction",
+        "fractional",
+        "graphene",
+        "high-chern",
+        "insulator",
+        "rhombohedral",
+        "twisted"
       ],
       "biz": null,
-      "score": 60.7,
+      "score": 54.5,
       "convergence": 0.333,
-      "topic_id": "b089d323541f",
-      "topic_title": "Acoustic cavity engineering of coherent tunable terahertz emission in multiferroic BiFeO₃",
+      "topic_id": "1819adbcf706",
+      "topic_title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
       "refs": {
-        "doi": "10.1038/s41467-026-81244-7",
+        "doi": "10.1038/s41586-026-11410-w",
         "via": "self_meta",
         "confidence": "verified"
       },
+      "zh_full": "（无摘要，仅标题）",
+      "llm_summary": "该条目为《Nature Physics》期刊上一篇题为“Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene”的作者更正说明。标题表明这是对先前关于扭曲菱方石墨烯中分数高陈绝缘体研究的更正，但当前材料未提供具体更正内容。",
+      "density": "低",
       "links": {
-        "original": "https://www.nature.com/articles/s41467-026-81244-7"
+        "original": "https://www.nature.com/articles/s41586-026-11410-w"
       },
       "tier": "official",
-      "selected": true,
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "12b17a5c3c20",
+      "title": "Stretchable morph-interactive locking electronics driven by phase transition utilizing a strain-insensitive liquid metal particle Joule heater",
+      "url": "https://www.nature.com/articles/s41528-026-00673-y",
+      "channel": "physics",
+      "source": "Nature Physics 学科聚合",
+      "source_base": "Nature Physics 学科聚合",
+      "source_type": "rss",
+      "category": "统计物理与软物质",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": null,
+      "keywords": [
+        "driven",
+        "electronics",
+        "heater",
+        "joule",
+        "liquid",
+        "locking",
+        "metal",
+        "morph-interactive",
+        "particle",
+        "strain-insensitive",
+        "stretchable",
+        "transition",
+        "utilizing"
+      ],
+      "biz": null,
+      "score": 54.5,
+      "convergence": 0.333,
+      "topic_id": "1179850aa881",
+      "topic_title": "Stretchable morph-interactive locking electronics driven by phase transition utilizing a strain-insensitive liquid metal particle Joule heater",
+      "refs": {
+        "doi": "10.1038/s41528-026-00673-y",
+        "via": "self_meta",
+        "confidence": "verified"
+      },
+      "zh_full": "（无摘要，仅标题）",
+      "llm_summary": "该条目来自《npj Flexible Electronics》，标题为“Stretchable morph-interactive locking electronics driven by phase transition utilizing a strain-insensitive liquid metal particle Joule heater”。标题指出这是一种可拉伸的形态交互锁定电子器件，利用应变不敏感的液态金属颗粒焦耳加热器驱动相变。材料未提供具体实验数据或结论。",
+      "density": "低",
+      "links": {
+        "original": "https://www.nature.com/articles/s41528-026-00673-y"
+      },
+      "tier": "official",
+      "selected": false,
       "role": "科研"
     },
     {
@@ -286,7 +231,7 @@
       "source_type": "rss",
       "category": "高能与粒子物理",
       "published_at": "2026-12-17T19:20:01+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "From the structure of the particles that make up every atom in the universe to the search for dark matter, the quantum property known as spin remains one of the most powerful tools in modern physics. Two physicists at Indiana University are helping chart that frontier. In a special issue of the journal Science Advances, they explore how spin is helping answer some of the field's most important unanswered questions.",
       "keywords": [
         "century",
@@ -299,13 +244,17 @@
         "spin"
       ],
       "biz": null,
-      "score": 60.6,
+      "score": 60.3,
       "convergence": 0.333,
       "topic_id": "471801a55fbc",
       "topic_title": "Probing ultralight dark matter at the mega-planck scale with the thorium nuclear clock",
       "llm_score": 28.5,
       "llm_score_a": 35.0,
       "llm_score_b": 22.0,
+      "zh_full": "从构成宇宙中每个原子的粒子结构到暗物质的搜寻，被称为自旋的量子特性仍然是现代物理学中最强大的工具之一。印第安纳大学的两位物理学家正在帮助描绘这一前沿领域。他们在《Science Advances》期刊的特刊中探讨了自旋如何帮助回答该领域一些最重要的未解问题。自旋作为一种量子属性，在探测质子结构以及寻找暗物质等研究中发挥着关键作用。这两位研究者通过该特刊展示了自旋在解决基础物理难题中的持续重要性，强调了其在现代物理学研究中的核心地位。",
+      "llm_summary": "印第安纳大学的两位物理学家在《Science Advances》特刊中探讨了量子自旋在现代物理学中的核心作用。自旋不仅是理解原子内部粒子结构的关键，也是搜寻暗物质的重要工具。该特刊展示了自旋如何帮助解答物理学中一些最重要的未解问题，凸显了这一量子属性在基础研究和前沿探索中的持续影响力。",
+      "llm_reason": "量子自旋在暗物质搜寻中的前沿应用",
+      "density": "中",
       "links": {
         "original": "https://phys.org/news/2026-12-century-quantum-probing-protons-dark.html"
       },
@@ -314,37 +263,42 @@
       "role": "科研"
     },
     {
-      "id": "0153ae47af67",
-      "title": "SuperSUN: A high-density source of ultracold neutrons for low-energy particle physics experiments",
-      "url": "https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html",
+      "id": "73ccdf2aec65",
+      "title": "3D imaging of the biphoton spatiotemporal wave packet",
+      "url": "https://www.nature.com/articles/s41467-026-80410-1",
       "channel": "physics",
-      "source": "Phys.org 物理新闻",
-      "source_base": "Phys.org 物理新闻",
+      "source": "Nature 量子物理",
+      "source_base": "Nature 量子物理",
       "source_type": "rss",
-      "category": "高能与粒子物理",
-      "published_at": "2026-12-16T23:00:03+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "SuperSUN is the new high-density UCN source developed at the Institut Laue-Langevin (ILL). The storage density of 273 neutrons/cm3 is the highest ever achieved. For the first time, continuous operation with an intense, broad-spectrum cold-neutron beam has been demonstrated over 60 days. SuperSUN represents an important advance in the production, storage and control of ultracold neutrons and opens new opportunities for precision experiments in fundamental physics.",
+      "category": "科研进展",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": null,
       "keywords": [
-        "experiments",
-        "high-density",
-        "low-energy",
-        "neutrons",
-        "particle",
-        "physics",
-        "source",
-        "supersun",
-        "ultracold"
+        "biphoton",
+        "imaging",
+        "packet",
+        "spatiotemporal",
+        "wave"
       ],
       "biz": null,
-      "score": 60.0,
+      "score": 53.8,
       "convergence": 0.333,
-      "topic_id": "0cdc7b5b1d28",
-      "topic_title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
-      "links": {
-        "original": "https://phys.org/news/2026-12-supersun-high-density-source-ultracold.html"
+      "topic_id": "687d48c02102",
+      "topic_title": "3D imaging of the biphoton spatiotemporal wave packet",
+      "refs": {
+        "doi": "10.1038/s41467-026-80410-1",
+        "via": "self_meta",
+        "confidence": "verified"
       },
-      "tier": "media",
+      "zh_full": "该条目标题为“双光子时空波包的三维成像”（3D imaging of the biphoton spatiotemporal wave packet），来源标注为 Nature Physics 学科聚合，但摘要部分仅包含 Nature Communications 网站的通用导航与浏览器兼容性提示文本，未提供论文正文摘要、关键数据、结论或研究背景。因此无法基于材料复述其技术内容、方法或意义。",
+      "llm_summary": "标题指向双光子时空波包的三维成像研究，但提供的摘要仅为期刊网站通用页面文本，不含任何论文实质内容，无法据此理解研究讲了什么或为何重要。",
+      "llm_reason": "摘要缺失实质内容",
+      "density": "低",
+      "links": {
+        "original": "https://www.nature.com/articles/s41467-026-80410-1"
+      },
+      "tier": "official",
       "selected": false,
       "role": "科研"
     },
@@ -358,7 +312,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-17T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "cavity",
@@ -367,23 +321,97 @@
         "quantum"
       ],
       "biz": null,
-      "score": 54.0,
+      "score": 53.8,
       "convergence": 0.333,
-      "topic_id": "b089d323541f",
-      "topic_title": "Acoustic cavity engineering of coherent tunable terahertz emission in multiferroic BiFeO₃",
+      "topic_id": "19bc6d66b716",
+      "topic_title": "Fluctuation engineering in cavity quantum materials",
       "refs": {
         "doi": "10.1038/s41567-026-03526-7",
         "via": "self_meta",
         "confidence": "verified"
       },
-      "llm_score": 12.5,
-      "llm_score_a": 15.0,
-      "llm_score_b": 10.0,
       "zh_full": "（无摘要，仅标题）",
       "llm_summary": "（无摘要，仅标题）",
       "density": "低",
+      "llm_score": 12.5,
+      "llm_score_a": 15.0,
+      "llm_score_b": 10.0,
       "links": {
         "original": "https://www.nature.com/articles/s41567-026-03526-7"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "ad6a7074a3df",
+      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
+      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+      "channel": "physics",
+      "source": "MIT News 物理",
+      "source_base": "MIT News 物理",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-07T10:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
+      "keywords": [
+        "approaching",
+        "largest",
+        "object",
+        "physicists",
+        "quantum",
+        "squeeze",
+        "state"
+      ],
+      "biz": null,
+      "score": 53.4,
+      "convergence": 0.333,
+      "topic_id": "5f55409acb52",
+      "topic_title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
+      "links": {
+        "original": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "官方"
+    },
+    {
+      "id": "5493d39cde5e",
+      "title": "Conditional squeezing of a mechanical oscillator approaching the quantum regime",
+      "url": "https://www.nature.com/articles/s41567-026-03537-4",
+      "channel": "physics",
+      "source": "Nature 量子物理",
+      "source_base": "Nature 量子物理",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": null,
+      "keywords": [
+        "approaching",
+        "conditional",
+        "mechanical",
+        "oscillator",
+        "quantum",
+        "regime",
+        "squeezing"
+      ],
+      "biz": null,
+      "score": 53.1,
+      "convergence": 0.333,
+      "topic_id": "5f55409acb52",
+      "topic_title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
+      "refs": {
+        "doi": "10.1038/s41567-026-03537-4",
+        "via": "self_meta",
+        "confidence": "verified"
+      },
+      "llm_score": 42.0,
+      "llm_score_a": 62.0,
+      "llm_score_b": 22.0,
+      "links": {
+        "original": "https://www.nature.com/articles/s41567-026-03537-4"
       },
       "tier": "official",
       "selected": false,
@@ -399,7 +427,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "background-decomposed",
@@ -415,7 +443,7 @@
         "warm-starting"
       ],
       "biz": null,
-      "score": 51.7,
+      "score": 51.4,
       "convergence": 0.167,
       "topic_id": "48c6d41eda5c",
       "topic_title": "Physics-informed neural operator for warm-starting background-decomposed and preconditioned PSFD: enabling scalable 3-D EUV mask simulation",
@@ -445,7 +473,7 @@
       "source_type": "rss",
       "category": "等离子体",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "compact",
@@ -464,7 +492,7 @@
         "transport-based"
       ],
       "biz": null,
-      "score": 51.7,
+      "score": 51.4,
       "convergence": 0.167,
       "topic_id": "48c6d41eda5c",
       "topic_title": "Physics-informed neural operator for warm-starting background-decomposed and preconditioned PSFD: enabling scalable 3-D EUV mask simulation",
@@ -484,282 +512,34 @@
       "role": "科研"
     },
     {
-      "id": "e48aefacf383",
-      "title": "Discovering quantum phenomena with interpretable machine learning",
-      "url": "https://www.nature.com/articles/s42005-026-02977-x",
+      "id": "44c132d91a18",
+      "title": "Tiny cavities trap terahertz light to probe graphene's electromagnetic response",
+      "url": "https://phys.org/news/2026-12-tiny-cavities-terahertz-probe-graphene.html",
       "channel": "physics",
-      "source": "Nature 量子物理",
-      "source_base": "Nature 量子物理",
+      "source": "Phys.org 物理新闻",
+      "source_base": "Phys.org 物理新闻",
       "source_type": "rss",
-      "category": "科研进展",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
+      "category": "凝聚态物理",
+      "published_at": "2026-12-18T20:40:05+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "Cornell researchers have discovered a new technique to explore a material's electromagnetic properties by creating structures with extremely small cavities and then probing those cavities with light. Conducted at near-absolute-zero temperatures, the research opens the door to future studies of hybrid light-matter systems.",
       "keywords": [
-        "discovering",
-        "interpretable",
-        "machine",
-        "phenomena",
-        "quantum"
+        "cavities",
+        "electromagnetic",
+        "graphene",
+        "probe",
+        "response",
+        "terahertz",
+        "tiny",
+        "trap"
       ],
       "biz": null,
-      "score": 51.2,
-      "convergence": 0.333,
-      "topic_id": "417efc9e02f1",
-      "topic_title": "Critical dynamics governs deep learning, enhancing performance, enabling continual learning and mitigating model collapse",
-      "refs": {
-        "doi": "10.1038/s42005-026-02977-x",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
-      "llm_score": 11.0,
-      "llm_score_a": 10.0,
-      "llm_score_b": 12.0,
-      "zh_full": "（无摘要，仅标题）",
-      "llm_summary": "（无摘要，仅标题）",
-      "density": "低",
+      "score": 51.4,
+      "convergence": 0.0,
       "links": {
-        "original": "https://www.nature.com/articles/s42005-026-02977-x"
+        "original": "https://phys.org/news/2026-12-tiny-cavities-terahertz-probe-graphene.html"
       },
-      "tier": "official",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "72f8e2617f99",
-      "title": "Observation of quantum entanglement between free electrons and photons",
-      "url": "https://www.nature.com/articles/s41567-026-03508-9",
-      "channel": "physics",
-      "source": "Nature 量子物理",
-      "source_base": "Nature 量子物理",
-      "source_type": "rss",
-      "category": "科研进展",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
-      "keywords": [
-        "electrons",
-        "entanglement",
-        "free",
-        "photons",
-        "quantum"
-      ],
-      "biz": null,
-      "score": 50.6,
-      "convergence": 0.333,
-      "topic_id": "bf32426c7e1c",
-      "topic_title": "Experimental observation of the operational quantum speed limit",
-      "refs": {
-        "doi": "10.1038/s41567-026-03508-9",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
-      "llm_score": 12.0,
-      "llm_score_a": 10.0,
-      "llm_score_b": 14.0,
-      "zh_full": "（无摘要，仅标题）",
-      "llm_summary": "（无摘要，仅标题）",
-      "density": "低",
-      "links": {
-        "original": "https://www.nature.com/articles/s41567-026-03508-9"
-      },
-      "tier": "official",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "33a3921722b7",
-      "title": "Experimental demonstration of electron–photon entanglement",
-      "url": "https://www.nature.com/articles/s41567-026-03506-x",
-      "channel": "physics",
-      "source": "Nature 量子物理",
-      "source_base": "Nature 量子物理",
-      "source_type": "rss",
-      "category": "科研进展",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
-      "keywords": [
-        "demonstration",
-        "entanglement",
-        "experimental",
-        "photon"
-      ],
-      "biz": null,
-      "score": 50.6,
-      "convergence": 0.333,
-      "topic_id": "bf32426c7e1c",
-      "topic_title": "Experimental observation of the operational quantum speed limit",
-      "refs": {
-        "doi": "10.1038/s41567-026-03506-x",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
-      "entities": [
-        "Nature"
-      ],
-      "event": "Nature发表电子-光子纠缠实验演示",
-      "tags": [
-        "量子物理",
-        "实验"
-      ],
-      "zh_full": "（无摘要，仅标题）",
-      "llm_summary": "（无摘要，仅标题）",
-      "density": "低",
-      "links": {
-        "original": "https://www.nature.com/articles/s41567-026-03506-x"
-      },
-      "tier": "official",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "73ccdf2aec65",
-      "title": "3D imaging of the biphoton spatiotemporal wave packet",
-      "url": "https://www.nature.com/articles/s41467-026-80410-1",
-      "channel": "physics",
-      "source": "Nature 量子物理",
-      "source_base": "Nature 量子物理",
-      "source_type": "rss",
-      "category": "科研进展",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
-      "keywords": [
-        "biphoton",
-        "imaging",
-        "packet",
-        "spatiotemporal",
-        "wave"
-      ],
-      "biz": null,
-      "score": 54.0,
-      "convergence": 0.333,
-      "topic_id": "687d48c02102",
-      "topic_title": "3D imaging of the biphoton spatiotemporal wave packet",
-      "refs": {
-        "doi": "10.1038/s41467-026-80410-1",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
-      "zh_full": "该条目标题为“双光子时空波包的三维成像”（3D imaging of the biphoton spatiotemporal wave packet），来源标注为 Nature Physics 学科聚合，但摘要部分仅包含 Nature Communications 网站的通用导航与浏览器兼容性提示文本，未提供论文正文摘要、关键数据、结论或研究背景。因此无法基于材料复述其技术内容、方法或意义。",
-      "llm_summary": "标题指向双光子时空波包的三维成像研究，但提供的摘要仅为期刊网站通用页面文本，不含任何论文实质内容，无法据此理解研究讲了什么或为何重要。",
-      "llm_reason": "摘要缺失实质内容",
-      "density": "低",
-      "links": {
-        "original": "https://www.nature.com/articles/s41467-026-80410-1"
-      },
-      "tier": "official",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "ad6a7074a3df",
-      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-      "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
-      "channel": "physics",
-      "source": "MIT News 物理",
-      "source_base": "MIT News 物理",
-      "source_type": "rss",
-      "category": "科研进展",
-      "published_at": "2026-12-07T10:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
-      "keywords": [
-        "approaching",
-        "largest",
-        "object",
-        "physicists",
-        "quantum",
-        "squeeze",
-        "state"
-      ],
-      "biz": null,
-      "score": 53.7,
-      "convergence": 0.333,
-      "topic_id": "5f55409acb52",
-      "topic_title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-      "links": {
-        "original": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207"
-      },
-      "tier": "official",
-      "selected": false,
-      "role": "官方"
-    },
-    {
-      "id": "5493d39cde5e",
-      "title": "Conditional squeezing of a mechanical oscillator approaching the quantum regime",
-      "url": "https://www.nature.com/articles/s41567-026-03537-4",
-      "channel": "physics",
-      "source": "Nature 量子物理",
-      "source_base": "Nature 量子物理",
-      "source_type": "rss",
-      "category": "科研进展",
-      "published_at": "2026-12-07T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
-      "keywords": [
-        "approaching",
-        "conditional",
-        "mechanical",
-        "oscillator",
-        "quantum",
-        "regime",
-        "squeezing"
-      ],
-      "biz": null,
-      "score": 53.4,
-      "convergence": 0.333,
-      "topic_id": "5f55409acb52",
-      "topic_title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-      "refs": {
-        "doi": "10.1038/s41567-026-03537-4",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
-      "llm_score": 42.0,
-      "llm_score_a": 62.0,
-      "llm_score_b": 22.0,
-      "links": {
-        "original": "https://www.nature.com/articles/s41567-026-03537-4"
-      },
-      "tier": "official",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "1372b28498ef",
-      "title": "Quantum automated learning",
-      "url": "https://www.nature.com/articles/s41467-026-79780-3",
-      "channel": "physics",
-      "source": "Nature 量子物理",
-      "source_base": "Nature 量子物理",
-      "source_type": "rss",
-      "category": "科研进展",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
-      "keywords": [
-        "automated",
-        "quantum"
-      ],
-      "biz": null,
-      "score": 52.2,
-      "convergence": 0.333,
-      "topic_id": "417efc9e02f1",
-      "topic_title": "Critical dynamics governs deep learning, enhancing performance, enabling continual learning and mitigating model collapse",
-      "refs": {
-        "doi": "10.1038/s41467-026-79780-3",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
-      "llm_score": 12.5,
-      "llm_score_a": 15.0,
-      "llm_score_b": 10.0,
-      "links": {
-        "original": "https://www.nature.com/articles/s41467-026-79780-3"
-      },
-      "tier": "official",
+      "tier": "media",
       "selected": false,
       "role": "科研"
     },
@@ -773,7 +553,7 @@
       "source_type": "rss",
       "category": "量子信息与计算",
       "published_at": "2026-12-09T11:30:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
       "keywords": [
         "computer",
@@ -783,7 +563,7 @@
         "site"
       ],
       "biz": null,
-      "score": 51.7,
+      "score": 51.4,
       "convergence": 0.167,
       "topic_id": "babc8450753e",
       "topic_title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
@@ -798,6 +578,79 @@
       "role": "官方"
     },
     {
+      "id": "f4868d2d9e80",
+      "title": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
+      "url": "https://www.nature.com/articles/s41586-026-11346-1",
+      "channel": "physics",
+      "source": "Nature 量子物理",
+      "source_base": "Nature 量子物理",
+      "source_type": "rss",
+      "category": "量子信息与计算",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": null,
+      "keywords": [
+        "crystal",
+        "dicke",
+        "quantum",
+        "simulation",
+        "two-dimensional"
+      ],
+      "biz": null,
+      "score": 51.3,
+      "convergence": 0.333,
+      "topic_id": "3e35e622a33e",
+      "topic_title": "Dynamic pulse shaping via combined voltage and angular tuning in LiNbO₃-based one-dimensional photonic crystals",
+      "refs": {
+        "doi": "10.1038/s41586-026-11346-1",
+        "via": "self_meta",
+        "confidence": "verified"
+      },
+      "links": {
+        "original": "https://www.nature.com/articles/s41586-026-11346-1"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "1b43774a4709",
+      "title": "Optomechanical crystal in light-resilient quantum ground state",
+      "url": "https://www.nature.com/articles/s41467-026-79092-6",
+      "channel": "physics",
+      "source": "Nature 量子物理",
+      "source_base": "Nature 量子物理",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": null,
+      "keywords": [
+        "crystal",
+        "ground",
+        "light-resilient",
+        "optomechanical",
+        "quantum",
+        "state"
+      ],
+      "biz": null,
+      "score": 51.3,
+      "convergence": 0.333,
+      "topic_id": "3e35e622a33e",
+      "topic_title": "Dynamic pulse shaping via combined voltage and angular tuning in LiNbO₃-based one-dimensional photonic crystals",
+      "refs": {
+        "doi": "10.1038/s41467-026-79092-6",
+        "via": "self_meta",
+        "confidence": "verified"
+      },
+      "links": {
+        "original": "https://www.nature.com/articles/s41467-026-79092-6"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "科研"
+    },
+    {
       "id": "0725dedb28d3",
       "title": "A surface-scaffolded molecular qubit",
       "url": "https://www.nature.com/articles/s41565-026-02324-9",
@@ -807,7 +660,7 @@
       "source_type": "rss",
       "category": "量子信息与计算",
       "published_at": "2026-12-09T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "molecular",
@@ -815,7 +668,7 @@
         "surface-scaffolded"
       ],
       "biz": null,
-      "score": 51.4,
+      "score": 46.0,
       "convergence": 0.167,
       "topic_id": "587d494ead13",
       "topic_title": "A surface-scaffolded molecular qubit",
@@ -824,6 +677,9 @@
         "via": "self_meta",
         "confidence": "verified"
       },
+      "zh_full": "（无摘要，仅标题）",
+      "llm_summary": "（无摘要，仅标题）",
+      "density": "低",
       "links": {
         "original": "https://www.nature.com/articles/s41565-026-02324-9"
       },
@@ -832,39 +688,83 @@
       "role": "科研"
     },
     {
-      "id": "4dc2cd949ec0",
-      "title": "Room-temperature quantum entanglement in a van der Waals material",
-      "url": "https://www.nature.com/articles/s41563-026-02805-1",
+      "id": "2a64f5f06fcc",
+      "title": "清华、中国科大核光钟研究入选《Physics》2026年度亮点",
+      "url": "http://www.zhishifenzi.com/news/multiple/10830.html",
       "channel": "physics",
-      "source": "Nature 量子物理",
-      "source_base": "Nature 量子物理",
+      "source": "知识分子",
+      "source_base": "知识分子",
       "source_type": "rss",
       "category": "科研进展",
-      "published_at": "2026-12-04T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
+      "published_at": "2026-12-18T06:14:28+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "12月14日，美国物理学会旗下杂志《Physics》发布2026年度亮点（Highlights of the Year）清单。清华大学丁世谦团队和中国科学技术大学（下称“中国科大”）、合肥国家实验室陈宇翱、张志强、潘建伟等人的两项核光钟研究，与欧洲团队的成果一同入选开篇“核钟开始计时”专题。",
       "keywords": [
-        "entanglement",
-        "quantum",
-        "room-temperature",
-        "waals"
+        "physics"
       ],
       "biz": null,
-      "score": 51.4,
-      "convergence": 0.333,
-      "topic_id": "f0a8cb9447f9",
-      "topic_title": "N-bit ferroelectric tunnel junctions via all‑van‑der‑Waals stacking",
-      "refs": {
-        "doi": "10.1038/s41563-026-02805-1",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
+      "score": 51.0,
+      "convergence": 0.0,
+      "zh_full": "12月14日，美国物理学会旗下杂志《Physics》发布2026年度亮点（Highlights of the Year）清单。清华大学丁世谦团队和中国科学技术大学（下称“中国科大”）、合肥国家实验室陈宇翱、张志强、潘建伟等人的两项核光钟研究，与欧洲团队的成果一同入选开篇“核钟开始计时”专题。",
+      "llm_summary": "12月14日，美国物理学会旗下杂志《Physics》发布2026年度亮点清单。清华大学丁世谦团队和中国科学技术大学、合肥国家实验室陈宇翱、张志强、潘建伟等人的两项核光钟研究，与欧洲团队成果一同入选开篇“核钟开始计时”专题。",
+      "llm_reason": "中国核光钟研究入选国际权威年度亮点",
+      "density": "中",
       "links": {
-        "original": "https://www.nature.com/articles/s41563-026-02805-1"
+        "original": "http://www.zhishifenzi.com/news/multiple/10830.html"
       },
-      "tier": "official",
+      "tier": "media",
       "selected": false,
-      "role": "科研"
+      "role": "媒体"
+    },
+    {
+      "id": "b0e119026d6d",
+      "title": "重读布什《研究是什么》：政府应该支持多少科学？",
+      "url": "http://www.zhishifenzi.com/depth/depth/10824.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-18T06:08:47+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "2026年7月，特朗普政府发布《科学：新的黄金时代》（Science: A New Golden Age），提出重振美国科学技术事业。报告在内容结构和政策理念上，都有意呼应80多年前美国科技政策史上的重要转折——1945年7月，万尼瓦尔·布什（Vannevar Bush）提交的报告《科学：无尽的边疆》（Science, The Endless Frontier）。",
+      "keywords": [],
+      "biz": null,
+      "score": 51.0,
+      "convergence": 0.0,
+      "zh_full": "2026年7月，特朗普政府发布《科学：新的黄金时代》（Science: A New Golden Age），提出重振美国科学技术事业。报告在内容结构和政策理念上，都有意呼应80多年前美国科技政策史上的重要转折——1945年7月，万尼瓦尔·布什（Vannevar Bush）提交的报告《科学：无尽的边疆》（Science, The Endless Frontier）。",
+      "llm_summary": "2026年7月，特朗普政府发布《科学：新的黄金时代》，提出重振美国科学技术事业。该报告在内容结构和政策理念上，有意呼应1945年7月万尼瓦尔·布什提交的《科学：无尽的边疆》报告，重读布什《研究是什么》以探讨政府应支持多少科学。",
+      "llm_reason": "重读布什经典，探讨政府科学支持政策",
+      "density": "中",
+      "links": {
+        "original": "http://www.zhishifenzi.com/depth/depth/10824.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "80bdabc3f6dd",
+      "title": "AI接管知识生产后，理论物理学家还剩下什么？",
+      "url": "http://www.zhishifenzi.com/depth/depth/10820.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-18T06:05:44+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "这是一位理论物理学者的思考。作者物理学博士毕业，做过博士后，目前供职于一家用AI做科学研究的公司，也是团队的首位物理学家。",
+      "keywords": [],
+      "biz": null,
+      "score": 51.0,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/depth/depth/10820.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
     },
     {
       "id": "9ed0bc60b29b",
@@ -876,7 +776,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "bulk-conducting",
@@ -887,7 +787,7 @@
         "supercurrent"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41563-026-02824-y",
@@ -911,7 +811,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "attack",
@@ -923,7 +823,7 @@
         "tomographic"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41598-026-80598-8",
@@ -947,7 +847,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "diagnosis",
@@ -961,7 +861,7 @@
         "twin-driven"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41598-026-80711-x",
@@ -985,7 +885,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "breakdown",
@@ -1001,7 +901,7 @@
         "uv-degraded"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41598-026-84053-6",
@@ -1025,7 +925,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "apertures",
@@ -1034,7 +934,7 @@
         "self-accelerating"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s44172-026-00826-x",
@@ -1058,7 +958,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "capture",
@@ -1070,7 +970,7 @@
         "water"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41467-026-80052-3",
@@ -1094,11 +994,11 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s44286-026-00499-5",
@@ -1122,7 +1022,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "all-pairs",
@@ -1136,7 +1036,7 @@
         "spectrally"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41598-026-83826-3",
@@ -1145,6 +1045,46 @@
       },
       "links": {
         "original": "https://www.nature.com/articles/s41598-026-83826-3"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "93d44c6e6ecd",
+      "title": "First principles investigation of novel double perovskite KXMg2H6 (X = Li, Na) hydrides for photocatalytic water splitting and hydrogen storage applications",
+      "url": "https://www.nature.com/articles/s41598-026-84056-3",
+      "channel": "physics",
+      "source": "Nature Physics 学科聚合",
+      "source_base": "Nature Physics 学科聚合",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": null,
+      "keywords": [
+        "double",
+        "hydrides",
+        "hydrogen",
+        "investigation",
+        "kxmg2h6",
+        "perovskite",
+        "photocatalytic",
+        "principles",
+        "splitting",
+        "storage",
+        "water"
+      ],
+      "biz": null,
+      "score": 50.8,
+      "convergence": 0.0,
+      "refs": {
+        "doi": "10.1038/s41598-026-84056-3",
+        "via": "self_meta",
+        "confidence": "verified"
+      },
+      "links": {
+        "original": "https://www.nature.com/articles/s41598-026-84056-3"
       },
       "tier": "official",
       "selected": false,
@@ -1160,7 +1100,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "action",
@@ -1177,7 +1117,7 @@
         "vr"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41598-026-83770-2",
@@ -1201,7 +1141,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "antenna",
@@ -1218,7 +1158,7 @@
         "wedge-shaped"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41598-026-83728-4",
@@ -1227,6 +1167,40 @@
       },
       "links": {
         "original": "https://www.nature.com/articles/s41598-026-83728-4"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "06c249cd43ed",
+      "title": "Spectral scaling of natural-terrain-induced fatigue risk",
+      "url": "https://www.nature.com/articles/s41467-026-79226-w",
+      "channel": "physics",
+      "source": "Nature Physics 学科聚合",
+      "source_base": "Nature Physics 学科聚合",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": null,
+      "keywords": [
+        "fatigue",
+        "natural-terrain-induced",
+        "risk",
+        "scaling",
+        "spectral"
+      ],
+      "biz": null,
+      "score": 50.8,
+      "convergence": 0.0,
+      "refs": {
+        "doi": "10.1038/s41467-026-79226-w",
+        "via": "self_meta",
+        "confidence": "verified"
+      },
+      "links": {
+        "original": "https://www.nature.com/articles/s41467-026-79226-w"
       },
       "tier": "official",
       "selected": false,
@@ -1242,7 +1216,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "droplet",
@@ -1253,7 +1227,7 @@
         "turbulence"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s44286-026-00502-z",
@@ -1277,7 +1251,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "ancilla-assisted",
@@ -1288,7 +1262,7 @@
         "states"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41598-026-83613-0",
@@ -1312,7 +1286,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "cation-anion",
@@ -1328,7 +1302,7 @@
         "vacancy"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41467-026-80639-w",
@@ -1352,7 +1326,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "benchmarking",
@@ -1370,7 +1344,7 @@
         "untrusted"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41598-026-84375-5",
@@ -1394,7 +1368,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "collective",
@@ -1406,7 +1380,7 @@
         "robotic"
       ],
       "biz": null,
-      "score": 51.0,
+      "score": 50.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s42005-026-02985-x",
@@ -1421,151 +1395,126 @@
       "role": "科研"
     },
     {
-      "id": "ecc32b9d537e",
-      "title": "Spin-dependent spectral response and coherent tunneling in multi-layer magnetic tunnel junctions",
-      "url": "https://www.nature.com/articles/s41598-026-84699-2",
+      "id": "5266f1f77acd",
+      "title": "Author Correction: Topological rejection of noise by quantum skyrmions",
+      "url": "https://www.nature.com/articles/s41467-026-80004-x",
       "channel": "physics",
-      "source": "Nature Physics 学科聚合",
-      "source_base": "Nature Physics 学科聚合",
+      "source": "Nature 量子物理",
+      "source_base": "Nature 量子物理",
       "source_type": "rss",
-      "category": "科研进展",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "category": "凝聚态物理",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
-        "coherent",
-        "junctions",
-        "magnetic",
-        "multi-layer",
-        "response",
-        "spectral",
-        "spin-dependent",
-        "tunnel",
-        "tunneling"
+        "author",
+        "correction",
+        "noise",
+        "quantum",
+        "rejection",
+        "skyrmions",
+        "topological"
       ],
       "biz": null,
-      "score": 51.0,
-      "convergence": 0.0,
+      "score": 50.5,
+      "convergence": 0.333,
+      "topic_id": "1819adbcf706",
+      "topic_title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
       "refs": {
-        "doi": "10.1038/s41598-026-84699-2",
+        "doi": "10.1038/s41467-026-80004-x",
         "via": "self_meta",
         "confidence": "verified"
       },
       "links": {
-        "original": "https://www.nature.com/articles/s41598-026-84699-2"
+        "original": "https://www.nature.com/articles/s41467-026-80004-x"
       },
       "tier": "official",
       "selected": false,
       "role": "科研"
     },
     {
-      "id": "2502a35669a2",
-      "title": "Semi-analytical solutions and numerical analysis of a fractional-order coupled Burgers-KdV system",
-      "url": "https://www.nature.com/articles/s41598-026-81770-w",
-      "channel": "physics",
-      "source": "Nature Physics 学科聚合",
-      "source_base": "Nature Physics 学科聚合",
-      "source_type": "rss",
-      "category": "科研进展",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
-      "keywords": [
-        "burgers-kdv",
-        "coupled",
-        "fractional-order",
-        "numerical",
-        "semi-analytical",
-        "solutions"
-      ],
-      "biz": null,
-      "score": 51.0,
-      "convergence": 0.0,
-      "refs": {
-        "doi": "10.1038/s41598-026-81770-w",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
-      "links": {
-        "original": "https://www.nature.com/articles/s41598-026-81770-w"
-      },
-      "tier": "official",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "a21a25b6db6e",
-      "title": "Probabilistic approximate optimization using single-photon avalanche diode arrays",
-      "url": "https://www.nature.com/articles/s44335-026-00110-3",
-      "channel": "physics",
-      "source": "Nature Physics 学科聚合",
-      "source_base": "Nature Physics 学科聚合",
-      "source_type": "rss",
-      "category": "科研进展",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
-      "keywords": [
-        "approximate",
-        "arrays",
-        "avalanche",
-        "diode",
-        "optimization",
-        "probabilistic",
-        "single-photon"
-      ],
-      "biz": null,
-      "score": 51.0,
-      "convergence": 0.0,
-      "refs": {
-        "doi": "10.1038/s44335-026-00110-3",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
-      "links": {
-        "original": "https://www.nature.com/articles/s44335-026-00110-3"
-      },
-      "tier": "official",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "2eb3561f83eb",
-      "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
-      "url": "https://www.nature.com/articles/s41567-026-03481-3",
+      "id": "72f8e2617f99",
+      "title": "Observation of quantum entanglement between free electrons and photons",
+      "url": "https://www.nature.com/articles/s41567-026-03508-9",
       "channel": "physics",
       "source": "Nature 量子物理",
       "source_base": "Nature 量子物理",
       "source_type": "rss",
       "category": "科研进展",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
-        "atom",
-        "bath",
-        "directional",
-        "dynamics",
-        "emission",
-        "giant",
-        "structured",
-        "superstrong"
+        "electrons",
+        "entanglement",
+        "free",
+        "photons",
+        "quantum"
       ],
       "biz": null,
-      "score": 50.7,
+      "score": 50.4,
       "convergence": 0.333,
-      "topic_id": "0cdc7b5b1d28",
-      "topic_title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+      "topic_id": "bf32426c7e1c",
+      "topic_title": "Experimental observation of the operational quantum speed limit",
       "refs": {
-        "doi": "10.1038/s41567-026-03481-3",
+        "doi": "10.1038/s41567-026-03508-9",
         "via": "self_meta",
         "confidence": "verified"
       },
-      "llm_score": 18.0,
-      "llm_score_a": 18.0,
-      "llm_score_b": 18.0,
+      "zh_full": "（无摘要，仅标题）",
+      "llm_summary": "（无摘要，仅标题）",
+      "density": "低",
+      "llm_score": 12.0,
+      "llm_score_a": 10.0,
+      "llm_score_b": 14.0,
       "links": {
-        "original": "https://www.nature.com/articles/s41567-026-03481-3"
+        "original": "https://www.nature.com/articles/s41567-026-03508-9"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "33a3921722b7",
+      "title": "Experimental demonstration of electron–photon entanglement",
+      "url": "https://www.nature.com/articles/s41567-026-03506-x",
+      "channel": "physics",
+      "source": "Nature 量子物理",
+      "source_base": "Nature 量子物理",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": null,
+      "keywords": [
+        "demonstration",
+        "entanglement",
+        "experimental",
+        "photon"
+      ],
+      "biz": null,
+      "score": 50.4,
+      "convergence": 0.333,
+      "topic_id": "bf32426c7e1c",
+      "topic_title": "Experimental observation of the operational quantum speed limit",
+      "refs": {
+        "doi": "10.1038/s41567-026-03506-x",
+        "via": "self_meta",
+        "confidence": "verified"
+      },
+      "zh_full": "（无摘要，仅标题）",
+      "llm_summary": "（无摘要，仅标题）",
+      "density": "低",
+      "entities": [
+        "Nature"
+      ],
+      "event": "Nature发表电子-光子纠缠实验演示",
+      "tags": [
+        "量子物理",
+        "实验"
+      ],
+      "links": {
+        "original": "https://www.nature.com/articles/s41567-026-03506-x"
       },
       "tier": "official",
       "selected": false,
@@ -1581,7 +1530,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-17T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "absorption",
@@ -1593,7 +1542,7 @@
         "sensing"
       ],
       "biz": null,
-      "score": 50.4,
+      "score": 50.1,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41467-026-80051-4",
@@ -1608,6 +1557,42 @@
       "role": "科研"
     },
     {
+      "id": "58d946dcf616",
+      "title": "Superconductor discovered that works at highest temperature yet",
+      "url": "https://www.newscientist.com/article/2604891-superconductor-discovered-that-works-at-highest-temperature-yet/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
+      "channel": "physics",
+      "source": "New Scientist 物理",
+      "source_base": "New Scientist 物理",
+      "source_type": "rss",
+      "category": "凝聚态物理",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "A compound made from hydrogen, lanthanum and scandium conducts electricity perfectly at temperatures close to the freezing temperature of water",
+      "keywords": [
+        "discovered",
+        "highest",
+        "superconductor",
+        "temperature",
+        "works"
+      ],
+      "biz": null,
+      "score": 49.9,
+      "convergence": 0.0,
+      "zh_full": "据New Scientist报道，科学家发现了一种在迄今最高温度下工作的超导体。该化合物由氢、镧和钪组成，在接近水的冰点温度下即可实现完美导电。这一发现意味着超导现象可以在相对较高的温度区间实现，为超导材料的研究与应用提供了新的方向。",
+      "llm_summary": "New Scientist报道，由氢、镧和钪组成的化合物在接近水的冰点温度下实现完美导电，是迄今在最高温度下工作的超导体。该发现为超导材料研究提供了新方向。",
+      "llm_reason": "报道最高温超导新发现",
+      "density": "高",
+      "llm_score": 63.5,
+      "llm_score_a": 72.0,
+      "llm_score_b": 55.0,
+      "links": {
+        "original": "https://www.newscientist.com/article/2604891-superconductor-discovered-that-works-at-highest-temperature-yet/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
       "id": "d5053be775e9",
       "title": "What will AI do in 2027? Model collapse, cybersecurity hacks and physics revolution",
       "url": "https://www.nature.com/articles/d41586-026-04069-w",
@@ -1617,7 +1602,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-15T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "collapse",
@@ -1627,7 +1612,7 @@
         "revolution"
       ],
       "biz": null,
-      "score": 49.0,
+      "score": 48.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/d41586-026-04069-w",
@@ -1636,42 +1621,6 @@
       },
       "links": {
         "original": "https://www.nature.com/articles/d41586-026-04069-w"
-      },
-      "tier": "official",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "f9a60e4e16e9",
-      "title": "Biologists are learning to love quantum computers. Here’s why",
-      "url": "https://www.nature.com/articles/d41586-026-03882-7",
-      "channel": "physics",
-      "source": "Nature 量子物理",
-      "source_base": "Nature 量子物理",
-      "source_type": "rss",
-      "category": "科研进展",
-      "published_at": "2026-11-30T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
-      "keywords": [
-        "biologists",
-        "computers",
-        "here",
-        "love",
-        "quantum"
-      ],
-      "biz": null,
-      "score": 48.7,
-      "convergence": 0.333,
-      "topic_id": "260a43685bc0",
-      "topic_title": "A love letter to learning",
-      "refs": {
-        "doi": "10.1038/d41586-026-03882-7",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
-      "links": {
-        "original": "https://www.nature.com/articles/d41586-026-03882-7"
       },
       "tier": "official",
       "selected": false,
@@ -1687,7 +1636,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-04T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "encryption",
@@ -1695,7 +1644,7 @@
         "internet"
       ],
       "biz": null,
-      "score": 48.0,
+      "score": 47.8,
       "convergence": 0.167,
       "topic_id": "61ebf363024a",
       "topic_title": "What’s going on with AI and Internet encryption?",
@@ -1721,7 +1670,7 @@
       "source_type": "rss",
       "category": "量子信息与计算",
       "published_at": "2026-12-04T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "distributing",
@@ -1734,7 +1683,7 @@
         "shuttling"
       ],
       "biz": null,
-      "score": 48.0,
+      "score": 47.8,
       "convergence": 0.167,
       "topic_id": "587d494ead13",
       "topic_title": "A surface-scaffolded molecular qubit",
@@ -1751,6 +1700,48 @@
       "role": "科研"
     },
     {
+      "id": "2eb3561f83eb",
+      "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+      "url": "https://www.nature.com/articles/s41567-026-03481-3",
+      "channel": "physics",
+      "source": "Nature 量子物理",
+      "source_base": "Nature 量子物理",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": null,
+      "keywords": [
+        "atom",
+        "bath",
+        "directional",
+        "dynamics",
+        "emission",
+        "giant",
+        "structured",
+        "superstrong"
+      ],
+      "biz": null,
+      "score": 47.1,
+      "convergence": 0.167,
+      "topic_id": "634506d68f6d",
+      "topic_title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
+      "refs": {
+        "doi": "10.1038/s41567-026-03481-3",
+        "via": "self_meta",
+        "confidence": "verified"
+      },
+      "llm_score": 18.0,
+      "llm_score_a": 18.0,
+      "llm_score_b": 18.0,
+      "links": {
+        "original": "https://www.nature.com/articles/s41567-026-03481-3"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "科研"
+    },
+    {
       "id": "96060b7d8a38",
       "title": "Internet security needs urgent ‘post-quantum’ upgrade — what you need to know",
       "url": "https://www.nature.com/articles/d41586-026-03971-7",
@@ -1760,7 +1751,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-03T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "internet",
@@ -1774,7 +1765,7 @@
         "urgent"
       ],
       "biz": null,
-      "score": 47.4,
+      "score": 47.1,
       "convergence": 0.167,
       "topic_id": "61ebf363024a",
       "topic_title": "What’s going on with AI and Internet encryption?",
@@ -1791,6 +1782,42 @@
       "role": "科研"
     },
     {
+      "id": "1372b28498ef",
+      "title": "Quantum automated learning",
+      "url": "https://www.nature.com/articles/s41467-026-79780-3",
+      "channel": "physics",
+      "source": "Nature 量子物理",
+      "source_base": "Nature 量子物理",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": null,
+      "keywords": [
+        "automated",
+        "quantum"
+      ],
+      "biz": null,
+      "score": 47.1,
+      "convergence": 0.167,
+      "topic_id": "58e83fde4c12",
+      "topic_title": "Discovering quantum phenomena with interpretable machine learning",
+      "refs": {
+        "doi": "10.1038/s41467-026-79780-3",
+        "via": "self_meta",
+        "confidence": "verified"
+      },
+      "llm_score": 12.5,
+      "llm_score_a": 15.0,
+      "llm_score_b": 10.0,
+      "links": {
+        "original": "https://www.nature.com/articles/s41467-026-79780-3"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "科研"
+    },
+    {
       "id": "c9af06e0f916",
       "title": "Double-bracket algorithmic cooling",
       "url": "https://www.nature.com/articles/s42005-026-02952-6",
@@ -1800,7 +1827,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-12T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "algorithmic",
@@ -1808,7 +1835,7 @@
         "double-bracket"
       ],
       "biz": null,
-      "score": 47.0,
+      "score": 46.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s42005-026-02952-6",
@@ -1832,7 +1859,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-11T18:55:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve understanding of how stars form elements.",
       "keywords": [
         "earth",
@@ -1840,7 +1867,7 @@
         "view"
       ],
       "biz": null,
-      "score": 46.9,
+      "score": 46.7,
       "convergence": 0.0,
       "llm_score": 28.0,
       "llm_score_a": 38.0,
@@ -1853,6 +1880,48 @@
       "role": "官方"
     },
     {
+      "id": "e48aefacf383",
+      "title": "Discovering quantum phenomena with interpretable machine learning",
+      "url": "https://www.nature.com/articles/s42005-026-02977-x",
+      "channel": "physics",
+      "source": "Nature 量子物理",
+      "source_base": "Nature 量子物理",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": null,
+      "keywords": [
+        "discovering",
+        "interpretable",
+        "machine",
+        "phenomena",
+        "quantum"
+      ],
+      "biz": null,
+      "score": 46.6,
+      "convergence": 0.167,
+      "topic_id": "58e83fde4c12",
+      "topic_title": "Discovering quantum phenomena with interpretable machine learning",
+      "refs": {
+        "doi": "10.1038/s42005-026-02977-x",
+        "via": "self_meta",
+        "confidence": "verified"
+      },
+      "zh_full": "（无摘要，仅标题）",
+      "llm_summary": "（无摘要，仅标题）",
+      "density": "低",
+      "llm_score": 11.0,
+      "llm_score_a": 10.0,
+      "llm_score_b": 12.0,
+      "links": {
+        "original": "https://www.nature.com/articles/s42005-026-02977-x"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "科研"
+    },
+    {
       "id": "b631ecc70330",
       "title": "Fusion reactor in China smashes duration power record",
       "url": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
@@ -1862,7 +1931,7 @@
       "source_type": "rss",
       "category": "等离子体",
       "published_at": "2026-12-11T15:32:05+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Energy Singularity says it has achieved a record-breaking plasma reaction that lasted for over 3 hours",
       "keywords": [
         "china",
@@ -1873,7 +1942,7 @@
         "smashes"
       ],
       "biz": null,
-      "score": 46.8,
+      "score": 46.6,
       "convergence": 0.0,
       "links": {
         "original": "https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"
@@ -1883,73 +1952,37 @@
       "role": "媒体"
     },
     {
-      "id": "f4868d2d9e80",
-      "title": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
-      "url": "https://www.nature.com/articles/s41586-026-11346-1",
-      "channel": "physics",
-      "source": "Nature 量子物理",
-      "source_base": "Nature 量子物理",
-      "source_type": "rss",
-      "category": "量子信息与计算",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
-      "keywords": [
-        "crystal",
-        "dicke",
-        "quantum",
-        "simulation",
-        "two-dimensional"
-      ],
-      "biz": null,
-      "score": 46.7,
-      "convergence": 0.167,
-      "topic_id": "06ec9b69e7f1",
-      "topic_title": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
-      "refs": {
-        "doi": "10.1038/s41586-026-11346-1",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
-      "links": {
-        "original": "https://www.nature.com/articles/s41586-026-11346-1"
-      },
-      "tier": "official",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "1b43774a4709",
-      "title": "Optomechanical crystal in light-resilient quantum ground state",
-      "url": "https://www.nature.com/articles/s41467-026-79092-6",
+      "id": "f1b58389cb5e",
+      "title": "Anomalous diffusion and localization in a disorder-free atomic mixture",
+      "url": "https://www.nature.com/articles/s41567-026-03539-2",
       "channel": "physics",
       "source": "Nature 量子物理",
       "source_base": "Nature 量子物理",
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-02T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
-        "crystal",
-        "ground",
-        "light-resilient",
-        "optomechanical",
-        "quantum",
-        "state"
+        "anomalous",
+        "atomic",
+        "diffusion",
+        "disorder-free",
+        "localization",
+        "mixture"
       ],
       "biz": null,
-      "score": 46.7,
+      "score": 46.5,
       "convergence": 0.167,
-      "topic_id": "06ec9b69e7f1",
-      "topic_title": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
+      "topic_id": "634506d68f6d",
+      "topic_title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
       "refs": {
-        "doi": "10.1038/s41467-026-79092-6",
+        "doi": "10.1038/s41567-026-03539-2",
         "via": "self_meta",
         "confidence": "verified"
       },
       "links": {
-        "original": "https://www.nature.com/articles/s41467-026-79092-6"
+        "original": "https://www.nature.com/articles/s41567-026-03539-2"
       },
       "tier": "official",
       "selected": false,
@@ -1965,7 +1998,7 @@
       "source_type": "rss",
       "category": "高能与粒子物理",
       "published_at": "2026-12-11T07:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Dark matter is one of the universe’s most puzzling and enduring mysteries, and in 2026 researchers at the LUX-ZEPLIN detector may have finally found a particle of it",
       "keywords": [
         "dark",
@@ -1974,7 +2007,7 @@
         "matter"
       ],
       "biz": null,
-      "score": 46.6,
+      "score": 46.3,
       "convergence": 0.0,
       "llm_score": 24.0,
       "llm_score_a": 20.0,
@@ -1996,7 +2029,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-10T21:55:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "MIT faculty members in Physics and Nuclear Science and Engineering are among 67 scientists and engineers recognized as exceptional researchers for 2026.",
       "keywords": [
         "awards",
@@ -2011,10 +2044,36 @@
         "sophia"
       ],
       "biz": null,
-      "score": 46.3,
+      "score": 46.1,
       "convergence": 0.0,
       "links": {
         "original": "https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "官方"
+    },
+    {
+      "id": "cbdfca3abd65",
+      "title": "A love letter to learning",
+      "url": "https://news.mit.edu/2026/love-letter-learning-scarlet-gitelson-1209",
+      "channel": "physics",
+      "source": "MIT News 物理",
+      "source_base": "MIT News 物理",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-09T21:35:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "First-year MIT student Scarlet Gitelson says the Institute’s free and open course materials played a big role in bringing her to campus.",
+      "keywords": [
+        "letter",
+        "love"
+      ],
+      "biz": null,
+      "score": 45.4,
+      "convergence": 0.0,
+      "links": {
+        "original": "https://news.mit.edu/2026/love-letter-learning-scarlet-gitelson-1209"
       },
       "tier": "official",
       "selected": false,
@@ -2030,7 +2089,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-09T17:05:25+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem first appeared on Quanta Magazine",
       "keywords": [
         "comes",
@@ -2044,7 +2103,7 @@
         "yang-mills"
       ],
       "biz": null,
-      "score": 45.5,
+      "score": 45.3,
       "convergence": 0.0,
       "links": {
         "original": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
@@ -2063,7 +2122,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-09T17:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "The approach, called QPA, reduces quantum errors and could advance the development of practical quantum computers.",
       "keywords": [
         "fragile",
@@ -2074,7 +2133,7 @@
         "states"
       ],
       "biz": null,
-      "score": 45.5,
+      "score": 45.3,
       "convergence": 0.0,
       "links": {
         "original": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209"
@@ -2093,7 +2152,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-09T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "addressable",
@@ -2107,7 +2166,7 @@
         "two-dimensional"
       ],
       "biz": null,
-      "score": 45.0,
+      "score": 44.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41565-026-02321-y",
@@ -2139,7 +2198,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-08T21:50:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
       "keywords": [
         "annual",
@@ -2153,7 +2212,7 @@
         "postdoctoral"
       ],
       "biz": null,
-      "score": 45.0,
+      "score": 44.7,
       "convergence": 0.0,
       "links": {
         "original": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208"
@@ -2172,7 +2231,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-07T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "found",
@@ -2185,7 +2244,7 @@
         "two-decade"
       ],
       "biz": null,
-      "score": 43.7,
+      "score": 43.5,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/d41586-026-03732-6",
@@ -2200,6 +2259,54 @@
       "role": "科研"
     },
     {
+      "id": "2e9aebb74966",
+      "title": "中国大模型公司开始主动寻找科学家合作",
+      "url": "http://www.zhishifenzi.com/news/multiple/10815.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-06T12:07:57+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "中国大模型公司开始主动寻找科学家，探索不同形式的科研合作。",
+      "keywords": [],
+      "biz": null,
+      "score": 43.1,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/news/multiple/10815.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "a0609e02be48",
+      "title": "谣言散去：Anthropic公布格密码学研究，不会实际影响现实世界",
+      "url": "http://www.zhishifenzi.com/news/multiple/10814.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-06T12:03:59+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "北京时间12月1日，Anthropic公开了四篇借助AI完成的格密码学论文。此前广泛流传的关于RSA等密码系统被破解的消息，并未在此次公布的研究成果中得到证实。有密码学家认为，新研究削弱了研究者对结构化格密码长期安全性的信心，但尚不构成对现行后量子密码标准的实际威胁。",
+      "keywords": [
+        "anthropic"
+      ],
+      "biz": null,
+      "score": 43.1,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/news/multiple/10814.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
       "id": "02da634241d1",
       "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
       "url": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
@@ -2209,7 +2316,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-06T05:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion on Mars.",
       "keywords": [
         "carmen",
@@ -2219,7 +2326,7 @@
         "physics"
       ],
       "biz": null,
-      "score": 43.2,
+      "score": 42.9,
       "convergence": 0.0,
       "links": {
         "original": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206"
@@ -2227,6 +2334,39 @@
       "tier": "official",
       "selected": false,
       "role": "官方"
+    },
+    {
+      "id": "4dc2cd949ec0",
+      "title": "Room-temperature quantum entanglement in a van der Waals material",
+      "url": "https://www.nature.com/articles/s41563-026-02805-1",
+      "channel": "physics",
+      "source": "Nature 量子物理",
+      "source_base": "Nature 量子物理",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": null,
+      "keywords": [
+        "entanglement",
+        "quantum",
+        "room-temperature",
+        "waals"
+      ],
+      "biz": null,
+      "score": 41.5,
+      "convergence": 0.0,
+      "refs": {
+        "doi": "10.1038/s41563-026-02805-1",
+        "via": "self_meta",
+        "confidence": "verified"
+      },
+      "links": {
+        "original": "https://www.nature.com/articles/s41563-026-02805-1"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "科研"
     },
     {
       "id": "cae7438060b3",
@@ -2238,7 +2378,7 @@
       "source_type": "rss",
       "category": "高能与粒子物理",
       "published_at": "2026-09-02T14:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Due to physical and fundamental limitations, an earlier proposal for producing laserlike beams of neutrinos cannot be achieved, scientists report.",
       "keywords": [
         "impossible",
@@ -2266,42 +2406,6 @@
       "role": "官方"
     },
     {
-      "id": "5266f1f77acd",
-      "title": "Author Correction: Topological rejection of noise by quantum skyrmions",
-      "url": "https://www.nature.com/articles/s41467-026-80004-x",
-      "channel": "physics",
-      "source": "Nature 量子物理",
-      "source_base": "Nature 量子物理",
-      "source_type": "rss",
-      "category": "凝聚态物理",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
-      "keywords": [
-        "author",
-        "correction",
-        "noise",
-        "quantum",
-        "rejection",
-        "skyrmions",
-        "topological"
-      ],
-      "biz": null,
-      "score": 41.0,
-      "convergence": 0.0,
-      "refs": {
-        "doi": "10.1038/s41467-026-80004-x",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
-      "links": {
-        "original": "https://www.nature.com/articles/s41467-026-80004-x"
-      },
-      "tier": "official",
-      "selected": false,
-      "role": "科研"
-    },
-    {
       "id": "db36981f24b1",
       "title": "Flag at origin: a modular fault-tolerant preparation for CSS codes",
       "url": "https://www.nature.com/articles/s41467-026-79483-9",
@@ -2311,7 +2415,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-03T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "codes",
@@ -2322,7 +2426,7 @@
         "preparation"
       ],
       "biz": null,
-      "score": 41.0,
+      "score": 40.8,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41467-026-79483-9",
@@ -2346,7 +2450,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-02T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": null,
       "keywords": [
         "nitride",
@@ -2357,7 +2461,7 @@
         "wafer-scale"
       ],
       "biz": null,
-      "score": 40.4,
+      "score": 40.1,
       "convergence": 0.0,
       "refs": {
         "doi": "10.1038/s41586-026-11355-0",
@@ -2366,41 +2470,6 @@
       },
       "links": {
         "original": "https://www.nature.com/articles/s41586-026-11355-0"
-      },
-      "tier": "official",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "f1b58389cb5e",
-      "title": "Anomalous diffusion and localization in a disorder-free atomic mixture",
-      "url": "https://www.nature.com/articles/s41567-026-03539-2",
-      "channel": "physics",
-      "source": "Nature 量子物理",
-      "source_base": "Nature 量子物理",
-      "source_type": "rss",
-      "category": "科研进展",
-      "published_at": "2026-12-02T00:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": null,
-      "keywords": [
-        "anomalous",
-        "atomic",
-        "diffusion",
-        "disorder-free",
-        "localization",
-        "mixture"
-      ],
-      "biz": null,
-      "score": 40.4,
-      "convergence": 0.0,
-      "refs": {
-        "doi": "10.1038/s41567-026-03539-2",
-        "via": "self_meta",
-        "confidence": "verified"
-      },
-      "links": {
-        "original": "https://www.nature.com/articles/s41567-026-03539-2"
       },
       "tier": "official",
       "selected": false,
@@ -2416,7 +2485,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-08-31T19:30:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "The Institute welcomes its first cohort of QMIT Fellows this fall to advance interdisciplinary quantum research.",
       "keywords": [
         "fellowship",
@@ -2446,6 +2515,36 @@
       "role": "官方"
     },
     {
+      "id": "340f695e5f16",
+      "title": "What is fluctuation engineering? How light in the dark can reshape materials",
+      "url": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
+      "channel": "physics",
+      "source": "Phys.org 物理新闻",
+      "source_base": "Phys.org 物理新闻",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T23:00:01+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other external driving forces. It's called fluctuation engineering, an interdisciplinary approach that instead relies on manipulating electromagnetic fields. A new review paper published in the journal Nature Physics by an international team of researchers, including Columbia University faculty members Dmitri Basov, Higgins Professor of Physics, and James McIver, assistant professor of physics, explains fluctuation engineering and how it is changing materials design.",
+      "keywords": [
+        "dark",
+        "engineering",
+        "fluctuation",
+        "reshape"
+      ],
+      "biz": null,
+      "score": 36.7,
+      "convergence": 0.333,
+      "topic_id": "19bc6d66b716",
+      "topic_title": "Fluctuation engineering in cavity quantum materials",
+      "links": {
+        "original": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "科研"
+    },
+    {
       "id": "d02d11447d52",
       "title": "Tiny nanowires pave the way for ultrasensitive infrared imaging",
       "url": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html",
@@ -2455,7 +2554,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-17T20:40:06+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Researchers from the ARC Center of Excellence for Transformative Meta-Optical Systems (TMOS) at the Australian National University (ANU) have developed a highly sensitive infrared detector using an array of nanowires, opening new possibilities for low-light imaging, night vision and optical communications.",
       "keywords": [
         "imaging",
@@ -2466,12 +2565,46 @@
         "ultrasensitive"
       ],
       "biz": null,
-      "score": 36.4,
+      "score": 36.2,
       "convergence": 0.333,
       "topic_id": "687d48c02102",
       "topic_title": "3D imaging of the biphoton spatiotemporal wave packet",
       "links": {
         "original": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "190001083584",
+      "title": "Scanning tunneling microscopy reveals quadruple spin-texture locking in an altermagnet",
+      "url": "https://phys.org/news/2026-12-scanning-tunneling-microscopy-reveals-quadruple.html",
+      "channel": "physics",
+      "source": "Phys.org 物理新闻",
+      "source_base": "Phys.org 物理新闻",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-17T18:30:02+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "Altermagnets were discovered only a few years ago. Now, using new imaging, researchers in China have uncovered more details about how they work. Their new study, published in Nature, describes new evidence for four coupled spin-symmetry effects that may have implications for spintronics and the exploration of fundamental quantum phenomena. A News and Views was also published in Nature.",
+      "keywords": [
+        "altermagnet",
+        "locking",
+        "microscopy",
+        "quadruple",
+        "reveals",
+        "scanning",
+        "spin-texture",
+        "tunneling"
+      ],
+      "biz": null,
+      "score": 36.2,
+      "convergence": 0.333,
+      "topic_id": "1179850aa881",
+      "topic_title": "Stretchable morph-interactive locking electronics driven by phase transition utilizing a strain-insensitive liquid metal particle Joule heater",
+      "links": {
+        "original": "https://phys.org/news/2026-12-scanning-tunneling-microscopy-reveals-quadruple.html"
       },
       "tier": "media",
       "selected": false,
@@ -2487,7 +2620,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-17T14:40:03+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Einstein once famously asked whether the moon is there when nobody looks, his way of insisting that physical properties ought to exist whether or not anyone measures them. For quantum systems, contextuality is the precise, experimentally testable statement that the answer can be no: You cannot assign fixed, preexisting values to everything you might measure.",
       "keywords": [
         "contextuality",
@@ -2496,7 +2629,7 @@
         "scale"
       ],
       "biz": null,
-      "score": 36.3,
+      "score": 36.1,
       "convergence": 0.333,
       "topic_id": "afb89ba6cc92",
       "topic_title": "New research shows a neutrino laser is impossible",
@@ -2508,66 +2641,63 @@
       "role": "科研"
     },
     {
-      "id": "5a6ed8b9caf5",
-      "title": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
-      "url": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html",
+      "id": "2526bd335d99",
+      "title": "Artificial cells learn to release their own products as droplets without rupturing",
+      "url": "https://phys.org/news/2026-12-artificial-cells-products-droplets-rupturing.html",
       "channel": "physics",
       "source": "Phys.org 物理新闻",
       "source_base": "Phys.org 物理新闻",
       "source_type": "rss",
       "category": "其他",
-      "published_at": "2026-12-17T04:20:01+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "When you receive an RNA vaccine, the RNA is packaged in lipid nanoparticles (LNPs). The distribution of RNA among individual particles and its arrangement within them can influence how LNPs interact with cells and release their RNA. Even LNPs made with the same ingredients can differ in their internal structures and the amount of RNA they carry. The method used to mix RNA and lipids during preparation may contribute to these variations, making it an important factor in controlling the quality of RNA-loaded LNPs.",
+      "published_at": "2026-12-18T20:00:08+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "Living cells continuously manufacture, package and release molecules such as proteins and nucleic acids. To accomplish this, they rely on highly complex molecular machinery that transports cargo across cellular membranes. Recreating such functions in artificial cells has long been a major challenge. Until now, synthetic systems either remained closed reaction vessels or required membrane rupture or elaborate biological fusion mechanisms to release their contents.",
       "keywords": [
-        "consistency",
-        "improving",
-        "lipid",
-        "medicines",
-        "nanoparticles",
-        "rna-based"
+        "cells",
+        "droplets",
+        "learn",
+        "products",
+        "release",
+        "rupturing"
       ],
       "biz": null,
-      "score": 34.1,
+      "score": 34.6,
       "convergence": 0.167,
-      "topic_id": "b42e96dca5eb",
-      "topic_title": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
+      "topic_id": "a357c8f3ef7d",
+      "topic_title": "Artificial cells learn to release their own products as droplets without rupturing",
       "links": {
-        "original": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html"
+        "original": "https://phys.org/news/2026-12-artificial-cells-products-droplets-rupturing.html"
       },
       "tier": "media",
       "selected": false,
       "role": "科研"
     },
     {
-      "id": "aa7d91198e34",
-      "title": "Determining why therapeutic RNA gets trapped inside cells offers new clues to improving treatments",
-      "url": "https://phys.org/news/2026-12-therapeutic-rna-cells-clues-treatments.html",
+      "id": "f1512823af73",
+      "title": "Your cells coordinate using 'handshakes,' model suggests",
+      "url": "https://phys.org/news/2026-12-cells-handshakes.html",
       "channel": "physics",
       "source": "Phys.org 物理新闻",
       "source_base": "Phys.org 物理新闻",
       "source_type": "rss",
       "category": "其他",
-      "published_at": "2026-12-16T21:30:01+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "RNA-based therapies have opened up new possibilities for treating a wide range of diseases, from cancer to rare genetic disorders. However, delivering RNA molecules to the interior of cells, where they need to act, remains a major challenge. Lipid nanoparticles, tiny structures made of lipids that encapsulate and protect RNA, have emerged as one of the most promising solutions. Yet much of the RNA they carry remains trapped inside cells.",
+      "published_at": "2026-12-18T16:40:01+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "Your cells are chatty. By swapping chemical signals, they communicate with their neighbors to coordinate their actions. Now, a new study illuminates a previously underexplored way cells talk it out: physical \"handshakes.\"",
       "keywords": [
         "cells",
-        "clues",
-        "determining",
-        "gets",
-        "improving",
-        "therapeutic",
-        "trapped",
-        "treatments"
+        "coordinate",
+        "handshakes",
+        "suggests",
+        "your"
       ],
       "biz": null,
-      "score": 34.0,
+      "score": 34.6,
       "convergence": 0.167,
-      "topic_id": "b42e96dca5eb",
-      "topic_title": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
+      "topic_id": "a357c8f3ef7d",
+      "topic_title": "Artificial cells learn to release their own products as droplets without rupturing",
       "links": {
-        "original": "https://phys.org/news/2026-12-therapeutic-rna-cells-clues-treatments.html"
+        "original": "https://phys.org/news/2026-12-cells-handshakes.html"
       },
       "tier": "media",
       "selected": false,
@@ -2583,7 +2713,7 @@
       "source_type": "rss",
       "category": "凝聚态物理",
       "published_at": "2026-11-20T21:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "MIT researchers combined superconducting and magnetic layers in a tiny device offering persistent memory and signal control for more energy-efficient computing.",
       "keywords": [
         "computers",
@@ -2594,7 +2724,7 @@
         "tiny"
       ],
       "biz": null,
-      "score": 33.0,
+      "score": 32.7,
       "convergence": 0.0,
       "links": {
         "original": "https://news.mit.edu/2026/tiny-superconducting-sandwich-could-help-computers-use-less-energy-1120"
@@ -2613,7 +2743,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-11-19T15:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "When engulfed by a star, the small but massive object should devour the star from within, leading to a detectable explosion, a new study proposes.",
       "keywords": [
         "black",
@@ -2627,7 +2757,7 @@
         "tiny"
       ],
       "biz": null,
-      "score": 32.1,
+      "score": 31.9,
       "convergence": 0.0,
       "links": {
         "original": "https://news.mit.edu/2026/if-tiny-primordial-black-holes-exist-heres-how-we-might-find-them-1119"
@@ -2646,7 +2776,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-11-10T22:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Faculty members serve in core computing and shared roles, bringing a wide range of experiences and areas of expertise to the MIT community.",
       "keywords": [
         "college",
@@ -2676,7 +2806,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-11-10T16:10:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "An MIT faculty member for nearly half a century, Goldstone was a “theoretical physicist of rare talent and impact” who made fundamental contributions to multiple disciplines.",
       "keywords": [
         "dies",
@@ -2709,7 +2839,7 @@
       "source_type": "rss",
       "category": "高能与粒子物理",
       "published_at": "2026-11-05T16:20:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "A new method picks up where Einstein left off, to predict how particles move through fluid under extreme conditions.",
       "keywords": [
         "fluid",
@@ -2742,7 +2872,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-11-02T19:55:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "From a nuclear revival to qubits, the MIT Energy Initiative’s annual research conference tracked deployment of today’s technologies to discovery of tomorrow’s breakthroughs.",
       "keywords": [
         "moment",
@@ -2773,7 +2903,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-10-26T04:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "The new simulation tracks dark matter, galaxies, stars, and cosmic structures over the universe’s first 2 billion years, in greater detail and volume than ever before.",
       "keywords": [
         "ages",
@@ -2807,7 +2937,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-10-05T15:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "The discovery reveals a new way that stars and planetary companions can interact.",
       "keywords": [
         "astronomers",
@@ -2846,7 +2976,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-09-17T04:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "The autonomous system could speed up testing of high-tech materials for applications such as solar cells, sensors, video displays, and quantum technologies.",
       "keywords": [
         "demand",
@@ -2880,7 +3010,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-08-31T19:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "New research offers support for the possibility that complex biological molecules could exist in the highly acidic environment of Venus’s cloud layer.",
       "keywords": [
         "conditions",
@@ -2914,7 +3044,7 @@
       "source_type": "rss",
       "category": "高能与粒子物理",
       "published_at": "2026-08-28T20:35:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Physics PhD student Manu Srivastava helped high school students in India develop a test that could contribute to one of the world’s largest neutrino experiments.",
       "keywords": [
         "cern",
@@ -2942,6 +3072,159 @@
       "role": "官方"
     },
     {
+      "id": "b66abd8cb90c",
+      "title": "Kerr effect in interfacial water estimated to be several times as strong as in bulk water",
+      "url": "https://phys.org/news/2026-12-kerr-effect-interfacial-strong-bulk.html",
+      "channel": "physics",
+      "source": "Phys.org 物理新闻",
+      "source_base": "Phys.org 物理新闻",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T22:40:04+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "Water is an isotropic, centrosymmetric fluid, meaning that its macroscopic structure remains unchanged under spatial inversion about a central point. This inversion symmetry also influences its electro-optic properties, which refer to changes in a material's optical properties in response to an applied electric field. Two such effects are the Pockels effect, wherein the refractive index changes linearly with the applied electric field, and the Kerr effect, in which it changes quadratically, or proportionally to the square of the electric field.",
+      "keywords": [
+        "bulk",
+        "effect",
+        "estimated",
+        "interfacial",
+        "kerr",
+        "several",
+        "strong",
+        "water"
+      ],
+      "biz": null,
+      "score": 30.9,
+      "convergence": 0.0,
+      "links": {
+        "original": "https://phys.org/news/2026-12-kerr-effect-interfacial-strong-bulk.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "446cd7a68718",
+      "title": "Physicists uncover a fundamental rule for magnetic memory switching",
+      "url": "https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html",
+      "channel": "physics",
+      "source": "Phys.org 物理新闻",
+      "source_base": "Phys.org 物理新闻",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T21:20:04+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "As artificial intelligence (AI), big data and high-performance computing continue to drive demand for high-capacity, ultrafast and energy-efficient data storage, a collaborative research team from The Hong Kong University of Science and Technology (HKUST) and Tsinghua University has developed a unified theory of deterministic magnetic switching, providing a new theoretical foundation for next-generation magnetic memory technologies.",
+      "keywords": [
+        "fundamental",
+        "magnetic",
+        "memory",
+        "physicists",
+        "rule",
+        "switching",
+        "uncover"
+      ],
+      "biz": null,
+      "score": 30.8,
+      "convergence": 0.0,
+      "links": {
+        "original": "https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "d53282c83257",
+      "title": "Reading hidden polarization patterns with quantum light",
+      "url": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html",
+      "channel": "physics",
+      "source": "Phys.org 物理新闻",
+      "source_base": "Phys.org 物理新闻",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T20:20:01+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "Besides brightness and color, light has a polarization, the direction in which its electric field oscillates. In so-called vector beams, this polarization changes from point to point across the beam and forms patterns such as spokes or swirls. Such beams can be focused more tightly than ordinary light and interact with matter in tailored ways. This makes them useful for lithography, microscopy, optical trapping and laser material processing, as well as for quantum technologies, where they can carry (quantum) information.",
+      "keywords": [
+        "hidden",
+        "patterns",
+        "polarization",
+        "quantum",
+        "reading"
+      ],
+      "biz": null,
+      "score": 30.8,
+      "convergence": 0.0,
+      "links": {
+        "original": "https://phys.org/news/2026-12-hidden-polarization-patterns-quantum.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "884f75ca067a",
+      "title": "Bunny-shaped water droplets: 3D frameworks open up new insights into gas-liquid interfaces",
+      "url": "https://phys.org/news/2026-12-bunny-droplets-3d-frameworks-insights.html",
+      "channel": "physics",
+      "source": "Phys.org 物理新闻",
+      "source_base": "Phys.org 物理新闻",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T18:20:08+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "Droplets in the air and bubbles under water usually take on the simplest—mostly spherical—shape. This phenomenon is due to surface tension, which minimizes the interface between water and air. Researchers at the Karlsruhe Institute of Technology (KIT) have now developed a technology that enables them to define a nearly unlimited number of shapes of liquids and gases inside a three-dimensional framework, while keeping a substantial fraction of their surface accessible. This could, for example, aid in the development and application of new materials. Their results have been published in Nature Communications.",
+      "keywords": [
+        "bunny-shaped",
+        "droplets",
+        "frameworks",
+        "gas-liquid",
+        "insights",
+        "interfaces",
+        "open",
+        "water"
+      ],
+      "biz": null,
+      "score": 30.8,
+      "convergence": 0.0,
+      "links": {
+        "original": "https://phys.org/news/2026-12-bunny-droplets-3d-frameworks-insights.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "62d0c63ea9cc",
+      "title": "To speed up muons, scientists have to make them sluggish first",
+      "url": "https://phys.org/news/2026-12-muons-scientists-sluggish.html",
+      "channel": "physics",
+      "source": "Phys.org 物理新闻",
+      "source_base": "Phys.org 物理新闻",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T17:40:01+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "Nagoya University physicists, part of a multi-institutional collaboration, have taken a step closer to building the world's first muon accelerator at the Japan Proton Accelerator Complex (J-PARC). Curiously, this process begins by making the muons ultra slow, to the point that they can be lost to decay.",
+      "keywords": [
+        "muons",
+        "scientists",
+        "sluggish",
+        "speed",
+        "them"
+      ],
+      "biz": null,
+      "score": 30.8,
+      "convergence": 0.0,
+      "links": {
+        "original": "https://phys.org/news/2026-12-muons-scientists-sluggish.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "科研"
+    },
+    {
       "id": "44b457c7b0c1",
       "title": "Physics explains how breast tumors develop over years",
       "url": "https://phys.org/news/2026-12-physics-breast-tumors-years.html",
@@ -2951,7 +3234,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-18T15:40:06+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "An international research team led by Leipzig University has modeled for the first time how invasive breast tumors develop over many years and how this development relates to patients' prognosis. Drawing on histological data from over 2,000 breast cancer patients, the researchers used physical models to explain how active cancer cells interact with passive connective tissue and how this interplay gives rise to the characteristic structures of invasive breast cancer over the course of several years.",
       "keywords": [
         "breast",
@@ -2960,7 +3243,7 @@
         "tumors"
       ],
       "biz": null,
-      "score": 30.9,
+      "score": 30.7,
       "convergence": 0.0,
       "links": {
         "original": "https://phys.org/news/2026-12-physics-breast-tumors-years.html"
@@ -2979,7 +3262,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-18T14:40:06+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Researchers at the University of Rochester have found a new way to make qubits—the building blocks of quantum computers—work more reliably. The approach uses moving electrons to get thousands of tiny atomic magnets inside a silicon chip to line up and spin together, rather than using external magnetic fields to control the magnets directly.",
       "keywords": [
         "discover",
@@ -2989,7 +3272,7 @@
         "spins"
       ],
       "biz": null,
-      "score": 30.9,
+      "score": 30.7,
       "convergence": 0.0,
       "links": {
         "original": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html"
@@ -3008,7 +3291,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-18T13:40:03+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Zinc oxide nanoparticles are useful in everything from UV-blocking materials to electronics and sensors. Yet producing large quantities of these tiny particles can involve multiple chemical reagents and washing steps. Researchers at Tohoku University have developed a way to make zinc oxide nanopowder directly from zinc powder and pure water by combining ultrasound with mechanical milling. The study was published in Ultrasonics Sonochemistry.",
       "keywords": [
         "concentrations",
@@ -3022,37 +3305,10 @@
         "zinc"
       ],
       "biz": null,
-      "score": 30.9,
+      "score": 30.7,
       "convergence": 0.0,
       "links": {
         "original": "https://phys.org/news/2026-12-milling-zinc-nanoparticles-ultra-high.html"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "4c32542ee7c2",
-      "title": "Why Does Nature Rhyme?",
-      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
-      "channel": "physics",
-      "source": "Quanta Magazine",
-      "source_base": "Quanta Magazine",
-      "source_type": "rss",
-      "category": "其他",
-      "published_at": "2026-12-18T14:37:27+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
-      "keywords": [
-        "does",
-        "nature",
-        "rhyme"
-      ],
-      "biz": null,
-      "score": 30.9,
-      "convergence": 0.0,
-      "links": {
-        "original": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/"
       },
       "tier": "media",
       "selected": false,
@@ -3068,7 +3324,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-18T12:00:06+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Researchers at the Institute for Molecular Science, Nagoya University and SOKENDAI have used ray-tracing calculations to design a compact electron spectrometer for experiments using tender and hard X-rays. Its key component is a specially designed wide-angle deceleration lens that reduces electron kinetic energy to 1/50 of its initial value with fully corrected spherical aberration.",
       "keywords": [
         "cuts",
@@ -3080,10 +3336,37 @@
         "x-ray"
       ],
       "biz": null,
-      "score": 30.8,
+      "score": 30.7,
       "convergence": 0.0,
       "links": {
         "original": "https://phys.org/news/2026-12-lens-electron-energy-sharpen-ray.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "4c32542ee7c2",
+      "title": "Why Does Nature Rhyme?",
+      "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "channel": "physics",
+      "source": "Quanta Magazine",
+      "source_base": "Quanta Magazine",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T14:37:27+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
+      "keywords": [
+        "does",
+        "nature",
+        "rhyme"
+      ],
+      "biz": null,
+      "score": 30.7,
+      "convergence": 0.0,
+      "links": {
+        "original": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/"
       },
       "tier": "media",
       "selected": false,
@@ -3099,7 +3382,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-18T10:30:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "For decades researchers suspected that charged liquids could give rise to a new type of electromagnetic force, and now they have finally detected it",
       "keywords": [
         "directly",
@@ -3108,10 +3391,217 @@
         "measured"
       ],
       "biz": null,
-      "score": 30.8,
+      "score": 30.7,
       "convergence": 0.0,
       "links": {
         "original": "https://www.newscientist.com/article/2604883-a-new-kind-of-force-has-been-directly-measured-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "8daa4cb39fcd",
+      "title": "细胞核软了，胚胎醒了",
+      "url": "http://www.zhishifenzi.com/depth/depth/10828.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T06:13:00+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "11月11日，《自然》发表的一项研究发现，小鼠胚胎在发育至二细胞阶段时，细胞核会暂时变软，从而有利于胚胎启动自身的基因表达。如果人为阻碍这一软化过程，胚胎的发育也会受到影响。这一发现为理解早期胚胎发育提供了一个新的物理学视角。",
+      "keywords": [],
+      "biz": null,
+      "score": 30.6,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/depth/depth/10828.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "b02e9eea30c5",
+      "title": "爱因斯坦为何没有凭借相对论获得诺贝尔奖？",
+      "url": "http://www.zhishifenzi.com/depth/depth/10827.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T06:12:29+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "1922年12月10日，爱因斯坦获得了延迟一年颁发的1921年度诺贝尔物理学奖。获奖理由并非令他享誉世界的相对论，而是光电效应定律（注意：不是理论）的发现。诺贝尔奖评审档案显示，诺贝尔奖委员会为爱因斯坦争论了三年，不仅涉及相对论的实验证据，还涉及评审者的学术偏见、科学院内部的利益关系，以及当时欧洲盛行的极端民族主义和反犹主义。",
+      "keywords": [],
+      "biz": null,
+      "score": 30.6,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/depth/depth/10827.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "481f9b267d93",
+      "title": "什么是证明？数学的第5次危机",
+      "url": "http://www.zhishifenzi.com/depth/depth/10826.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T06:11:38+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "这是数学的第5次危机，也许是最后一次危机。",
+      "keywords": [],
+      "biz": null,
+      "score": 30.6,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/depth/depth/10826.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "f14ef0aa690b",
+      "title": "飞出灯火，看见星空——写给AI时代的年轻科学爱好者",
+      "url": "http://www.zhishifenzi.com/depth/depth/10825.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T06:09:16+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "你有没有在城市灯火最璀璨的夏夜抬起头看过天空？那一片微红里，星星好像都消失了。其实，在我们的鱼类祖先刚刚登上陆地时，许多星辰就已经在那里了。而今天城市里的灯光，却亮得几乎把头顶上的星河淹没了。",
+      "keywords": [],
+      "biz": null,
+      "score": 30.6,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/depth/depth/10825.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "d2ba33e06527",
+      "title": "一种四千年没人读懂的文字，AI读懂了吗？",
+      "url": "http://www.zhishifenzi.com/depth/depth/10822.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T06:07:40+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "AI深度参与的研究该怎样检验，看上去自成体系的结论为何经不起一次复现？",
+      "keywords": [],
+      "biz": null,
+      "score": 30.6,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/depth/depth/10822.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "b4ce8b5551f6",
+      "title": "诺贝尔奖的“品牌”运营秘密",
+      "url": "http://www.zhishifenzi.com/depth/depth/10821.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T06:06:26+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "诺贝尔基金会打造的诺贝尔奖之所以取得今天的地位和成功，很大程度上要归功于其保密策略。",
+      "keywords": [],
+      "biz": null,
+      "score": 30.6,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/depth/depth/10821.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "008fc5c13070",
+      "title": "“胶球捕手”：黄燕萍入选《自然》年度人物",
+      "url": "http://www.zhishifenzi.com/news/multiple/10819.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T06:04:55+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "12月7日，《自然》杂志选出2026年度十大科学人物（Nature’s 10）。中国科学院高能物理研究所（简称“高能所”）黄燕萍研究员入选。",
+      "keywords": [],
+      "biz": null,
+      "score": 30.6,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/news/multiple/10819.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "16cf75ff84bd",
+      "title": "从大一到博士毕业，只用六年？美国NSF出钱鼓励试点",
+      "url": "http://www.zhishifenzi.com/depth/depth/10818.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T06:04:11+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "如果18岁进入大学，24岁就能博士毕业，需要怎样的一套培养制度？",
+      "keywords": [],
+      "biz": null,
+      "score": 30.6,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/depth/depth/10818.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "9b9da32d825c",
+      "title": "1.8亿参与者数据揭示：全球临床试验为何如此不平等？",
+      "url": "http://www.zhishifenzi.com/depth/depth/10817.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-18T06:02:58+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "从疟疾、糖尿病、心脏病、癌症，临床试验无疑都是推动新药研发、检验新疗法的关键环节，也为患者提供了参与前沿治疗的机会。",
+      "keywords": [],
+      "biz": null,
+      "score": 30.6,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/depth/depth/10817.html"
       },
       "tier": "media",
       "selected": false,
@@ -3127,7 +3617,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-17T23:20:06+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Bacteria are ubiquitous in the environment, even occupying pores and channels barely wider than the cells themselves. Although crowding and frictional forces make these tight spaces hard to enter, some bacteria still find their way inside.",
       "keywords": [
         "bacteria",
@@ -3137,7 +3627,7 @@
         "swimming"
       ],
       "biz": null,
-      "score": 30.6,
+      "score": 30.5,
       "convergence": 0.0,
       "links": {
         "original": "https://phys.org/news/2026-12-bacteria-occupy-confined-spaces.html"
@@ -3156,7 +3646,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-17T22:10:01+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as Einstein's theory of gravity—and quantum mechanics. But because these theories have fundamentally different ways of describing physics, they cannot be used together as is. One field that arose to help bridge that gap is loop quantum gravity, sparked by a landmark paper by a Penn State professor that celebrates its 40th anniversary this year.",
       "keywords": [
         "astronomy",
@@ -3167,7 +3657,7 @@
         "shaped"
       ],
       "biz": null,
-      "score": 30.6,
+      "score": 30.4,
       "convergence": 0.0,
       "links": {
         "original": "https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html"
@@ -3186,7 +3676,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-17T22:00:04+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must become significantly larger than they are today. Researchers at Chalmers University of Technology in Sweden have now taken an important step toward connecting multiple quantum computers into networks—a solution that could prove crucial for large-scale quantum computing in the future.",
       "keywords": [
         "advance",
@@ -3198,7 +3688,7 @@
         "quantum"
       ],
       "biz": null,
-      "score": 30.6,
+      "score": 30.4,
       "convergence": 0.0,
       "links": {
         "original": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html"
@@ -3217,7 +3707,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-17T20:10:03+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "For underwater communication, electromagnetic waves—which are rapidly attenuated—are typically replaced by acoustic waves. However, because of their artificial characteristics, conventional underwater acoustic communication signals are often detectable by—and potentially hazardous to—marine life.",
       "keywords": [
         "mimicking",
@@ -3227,7 +3717,7 @@
         "sounds"
       ],
       "biz": null,
-      "score": 30.6,
+      "score": 30.4,
       "convergence": 0.0,
       "links": {
         "original": "https://phys.org/news/2026-12-mimicking-sea-secret.html"
@@ -3246,7 +3736,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-17T19:40:01+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Materials contain electrons that occupy different energy levels. Some levels are already occupied by electrons, while others are empty. Understanding a material's electronic structure helps researchers determine how it conducts electricity, absorbs light and accepts electrons, providing insight into its suitability for applications such as solar cells, sensors and electronic devices.",
       "keywords": [
         "clearly",
@@ -3259,7 +3749,7 @@
         "than"
       ],
       "biz": null,
-      "score": 30.6,
+      "score": 30.4,
       "convergence": 0.0,
       "links": {
         "original": "https://phys.org/news/2026-12-electronic-states.html"
@@ -3278,7 +3768,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-17T19:20:04+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Injecting water into oil reservoirs is one of the most widely used techniques for pushing oil toward production wells. In practice, however, injected water rarely advances as a smooth front. Because of differences in mobility between water and viscous oil, the injected water tends to form narrow, branching pathways that allow it to flow more rapidly toward production wells while leaving large amounts of oil behind.",
       "keywords": [
         "complex",
@@ -3291,42 +3781,10 @@
         "underground"
       ],
       "biz": null,
-      "score": 30.6,
+      "score": 30.4,
       "convergence": 0.0,
       "links": {
         "original": "https://phys.org/news/2026-12-gpu-3d-simulator-complex-underground.html"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "190001083584",
-      "title": "Scanning tunneling microscopy reveals quadruple spin-texture locking in an altermagnet",
-      "url": "https://phys.org/news/2026-12-scanning-tunneling-microscopy-reveals-quadruple.html",
-      "channel": "physics",
-      "source": "Phys.org 物理新闻",
-      "source_base": "Phys.org 物理新闻",
-      "source_type": "rss",
-      "category": "其他",
-      "published_at": "2026-12-17T18:30:02+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "Altermagnets were discovered only a few years ago. Now, using new imaging, researchers in China have uncovered more details about how they work. Their new study, published in Nature, describes new evidence for four coupled spin-symmetry effects that may have implications for spintronics and the exploration of fundamental quantum phenomena. A News and Views was also published in Nature.",
-      "keywords": [
-        "altermagnet",
-        "locking",
-        "microscopy",
-        "quadruple",
-        "reveals",
-        "scanning",
-        "spin-texture",
-        "tunneling"
-      ],
-      "biz": null,
-      "score": 30.5,
-      "convergence": 0.0,
-      "links": {
-        "original": "https://phys.org/news/2026-12-scanning-tunneling-microscopy-reveals-quadruple.html"
       },
       "tier": "media",
       "selected": false,
@@ -3342,7 +3800,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-17T12:20:01+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Hawaiʻi's coral reefs face growing threats from warming oceans, pollution and disease. Understanding how corals naturally protect themselves could help scientists better understand their health and resilience.",
       "keywords": [
         "coral",
@@ -3352,7 +3810,7 @@
         "secret"
       ],
       "biz": null,
-      "score": 30.4,
+      "score": 30.3,
       "convergence": 0.0,
       "links": {
         "original": "https://phys.org/news/2026-12-coral-mucus-secret-reefs.html"
@@ -3362,190 +3820,30 @@
       "role": "科研"
     },
     {
-      "id": "c637a1f669ce",
-      "title": "Scientists reveal supramolecular basis for how light energy may spill between photosystems",
-      "url": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html",
+      "id": "5a6ed8b9caf5",
+      "title": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
+      "url": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html",
       "channel": "physics",
       "source": "Phys.org 物理新闻",
       "source_base": "Phys.org 物理新闻",
       "source_type": "rss",
       "category": "其他",
-      "published_at": "2026-12-17T03:00:01+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "When sunlight is captured for photosynthesis, some of that energy can \"spill over\" from one part of the photosynthetic machinery to another. By showing how these two parts are arranged in three different organisms, a new study revealed that they can link up directly or through an \"antenna bridge.\" In photosynthetic systems, antennas are light-harvesting structures consisting of pigments, such as chlorophyll, associated with proteins.",
+      "published_at": "2026-12-17T04:20:01+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "When you receive an RNA vaccine, the RNA is packaged in lipid nanoparticles (LNPs). The distribution of RNA among individual particles and its arrangement within them can influence how LNPs interact with cells and release their RNA. Even LNPs made with the same ingredients can differ in their internal structures and the amount of RNA they carry. The method used to mix RNA and lipids during preparation may contribute to these variations, making it an important factor in controlling the quality of RNA-loaded LNPs.",
       "keywords": [
-        "basis",
-        "energy",
-        "photosystems",
-        "reveal",
-        "scientists",
-        "spill",
-        "supramolecular"
-      ],
-      "biz": null,
-      "score": 30.3,
-      "convergence": 0.0,
-      "links": {
-        "original": "https://phys.org/news/2026-12-scientists-reveal-supramolecular-basis-energy.html"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "f7fdc5e9b820",
-      "title": "Underground CO₂ storage models can miss mixing effects that skew predictions",
-      "url": "https://phys.org/news/2026-12-underground-storage-effects-skew.html",
-      "channel": "physics",
-      "source": "Phys.org 物理新闻",
-      "source_base": "Phys.org 物理新闻",
-      "source_type": "rss",
-      "category": "其他",
-      "published_at": "2026-12-16T23:20:06+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "If we succeed in capturing CO₂, what do we do with it? This is one of the big questions for the future of our planet's climate. Can CO₂ be stored safely underground over geological time scales? Many numerical models have been developed to address this question—but Marco De Paoli from TU Wien has shown that many of them can yield inaccurate results. They rely on simplifications and approximations that can significantly affect the outcome.",
-      "keywords": [
-        "effects",
-        "miss",
-        "mixing",
-        "predictions",
-        "skew",
-        "storage",
-        "underground"
+        "consistency",
+        "improving",
+        "lipid",
+        "medicines",
+        "nanoparticles",
+        "rna-based"
       ],
       "biz": null,
       "score": 30.2,
       "convergence": 0.0,
       "links": {
-        "original": "https://phys.org/news/2026-12-underground-storage-effects-skew.html"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "f8028e095f59",
-      "title": "How static electricity makes surfaces less slippery",
-      "url": "https://phys.org/news/2026-12-static-electricity-surfaces-slippery.html",
-      "channel": "physics",
-      "source": "Phys.org 物理新闻",
-      "source_base": "Phys.org 物理新闻",
-      "source_type": "rss",
-      "category": "其他",
-      "published_at": "2026-12-16T22:10:01+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "Rubbing surfaces together can generate static electricity: Think of what happens when you rub a balloon against your hair. One may wonder: Can the electricity generated by sliding surfaces also influence how easily they slide? In an article published in the journal Physical Review Letters, researchers from the University of Amsterdam and ARCNL have demonstrated that it can, revealing a mechanism through which surface roughness controls friction.",
-      "keywords": [
-        "electricity",
-        "less",
-        "makes",
-        "slippery",
-        "static",
-        "surfaces"
-      ],
-      "biz": null,
-      "score": 30.2,
-      "convergence": 0.0,
-      "links": {
-        "original": "https://phys.org/news/2026-12-static-electricity-surfaces-slippery.html"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "e9729af0f405",
-      "title": "Near-perfect cerium oxide nanosheets assembled into ordered films conduct electricity far better",
-      "url": "https://phys.org/news/2026-12-cerium-oxide-nanosheets-electricity.html",
-      "channel": "physics",
-      "source": "Phys.org 物理新闻",
-      "source_base": "Phys.org 物理新闻",
-      "source_type": "rss",
-      "category": "其他",
-      "published_at": "2026-12-16T21:50:01+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "Most of a solid's atoms sit deep inside it, underneath a thin outer surface. Yet the surface is where much of the chemistry happens. Researchers at Nagoya University and their collaborators have now made high-quality cerium oxide nanosheets, only four cerium atoms thick, and stacked them into ordered structures built entirely from atoms at or just beneath the surface. Because surfaces are where catalysts work, these stacks give scientists a way to study a material's surface without interference from the interior.",
-      "keywords": [
-        "assembled",
-        "better",
-        "cerium",
-        "conduct",
-        "electricity",
-        "films",
-        "nanosheets",
-        "near-perfect",
-        "ordered",
-        "oxide"
-      ],
-      "biz": null,
-      "score": 30.2,
-      "convergence": 0.0,
-      "links": {
-        "original": "https://phys.org/news/2026-12-cerium-oxide-nanosheets-electricity.html"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "93131bb05cde",
-      "title": "Like a stick stuck in the spokes of a wheel, a cell membrane can jam its own scaffolding to steer movement",
-      "url": "https://phys.org/news/2026-12-stuck-spokes-wheel-cell-membrane.html",
-      "channel": "physics",
-      "source": "Phys.org 物理新闻",
-      "source_base": "Phys.org 物理新闻",
-      "source_type": "rss",
-      "category": "其他",
-      "published_at": "2026-12-16T21:40:06+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "A new study published in Cell has suggested a fundamentally new relationship between the cell membrane and the cell's ability to shift its shape and move—pointing to a potential new target for cancer treatments.",
-      "keywords": [
-        "cell",
-        "like",
-        "membrane",
-        "movement",
-        "scaffolding",
-        "spokes",
-        "steer",
-        "stick",
-        "stuck",
-        "wheel"
-      ],
-      "biz": null,
-      "score": 30.2,
-      "convergence": 0.0,
-      "links": {
-        "original": "https://phys.org/news/2026-12-stuck-spokes-wheel-cell-membrane.html"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "1953d09369b7",
-      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
-      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
-      "channel": "physics",
-      "source": "Quanta Magazine",
-      "source_base": "Quanta Magazine",
-      "source_type": "rss",
-      "category": "其他",
-      "published_at": "2026-12-16T14:55:43+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
-      "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
-      "keywords": [
-        "asteroids",
-        "fast",
-        "self-destruct",
-        "spinning",
-        "these",
-        "they"
-      ],
-      "biz": null,
-      "score": 30.1,
-      "convergence": 0.0,
-      "links": {
-        "original": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
+        "original": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html"
       },
       "tier": "media",
       "selected": false,
@@ -3561,7 +3859,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-16T18:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "What if clocks do more than measure time? What if they actually help create it? And could a black hole be the ultimate clock for the entire universe?",
       "keywords": [
         "black",
@@ -3572,7 +3870,7 @@
         "universe"
       ],
       "biz": null,
-      "score": 30.1,
+      "score": 30.0,
       "convergence": 0.0,
       "links": {
         "original": "https://www.newscientist.com/video/2605073-could-a-black-hole-keep-time-for-the-entire-universe/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"
@@ -3580,6 +3878,36 @@
       "tier": "media",
       "selected": false,
       "role": "媒体"
+    },
+    {
+      "id": "1953d09369b7",
+      "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
+      "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "channel": "physics",
+      "source": "Quanta Magazine",
+      "source_base": "Quanta Magazine",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-16T14:55:43+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
+      "keywords": [
+        "asteroids",
+        "fast",
+        "self-destruct",
+        "spinning",
+        "these",
+        "they"
+      ],
+      "biz": null,
+      "score": 29.9,
+      "convergence": 0.0,
+      "links": {
+        "original": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "科研"
     },
     {
       "id": "e407e281e896",
@@ -3591,7 +3919,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-15T16:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Carefully engineered electromagnetic fields can manipulate light in such a way as to make objects completely vanish",
       "keywords": [
         "cloak",
@@ -3601,7 +3929,7 @@
         "objects"
       ],
       "biz": null,
-      "score": 29.7,
+      "score": 29.5,
       "convergence": 0.0,
       "links": {
         "original": "https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"
@@ -3620,7 +3948,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-14T14:50:19+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine",
       "keywords": [
         "expert",
@@ -3630,7 +3958,7 @@
         "word"
       ],
       "biz": null,
-      "score": 29.3,
+      "score": 29.1,
       "convergence": 0.0,
       "links": {
         "original": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
@@ -3649,7 +3977,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-09-25T04:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "As she became integral to an international particle physics experiment, PhD student Faith Reyes found confidence in herself as a scientist.",
       "keywords": [
         "fundamental",
@@ -3682,7 +4010,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-09-22T04:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Established after World War II, the School of the Humanities, Arts, and Social Sciences is an integral part of the MIT experience. Three faculty reflect on the school’s ongoing impact.",
       "keywords": [
         "podcast",
@@ -3713,7 +4041,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-09-16T18:30:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Inaugural artist Amy Karle will join astrophysicists at MIT’s Kavli Institute to explore questions about the universe and translate them into an immersive multimedia experience.",
       "keywords": [
         "artist",
@@ -3747,7 +4075,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-08-26T09:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "The “CrysVCD” tool developed at MIT could cut the huge amounts of time and money spent on screening out chemically unstable designs.",
       "keywords": [
         "real",
@@ -3780,7 +4108,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-11T16:15:03+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta Magazine",
       "keywords": [
         "avalanche",
@@ -3789,7 +4117,7 @@
         "sweep"
       ],
       "biz": null,
-      "score": 28.1,
+      "score": 27.9,
       "convergence": 0.0,
       "links": {
         "original": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
@@ -3808,7 +4136,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-10T11:20:46+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "The scrambling of information in a chaotic quantum system could be used for timekeeping – and the more chaotic the system, the more precise the stopwatch",
       "keywords": [
         "chaos",
@@ -3817,7 +4145,7 @@
         "stopwatch"
       ],
       "biz": null,
-      "score": 27.6,
+      "score": 27.5,
       "convergence": 0.0,
       "links": {
         "original": "https://www.newscientist.com/article/2602767-quantum-stopwatch-could-be-powered-by-chaos/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"
@@ -3836,7 +4164,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-07T15:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "The bizarre properties of quantum physics seem radically different from the classical world, but if you translate them into the same mathematical language, they are actually surprisingly alike",
       "keywords": [
         "classical",
@@ -3845,10 +4173,102 @@
         "quantum"
       ],
       "biz": null,
-      "score": 26.5,
+      "score": 26.3,
       "convergence": 0.0,
       "links": {
         "original": "https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "dfc1599e5361",
+      "title": "AI正在威胁现有密码系统？美国三大政府机构联合警告",
+      "url": "http://www.zhishifenzi.com/news/multiple/10816.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-06T12:08:43+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "如今，人工智能在数学和密码学研究中的进展，进一步增加了这一转型的紧迫性。",
+      "keywords": [],
+      "biz": null,
+      "score": 25.9,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/news/multiple/10816.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "63fd1f054bf2",
+      "title": "专访密码学家郁昱：P不等于NP是一种信仰",
+      "url": "http://www.zhishifenzi.com/news/multiple/10813.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-06T12:03:20+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "在接受《赛先生》专访时，密码学家郁昱预计，密码学将经历一段动荡期。但他依然相信这门学科的未来：AI可以帮助人类破解密码，也可以帮助人类设计新的密码，攻防将持续存在。",
+      "keywords": [],
+      "biz": null,
+      "score": 25.9,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/news/multiple/10813.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "a88eeabb1c7b",
+      "title": "鄂维南、汤超、刘若川对谈：数学之后，AI将如何改变科学？",
+      "url": "http://www.zhishifenzi.com/news/multiple/10812.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-06T11:58:17+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "12月3日，在2026可持续社会价值创新大会期间，鄂维南、汤超、刘若川三位学者，就AI对科学研究的冲击，以及数学研究范式、科研组织和学术评价体系的变革展开对谈。",
+      "keywords": [],
+      "biz": null,
+      "score": 25.9,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/news/multiple/10812.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "e8113b935599",
+      "title": "第一位菲尔兹奖女性得主，用一生成就撬动文化坚冰",
+      "url": "http://www.zhishifenzi.com/news/multiple/10811.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-06T11:57:32+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
+      "summary": "以下文章来自《数学中的她们》一书的第20章，原标题为《玛丽安·米尔札哈尼——在曲面世界里走出永恒轨迹的首位菲尔兹奖女性得主》。该书著者为袁亚湘、汤涛、张婷婷。",
+      "keywords": [],
+      "biz": null,
+      "score": 25.9,
+      "convergence": 0.0,
+      "links": {
+        "original": "http://www.zhishifenzi.com/news/multiple/10811.html"
       },
       "tier": "media",
       "selected": false,
@@ -3864,7 +4284,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-04T18:31:09+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "Where does consciousness come from? Nobel prizewinning physicist Roger Penrose believes the answer lies not simply in quantum mechanics, but in the place where it goes wrong. “Whatever understanding is, is something which must be beyond computable physics,” he says. His controversial Orch OR theory, developed with anaesthesiologist Stuart Hameroff, suggests that gravity causes quantum states to collapse inside tiny structures in brain cells, known as microtubules, and that this gives rise to consciousness. In this longer interview with New Scientist consultant Michael Brooks, recorded in 2022, Penrose explains Orch OR and discusses some of his other bold ideas, such as conformal cyclic cosmology, which suggests the big bang wasn’t the beginning of the universe, but just one in an endless cycle of expansions, or “aeons”. Read more Roger Penrose: “Consciousness must be beyond computable physics”",
       "keywords": [
         "consciousness",
@@ -3874,7 +4294,7 @@
         "think"
       ],
       "biz": null,
-      "score": 25.3,
+      "score": 25.2,
       "convergence": 0.0,
       "links": {
         "original": "https://www.newscientist.com/video/2602761-quantum-consciousness-is-not-what-you-think-roger-penrose/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"
@@ -3893,7 +4313,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-01T19:00:00+00:00",
-      "discovered_at": "2026-12-18T16:16:03.990793+00:00",
+      "discovered_at": "2026-12-19T01:18:48.766985+00:00",
       "summary": "From Aristotle to Isaac Newton, physicists and philosophers have argued over the nature of reality’s smallest components for millennia. Columnist Paul Halpern explores the Great Atom Debate – and why it is still raging",
       "keywords": [
         "ancient",
@@ -3905,7 +4325,7 @@
         "since"
       ],
       "biz": null,
-      "score": 24.1,
+      "score": 24.0,
       "convergence": 0.0,
       "links": {
         "original": "https://www.newscientist.com/article/2601885-the-great-atom-debate-has-been-raging-since-ancient-greece/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"
