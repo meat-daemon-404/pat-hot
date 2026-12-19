@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T01:18:48.766985+00:00",
+  "generatedAt": "2026-12-19T15:30:29.080261+00:00",
   "count": 9,
   "items": [
     {
@@ -10,25 +10,25 @@
       "heat": 42.0,
       "sourceCount": 2,
       "signalCount": 2,
-      "latestAt": "2026-12-19T01:18:48.766985+00:00",
+      "latestAt": "2026-12-19T15:30:29.080261+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Phys.org 物理新闻"
       ],
       "links": [
         {
-          "title": "Probing ultralight dark matter at the mega-planck scale with the thorium nuclear clock",
-          "url": "https://www.nature.com/articles/s41467-026-79638-8",
-          "source": "Nature Physics 学科聚合",
-          "score": 60.5,
-          "published_at": "2026-12-18T00:00:00+00:00"
-        },
-        {
           "title": "A century of quantum spin: From probing protons to searching for dark matter",
           "url": "https://phys.org/news/2026-12-century-quantum-probing-protons-dark.html",
           "source": "Phys.org 物理新闻",
-          "score": 60.3,
+          "score": 59.9,
           "published_at": "2026-12-17T19:20:01+00:00"
+        },
+        {
+          "title": "Probing ultralight dark matter at the mega-planck scale with the thorium nuclear clock",
+          "url": "https://www.nature.com/articles/s41467-026-79638-8",
+          "source": "Nature Physics 学科聚合",
+          "score": 54.1,
+          "published_at": "2026-12-18T00:00:00+00:00"
         }
       ],
       "trend": "flat",
@@ -44,7 +44,7 @@
       "heat": 42.0,
       "sourceCount": 2,
       "signalCount": 2,
-      "latestAt": "2026-12-19T01:18:48.766985+00:00",
+      "latestAt": "2026-12-19T15:30:29.080261+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Phys.org 物理新闻"
@@ -54,19 +54,19 @@
           "title": "Stretchable morph-interactive locking electronics driven by phase transition utilizing a strain-insensitive liquid metal particle Joule heater",
           "url": "https://www.nature.com/articles/s41528-026-00673-y",
           "source": "Nature Physics 学科聚合",
-          "score": 60.5,
+          "score": 54.1,
           "published_at": "2026-12-18T00:00:00+00:00"
         },
         {
           "title": "Scanning tunneling microscopy reveals quadruple spin-texture locking in an altermagnet",
           "url": "https://phys.org/news/2026-12-scanning-tunneling-microscopy-reveals-quadruple.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.2,
+          "score": 35.9,
           "published_at": "2026-12-17T18:30:02+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null
@@ -78,7 +78,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-19T01:18:48.766985+00:00",
+      "latestAt": "2026-12-19T15:30:29.080261+00:00",
       "sources": [
         "Nature 量子物理",
         "Phys.org 物理新闻"
@@ -88,22 +88,23 @@
           "title": "Fluctuation engineering in cavity quantum materials",
           "url": "https://www.nature.com/articles/s41567-026-03526-7",
           "source": "Nature 量子物理",
-          "score": 53.8,
+          "score": 53.5,
           "published_at": "2026-12-17T00:00:00+00:00"
         },
         {
           "title": "What is fluctuation engineering? How light in the dark can reshape materials",
           "url": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.7,
+          "score": 36.4,
           "published_at": "2026-12-18T23:00:01+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
-      "digestTitle": null
+      "digestTitle": null,
+      "llmScore": 12.5
     },
     {
       "id": "687d48c02102",
@@ -112,7 +113,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-19T01:18:48.766985+00:00",
+      "latestAt": "2026-12-19T15:30:29.080261+00:00",
       "sources": [
         "Nature 量子物理",
         "Phys.org 物理新闻"
@@ -122,19 +123,128 @@
           "title": "3D imaging of the biphoton spatiotemporal wave packet",
           "url": "https://www.nature.com/articles/s41467-026-80410-1",
           "source": "Nature 量子物理",
-          "score": 53.8,
+          "score": 53.5,
           "published_at": "2026-12-17T00:00:00+00:00"
         },
         {
           "title": "Tiny nanowires pave the way for ultrasensitive infrared imaging",
           "url": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.2,
+          "score": 36.0,
           "published_at": "2026-12-17T20:40:06+00:00"
         }
       ],
-      "trend": "down",
-      "trendPct": -50.0,
+      "trend": "flat",
+      "trendPct": 0.0,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "0a66cf0b456c",
+      "title": "Observation of the hard protein corona with NiO nanoparticle along with interaction dynamics and unfolding of albumin",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-19T15:30:29.080261+00:00",
+      "sources": [
+        "Nature Physics 学科聚合",
+        "Phys.org 物理新闻"
+      ],
+      "links": [
+        {
+          "title": "Observation of the hard protein corona with NiO nanoparticle along with interaction dynamics and unfolding of albumin",
+          "url": "https://www.nature.com/articles/s41598-026-83541-z",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.7,
+          "published_at": "2026-12-19T00:00:00+00:00"
+        },
+        {
+          "title": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
+          "url": "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html",
+          "source": "Phys.org 物理新闻",
+          "score": 35.7,
+          "published_at": "2026-12-17T04:20:01+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "3e35e622a33e",
+      "title": "Dynamic pulse shaping via combined voltage and angular tuning in LiNbO₃-based one-dimensional photonic crystals",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-19T15:30:29.080261+00:00",
+      "sources": [
+        "Nature Physics 学科聚合",
+        "Nature 量子物理"
+      ],
+      "links": [
+        {
+          "title": "Dynamic pulse shaping via combined voltage and angular tuning in LiNbO₃-based one-dimensional photonic crystals",
+          "url": "https://www.nature.com/articles/s41598-026-84136-4",
+          "source": "Nature Physics 学科聚合",
+          "score": 55.4,
+          "published_at": "2026-12-18T00:00:00+00:00"
+        },
+        {
+          "title": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
+          "url": "https://www.nature.com/articles/s41586-026-11346-1",
+          "source": "Nature 量子物理",
+          "score": 50.9,
+          "published_at": "2026-12-02T00:00:00+00:00"
+        },
+        {
+          "title": "Optomechanical crystal in light-resilient quantum ground state",
+          "url": "https://www.nature.com/articles/s41467-026-79092-6",
+          "source": "Nature 量子物理",
+          "score": 50.9,
+          "published_at": "2026-12-02T00:00:00+00:00"
+        }
+      ],
+      "trend": "flat",
+      "trendPct": 0.0,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "1819adbcf706",
+      "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-19T15:30:29.080261+00:00",
+      "sources": [
+        "Nature Physics 学科聚合",
+        "Nature 量子物理"
+      ],
+      "links": [
+        {
+          "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+          "url": "https://www.nature.com/articles/s41586-026-11410-w",
+          "source": "Nature Physics 学科聚合",
+          "score": 54.1,
+          "published_at": "2026-12-18T00:00:00+00:00"
+        },
+        {
+          "title": "Author Correction: Topological rejection of noise by quantum skyrmions",
+          "url": "https://www.nature.com/articles/s41467-026-80004-x",
+          "source": "Nature 量子物理",
+          "score": 50.1,
+          "published_at": "2026-12-03T00:00:00+00:00"
+        }
+      ],
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null
@@ -143,10 +253,10 @@
       "id": "afb89ba6cc92",
       "title": "New research shows a neutrino laser is impossible",
       "status": "关注中",
-      "heat": 21.0,
+      "heat": 0.0,
       "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-19T01:18:48.766985+00:00",
+      "signalCount": 0,
+      "latestAt": "2026-12-19T15:30:29.080261+00:00",
       "sources": [
         "MIT News 物理",
         "Phys.org 物理新闻"
@@ -163,128 +273,12 @@
           "title": "New research shows quantum contextuality on large scale",
           "url": "https://phys.org/news/2026-12-quantum-contextuality-large-scale.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.1,
+          "score": 35.9,
           "published_at": "2026-12-17T14:40:03+00:00"
         }
       ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "3e35e622a33e",
-      "title": "Dynamic pulse shaping via combined voltage and angular tuning in LiNbO₃-based one-dimensional photonic crystals",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-19T01:18:48.766985+00:00",
-      "sources": [
-        "Nature Physics 学科聚合",
-        "Nature 量子物理"
-      ],
-      "links": [
-        {
-          "title": "Dynamic pulse shaping via combined voltage and angular tuning in LiNbO₃-based one-dimensional photonic crystals",
-          "url": "https://www.nature.com/articles/s41598-026-84136-4",
-          "source": "Nature Physics 学科聚合",
-          "score": 62.0,
-          "published_at": "2026-12-18T00:00:00+00:00"
-        },
-        {
-          "title": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
-          "url": "https://www.nature.com/articles/s41586-026-11346-1",
-          "source": "Nature 量子物理",
-          "score": 51.3,
-          "published_at": "2026-12-02T00:00:00+00:00"
-        },
-        {
-          "title": "Optomechanical crystal in light-resilient quantum ground state",
-          "url": "https://www.nature.com/articles/s41467-026-79092-6",
-          "source": "Nature 量子物理",
-          "score": 51.3,
-          "published_at": "2026-12-02T00:00:00+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "1819adbcf706",
-      "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-19T01:18:48.766985+00:00",
-      "sources": [
-        "Nature Physics 学科聚合",
-        "Nature 量子物理"
-      ],
-      "links": [
-        {
-          "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
-          "url": "https://www.nature.com/articles/s41586-026-11410-w",
-          "source": "Nature Physics 学科聚合",
-          "score": 60.5,
-          "published_at": "2026-12-18T00:00:00+00:00"
-        },
-        {
-          "title": "Author Correction: Topological rejection of noise by quantum skyrmions",
-          "url": "https://www.nature.com/articles/s41467-026-80004-x",
-          "source": "Nature 量子物理",
-          "score": 50.5,
-          "published_at": "2026-12-03T00:00:00+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "bf32426c7e1c",
-      "title": "Experimental observation of the operational quantum speed limit",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-19T01:18:48.766985+00:00",
-      "sources": [
-        "Nature Physics 学科聚合",
-        "Nature 量子物理"
-      ],
-      "links": [
-        {
-          "title": "Experimental observation of the operational quantum speed limit",
-          "url": "https://www.nature.com/articles/s41534-026-01448-z",
-          "source": "Nature Physics 学科聚合",
-          "score": 62.0,
-          "published_at": "2026-12-18T00:00:00+00:00"
-        },
-        {
-          "title": "Observation of quantum entanglement between free electrons and photons",
-          "url": "https://www.nature.com/articles/s41567-026-03508-9",
-          "source": "Nature 量子物理",
-          "score": 50.4,
-          "published_at": "2026-12-09T00:00:00+00:00"
-        },
-        {
-          "title": "Experimental demonstration of electron–photon entanglement",
-          "url": "https://www.nature.com/articles/s41567-026-03506-x",
-          "source": "Nature 量子物理",
-          "score": 50.4,
-          "published_at": "2026-12-09T00:00:00+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "down",
+      "trendPct": -100.0,
       "badges": [],
       "digest": null,
       "digestTitle": null
@@ -296,7 +290,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2026-12-19T01:18:48.766985+00:00",
+      "latestAt": "2026-12-19T15:30:29.080261+00:00",
       "sources": [
         "MIT News 物理",
         "Nature 量子物理"
@@ -306,14 +300,14 @@
           "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
           "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
           "source": "MIT News 物理",
-          "score": 53.4,
+          "score": 53.0,
           "published_at": "2026-12-07T10:00:00+00:00"
         },
         {
           "title": "Conditional squeezing of a mechanical oscillator approaching the quantum regime",
           "url": "https://www.nature.com/articles/s41567-026-03537-4",
           "source": "Nature 量子物理",
-          "score": 53.1,
+          "score": 52.7,
           "published_at": "2026-12-07T00:00:00+00:00"
         }
       ],
