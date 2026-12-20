@@ -1,9 +1,23 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T15:30:29.080261+00:00",
+  "generatedAt": "2026-12-20T00:57:47.440903+00:00",
   "channel": "astro",
   "count": 26,
   "items": [
+    {
+      "id": "9653ac9d3136",
+      "title": "Science in 2027: the discoveries to watch for in the coming year",
+      "channel": "astro",
+      "source": "Nature 天文和天体物理",
+      "url": "https://www.nature.com/articles/d41586-026-03975-3",
+      "doi": "10.1038/d41586-026-03975-3",
+      "arxiv": null,
+      "via": "self_meta",
+      "confidence": "verified",
+      "category": "科研进展",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "selected": true
+    },
     {
       "id": "644707c5bb79",
       "title": "Sensitive radio observations detect aromatic chemistry in an accreting prestellar core",
@@ -29,20 +43,6 @@
       "via": "self_meta",
       "confidence": "verified",
       "category": "深空探测",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "selected": false
-    },
-    {
-      "id": "9653ac9d3136",
-      "title": "Science in 2027: the discoveries to watch for in the coming year",
-      "channel": "astro",
-      "source": "Nature 天文和天体物理",
-      "url": "https://www.nature.com/articles/d41586-026-03975-3",
-      "doi": "10.1038/d41586-026-03975-3",
-      "arxiv": null,
-      "via": "self_meta",
-      "confidence": "verified",
-      "category": "科研进展",
       "published_at": "2026-12-17T00:00:00+00:00",
       "selected": false
     },
@@ -243,20 +243,6 @@
       "selected": false
     },
     {
-      "id": "8b3ea8f2216e",
-      "title": "Detection of the aromatic molecule benzonitrile towards an accreting prestellar core",
-      "channel": "astro",
-      "source": "Nature 天文和天体物理",
-      "url": "https://www.nature.com/articles/s41550-026-03023-0",
-      "doi": "10.1038/s41550-026-03023-0",
-      "arxiv": null,
-      "via": "self_meta",
-      "confidence": "verified",
-      "category": "科研进展",
-      "published_at": "2026-12-09T00:00:00+00:00",
-      "selected": false
-    },
-    {
       "id": "f7b45d250bb1",
       "title": "The Milky Way is blowing ‘superbubbles’ — vast map pinpoints dozens of them",
       "channel": "astro",
@@ -277,6 +263,20 @@
       "source": "Nature 天文和天体物理",
       "url": "https://www.nature.com/articles/s41586-026-11364-z",
       "doi": "10.1038/s41586-026-11364-z",
+      "arxiv": null,
+      "via": "self_meta",
+      "confidence": "verified",
+      "category": "科研进展",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "selected": false
+    },
+    {
+      "id": "8b3ea8f2216e",
+      "title": "Detection of the aromatic molecule benzonitrile towards an accreting prestellar core",
+      "channel": "astro",
+      "source": "Nature 天文和天体物理",
+      "url": "https://www.nature.com/articles/s41550-026-03023-0",
+      "doi": "10.1038/s41550-026-03023-0",
       "arxiv": null,
       "via": "self_meta",
       "confidence": "verified",

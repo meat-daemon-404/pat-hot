@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T15:30:29.080261+00:00",
-  "weekStart": "2026-12-13",
+  "generatedAt": "2026-12-20T00:57:47.440903+00:00",
+  "weekStart": "2026-12-14",
   "windowDays": 7,
-  "windowStart": "2026-12-13",
-  "windowEnd": "2026-12-19",
-  "prevStart": "2026-12-06",
-  "prevEnd": "2026-12-12",
+  "windowStart": "2026-12-14",
+  "windowEnd": "2026-12-20",
+  "prevStart": "2026-12-07",
+  "prevEnd": "2026-12-13",
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 3008.3,
-      "lastWeek": 1162.6,
-      "deltaPct": 158.8
+      "thisWeek": 2667.8,
+      "lastWeek": 1449.9,
+      "deltaPct": 84.0
     },
     {
       "category": "其他",
-      "thisWeek": 1532.5,
-      "lastWeek": 598.3,
-      "deltaPct": 156.1
+      "thisWeek": 1666.8,
+      "lastWeek": 628.7,
+      "deltaPct": 165.1
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 1019.4,
+      "thisWeek": 1019.1,
       "lastWeek": 200.2,
-      "deltaPct": 409.2
+      "deltaPct": 409.0
     },
     {
       "category": "量子信息与计算",
@@ -33,16 +33,16 @@
       "deltaPct": 40.0
     },
     {
-      "category": "等离子体",
-      "thisWeek": 217.8,
-      "lastWeek": 49.9,
-      "deltaPct": 336.5
-    },
-    {
       "category": "高能与粒子物理",
       "thisWeek": 180.8,
       "lastWeek": 49.6,
       "deltaPct": 264.5
+    },
+    {
+      "category": "等离子体",
+      "thisWeek": 165.9,
+      "lastWeek": 110.3,
+      "deltaPct": 50.4
     },
     {
       "category": "统计物理与软物质",
@@ -77,20 +77,20 @@
       "days": 1
     },
     {
-      "topic_id": "924491214c4e",
-      "title": "RECA: retransmission-aware effective-energy clustering for robust performance across reliable and lossy links in wireless sensor networks",
-      "score": 114.8,
-      "days": 1
-    },
-    {
-      "topic_id": "1b786dec35e0",
-      "title": "A theoretical model for investigating directional cell migration through sustained curvotactic stimulation by travelling curvature waves",
-      "score": 114.8,
-      "days": 1
-    },
-    {
       "topic_id": "25cf26225063",
       "title": "Fluctuation engineering in cavity quantum materials",
+      "score": 114.2,
+      "days": 1
+    },
+    {
+      "topic_id": "924491214c4e",
+      "title": "RECA: retransmission-aware effective-energy clustering for robust performance across reliable and lossy links in wireless sensor networks",
+      "score": 114.2,
+      "days": 1
+    },
+    {
+      "topic_id": "3843cb056bf0",
+      "title": "Numerical investigation of spectral filtering, current matching, and interfacial recombination in lead-free two-terminal double-perovskite tandem solar cells",
       "score": 114.2,
       "days": 1
     },
