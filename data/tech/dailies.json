@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T00:57:47.440903+00:00",
+  "generatedAt": "2026-12-20T15:43:11.173447+00:00",
   "count": 180,
   "dailies": {
     "2026-03-26": {
@@ -62938,7 +62938,7 @@
         "zh_full": null,
         "reason": null,
         "density": null,
-        "score": 46.2,
+        "score": 45.8,
         "role": "科研",
         "published_at": "2026-12-18T20:20:01+00:00",
         "topic_id": null,
@@ -63183,7 +63183,7 @@
               "zh_full": null,
               "reason": null,
               "density": null,
-              "score": 46.2,
+              "score": 45.8,
               "role": "科研",
               "published_at": "2026-12-18T20:20:01+00:00",
               "topic_id": null,
@@ -63796,7 +63796,7 @@
       ],
       "tocCount": 17,
       "readMinutes": 1,
-      "amended": 59
+      "amended": 114
     },
     "2026-12-20": {
       "date": "2026-12-20",
@@ -64138,20 +64138,6 @@
               "topic_title": "Photonics Hot List: December 18, 2026"
             },
             {
-              "title": "PODCAST | Expert Insights: Photonics & Data Centers",
-              "url": "https://www.laserfocusworld.com/executive-forum/podcast/55419800/podcast-expert-insights-photonics-data-centers",
-              "source": "Laser Focus World",
-              "summary": "本期《Following the Photons: A Photonics Podcast》播客探讨了光子学和光学在数据中心中的作用。",
-              "zh_full": "本期《Following the Photons: A Photonics Podcast》播客探讨了光子学和光学在数据中心中的作用。",
-              "reason": "光子学与数据中心应用",
-              "density": "低",
-              "score": 51.5,
-              "role": "媒体",
-              "published_at": null,
-              "topic_id": "0698bac5ca93",
-              "topic_title": "PODCAST | Expert Insights: Photonics & Data Centers"
-            },
-            {
               "title": "华工科技：2026年上半年，光互联业务营收38.03亿元",
               "url": "https://www.c114.com.cn/news/123/a1316431.html",
               "source": "C114中国通信网_通信财经",
@@ -64178,6 +64164,20 @@
               "published_at": null,
               "topic_id": "5cd0a034f7d2",
               "topic_title": "Photonics Hot List: December 18, 2026"
+            },
+            {
+              "title": "PODCAST | Expert Insights: Photonics & Data Centers",
+              "url": "https://www.laserfocusworld.com/executive-forum/podcast/55419800/podcast-expert-insights-photonics-data-centers",
+              "source": "Laser Focus World",
+              "summary": "本期《Following the Photons: A Photonics Podcast》播客探讨了光子学和光学在数据中心中的作用。",
+              "zh_full": "本期《Following the Photons: A Photonics Podcast》播客探讨了光子学和光学在数据中心中的作用。",
+              "reason": "光子学与数据中心应用",
+              "density": "低",
+              "score": 51.5,
+              "role": "媒体",
+              "published_at": null,
+              "topic_id": "0698bac5ca93",
+              "topic_title": "PODCAST | Expert Insights: Photonics & Data Centers"
             },
             {
               "title": "推进光纤入户 工信部联合住建部解决”最后一公里”问题",
@@ -64239,7 +64239,7 @@
               "zh_full": null,
               "reason": null,
               "density": null,
-              "score": 46.8,
+              "score": 46.4,
               "role": "科研",
               "published_at": "2026-12-19T19:00:01+00:00",
               "topic_id": null,
@@ -64272,7 +64272,7 @@
               "zh_full": null,
               "reason": null,
               "density": null,
-              "score": 46.8,
+              "score": 46.4,
               "role": "科研",
               "published_at": "2026-12-19T19:00:06+00:00",
               "topic_id": null,
@@ -64598,34 +64598,6 @@
           "category": "通信与算力",
           "articles": [
             {
-              "title": "大招齐发，英特尔直击网络转型",
-              "url": "http://www.c114.com.cn/topic/5096/a996852.html?utm_medium=C114&dclid=CLmNp8bEwdICFRwhKgodT4YHqQ",
-              "source": "C114中国通信网_要闻精选",
-              "summary": "中国电信作为网络转型的主角，正推进网络转型为5G做准备。中国电信选择与英特尔合作，采用英特尔RSD实施方案，联手击破运营商在网络转型中的各个难题。",
-              "zh_full": "运营商是实现5G连接及应用和业务创新的重要基石，也是网络转型的主角。作为中国三大运营商之一的中国电信，正在努力推进网络转型，为5G的到来做好准备。中国电信选择与英特尔合作，采用英特尔RSD实施方案，联手击破运营商在网络转型中的各个难题，真正做到在网络转型之路所向披靡。",
-              "reason": "运营商网络转型合作案例",
-              "density": "中",
-              "score": 56.8,
-              "role": "行业媒体",
-              "published_at": null,
-              "topic_id": "5bc32d86db90",
-              "topic_title": "大招齐发，英特尔直击网络转型"
-            },
-            {
-              "title": "英特尔助力电信网络转型 让5G不再是“看上去很美”",
-              "url": "http://www.c114.net/topic/5096/a996887.html",
-              "source": "C114中国通信网_要闻精选",
-              "summary": "实现5G愿景不仅仅是从基站到手机终端那点事，对无线技术进行革新只是5G万里长征中的一段路。普通消费者能从手机端看到变革，但更多看不到的变化是电信运营商网络的转型。",
-              "zh_full": "实现5G愿景，可并不仅仅是从基站到手机终端那点事。对无线技术进行革新，只是5G万里长征中的一段路。虽然对于普通消费者而言，这是他们未来能够从手机端看到的变革，但更多他们看不到的变化——电信运营商网络的转型。",
-              "reason": "5G网络转型背景解读",
-              "density": "低",
-              "score": 51.1,
-              "role": "行业媒体",
-              "published_at": null,
-              "topic_id": "5bc32d86db90",
-              "topic_title": "大招齐发，英特尔直击网络转型"
-            },
-            {
               "title": "AI feature detection designed for routine microscopic inspection",
               "url": "https://www.laserfocusworld.com/detectors-imaging/article/55419964/leica-microsystems-gmbh-ai-feature-detection-designed-for-routine-microscopic-inspection",
               "source": "Laser Focus World",
@@ -64668,6 +64640,20 @@
               "topic_title": "新疆通信管理局召开党组（扩大）会议传达学习近期重要会议精神"
             },
             {
+              "title": "英特尔助力电信网络转型 让5G不再是“看上去很美”",
+              "url": "http://www.c114.net/topic/5096/a996887.html",
+              "source": "C114中国通信网_要闻精选",
+              "summary": "实现5G愿景不仅仅是从基站到手机终端那点事，对无线技术进行革新只是5G万里长征中的一段路。普通消费者能从手机端看到变革，但更多看不到的变化是电信运营商网络的转型。",
+              "zh_full": "实现5G愿景，可并不仅仅是从基站到手机终端那点事。对无线技术进行革新，只是5G万里长征中的一段路。虽然对于普通消费者而言，这是他们未来能够从手机端看到的变革，但更多他们看不到的变化——电信运营商网络的转型。",
+              "reason": "5G网络转型背景解读",
+              "density": "低",
+              "score": 51.1,
+              "role": "行业媒体",
+              "published_at": null,
+              "topic_id": "5bc32d86db90",
+              "topic_title": "大招齐发，英特尔直击网络转型"
+            },
+            {
               "title": "两会关注：提速降费步伐加快，三大运营商打出全新组合拳",
               "url": "http://www.c114.net/news/16/a997421.html",
               "source": "C114中国通信网_要闻精选",
@@ -64708,6 +64694,34 @@
               "published_at": null,
               "topic_id": null,
               "topic_title": null
+            },
+            {
+              "title": "超260个云项目背后：华为助力运营商建好云、用好云、管好云",
+              "url": "http://www.c114.net/news/126/a997279.html",
+              "source": "C114中国通信网_要闻精选",
+              "summary": "作为产业界云化领域的创新中坚力量之一，以及对IT和通信皆有深刻洞察的解决方案提供者，华为IT产品线过去一年中持续在全球运营商数字化转型中发挥重要战略伙伴的作用，在市场上的表现亦是“超乎想象”，据披露已经与运营商合作展开了超过260个有关云的项目。",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 50.5,
+              "role": "行业媒体",
+              "published_at": null,
+              "topic_id": null,
+              "topic_title": null
+            },
+            {
+              "title": "大招齐发，英特尔直击网络转型",
+              "url": "http://www.c114.com.cn/topic/5096/a996852.html?utm_medium=C114&dclid=CLmNp8bEwdICFRwhKgodT4YHqQ",
+              "source": "C114中国通信网_要闻精选",
+              "summary": "中国电信作为网络转型的主角，正推进网络转型为5G做准备。中国电信选择与英特尔合作，采用英特尔RSD实施方案，联手击破运营商在网络转型中的各个难题。",
+              "zh_full": "运营商是实现5G连接及应用和业务创新的重要基石，也是网络转型的主角。作为中国三大运营商之一的中国电信，正在努力推进网络转型，为5G的到来做好准备。中国电信选择与英特尔合作，采用英特尔RSD实施方案，联手击破运营商在网络转型中的各个难题，真正做到在网络转型之路所向披靡。",
+              "reason": "运营商网络转型合作案例",
+              "density": "中",
+              "score": 56.8,
+              "role": "行业媒体",
+              "published_at": null,
+              "topic_id": "5bc32d86db90",
+              "topic_title": "大招齐发，英特尔直击网络转型"
             }
           ]
         },
@@ -64834,7 +64848,8 @@
         "be1f472f5d8e"
       ],
       "tocCount": 15,
-      "readMinutes": 2
+      "readMinutes": 2,
+      "amended": 1
     }
   }
 }
