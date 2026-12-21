@@ -1,42 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T15:43:11.173447+00:00",
-  "weekStart": "2026-12-14",
+  "generatedAt": "2026-12-21T01:17:59.886358+00:00",
+  "weekStart": "2026-12-15",
   "windowDays": 7,
-  "windowStart": "2026-12-14",
-  "windowEnd": "2026-12-20",
-  "prevStart": "2026-12-07",
-  "prevEnd": "2026-12-13",
+  "windowStart": "2026-12-15",
+  "windowEnd": "2026-12-21",
+  "prevStart": "2026-12-08",
+  "prevEnd": "2026-12-14",
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 2094.2,
-      "lastWeek": 1143.7,
-      "deltaPct": 83.1
+      "thisWeek": 1658.8,
+      "lastWeek": 1517.0,
+      "deltaPct": 9.3
     },
     {
       "category": "其他",
-      "thisWeek": 1652.6,
-      "lastWeek": 627.1,
-      "deltaPct": 163.5
+      "thisWeek": 1522.7,
+      "lastWeek": 756.8,
+      "deltaPct": 101.2
     },
     {
       "category": "深空探测",
-      "thisWeek": 1310.9,
-      "lastWeek": 1036.3,
-      "deltaPct": 26.5
+      "thisWeek": 1214.8,
+      "lastWeek": 1144.9,
+      "deltaPct": 6.1
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 975.6,
-      "lastWeek": 456.0,
-      "deltaPct": 113.9
+      "thisWeek": 782.4,
+      "lastWeek": 649.2,
+      "deltaPct": 20.5
     },
     {
       "category": "太阳与空间物理",
-      "thisWeek": 303.1,
+      "thisWeek": 405.9,
       "lastWeek": 49.1,
-      "deltaPct": 517.3
+      "deltaPct": 726.7
     },
     {
       "category": "星系与宇宙学",
@@ -52,7 +52,7 @@
     },
     {
       "category": "引力波",
-      "thisWeek": 179.5,
+      "thisWeek": 179.2,
       "lastWeek": 0,
       "deltaPct": 100.0
     }
@@ -95,12 +95,6 @@
       "days": 1
     },
     {
-      "topic_id": "395f152f15c4",
-      "title": "Is it possible to see meteors on Mars?",
-      "score": 114.6,
-      "days": 1
-    },
-    {
       "topic_id": "c0c452f2ecad",
       "title": "A massive galaxy cluster discovered in the early universe sets a new distance record",
       "score": 114.5,
@@ -109,7 +103,7 @@
     {
       "topic_id": "4f315e66a6d8",
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "score": 103.0,
+      "score": 102.8,
       "days": 2
     },
     {
@@ -117,6 +111,12 @@
       "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
       "score": 99.3,
       "days": 1
+    },
+    {
+      "topic_id": "306c181d22d4",
+      "title": "Sensitive radio observations detect aromatic chemistry in an accreting prestellar core",
+      "score": 98.9,
+      "days": 2
     }
   ],
   "sustainedTopics": [

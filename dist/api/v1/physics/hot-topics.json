@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T15:43:11.173447+00:00",
-  "count": 8,
+  "generatedAt": "2026-12-21T01:17:59.886358+00:00",
+  "count": 7,
   "items": [
     {
       "terms": [
@@ -23,13 +23,13 @@
         "Quanta Magazine"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-20T15:43:11.173447+00:00",
+      "latest_at": "2026-12-21T01:17:59.886358+00:00",
       "representative": {
         "title": "Protein self-assembly offers clues to how neurons build their synapses",
         "url": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
         "source": "Phys.org 物理新闻",
         "published_at": "2026-12-19T22:00:08+00:00",
-        "score": 36.4,
+        "score": 36.2,
         "summary": "Every thought, memory and movement depends on billions of neurons exchanging signals with each other. For this communication to happen reliably, neurons must build specialized junctions called synapses, where chemical messages are transmitt",
         "zh_full": null
       },
@@ -41,14 +41,14 @@
           "title": "Protein self-assembly offers clues to how neurons build their synapses",
           "url": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.4,
+          "score": 36.2,
           "published_at": "2026-12-19T22:00:08+00:00"
         },
         {
           "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
           "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
           "source": "Quanta Magazine",
-          "score": 34.3,
+          "score": 34.1,
           "published_at": "2026-12-14T14:50:19+00:00"
         }
       ],
@@ -86,13 +86,13 @@
         "Phys.org 物理新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-20T15:43:11.173447+00:00",
+      "latest_at": "2026-12-21T01:17:59.886358+00:00",
       "representative": {
         "title": "From Earth, a new view of the universe",
         "url": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
         "source": "MIT News 物理",
         "published_at": "2026-12-11T18:55:00+00:00",
-        "score": 55.3,
+        "score": 55.0,
         "summary": "With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve understanding of how stars form elements.",
         "zh_full": null
       },
@@ -104,23 +104,23 @@
           "title": "From Earth, a new view of the universe",
           "url": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
           "source": "MIT News 物理",
-          "score": 55.3,
+          "score": 55.0,
           "published_at": "2026-12-11T18:55:00+00:00"
         },
         {
           "title": "New optics sharpen a ground-based telescope's view by countering atmospheric blur",
           "url": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.4,
+          "score": 36.2,
           "published_at": "2026-12-19T19:00:06+00:00"
         }
       ],
       "top_terms": [
         "view",
+        "earth",
+        "universe",
         "optics",
-        "sharpen",
-        "ground",
-        "telescope"
+        "sharpen"
       ],
       "rank": 2,
       "trend": "flat",
@@ -139,26 +139,21 @@
         "reshape"
       ],
       "source_count": 2,
-      "signal_count": 1,
+      "signal_count": 0,
       "sources": [
         "Nature 量子物理",
         "Phys.org 物理新闻"
       ],
-      "score": 21.0,
-      "latest_at": "2026-12-20T15:43:11.173447+00:00",
+      "score": 0.0,
+      "latest_at": "2026-12-21T01:17:59.886358+00:00",
       "representative": {
         "title": "Fluctuation engineering in cavity quantum materials",
         "url": "https://www.nature.com/articles/s41567-026-03526-7",
         "source": "Nature 量子物理",
         "published_at": "2026-12-17T00:00:00+00:00",
-        "score": 58.7,
+        "score": 52.6,
         "summary": "",
-        "zh_full": null,
-        "refs": {
-          "doi": "10.1038/s41567-026-03526-7",
-          "via": "self_meta",
-          "confidence": "verified"
-        }
+        "zh_full": "（无摘要，仅标题）"
       },
       "folded_count": 1,
       "title": "Fluctuation engineering in cavity quantum materials",
@@ -168,93 +163,29 @@
           "title": "Fluctuation engineering in cavity quantum materials",
           "url": "https://www.nature.com/articles/s41567-026-03526-7",
           "source": "Nature 量子物理",
-          "score": 58.7,
+          "score": 52.6,
           "published_at": "2026-12-17T00:00:00+00:00"
         },
         {
           "title": "What is fluctuation engineering? How light in the dark can reshape materials",
           "url": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.0,
+          "score": 35.9,
           "published_at": "2026-12-18T23:00:01+00:00"
         }
       ],
       "top_terms": [
         "fluctuation",
         "engineering",
-        "dark",
-        "reshape",
-        "cavity"
+        "cavity",
+        "quantum",
+        "dark"
       ],
       "rank": 3,
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "down",
+      "trendPct": -100.0,
       "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "affects",
-        "atmospheric",
-        "ehd-driven",
-        "evolution",
-        "fluid",
-        "perturbation",
-        "pinning",
-        "plasma",
-        "pressure",
-        "quark-gluon",
-        "universe"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "MIT News 物理",
-        "Nature Physics 学科聚合"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-20T15:43:11.173447+00:00",
-      "representative": {
-        "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
-        "url": "https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105",
-        "source": "MIT News 物理",
-        "published_at": "2026-11-05T16:20:00+00:00",
-        "score": 41.2,
-        "summary": "A new method picks up where Einstein left off, to predict how particles move through fluid under extreme conditions.",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
-      "id": "508d486ad3ad",
-      "links": [
-        {
-          "title": "EHD-driven air perturbation affects the evolution of atmospheric pressure plasma jet",
-          "url": "https://www.nature.com/articles/s41598-026-82969-7",
-          "source": "Nature Physics 学科聚合",
-          "score": 60.1,
-          "published_at": "2026-12-19T00:00:00+00:00"
-        },
-        {
-          "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
-          "url": "https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105",
-          "source": "MIT News 物理",
-          "score": 41.2,
-          "published_at": "2026-11-05T16:20:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "plasma",
-        "ehd",
-        "driven",
-        "air",
-        "perturbation"
-      ],
-      "rank": 4,
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "heat": 21.0,
+      "heat": 0.0,
       "status": "关注中"
     },
     {
@@ -277,20 +208,15 @@
         "Phys.org 物理新闻"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-20T15:43:11.173447+00:00",
+      "latest_at": "2026-12-21T01:17:59.886358+00:00",
       "representative": {
         "title": "3D imaging of the biphoton spatiotemporal wave packet",
         "url": "https://www.nature.com/articles/s41467-026-80410-1",
         "source": "Nature 量子物理",
         "published_at": "2026-12-17T00:00:00+00:00",
-        "score": 58.7,
+        "score": 52.6,
         "summary": "",
-        "zh_full": null,
-        "refs": {
-          "doi": "10.1038/s41467-026-80410-1",
-          "via": "self_meta",
-          "confidence": "verified"
-        }
+        "zh_full": "该条目标题为“双光子时空波包的三维成像”（3D imaging of the biphoton spatiotemporal wave packet），来源标注为 Nature Physics 学科聚合，但摘要部分仅包含 Nature Communications 网站的通用导航与浏览器兼容性提示文本，未提供论文正文摘要、关键数据、结论或研究背景。因此无法基于材料复述其技术内容、方法或意义。"
       },
       "folded_count": 1,
       "title": "3D imaging of the biphoton spatiotemporal wave packet",
@@ -300,25 +226,25 @@
           "title": "3D imaging of the biphoton spatiotemporal wave packet",
           "url": "https://www.nature.com/articles/s41467-026-80410-1",
           "source": "Nature 量子物理",
-          "score": 58.7,
+          "score": 52.6,
           "published_at": "2026-12-17T00:00:00+00:00"
         },
         {
           "title": "Tiny nanowires pave the way for ultrasensitive infrared imaging",
           "url": "https://phys.org/news/2026-12-tiny-nanowires-pave-ultrasensitive-infrared.html",
           "source": "Phys.org 物理新闻",
-          "score": 35.6,
+          "score": 35.4,
           "published_at": "2026-12-17T20:40:06+00:00"
         }
       ],
       "top_terms": [
         "imaging",
-        "tiny",
-        "nanowires",
-        "pave",
-        "way"
+        "biphoton",
+        "spatiotemporal",
+        "wave",
+        "packet"
       ],
-      "rank": 5,
+      "rank": 4,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -355,20 +281,15 @@
         "Nature 量子物理"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-20T15:43:11.173447+00:00",
+      "latest_at": "2026-12-21T01:17:59.886358+00:00",
       "representative": {
         "title": "Dynamic pulse shaping via combined voltage and angular tuning in LiNbO₃-based one-dimensional photonic crystals",
         "url": "https://www.nature.com/articles/s41598-026-84136-4",
         "source": "Nature Physics 学科聚合",
         "published_at": "2026-12-18T00:00:00+00:00",
-        "score": 60.9,
+        "score": 54.5,
         "summary": "",
-        "zh_full": null,
-        "refs": {
-          "doi": "10.1038/s41598-026-84136-4",
-          "via": "self_meta",
-          "confidence": "verified"
-        }
+        "zh_full": "（无摘要，仅标题）"
       },
       "folded_count": 1,
       "title": "Dynamic pulse shaping via combined voltage and angular tuning in LiNbO₃-based one-dimensional photonic crystals",
@@ -378,21 +299,21 @@
           "title": "Dynamic pulse shaping via combined voltage and angular tuning in LiNbO₃-based one-dimensional photonic crystals",
           "url": "https://www.nature.com/articles/s41598-026-84136-4",
           "source": "Nature Physics 学科聚合",
-          "score": 60.9,
+          "score": 54.5,
           "published_at": "2026-12-18T00:00:00+00:00"
         },
         {
           "title": "Quantum simulation of the Dicke model in a two-dimensional ion crystal",
           "url": "https://www.nature.com/articles/s41586-026-11346-1",
           "source": "Nature 量子物理",
-          "score": 50.2,
+          "score": 50.0,
           "published_at": "2026-12-02T00:00:00+00:00"
         },
         {
           "title": "Optomechanical crystal in light-resilient quantum ground state",
           "url": "https://www.nature.com/articles/s41467-026-79092-6",
           "source": "Nature 量子物理",
-          "score": 50.2,
+          "score": 50.0,
           "published_at": "2026-12-02T00:00:00+00:00"
         }
       ],
@@ -403,7 +324,7 @@
         "dynamic",
         "pulse"
       ],
-      "rank": 6,
+      "rank": 5,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -433,20 +354,15 @@
         "Nature 量子物理"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-20T15:43:11.173447+00:00",
+      "latest_at": "2026-12-21T01:17:59.886358+00:00",
       "representative": {
         "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
         "url": "https://www.nature.com/articles/s41586-026-11410-w",
         "source": "Nature Physics 学科聚合",
         "published_at": "2026-12-18T00:00:00+00:00",
-        "score": 59.4,
+        "score": 53.2,
         "summary": "",
-        "zh_full": null,
-        "refs": {
-          "doi": "10.1038/s41586-026-11410-w",
-          "via": "self_meta",
-          "confidence": "verified"
-        }
+        "zh_full": "（无摘要，仅标题）"
       },
       "folded_count": 1,
       "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
@@ -456,14 +372,14 @@
           "title": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
           "url": "https://www.nature.com/articles/s41586-026-11410-w",
           "source": "Nature Physics 学科聚合",
-          "score": 59.4,
+          "score": 53.2,
           "published_at": "2026-12-18T00:00:00+00:00"
         },
         {
           "title": "Author Correction: Topological rejection of noise by quantum skyrmions",
           "url": "https://www.nature.com/articles/s41467-026-80004-x",
           "source": "Nature 量子物理",
-          "score": 49.4,
+          "score": 49.1,
           "published_at": "2026-12-03T00:00:00+00:00"
         }
       ],
@@ -474,7 +390,7 @@
         "chern",
         "insulator"
       ],
-      "rank": 7,
+      "rank": 6,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -503,15 +419,15 @@
         "Nature 量子物理"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-20T15:43:11.173447+00:00",
+      "latest_at": "2026-12-21T01:17:59.886358+00:00",
       "representative": {
         "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
         "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
         "source": "MIT News 物理",
         "published_at": "2026-12-07T10:00:00+00:00",
-        "score": 52.3,
+        "score": 46.9,
         "summary": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
-        "zh_full": null
+        "zh_full": "（无摘要，仅标题）"
       },
       "folded_count": 1,
       "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
@@ -521,25 +437,25 @@
           "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
           "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
           "source": "MIT News 物理",
-          "score": 52.3,
+          "score": 46.9,
           "published_at": "2026-12-07T10:00:00+00:00"
         },
         {
           "title": "Conditional squeezing of a mechanical oscillator approaching the quantum regime",
           "url": "https://www.nature.com/articles/s41567-026-03537-4",
           "source": "Nature 量子物理",
-          "score": 52.1,
+          "score": 46.6,
           "published_at": "2026-12-07T00:00:00+00:00"
         }
       ],
       "top_terms": [
         "approaching",
         "quantum",
-        "conditional",
-        "squeezing",
-        "mechanical"
+        "physicists",
+        "squeeze",
+        "largest"
       ],
-      "rank": 8,
+      "rank": 7,
       "trend": "new",
       "trendPct": null,
       "badges": [],

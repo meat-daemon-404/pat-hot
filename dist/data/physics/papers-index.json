@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T15:43:11.173447+00:00",
+  "generatedAt": "2026-12-21T01:17:59.886358+00:00",
   "channel": "physics",
-  "count": 50,
+  "count": 48,
   "items": [
     {
       "id": "2b9d506ccd9f",
@@ -16,20 +16,6 @@
       "confidence": "verified",
       "category": "科研进展",
       "published_at": "2026-12-20T00:00:00+00:00",
-      "selected": true
-    },
-    {
-      "id": "f9192b6857e0",
-      "title": "RECA: retransmission-aware effective-energy clustering for robust performance across reliable and lossy links in wireless sensor networks",
-      "channel": "physics",
-      "source": "Nature Physics 学科聚合",
-      "url": "https://www.nature.com/articles/s41598-026-79977-y",
-      "doi": "10.1038/s41598-026-79977-y",
-      "arxiv": null,
-      "via": "self_meta",
-      "confidence": "verified",
-      "category": "科研进展",
-      "published_at": "2026-12-19T00:00:00+00:00",
       "selected": true
     },
     {
@@ -53,20 +39,6 @@
       "source": "Nature Physics 学科聚合",
       "url": "https://www.nature.com/articles/s41598-026-84529-5",
       "doi": "10.1038/s41598-026-84529-5",
-      "arxiv": null,
-      "via": "self_meta",
-      "confidence": "verified",
-      "category": "科研进展",
-      "published_at": "2026-12-19T00:00:00+00:00",
-      "selected": true
-    },
-    {
-      "id": "ad489e35920c",
-      "title": "Heterogeneity-aware probabilistic patch transformer for energy forecasting and weekly peak-risk decisions in public electric-vehicle charging networks",
-      "channel": "physics",
-      "source": "Nature Physics 学科聚合",
-      "url": "https://www.nature.com/articles/s41598-026-84831-2",
-      "doi": "10.1038/s41598-026-84831-2",
       "arxiv": null,
       "via": "self_meta",
       "confidence": "verified",
@@ -114,20 +86,6 @@
       "confidence": "verified",
       "category": "科研进展",
       "published_at": "2026-12-20T00:00:00+00:00",
-      "selected": false
-    },
-    {
-      "id": "42502ece739c",
-      "title": "EHD-driven air perturbation affects the evolution of atmospheric pressure plasma jet",
-      "channel": "physics",
-      "source": "Nature Physics 学科聚合",
-      "url": "https://www.nature.com/articles/s41598-026-82969-7",
-      "doi": "10.1038/s41598-026-82969-7",
-      "arxiv": null,
-      "via": "self_meta",
-      "confidence": "verified",
-      "category": "等离子体",
-      "published_at": "2026-12-19T00:00:00+00:00",
       "selected": false
     },
     {
@@ -211,6 +169,20 @@
       "via": "self_meta",
       "confidence": "verified",
       "category": "科研进展",
+      "published_at": "2026-12-19T00:00:00+00:00",
+      "selected": false
+    },
+    {
+      "id": "42502ece739c",
+      "title": "EHD-driven air perturbation affects the evolution of atmospheric pressure plasma jet",
+      "channel": "physics",
+      "source": "Nature Physics 学科聚合",
+      "url": "https://www.nature.com/articles/s41598-026-82969-7",
+      "doi": "10.1038/s41598-026-82969-7",
+      "arxiv": null,
+      "via": "self_meta",
+      "confidence": "verified",
+      "category": "等离子体",
       "published_at": "2026-12-19T00:00:00+00:00",
       "selected": false
     },
