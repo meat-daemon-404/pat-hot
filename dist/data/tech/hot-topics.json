@@ -1,8 +1,77 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T01:17:59.886358+00:00",
+  "generatedAt": "2026-12-21T19:51:01.865709+00:00",
   "count": 10,
   "items": [
+    {
+      "terms": [
+        "broad",
+        "chip",
+        "coherent",
+        "delivers",
+        "extreme",
+        "laser",
+        "potential",
+        "precision",
+        "tiny",
+        "tuning",
+        "ultraviolet"
+      ],
+      "source_count": 2,
+      "signal_count": 2,
+      "sources": [
+        "Nature Photonics",
+        "Phys.org 物理新闻"
+      ],
+      "score": 42.0,
+      "latest_at": "2026-12-21T19:51:01.865709+00:00",
+      "representative": {
+        "title": "Coherent control in the extreme ultraviolet",
+        "url": "https://www.nature.com/articles/s41566-026-02076-x",
+        "source": "Nature Photonics",
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "score": 69.6,
+        "summary": "Nature Photonics, Published online: 21 December 2026; doi:10.1038/s41566-026-02076-x An experiment in the extreme ultraviolet region using phase-controlled pulses from a free-electron laser and Raman excitation brings new opportunities for ",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s41566-026-02076-x",
+          "via": "feed_text",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "Coherent control in the extreme ultraviolet",
+      "id": "20a0eb8d9aea",
+      "links": [
+        {
+          "title": "Coherent control in the extreme ultraviolet",
+          "url": "https://www.nature.com/articles/s41566-026-02076-x",
+          "source": "Nature Photonics",
+          "score": 69.6,
+          "published_at": "2026-12-21T00:00:00+00:00"
+        },
+        {
+          "title": "Tiny laser system on a chip delivers extreme precision with potential for broad tuning",
+          "url": "https://phys.org/news/2026-12-tiny-laser-chip-extreme-precision.html",
+          "source": "Phys.org 物理新闻",
+          "score": 56.7,
+          "published_at": "2026-12-21T19:30:04+00:00"
+        }
+      ],
+      "top_terms": [
+        "extreme",
+        "coherent",
+        "ultraviolet",
+        "tiny",
+        "laser"
+      ],
+      "rank": 1,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 42.0,
+      "status": "关注中"
+    },
     {
       "terms": [],
       "source_count": 1,
@@ -11,7 +80,7 @@
         "C114中国通信网_通信财经"
       ],
       "score": 34.5,
-      "latest_at": "2026-12-21T01:17:59.886358+00:00",
+      "latest_at": "2026-12-21T19:51:01.865709+00:00",
       "representative": {
         "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
         "url": "https://www.c114.com.cn/news/123/a1315966.html",
@@ -19,7 +88,7 @@
         "published_at": null,
         "score": 46.7,
         "summary": "光迅科技2026年上半年营收66.10亿元、净利5.82亿元，同比大增；全球光器件市占率稳居前列，AI驱动下数通光模块需求旺盛。",
-        "zh_full": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%。光迅科技2026年上半年营收66.10亿元、净利5.82亿元，同比大增；全球光器件市占率稳居前列，AI驱动下数通光模块需求旺盛。"
+        "zh_full": null
       },
       "folded_count": 0,
       "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
@@ -54,7 +123,7 @@
         "上半",
         "半年"
       ],
-      "rank": 1,
+      "rank": 2,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -78,20 +147,27 @@
         "YouTube·SPIETV"
       ],
       "score": 24.5,
-      "latest_at": "2026-12-21T01:17:59.886358+00:00",
+      "latest_at": "2026-12-21T19:51:01.865709+00:00",
       "representative": {
-        "title": "Photonics Hot List: December 4, 2026",
-        "url": "https://www.laserfocusworld.com/resources/video/55422793/photonics-hot-list-december-4-2026",
+        "title": "Photonics Hot List: December 18, 2026",
+        "url": "https://www.laserfocusworld.com/resources/video/55426197/photonics-hot-list-december-18-2026",
         "source": "Laser Focus World",
         "published_at": null,
         "score": 60.2,
-        "summary": "In this episode: A detection system counts from zero to 9,000+ individual photons, the latest photonics business moves, and ultrafast photoacoustics enables optical diagnostics of opaque materials.",
-        "zh_full": "《Laser Focus World》于2026年12月4日发布了光子学热点列表。本期内容包括：一个检测系统能够从零计数到9000多个单个光子；最新的光子学商业动态；以及超快光声技术如何实现不透明材料的光学诊断。"
+        "summary": "In this episode: A photovoltaic device boosts underwater data transfer, this week's business news roundup, and chirality shows promise in light source generation.",
+        "zh_full": null
       },
       "folded_count": 1,
-      "title": "Photonics Hot List: December 4, 2026",
-      "id": "643c73f8d2c3",
+      "title": "Photonics Hot List: December 18, 2026",
+      "id": "5cd0a034f7d2",
       "links": [
+        {
+          "title": "Photonics Hot List: December 18, 2026",
+          "url": "https://www.laserfocusworld.com/resources/video/55426197/photonics-hot-list-december-18-2026",
+          "source": "Laser Focus World",
+          "score": 60.2,
+          "published_at": null
+        },
         {
           "title": "Photonics Hot List: December 4, 2026",
           "url": "https://www.laserfocusworld.com/resources/video/55422793/photonics-hot-list-december-4-2026",
@@ -114,13 +190,6 @@
           "published_at": null
         },
         {
-          "title": "Photonics Hot List: December 18, 2026",
-          "url": "https://www.laserfocusworld.com/resources/video/55426197/photonics-hot-list-december-18-2026",
-          "source": "Laser Focus World",
-          "score": 54.2,
-          "published_at": null
-        },
-        {
           "title": "A Look Back on Photonics West 2026",
           "url": "https://www.youtube.com/shorts/ne-cuXI4otA",
           "source": "YouTube·SPIETV",
@@ -135,11 +204,83 @@
         "november",
         "look"
       ],
-      "rank": 2,
-      "trend": "flat",
-      "trendPct": 0.0,
+      "rank": 3,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
       "heat": 24.5,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "absorber",
+        "dynamic",
+        "fiber",
+        "fibre",
+        "high-pulse-power",
+        "infrared",
+        "lasers",
+        "low-pump-power",
+        "mid-infrared",
+        "must",
+        "prove",
+        "saturable",
+        "space-made",
+        "switched"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "Laser Focus World",
+        "Nature Photonics"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-21T19:51:01.865709+00:00",
+      "representative": {
+        "title": "Dynamic saturable absorber for low-pump-power, high-pulse-power mid-infrared <i>Q</i>-switched fibre lasers",
+        "url": "https://www.nature.com/articles/s41566-026-02052-5",
+        "source": "Nature Photonics",
+        "published_at": "2026-12-07T00:00:00+00:00",
+        "score": 60.3,
+        "summary": "Nature Photonics, Published online: 07 December 2026; doi:10.1038/s41566-026-02052-5 By dynamically reconfiguring the electronic band structure, a VO2-based dynamic saturable absorber allows a modulation depth of up to 93.2% for a 2.8-μm pu",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s41566-026-02052-5",
+          "via": "feed_text",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "Dynamic saturable absorber for low-pump-power, high-pulse-power mid-infrared <i>Q</i>-switched fibre lasers",
+      "id": "479f07c7d57b",
+      "links": [
+        {
+          "title": "Dynamic saturable absorber for low-pump-power, high-pulse-power mid-infrared <i>Q</i>-switched fibre lasers",
+          "url": "https://www.nature.com/articles/s41566-026-02052-5",
+          "source": "Nature Photonics",
+          "score": 60.3,
+          "published_at": "2026-12-07T00:00:00+00:00"
+        },
+        {
+          "title": "Space-made infrared fiber must prove its performance",
+          "url": "https://www.laserfocusworld.com/optics/article/55420116/space-made-infrared-fiber-must-prove-its-performance",
+          "source": "Laser Focus World",
+          "score": 55.7,
+          "published_at": null
+        }
+      ],
+      "top_terms": [
+        "infrared",
+        "dynamic",
+        "saturable",
+        "absorber",
+        "pump"
+      ],
+      "rank": 4,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
       "status": "关注中"
     },
     {
@@ -153,7 +294,7 @@
         "COEMA 中国光电子行业协会"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-21T01:17:59.886358+00:00",
+      "latest_at": "2026-12-21T19:51:01.865709+00:00",
       "representative": {
         "title": "前三季度营收超78亿！激光巨头净利激增214%",
         "url": "https://www.coema.org.cn/industry/202611/5900.html",
@@ -189,7 +330,7 @@
         "频准激光上半年营收",
         "频准"
       ],
-      "rank": 3,
+      "rank": 5,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -216,7 +357,7 @@
         "YouTube·Photonics Media"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-21T01:17:59.886358+00:00",
+      "latest_at": "2026-12-21T19:51:01.865709+00:00",
       "representative": {
         "title": "Photonic integration: Advanced packaging enables next-gen applications",
         "url": "https://www.laserfocusworld.com/optics/article/55423429/nhanced-semiconductors-a-qci-company-photonic-integration-advanced-packaging-enables-next-gen-applications",
@@ -234,7 +375,7 @@
           "title": "LLNL, Interia Enterprise Team Up on Next-Gen Fusion Laser",
           "url": "https://www.youtube.com/shorts/SR9SEiao9nM",
           "source": "YouTube·Photonics Media",
-          "score": 50.2,
+          "score": 49.7,
           "published_at": "2026-12-11T10:00:17+00:00"
         },
         {
@@ -248,11 +389,11 @@
       "top_terms": [
         "next",
         "gen",
-        "llnl",
-        "interia",
-        "enterprise"
+        "photonic",
+        "integration",
+        "packaging"
       ],
-      "rank": 4,
+      "rank": 6,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -281,7 +422,7 @@
         "YouTube·Photonics Media"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-21T01:17:59.886358+00:00",
+      "latest_at": "2026-12-21T19:51:01.865709+00:00",
       "representative": {
         "title": "Deployable quantum computing: A gate-based photonic path beyond cryogenics",
         "url": "https://www.laserfocusworld.com/quantum/article/55423343/deployable-quantum-computing-a-gate-based-photonic-path-beyond-cryogenics",
@@ -306,7 +447,7 @@
           "title": "Photonic Solutions for Quantum Computers - With Klea Dhimitri, Hamamatsu",
           "url": "https://www.youtube.com/watch?v=N2ijPa41nl8",
           "source": "YouTube·Photonics Media",
-          "score": 38.9,
+          "score": 38.4,
           "published_at": "2026-11-24T10:00:29+00:00"
         }
       ],
@@ -317,7 +458,7 @@
         "computing",
         "gate"
       ],
-      "rank": 5,
+      "rank": 7,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -326,18 +467,22 @@
     },
     {
       "terms": [
-        "advance",
         "beacon",
+        "beams",
+        "chip",
         "chipscale",
+        "clear",
+        "coherent",
+        "discrete",
         "emerges",
         "foundry-made",
         "lasers",
+        "partially",
+        "photonic",
         "photonics",
-        "quantum",
-        "semiconductor",
-        "several",
-        "startups",
-        "stealth"
+        "sorts",
+        "stealth",
+        "thankful"
       ],
       "source_count": 2,
       "signal_count": 1,
@@ -346,43 +491,50 @@
         "YouTube·Photonics Media"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-21T01:17:59.886358+00:00",
+      "latest_at": "2026-12-21T19:51:01.865709+00:00",
       "representative": {
         "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
         "url": "https://www.laserfocusworld.com/lasers-sources/article/55423809/beacon-photonics-emerges-from-stealth-with-foundry-made-chipscale-lasers",
         "source": "Laser Focus World",
         "published_at": null,
-        "score": 55.7,
+        "score": 57.2,
         "summary": "Gordon Keeler, cofounder and CEO of Beacon Photonics, introduces the startup and shares details about how they’re scaling precision lasers and targeting AI, quantum, and defense applications.",
         "zh_full": null
       },
       "folded_count": 1,
       "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
-      "id": "cb28319c64a2",
+      "id": "c3e0fac5a239",
       "links": [
         {
           "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
           "url": "https://www.laserfocusworld.com/lasers-sources/article/55423809/beacon-photonics-emerges-from-stealth-with-foundry-made-chipscale-lasers",
           "source": "Laser Focus World",
-          "score": 55.7,
+          "score": 57.2,
           "published_at": null
         },
         {
-          "title": "Semiconductor Lasers Advance Quantum, Several Startups Emerging From Stealth",
-          "url": "https://www.youtube.com/watch?v=x8UYSJO129c",
+          "title": "Photonic Chip Sorts Partially Coherent Light into Clear, Discrete Beams",
+          "url": "https://www.youtube.com/shorts/TFgszS3-blg",
           "source": "YouTube·Photonics Media",
-          "score": 48.8,
-          "published_at": "2026-12-17T10:00:25+00:00"
+          "score": 46.6,
+          "published_at": "2026-12-04T10:00:34+00:00"
+        },
+        {
+          "title": "Thankful for Photonics!",
+          "url": "https://www.youtube.com/watch?v=yA_LBj3RbQw",
+          "source": "YouTube·Photonics Media",
+          "score": 40.6,
+          "published_at": "2026-11-25T10:00:39+00:00"
         }
       ],
       "top_terms": [
-        "stealth",
-        "lasers",
-        "beacon",
         "photonics",
-        "emerges"
+        "beacon",
+        "emerges",
+        "stealth",
+        "foundry"
       ],
-      "rank": 6,
+      "rank": 8,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -412,7 +564,7 @@
         "Physics World（关键词过滤）"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-21T01:17:59.886358+00:00",
+      "latest_at": "2026-12-21T19:51:01.865709+00:00",
       "representative": {
         "title": "AI feature detection designed for routine microscopic inspection",
         "url": "https://www.laserfocusworld.com/detectors-imaging/article/55419964/leica-microsystems-gmbh-ai-feature-detection-designed-for-routine-microscopic-inspection",
@@ -448,7 +600,7 @@
         "routine",
         "microscopic"
       ],
-      "rank": 7,
+      "rank": 9,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -479,15 +631,15 @@
         "YouTube·Photonics Media"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-21T01:17:59.886358+00:00",
+      "latest_at": "2026-12-21T19:51:01.865709+00:00",
       "representative": {
         "title": "PODCAST | Expert Insights: Photonics & Data Centers",
         "url": "https://www.laserfocusworld.com/executive-forum/podcast/55419800/podcast-expert-insights-photonics-data-centers",
         "source": "Laser Focus World",
         "published_at": null,
-        "score": 51.5,
+        "score": 57.2,
         "summary": "This episode of Following the Photons: A Photonics Podcast covers the role of photonics and optics in data centers.",
-        "zh_full": "本期《Following the Photons: A Photonics Podcast》播客探讨了光子学和光学在数据中心中的作用。"
+        "zh_full": null
       },
       "folded_count": 1,
       "title": "PODCAST | Expert Insights: Photonics & Data Centers",
@@ -497,21 +649,21 @@
           "title": "PODCAST | Expert Insights: Photonics & Data Centers",
           "url": "https://www.laserfocusworld.com/executive-forum/podcast/55419800/podcast-expert-insights-photonics-data-centers",
           "source": "Laser Focus World",
-          "score": 51.5,
+          "score": 57.2,
           "published_at": null
         },
         {
           "title": "GlobalFoundries Lands $300M From Dept. of Commerce for Silicon Photonics",
           "url": "https://www.youtube.com/watch?v=S4PXc8yEU18",
           "source": "YouTube·Photonics Media",
-          "score": 51.1,
+          "score": 50.6,
           "published_at": "2026-12-10T10:00:35+00:00"
         },
         {
           "title": "GlobalFoundries' Increases Focus on Photonics",
           "url": "https://www.youtube.com/watch?v=1yQboHV0g9w",
           "source": "YouTube·Photonics Media",
-          "score": 50.6,
+          "score": 50.1,
           "published_at": "2026-12-09T17:29:47+00:00"
         }
       ],
@@ -522,155 +674,11 @@
         "expert",
         "insights"
       ],
-      "rank": 8,
+      "rank": 10,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "advance",
-        "atomic",
-        "cold",
-        "computers",
-        "computing",
-        "extreme",
-        "interconnected",
-        "paves",
-        "quantum",
-        "silicon",
-        "taking"
-      ],
-      "source_count": 2,
-      "signal_count": 0,
-      "sources": [
-        "Phys.org 物理新闻",
-        "Physics World（关键词过滤）"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-21T01:17:59.886358+00:00",
-      "representative": {
-        "title": "Extreme cold advance paves the way for interconnected quantum computers",
-        "url": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
-        "source": "Phys.org 物理新闻",
-        "published_at": "2026-12-17T22:00:04+00:00",
-        "score": 54.6,
-        "summary": "In the future, quantum computers are expected to contribute to breakthroughs in fields ranging from drug development and energy systems to artificial intelligence. However, to reach that point, quantum systems must become significantly larg",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "Extreme cold advance paves the way for interconnected quantum computers",
-      "id": "cbddd036e980",
-      "links": [
-        {
-          "title": "Extreme cold advance paves the way for interconnected quantum computers",
-          "url": "https://phys.org/news/2026-12-extreme-cold-advance-paves-interconnected.html",
-          "source": "Phys.org 物理新闻",
-          "score": 54.6,
-          "published_at": "2026-12-17T22:00:04+00:00"
-        },
-        {
-          "title": "Taking an atomic approach to silicon quantum computing",
-          "url": "https://physicsworld.com/a/taking-an-atomic-approach-to-silicon-quantum-computing/",
-          "source": "Physics World（关键词过滤）",
-          "score": 41.2,
-          "published_at": "2026-11-19T14:00:37+00:00"
-        }
-      ],
-      "top_terms": [
-        "quantum",
-        "extreme",
-        "cold",
-        "advance",
-        "paves"
-      ],
-      "rank": 9,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 0.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "available",
-        "camera",
-        "cameras",
-        "challenge",
-        "edmund",
-        "emitters",
-        "expanding",
-        "imaging",
-        "integrated",
-        "iris",
-        "microscopy",
-        "optics",
-        "partnership",
-        "photometrics",
-        "quantum",
-        "research",
-        "scientific",
-        "single-photon",
-        "teledyne",
-        "verifying"
-      ],
-      "source_count": 2,
-      "signal_count": 0,
-      "sources": [
-        "Physics World（关键词过滤）",
-        "YouTube·Edmund Optics"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-21T01:17:59.886358+00:00",
-      "representative": {
-        "title": "The single-photon challenge: an integrated approach to verifying quantum emitters",
-        "url": "https://physicsworld.com/a/the-single-photon-challenge-an-integrated-approach-to-verifying-quantum-emitters/",
-        "source": "Physics World（关键词过滤）",
-        "published_at": "2026-11-26T15:21:09+00:00",
-        "score": 46.4,
-        "summary": "Bringing spatial localisation and photon antibunching measurements into a single experimental workflow The post The single-photon challenge: an integrated approach to verifying quantum emitters appeared first on Physics World .",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "The single-photon challenge: an integrated approach to verifying quantum emitters",
-      "id": "5c8012ebd92a",
-      "links": [
-        {
-          "title": "The single-photon challenge: an integrated approach to verifying quantum emitters",
-          "url": "https://physicsworld.com/a/the-single-photon-challenge-an-integrated-approach-to-verifying-quantum-emitters/",
-          "source": "Physics World（关键词过滤）",
-          "score": 46.4,
-          "published_at": "2026-11-26T15:21:09+00:00"
-        },
-        {
-          "title": "Expanding our Partnership with Teledyne Photometrics Scientific Cameras | Edmund Optics",
-          "url": "https://www.youtube.com/watch?v=3qH7xDED-_M",
-          "source": "YouTube·Edmund Optics",
-          "score": 38.2,
-          "published_at": "2026-07-08T12:16:13+00:00"
-        },
-        {
-          "title": "Teledyne Photometrics Iris Scientific Camera Now Available! #imaging  #microscopy #research",
-          "url": "https://www.youtube.com/shorts/pkFjTuOZA0U",
-          "source": "YouTube·Edmund Optics",
-          "score": 38.2,
-          "published_at": "2026-03-25T12:31:36+00:00"
-        }
-      ],
-      "top_terms": [
-        "teledyne",
-        "photometrics",
-        "scientific",
-        "photon",
-        "challenge"
-      ],
-      "rank": 10,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 0.0,
       "status": "关注中"
     }
   ]
