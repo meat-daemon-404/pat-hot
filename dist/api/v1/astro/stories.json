@@ -1,56 +1,167 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:51:01.865709+00:00",
+  "generatedAt": "2026-12-22T03:21:20.413380+00:00",
   "count": 10,
   "items": [
     {
-      "id": "8f7558657783",
-      "title": "Future moon bases could look like ancient pyramids",
+      "id": "aae63a4df353",
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
       "status": "发酵中",
-      "heat": 38.8,
+      "heat": 53.0,
       "sourceCount": 3,
       "signalCount": 3,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
       "sources": [
-        "Astronomy Magazine",
+        "NASA 快讯",
         "Phys.org 太空新闻",
         "Universe Today"
+      ],
+      "links": [
+        {
+          "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+          "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+          "source": "NASA 快讯",
+          "score": 65.8,
+          "published_at": "2026-12-21T19:56:24+00:00"
+        },
+        {
+          "title": "Fuel leak halts launch countdown for SpaceX's supersized Starship",
+          "url": "https://phys.org/news/2026-12-fuel-leak-halts-countdown-spacex.html",
+          "source": "Phys.org 太空新闻",
+          "score": 65.5,
+          "published_at": "2026-12-21T09:14:58+00:00"
+        },
+        {
+          "title": "SpaceX Catches Starship Booster, Setting Stage for a Rocket Milestone",
+          "url": "https://www.universetoday.com/articles/spacex-catches-starship-booster-setting-stage-for-a-rocket-milestone",
+          "source": "Universe Today",
+          "score": 39.5,
+          "published_at": "2026-12-21T20:35:00+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "32c89a80fdd4",
+      "title": "Future moon bases could look like ancient pyramids",
+      "status": "关注中",
+      "heat": 45.5,
+      "sourceCount": 2,
+      "signalCount": 3,
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
+      "sources": [
+        "Astronomy Magazine",
+        "Phys.org 太空新闻"
       ],
       "links": [
         {
           "title": "Future moon bases could look like ancient pyramids",
           "url": "https://phys.org/news/2026-12-future-moon-bases-ancient-pyramids.html",
           "source": "Phys.org 太空新闻",
-          "score": 68.9,
+          "score": 62.3,
           "published_at": "2026-12-21T15:40:13+00:00"
-        },
-        {
-          "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-          "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
-          "source": "Astronomy Magazine",
-          "score": 68.9,
-          "published_at": "2026-12-21T15:32:21+00:00"
         },
         {
           "title": "Saturn's moon Titan: How its icy clouds could form complex organic molecules",
           "url": "https://phys.org/news/2026-12-saturn-moon-titan-icy-clouds.html",
           "source": "Phys.org 太空新闻",
-          "score": 68.8,
+          "score": 62.3,
           "published_at": "2026-12-21T13:20:02+00:00"
         },
         {
-          "title": "Let that zinc in: How the moon may have lost its light elements without a giant impact",
-          "url": "https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html",
-          "source": "Phys.org 太空新闻",
-          "score": 66.4,
-          "published_at": "2026-12-17T22:20:03+00:00"
+          "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+          "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
+          "source": "Astronomy Magazine",
+          "score": 62.3,
+          "published_at": "2026-12-21T15:32:21+00:00"
+        }
+      ],
+      "trend": "up",
+      "trendPct": 17.3,
+      "badges": [
+        "rising"
+      ],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "52f8ae5c8d93",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "status": "关注中",
+      "heat": 24.5,
+      "sourceCount": 2,
+      "signalCount": 3,
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
+      "sources": [
+        "NASA 快讯",
+        "Nature 天文和天体物理"
+      ],
+      "links": [
+        {
+          "title": "NASA Awards Contracts to Expand Moon Base Development",
+          "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+          "source": "NASA 快讯",
+          "score": 64.0,
+          "published_at": "2026-12-21T22:06:50+00:00"
         },
         {
-          "title": "A 'Super' Long Night's Yule Moon Rounds Out 2026",
-          "url": "https://www.universetoday.com/articles/a-super-long-nights-moon-yule-moon",
-          "source": "Universe Today",
-          "score": 65.0,
-          "published_at": "2026-12-15T19:42:00+00:00"
+          "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+          "source": "NASA 快讯",
+          "score": 64.0,
+          "published_at": "2026-12-21T21:27:20+00:00"
+        },
+        {
+          "title": "NASA Looks Ahead to Moon Base Mission Control",
+          "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+          "source": "NASA 快讯",
+          "score": 64.0,
+          "published_at": "2026-12-21T21:05:16+00:00"
+        },
+        {
+          "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
+          "url": "https://www.nature.com/articles/d41586-026-03733-5",
+          "source": "Nature 天文和天体物理",
+          "score": 54.1,
+          "published_at": "2026-12-07T00:00:00+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "024befc94b4b",
+      "title": "High-orbit satellites could light the way for travel to the moon",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
+      "sources": [
+        "MIT News 太空探索",
+        "Phys.org 太空新闻"
+      ],
+      "links": [
+        {
+          "title": "High-orbit satellites could light the way for travel to the moon",
+          "url": "https://news.mit.edu/2026/high-orbit-satellites-could-light-way-for-travel-to-moon-0810",
+          "source": "MIT News 太空探索",
+          "score": 41.2,
+          "published_at": "2026-08-10T18:10:00+00:00"
+        },
+        {
+          "title": "Reprogrammable signal generators will let Galileo satellites create new navigation signals in orbit",
+          "url": "https://phys.org/news/2026-12-reprogrammable-generators-galileo-satellites-orbit.html",
+          "source": "Phys.org 太空新闻",
+          "score": 36.6,
+          "published_at": "2026-12-21T20:30:01+00:00"
         }
       ],
       "trend": "new",
@@ -66,7 +177,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
       "sources": [
         "Nature 天文和天体物理",
         "Phys.org 太空新闻"
@@ -76,19 +187,19 @@
           "title": "A revolution in exoplanet direct imaging",
           "url": "https://phys.org/news/2026-12-revolution-exoplanet-imaging.html",
           "source": "Phys.org 太空新闻",
-          "score": 61.0,
+          "score": 60.8,
           "published_at": "2026-12-21T15:20:04+00:00"
         },
         {
           "title": "Spectral observations of Earth as a habitable exoplanet analogue",
           "url": "https://www.nature.com/articles/s41586-026-11395-6",
           "source": "Nature 天文和天体物理",
-          "score": 57.3,
+          "score": 57.1,
           "published_at": "2026-12-16T00:00:00+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null,
@@ -105,7 +216,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
       "sources": [
         "New Scientist 太空",
         "Phys.org 太空新闻"
@@ -115,102 +226,90 @@
           "title": "Astronomers have found something weird at the edge of our solar system",
           "url": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 太空",
-          "score": 53.6,
+          "score": 53.4,
           "published_at": "2026-12-10T13:00:00+00:00"
         },
         {
           "title": "Astronomers discover pulsar system with unusually elongated orbit",
           "url": "https://phys.org/news/2026-12-astronomers-pulsar-unusually-elongated-orbit.html",
           "source": "Phys.org 太空新闻",
-          "score": 36.6,
+          "score": 36.5,
           "published_at": "2026-12-21T12:40:02+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "e867c10e3887",
-      "title": "Supporting mission-driven space innovation, for Earth and beyond",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
-      "sources": [
-        "MIT News 太空探索",
-        "Phys.org 太空新闻"
-      ],
-      "links": [
-        {
-          "title": "Fuel leak halts launch countdown for SpaceX's supersized Starship",
-          "url": "https://phys.org/news/2026-12-fuel-leak-halts-countdown-spacex.html",
-          "source": "Phys.org 太空新闻",
-          "score": 62.4,
-          "published_at": "2026-12-21T09:14:58+00:00"
-        },
-        {
-          "title": "Move over, 'Dune 3': Space worms splash down to support future moon missions",
-          "url": "https://phys.org/news/2026-12-dune-space-worms-splash-future.html",
-          "source": "Phys.org 太空新闻",
-          "score": 60.6,
-          "published_at": "2026-12-18T18:20:03+00:00"
-        },
-        {
-          "title": "Supporting mission-driven space innovation, for Earth and beyond",
-          "url": "https://news.mit.edu/2025/supporting-mission-driven-space-innovation-aurelia-institute-0710",
-          "source": "MIT News 太空探索",
-          "score": 25.6,
-          "published_at": "2025-07-10T04:00:00+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "a3d74893b302",
-      "title": "Science in 2027: the discoveries to watch for in the coming year",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
-      "sources": [
-        "Nature 天文和天体物理",
-        "Phys.org 太空新闻"
-      ],
-      "links": [
-        {
-          "title": "Gravitational wave discoveries reveal black hole mysteries",
-          "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
-          "source": "Phys.org 太空新闻",
-          "score": 59.9,
-          "published_at": "2026-12-19T22:00:01+00:00"
-        },
-        {
-          "title": "Science in 2027: the discoveries to watch for in the coming year",
-          "url": "https://www.nature.com/articles/d41586-026-03975-3",
-          "source": "Nature 天文和天体物理",
-          "score": 57.9,
-          "published_at": "2026-12-17T00:00:00+00:00"
         }
       ],
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/d41586-026-03975-3",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digestTitle": null
+    },
+    {
+      "id": "91f5aef4be65",
+      "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
+      "sources": [
+        "New Scientist 太空",
+        "Universe Today"
+      ],
+      "links": [
+        {
+          "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
+          "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
+          "source": "Universe Today",
+          "score": 61.1,
+          "published_at": "2026-12-22T00:33:48+00:00"
+        },
+        {
+          "title": "The smallest thing in the universe could be a black hole",
+          "url": "https://www.newscientist.com/article/2604035-the-smallest-thing-in-the-universe-could-be-a-black-hole/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist 太空",
+          "score": 56.7,
+          "published_at": "2026-12-15T09:00:00+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "f0659d52390b",
+      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
+      "sources": [
+        "MIT News 太空探索",
+        "NASA 快讯"
+      ],
+      "links": [
+        {
+          "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+          "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+          "source": "NASA 快讯",
+          "score": 61.0,
+          "published_at": "2026-12-21T20:28:21+00:00"
+        },
+        {
+          "title": "For students with their sights set on space medicine, a new community takes flight",
+          "url": "https://news.mit.edu/2026/mit-doctors-without-gravity-takes-flight-1021",
+          "source": "MIT News 太空探索",
+          "score": 24.7,
+          "published_at": "2026-10-21T20:40:00+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
     },
     {
       "id": "0a7d9a0f0fee",
@@ -219,7 +318,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
       "sources": [
         "Astronomy Magazine",
         "ESA 空间科学"
@@ -236,174 +335,54 @@
           "title": "The Sky Today on Monday, December 21: Welcome winter",
           "url": "https://www.astronomy.com/observing/the-sky-today-monday-december-21-2026/",
           "source": "Astronomy Magazine",
-          "score": 36.5,
+          "score": 36.4,
           "published_at": "2026-12-21T09:00:00+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "883e9872c671",
-      "title": "First images from Roman space telescope unveiled",
-      "status": "发酵中",
-      "heat": 17.7,
-      "sourceCount": 3,
-      "signalCount": 1,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
-      "sources": [
-        "ESA 空间科学",
-        "Nature 天文和天体物理",
-        "Phys.org 太空新闻"
-      ],
-      "links": [
-        {
-          "title": "First images from Roman telescope foretell bright future",
-          "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html",
-          "source": "Phys.org 太空新闻",
-          "score": 64.7,
-          "published_at": "2026-12-19T20:00:02+00:00"
-        },
-        {
-          "title": "First images from Roman space telescope unveiled",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/first-images-from-roman-space-telescope-unveiled",
-          "source": "ESA 空间科学",
-          "score": 57.0,
-          "published_at": "2026-12-08T08:00:00+00:00"
-        },
-        {
-          "title": "Stunning first images from NASA’s Roman telescope bring some astronomers to tears",
-          "url": "https://www.nature.com/articles/d41586-026-03928-w",
-          "source": "Nature 天文和天体物理",
-          "score": 56.1,
-          "published_at": "2026-12-07T00:00:00+00:00"
         }
       ],
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "llmScore": 61.0
+      "digestTitle": null
     },
     {
-      "id": "d98827ffdb85",
-      "title": "Newly discovered Earth-sized planet may lack an atmosphere",
+      "id": "a3d74893b302",
+      "title": "Science in 2027: the discoveries to watch for in the coming year",
       "status": "关注中",
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
       "sources": [
-        "MIT News 太空探索",
+        "Nature 天文和天体物理",
         "Phys.org 太空新闻"
       ],
       "links": [
         {
-          "title": "Most small near-Earth asteroids are spinning wildly fast",
-          "url": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html",
+          "title": "Gravitational wave discoveries reveal black hole mysteries",
+          "url": "https://phys.org/news/2026-12-gravitational-discoveries-reveal-black-hole.html",
           "source": "Phys.org 太空新闻",
-          "score": 35.6,
-          "published_at": "2026-12-19T03:00:01+00:00"
+          "score": 59.7,
+          "published_at": "2026-12-19T22:00:01+00:00"
         },
         {
-          "title": "Newly discovered Earth-sized planet may lack an atmosphere",
-          "url": "https://news.mit.edu/2024/newly-discovered-earth-sized-planet-may-lack-atmosphere-0515",
-          "source": "MIT News 太空探索",
-          "score": 24.7,
-          "published_at": "2024-05-15T09:00:00+00:00"
+          "title": "Science in 2027: the discoveries to watch for in the coming year",
+          "url": "https://www.nature.com/articles/d41586-026-03975-3",
+          "source": "Nature 天文和天体物理",
+          "score": 57.7,
+          "published_at": "2026-12-17T00:00:00+00:00"
         }
       ],
       "trend": "down",
       "trendPct": -100.0,
       "badges": [],
       "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "ab9240038b31",
-      "title": "This Moon rock could be long-sought piece of lunar mantle",
-      "status": "发酵中",
-      "heat": 0.0,
-      "sourceCount": 3,
-      "signalCount": 0,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
-      "sources": [
-        "Nature 天文和天体物理",
-        "New Scientist 太空",
-        "Phys.org 太空新闻"
-      ],
-      "links": [
-        {
-          "title": "Rocks found by Japan's lunar lander help to reveal the moon's mantle-crust evolution",
-          "url": "https://phys.org/news/2026-12-japan-lunar-lander-reveal-moon.html",
-          "source": "Phys.org 太空新闻",
-          "score": 64.0,
-          "published_at": "2026-12-18T18:30:01+00:00"
-        },
-        {
-          "title": "Japan’s moon lander has found a rock from the lunar mantle for the first time",
-          "url": "https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist 太空",
-          "score": 63.3,
-          "published_at": "2026-12-17T19:00:00+00:00"
-        },
-        {
-          "title": "This Moon rock could be long-sought piece of lunar mantle",
-          "url": "https://www.nature.com/articles/d41586-026-04158-w",
-          "source": "Nature 天文和天体物理",
-          "score": 62.8,
-          "published_at": "2026-12-17T00:00:00+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
       "digestTitle": null,
-      "llmScore": 22.5,
       "refs": {
-        "doi": "10.1038/d41586-026-04158-w",
+        "doi": "10.1038/d41586-026-03975-3",
         "via": "self_meta",
         "confidence": "verified"
       }
-    },
-    {
-      "id": "ca38e4243401",
-      "title": "Ancient galaxy offers clues to how the universe's first stars formed",
-      "status": "关注中",
-      "heat": 0.0,
-      "sourceCount": 2,
-      "signalCount": 0,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
-      "sources": [
-        "Phys.org 太空新闻",
-        "Universe Today"
-      ],
-      "links": [
-        {
-          "title": "Ancient galaxy offers clues to how the universe's first stars formed",
-          "url": "https://phys.org/news/2026-12-ancient-galaxy-clues-universe-stars.html",
-          "source": "Phys.org 太空新闻",
-          "score": 59.1,
-          "published_at": "2026-12-18T16:20:04+00:00"
-        },
-        {
-          "title": "Galaxy Groups Seem to Hasten the End of Star Formation",
-          "url": "https://www.universetoday.com/articles/galaxy-groups-seem-to-hasten-the-end-of-star-formation",
-          "source": "Universe Today",
-          "score": 59.1,
-          "published_at": "2026-12-18T17:28:26+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
     }
   ]
 }

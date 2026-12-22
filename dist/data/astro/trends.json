@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:51:01.865709+00:00",
+  "generatedAt": "2026-12-22T03:21:20.413380+00:00",
   "weekStart": "2026-12-16",
   "windowDays": 7,
   "windowStart": "2026-12-16",
@@ -9,46 +9,46 @@
   "prevEnd": "2026-12-15",
   "categoryDelta": [
     {
+      "category": "深空探测",
+      "thisWeek": 1641.2,
+      "lastWeek": 1368.2,
+      "deltaPct": 20.0
+    },
+    {
       "category": "科研进展",
-      "thisWeek": 1502.4,
+      "thisWeek": 1598.6,
       "lastWeek": 1549.9,
-      "deltaPct": -3.1
+      "deltaPct": 3.1
     },
     {
       "category": "其他",
-      "thisWeek": 1421.7,
+      "thisWeek": 1531.8,
       "lastWeek": 1023.5,
-      "deltaPct": 38.9
-    },
-    {
-      "category": "深空探测",
-      "thisWeek": 1300.8,
-      "lastWeek": 1368.2,
-      "deltaPct": -4.9
+      "deltaPct": 49.7
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 674.4,
+      "thisWeek": 725.8,
       "lastWeek": 693.5,
-      "deltaPct": -2.8
+      "deltaPct": 4.7
     },
     {
       "category": "太阳与空间物理",
-      "thisWeek": 343.9,
+      "thisWeek": 394.9,
       "lastWeek": 109.9,
-      "deltaPct": 212.9
-    },
-    {
-      "category": "系外行星",
-      "thisWeek": 286.5,
-      "lastWeek": 49.3,
-      "deltaPct": 481.1
+      "deltaPct": 259.3
     },
     {
       "category": "星系与宇宙学",
-      "thisWeek": 179.7,
+      "thisWeek": 290.5,
       "lastWeek": 413.6,
-      "deltaPct": -56.6
+      "deltaPct": -29.8
+    },
+    {
+      "category": "系外行星",
+      "thisWeek": 286.3,
+      "lastWeek": 49.3,
+      "deltaPct": 480.7
     },
     {
       "category": "引力波",
@@ -65,15 +65,27 @@
       "days": 2
     },
     {
-      "topic_id": "8f7558657783",
-      "title": "Future moon bases could look like ancient pyramids",
-      "score": 206.6,
+      "topic_id": "52f8ae5c8d93",
+      "title": "NASA Awards Contracts to Expand Moon Base Development",
+      "score": 192.0,
       "days": 1
     },
     {
       "topic_id": "bb8e2c9986ba",
       "title": "Newly discovered Earth-sized planet may lack an atmosphere",
       "score": 189.2,
+      "days": 2
+    },
+    {
+      "topic_id": "32c89a80fdd4",
+      "title": "Future moon bases could look like ancient pyramids",
+      "score": 186.9,
+      "days": 1
+    },
+    {
+      "topic_id": "aae63a4df353",
+      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "score": 164.3,
       "days": 2
     },
     {
@@ -101,21 +113,9 @@
       "days": 1
     },
     {
-      "topic_id": "8c9b201cc00c",
-      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-      "score": 115.4,
-      "days": 2
-    },
-    {
       "topic_id": "4f315e66a6d8",
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
       "score": 102.8,
-      "days": 2
-    },
-    {
-      "topic_id": "306c181d22d4",
-      "title": "Sensitive radio observations detect aromatic chemistry in an accreting prestellar core",
-      "score": 98.9,
       "days": 2
     }
   ],

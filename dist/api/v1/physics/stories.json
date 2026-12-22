@@ -1,8 +1,47 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:51:01.865709+00:00",
-  "count": 7,
+  "generatedAt": "2026-12-22T03:21:20.413380+00:00",
+  "count": 6,
   "items": [
+    {
+      "id": "374c28881fff",
+      "title": "Noise-resilient quantum metrology with quantum computing",
+      "status": "关注中",
+      "heat": 42.0,
+      "sourceCount": 2,
+      "signalCount": 2,
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
+      "sources": [
+        "Nature Physics 学科聚合",
+        "Phys.org 物理新闻"
+      ],
+      "links": [
+        {
+          "title": "Noise-resilient quantum metrology with quantum computing",
+          "url": "https://www.nature.com/articles/s41534-026-01440-7",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.4,
+          "published_at": "2026-12-21T00:00:00+00:00"
+        },
+        {
+          "title": "Noise is the hidden ingredient that makes living crystals ripple",
+          "url": "https://phys.org/news/2026-12-noise-hidden-ingredient-crystals-ripple.html",
+          "source": "Phys.org 物理新闻",
+          "score": 36.6,
+          "published_at": "2026-12-21T22:20:08+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null,
+      "refs": {
+        "doi": "10.1038/s41534-026-01440-7",
+        "via": "self_meta",
+        "confidence": "verified"
+      }
+    },
     {
       "id": "98ccae11f052",
       "title": "Electron energy transport at the inflow edge of the electron diffusion region in three-dimensional magnetic reconnection",
@@ -10,7 +49,7 @@
       "heat": 24.5,
       "sourceCount": 2,
       "signalCount": 2,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Nature 量子物理"
@@ -20,26 +59,26 @@
           "title": "Electron energy transport at the inflow edge of the electron diffusion region in three-dimensional magnetic reconnection",
           "url": "https://www.nature.com/articles/s41467-026-80840-x",
           "source": "Nature Physics 学科聚合",
-          "score": 62.1,
+          "score": 61.9,
           "published_at": "2026-12-21T00:00:00+00:00"
         },
         {
           "title": "Electric current-pulse modulation of magnetic skyrmion dynamics",
           "url": "https://www.nature.com/articles/s44306-026-00170-y",
           "source": "Nature Physics 学科聚合",
-          "score": 62.1,
+          "score": 61.9,
           "published_at": "2026-12-21T00:00:00+00:00"
         },
         {
           "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
           "url": "https://www.nature.com/articles/s41567-026-03481-3",
           "source": "Nature 量子物理",
-          "score": 50.1,
+          "score": 49.9,
           "published_at": "2026-12-03T00:00:00+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null,
@@ -56,7 +95,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
       "sources": [
         "Nature 量子物理",
         "Phys.org 物理新闻"
@@ -66,19 +105,19 @@
           "title": "Discovering quantum phenomena with interpretable machine learning",
           "url": "https://www.nature.com/articles/s42005-026-02977-x",
           "source": "Nature 量子物理",
-          "score": 53.3,
+          "score": 53.1,
           "published_at": "2026-12-10T00:00:00+00:00"
         },
         {
           "title": "Scientists develop machine-learning technique to align the mirrors of future large telescopes",
           "url": "https://phys.org/news/2026-12-scientists-machine-technique-align-mirrors.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.7,
+          "score": 36.6,
           "published_at": "2026-12-21T19:50:01+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null,
@@ -89,47 +128,13 @@
       }
     },
     {
-      "id": "7f71d9865cda",
-      "title": "Protein self-assembly offers clues to how neurons build their synapses",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
-      "sources": [
-        "Phys.org 物理新闻",
-        "Quanta Magazine"
-      ],
-      "links": [
-        {
-          "title": "Protein self-assembly offers clues to how neurons build their synapses",
-          "url": "https://phys.org/news/2026-12-protein-clues-neurons-synapses.html",
-          "source": "Phys.org 物理新闻",
-          "score": 35.9,
-          "published_at": "2026-12-19T22:00:08+00:00"
-        },
-        {
-          "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
-          "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
-          "source": "Quanta Magazine",
-          "score": 33.8,
-          "published_at": "2026-12-14T14:50:19+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
       "id": "895b584ca7f7",
       "title": "Dynamical magnetotropic susceptibility as a new probe of Kitaev materials and beyond",
       "status": "关注中",
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Nature 量子物理"
@@ -139,19 +144,19 @@
           "title": "Dynamical magnetotropic susceptibility as a new probe of Kitaev materials and beyond",
           "url": "https://www.nature.com/articles/s41535-026-00961-w",
           "source": "Nature Physics 学科聚合",
-          "score": 60.6,
+          "score": 60.4,
           "published_at": "2026-12-21T00:00:00+00:00"
         },
         {
           "title": "Laser intracavity absorption magnetometry for optical quantum sensing",
           "url": "https://www.nature.com/articles/s41467-026-80051-4",
           "source": "Nature 量子物理",
-          "score": 57.9,
+          "score": 57.7,
           "published_at": "2026-12-17T00:00:00+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null,
@@ -168,7 +173,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
       "sources": [
         "MIT News 物理",
         "Nature Physics 学科聚合"
@@ -178,7 +183,7 @@
           "title": "Learning parallel decoding for real-time quantum error correction",
           "url": "https://www.nature.com/articles/s42256-026-01337-2",
           "source": "Nature Physics 学科聚合",
-          "score": 60.6,
+          "score": 60.4,
           "published_at": "2026-12-21T00:00:00+00:00"
         },
         {
@@ -189,50 +194,11 @@
           "published_at": "2026-08-26T09:00:00+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null
-    },
-    {
-      "id": "19bc6d66b716",
-      "title": "Fluctuation engineering in cavity quantum materials",
-      "status": "关注中",
-      "heat": 0.0,
-      "sourceCount": 2,
-      "signalCount": 0,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
-      "sources": [
-        "Nature 量子物理",
-        "Phys.org 物理新闻"
-      ],
-      "links": [
-        {
-          "title": "Fluctuation engineering in cavity quantum materials",
-          "url": "https://www.nature.com/articles/s41567-026-03526-7",
-          "source": "Nature 量子物理",
-          "score": 57.9,
-          "published_at": "2026-12-17T00:00:00+00:00"
-        },
-        {
-          "title": "What is fluctuation engineering? How light in the dark can reshape materials",
-          "url": "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html",
-          "source": "Phys.org 物理新闻",
-          "score": 35.6,
-          "published_at": "2026-12-18T23:00:01+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s41567-026-03526-7",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
     },
     {
       "id": "5f55409acb52",
@@ -241,7 +207,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2026-12-21T19:51:01.865709+00:00",
+      "latestAt": "2026-12-22T03:21:20.413380+00:00",
       "sources": [
         "MIT News 物理",
         "Nature 量子物理"
@@ -251,14 +217,14 @@
           "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
           "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
           "source": "MIT News 物理",
-          "score": 51.6,
+          "score": 51.4,
           "published_at": "2026-12-07T10:00:00+00:00"
         },
         {
           "title": "Conditional squeezing of a mechanical oscillator approaching the quantum regime",
           "url": "https://www.nature.com/articles/s41567-026-03537-4",
           "source": "Nature 量子物理",
-          "score": 51.3,
+          "score": 51.1,
           "published_at": "2026-12-07T00:00:00+00:00"
         }
       ],
