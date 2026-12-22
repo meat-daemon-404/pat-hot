@@ -1,34 +1,41 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T03:21:20.413380+00:00",
-  "count": 6,
+  "generatedAt": "2026-12-22T17:34:53.642852+00:00",
+  "count": 7,
   "items": [
     {
-      "id": "374c28881fff",
-      "title": "Noise-resilient quantum metrology with quantum computing",
+      "id": "0deb9dc0deb3",
+      "title": "Anomalous mass renormalization in two-dimensional electron systems on ultra-wide bandgap semiconductor β-Ga2O3",
       "status": "关注中",
-      "heat": 42.0,
+      "heat": 24.5,
       "sourceCount": 2,
       "signalCount": 2,
-      "latestAt": "2026-12-22T03:21:20.413380+00:00",
+      "latestAt": "2026-12-22T17:34:53.642852+00:00",
       "sources": [
         "Nature Physics 学科聚合",
-        "Phys.org 物理新闻"
+        "Nature 量子物理"
       ],
       "links": [
         {
-          "title": "Noise-resilient quantum metrology with quantum computing",
-          "url": "https://www.nature.com/articles/s41534-026-01440-7",
+          "title": "Anomalous mass renormalization in two-dimensional electron systems on ultra-wide bandgap semiconductor β-Ga2O3",
+          "url": "https://www.nature.com/articles/s43246-026-01468-4",
           "source": "Nature Physics 学科聚合",
-          "score": 60.4,
-          "published_at": "2026-12-21T00:00:00+00:00"
+          "score": 62.2,
+          "published_at": "2026-12-22T00:00:00+00:00"
         },
         {
-          "title": "Noise is the hidden ingredient that makes living crystals ripple",
-          "url": "https://phys.org/news/2026-12-noise-hidden-ingredient-crystals-ripple.html",
-          "source": "Phys.org 物理新闻",
-          "score": 36.6,
-          "published_at": "2026-12-21T22:20:08+00:00"
+          "title": "Tuning optical anisotropy and dielectric permittivity of E7 nematic liquid crystals via BaTiO3 nanodoping: role of orientational order",
+          "url": "https://www.nature.com/articles/s41598-026-82652-x",
+          "source": "Nature Physics 学科聚合",
+          "score": 62.2,
+          "published_at": "2026-12-22T00:00:00+00:00"
+        },
+        {
+          "title": "Optically addressable molecular spin ensembles on two-dimensional hexagonal boron nitride",
+          "url": "https://www.nature.com/articles/s41565-026-02321-y",
+          "source": "Nature 量子物理",
+          "score": 53.5,
+          "published_at": "2026-12-09T00:00:00+00:00"
         }
       ],
       "trend": "new",
@@ -37,53 +44,7 @@
       "digest": null,
       "digestTitle": null,
       "refs": {
-        "doi": "10.1038/s41534-026-01440-7",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
-    },
-    {
-      "id": "98ccae11f052",
-      "title": "Electron energy transport at the inflow edge of the electron diffusion region in three-dimensional magnetic reconnection",
-      "status": "关注中",
-      "heat": 24.5,
-      "sourceCount": 2,
-      "signalCount": 2,
-      "latestAt": "2026-12-22T03:21:20.413380+00:00",
-      "sources": [
-        "Nature Physics 学科聚合",
-        "Nature 量子物理"
-      ],
-      "links": [
-        {
-          "title": "Electron energy transport at the inflow edge of the electron diffusion region in three-dimensional magnetic reconnection",
-          "url": "https://www.nature.com/articles/s41467-026-80840-x",
-          "source": "Nature Physics 学科聚合",
-          "score": 61.9,
-          "published_at": "2026-12-21T00:00:00+00:00"
-        },
-        {
-          "title": "Electric current-pulse modulation of magnetic skyrmion dynamics",
-          "url": "https://www.nature.com/articles/s44306-026-00170-y",
-          "source": "Nature Physics 学科聚合",
-          "score": 61.9,
-          "published_at": "2026-12-21T00:00:00+00:00"
-        },
-        {
-          "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
-          "url": "https://www.nature.com/articles/s41567-026-03481-3",
-          "source": "Nature 量子物理",
-          "score": 49.9,
-          "published_at": "2026-12-03T00:00:00+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s41467-026-80840-x",
+        "doi": "10.1038/s43246-026-01468-4",
         "via": "self_meta",
         "confidence": "verified"
       }
@@ -95,7 +56,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-22T03:21:20.413380+00:00",
+      "latestAt": "2026-12-22T17:34:53.642852+00:00",
       "sources": [
         "Nature 量子物理",
         "Phys.org 物理新闻"
@@ -105,14 +66,14 @@
           "title": "Discovering quantum phenomena with interpretable machine learning",
           "url": "https://www.nature.com/articles/s42005-026-02977-x",
           "source": "Nature 量子物理",
-          "score": 53.1,
+          "score": 52.7,
           "published_at": "2026-12-10T00:00:00+00:00"
         },
         {
           "title": "Scientists develop machine-learning technique to align the mirrors of future large telescopes",
           "url": "https://phys.org/news/2026-12-scientists-machine-technique-align-mirrors.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.6,
+          "score": 36.3,
           "published_at": "2026-12-21T19:50:01+00:00"
         }
       ],
@@ -128,40 +89,118 @@
       }
     },
     {
-      "id": "895b584ca7f7",
-      "title": "Dynamical magnetotropic susceptibility as a new probe of Kitaev materials and beyond",
+      "id": "5c6c57103e49",
+      "title": "A mobile ULF magnetoelectric antenna array with record-long-distance communication in cross-medium mine environment",
       "status": "关注中",
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-22T03:21:20.413380+00:00",
+      "latestAt": "2026-12-22T17:34:53.642852+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Nature 量子物理"
       ],
       "links": [
         {
-          "title": "Dynamical magnetotropic susceptibility as a new probe of Kitaev materials and beyond",
-          "url": "https://www.nature.com/articles/s41535-026-00961-w",
+          "title": "A mobile ULF magnetoelectric antenna array with record-long-distance communication in cross-medium mine environment",
+          "url": "https://www.nature.com/articles/s41467-026-80526-4",
           "source": "Nature Physics 学科聚合",
-          "score": 60.4,
-          "published_at": "2026-12-21T00:00:00+00:00"
+          "score": 60.7,
+          "published_at": "2026-12-22T00:00:00+00:00"
         },
         {
           "title": "Laser intracavity absorption magnetometry for optical quantum sensing",
           "url": "https://www.nature.com/articles/s41467-026-80051-4",
           "source": "Nature 量子物理",
-          "score": 57.7,
+          "score": 57.3,
           "published_at": "2026-12-17T00:00:00+00:00"
         }
       ],
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
       "digest": null,
       "digestTitle": null,
       "refs": {
-        "doi": "10.1038/s41535-026-00961-w",
+        "doi": "10.1038/s41467-026-80526-4",
+        "via": "self_meta",
+        "confidence": "verified"
+      }
+    },
+    {
+      "id": "c3985b8018a9",
+      "title": "Generating and manipulating multipoles in a magnetic Van der Waals heterointerface",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-22T17:34:53.642852+00:00",
+      "sources": [
+        "Nature Physics 学科聚合",
+        "Nature 量子物理"
+      ],
+      "links": [
+        {
+          "title": "Generating and manipulating multipoles in a magnetic Van der Waals heterointerface",
+          "url": "https://www.nature.com/articles/s41467-026-80786-0",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.7,
+          "published_at": "2026-12-22T00:00:00+00:00"
+        },
+        {
+          "title": "Room-temperature quantum entanglement in a van der Waals material",
+          "url": "https://www.nature.com/articles/s41563-026-02805-1",
+          "source": "Nature 量子物理",
+          "score": 48.7,
+          "published_at": "2026-12-04T00:00:00+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null,
+      "refs": {
+        "doi": "10.1038/s41467-026-80786-0",
+        "via": "self_meta",
+        "confidence": "verified"
+      }
+    },
+    {
+      "id": "8210ec470d28",
+      "title": "Demonstration of a laser-driven nano-size Gamma Flash",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-22T17:34:53.642852+00:00",
+      "sources": [
+        "Nature Physics 学科聚合",
+        "Nature 量子物理"
+      ],
+      "links": [
+        {
+          "title": "Demonstration of a laser-driven nano-size Gamma Flash",
+          "url": "https://www.nature.com/articles/s41566-026-02057-0",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.0,
+          "published_at": "2026-12-21T00:00:00+00:00"
+        },
+        {
+          "title": "Experimental demonstration of electron–photon entanglement",
+          "url": "https://www.nature.com/articles/s41567-026-03506-x",
+          "source": "Nature 量子物理",
+          "score": 52.0,
+          "published_at": "2026-12-09T00:00:00+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null,
+      "refs": {
+        "doi": "10.1038/s41566-026-02057-0",
         "via": "self_meta",
         "confidence": "verified"
       }
@@ -173,17 +212,17 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-22T03:21:20.413380+00:00",
+      "latestAt": "2026-12-22T17:34:53.642852+00:00",
       "sources": [
         "MIT News 物理",
-        "Nature Physics 学科聚合"
+        "Nature 量子物理"
       ],
       "links": [
         {
           "title": "Learning parallel decoding for real-time quantum error correction",
           "url": "https://www.nature.com/articles/s42256-026-01337-2",
-          "source": "Nature Physics 学科聚合",
-          "score": 60.4,
+          "source": "Nature 量子物理",
+          "score": 60.0,
           "published_at": "2026-12-21T00:00:00+00:00"
         },
         {
@@ -207,7 +246,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2026-12-22T03:21:20.413380+00:00",
+      "latestAt": "2026-12-22T17:34:53.642852+00:00",
       "sources": [
         "MIT News 物理",
         "Nature 量子物理"
@@ -217,14 +256,14 @@
           "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
           "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
           "source": "MIT News 物理",
-          "score": 51.4,
+          "score": 51.0,
           "published_at": "2026-12-07T10:00:00+00:00"
         },
         {
           "title": "Conditional squeezing of a mechanical oscillator approaching the quantum regime",
           "url": "https://www.nature.com/articles/s41567-026-03537-4",
           "source": "Nature 量子物理",
-          "score": 51.1,
+          "score": 50.7,
           "published_at": "2026-12-07T00:00:00+00:00"
         }
       ],

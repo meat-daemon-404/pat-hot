@@ -1,78 +1,78 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T03:21:20.413380+00:00",
-  "weekStart": "2026-12-16",
+  "generatedAt": "2026-12-22T17:34:53.642852+00:00",
+  "weekStart": "2026-12-17",
   "windowDays": 7,
-  "windowStart": "2026-12-16",
-  "windowEnd": "2026-12-22",
-  "prevStart": "2026-12-09",
-  "prevEnd": "2026-12-15",
+  "windowStart": "2026-12-17",
+  "windowEnd": "2026-12-23",
+  "prevStart": "2026-12-10",
+  "prevEnd": "2026-12-16",
   "categoryDelta": [
     {
       "category": "产业与资本",
-      "thisWeek": 2814.7,
-      "lastWeek": 971.7,
-      "deltaPct": 189.7
+      "thisWeek": 2860.1,
+      "lastWeek": 1341.4,
+      "deltaPct": 113.2
     },
     {
       "category": "光通信",
-      "thisWeek": 2527.7,
-      "lastWeek": 509.3,
-      "deltaPct": 396.3
+      "thisWeek": 2427.5,
+      "lastWeek": 931.8,
+      "deltaPct": 160.5
     },
     {
       "category": "其他",
-      "thisWeek": 2144.7,
-      "lastWeek": 947.5,
-      "deltaPct": 126.4
+      "thisWeek": 2138.4,
+      "lastWeek": 1243.0,
+      "deltaPct": 72.0
     },
     {
       "category": "科研进展",
-      "thisWeek": 2119.7,
-      "lastWeek": 890.1,
-      "deltaPct": 138.1
+      "thisWeek": 2049.7,
+      "lastWeek": 1181.0,
+      "deltaPct": 73.6
     },
     {
       "category": "激光",
-      "thisWeek": 1738.4,
-      "lastWeek": 498.0,
-      "deltaPct": 249.1
+      "thisWeek": 1944.0,
+      "lastWeek": 646.8,
+      "deltaPct": 200.6
     },
     {
       "category": "光学元件与成像",
-      "thisWeek": 1708.8,
-      "lastWeek": 474.8,
-      "deltaPct": 259.9
+      "thisWeek": 1708.4,
+      "lastWeek": 601.9,
+      "deltaPct": 183.8
     },
     {
       "category": "显示与面板",
-      "thisWeek": 1656.8,
-      "lastWeek": 823.7,
-      "deltaPct": 101.1
+      "thisWeek": 1474.8,
+      "lastWeek": 1286.2,
+      "deltaPct": 14.7
     },
     {
       "category": "通信与算力",
-      "thisWeek": 1285.4,
-      "lastWeek": 328.5,
-      "deltaPct": 291.3
+      "thisWeek": 1348.0,
+      "lastWeek": 380.8,
+      "deltaPct": 254.0
     },
     {
       "category": "光电芯片与半导体",
-      "thisWeek": 496.9,
-      "lastWeek": 195.1,
-      "deltaPct": 154.7
-    },
-    {
-      "category": "光传感与激光雷达",
-      "thisWeek": 322.0,
-      "lastWeek": 199.8,
-      "deltaPct": 61.2
+      "thisWeek": 428.0,
+      "lastWeek": 369.8,
+      "deltaPct": 15.7
     },
     {
       "category": "光伏与新能源",
       "thisWeek": 322.0,
-      "lastWeek": 46.0,
-      "deltaPct": 600.0
+      "lastWeek": 92.0,
+      "deltaPct": 250.0
+    },
+    {
+      "category": "光传感与激光雷达",
+      "thisWeek": 322.0,
+      "lastWeek": 245.8,
+      "deltaPct": 31.0
     }
   ],
   "newTopics": [
@@ -85,20 +85,14 @@
     {
       "topic_id": "4f091d2f637b",
       "title": "PODCAST: Meet Sujatha Ramanujan, CEO of NSF STELLAR Engine (PART TWO)",
-      "score": 376.8,
-      "days": 6
-    },
-    {
-      "topic_id": "ccdc523dd208",
-      "title": "Photonics Hot List: December 4, 2026",
-      "score": 308.5,
-      "days": 1
+      "score": 439.6,
+      "days": 7
     },
     {
       "topic_id": "c20a3b3e4e88",
       "title": "前三季度营收超78亿！激光巨头净利激增214%",
-      "score": 301.0,
-      "days": 5
+      "score": 361.2,
+      "days": 6
     },
     {
       "topic_id": "cb28319c64a2",
@@ -113,90 +107,96 @@
       "days": 1
     },
     {
+      "topic_id": "b08aedfe1715",
+      "title": "Photonic integration: Advanced packaging enables next-gen applications",
+      "score": 233.8,
+      "days": 7
+    },
+    {
       "topic_id": "6ca85c5206ca",
       "title": "工业和信息化部召开新一代通信网建设推进会",
       "score": 209.2,
       "days": 2
     },
     {
-      "topic_id": "b08aedfe1715",
-      "title": "Photonic integration: Advanced packaging enables next-gen applications",
-      "score": 200.4,
-      "days": 6
+      "topic_id": "c3e0fac5a239",
+      "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
+      "score": 171.6,
+      "days": 3
     },
     {
-      "topic_id": "62d26f5dc9cb",
-      "title": "一周热点：雷鸟、星钥半导体推进全彩Micro LED微显示发展",
-      "score": 131.0,
+      "topic_id": "034c8aef93f8",
+      "title": "Photonics Hot List: December 18, 2026",
+      "score": 170.2,
       "days": 1
     },
     {
-      "topic_id": "20a0eb8d9aea",
-      "title": "Coherent control in the extreme ultraviolet",
-      "score": 125.8,
-      "days": 2
+      "topic_id": "be1f472f5d8e",
+      "title": "Deployable quantum computing: A gate-based photonic path beyond cryogenics",
+      "score": 167.1,
+      "days": 3
     }
   ],
   "sustainedTopics": [
     {
-      "topic_id": "9f8710ab3d29",
-      "title": "华工科技：2026年上半年，光互联业务营收38.03亿元",
-      "days": 9,
-      "score": 863.9
-    },
-    {
       "topic_id": "b0bbcd7062bb",
       "title": "广和通上半年营收37.78亿元增长1.92% 净利润同比下降71.63%",
-      "days": 9,
-      "score": 819.0
+      "days": 10,
+      "score": 910.0
+    },
+    {
+      "topic_id": "9f8710ab3d29",
+      "title": "华工科技：2026年上半年，光互联业务营收38.03亿元",
+      "days": 10,
+      "score": 909.4
     },
     {
       "topic_id": "8579455b5d54",
       "title": "华为全联接大会2026全光峰会举办，F5G-A全光网加速AI普惠千行万业",
-      "days": 9,
-      "score": 728.0
+      "days": 10,
+      "score": 819.0
     },
     {
       "topic_id": "ff9baccacead",
       "title": "欧盟否认重新评估对美国科技巨头调查，但未来走向不明",
-      "days": 9,
-      "score": 565.2
+      "days": 10,
+      "score": 628.0
     },
     {
       "topic_id": "b60b7f7c9968",
       "title": "华为全联接大会2026丨鲲鹏携手伙伴深化硬件开放与生态繁荣，共启算力产业新征程",
-      "days": 9,
-      "score": 306.9
+      "days": 10,
+      "score": 341.0
     },
     {
       "topic_id": "da7b21634030",
       "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
-      "days": 8,
-      "score": 1120.8
+      "days": 9,
+      "score": 1260.9
     },
     {
       "topic_id": "3db37b135ae4",
       "title": "苹果税惹麻烦：苹果在英国面临15亿英镑集体诉讼",
-      "days": 8,
-      "score": 502.4
+      "days": 9,
+      "score": 565.2
     },
     {
       "topic_id": "5bc32d86db90",
       "title": "大招齐发，英特尔直击网络转型",
-      "days": 7,
-      "score": 664.5
+      "days": 8,
+      "score": 772.4
     },
     {
       "topic_id": "0698bac5ca93",
       "title": "PODCAST | Expert Insights: Photonics & Data Centers",
-      "days": 7,
-      "score": 437.1
+      "days": 8,
+      "score": 488.6
     },
     {
       "topic_id": "4f091d2f637b",
       "title": "PODCAST: Meet Sujatha Ramanujan, CEO of NSF STELLAR Engine (PART TWO)",
-      "days": 6,
-      "score": 376.8
+      "days": 7,
+      "score": 439.6
     }
   ]
 }

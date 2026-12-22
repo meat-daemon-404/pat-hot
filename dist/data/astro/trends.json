@@ -1,73 +1,67 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T03:21:20.413380+00:00",
-  "weekStart": "2026-12-16",
+  "generatedAt": "2026-12-22T17:34:53.642852+00:00",
+  "weekStart": "2026-12-17",
   "windowDays": 7,
-  "windowStart": "2026-12-16",
-  "windowEnd": "2026-12-22",
-  "prevStart": "2026-12-09",
-  "prevEnd": "2026-12-15",
+  "windowStart": "2026-12-17",
+  "windowEnd": "2026-12-23",
+  "prevStart": "2026-12-10",
+  "prevEnd": "2026-12-16",
   "categoryDelta": [
     {
       "category": "深空探测",
-      "thisWeek": 1641.2,
-      "lastWeek": 1368.2,
-      "deltaPct": 20.0
-    },
-    {
-      "category": "科研进展",
-      "thisWeek": 1598.6,
-      "lastWeek": 1549.9,
-      "deltaPct": 3.1
+      "thisWeek": 1522.8,
+      "lastWeek": 1544.5,
+      "deltaPct": -1.4
     },
     {
       "category": "其他",
-      "thisWeek": 1531.8,
-      "lastWeek": 1023.5,
-      "deltaPct": 49.7
+      "thisWeek": 1495.3,
+      "lastWeek": 1258.3,
+      "deltaPct": 18.8
+    },
+    {
+      "category": "科研进展",
+      "thisWeek": 1156.5,
+      "lastWeek": 1822.1,
+      "deltaPct": -36.5
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 725.8,
-      "lastWeek": 693.5,
-      "deltaPct": 4.7
+      "thisWeek": 786.0,
+      "lastWeek": 806.3,
+      "deltaPct": -2.5
     },
     {
       "category": "太阳与空间物理",
-      "thisWeek": 394.9,
+      "thisWeek": 455.6,
       "lastWeek": 109.9,
-      "deltaPct": 259.3
+      "deltaPct": 314.6
     },
     {
       "category": "星系与宇宙学",
-      "thisWeek": 290.5,
-      "lastWeek": 413.6,
-      "deltaPct": -29.8
+      "thisWeek": 235.3,
+      "lastWeek": 468.0,
+      "deltaPct": -49.7
     },
     {
       "category": "系外行星",
-      "thisWeek": 286.3,
-      "lastWeek": 49.3,
-      "deltaPct": 480.7
+      "thisWeek": 133.5,
+      "lastWeek": 202.1,
+      "deltaPct": -33.9
     },
     {
       "category": "引力波",
-      "thisWeek": 179.2,
-      "lastWeek": 0,
-      "deltaPct": 100.0
+      "thisWeek": 120.3,
+      "lastWeek": 58.9,
+      "deltaPct": 104.2
     }
   ],
   "newTopics": [
     {
-      "topic_id": "36757798a933",
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "score": 235.5,
-      "days": 2
-    },
-    {
-      "topic_id": "52f8ae5c8d93",
+      "topic_id": "1c7ed4b8e5f9",
       "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "score": 192.0,
+      "score": 350.1,
       "days": 1
     },
     {
@@ -83,15 +77,9 @@
       "days": 1
     },
     {
-      "topic_id": "aae63a4df353",
+      "topic_id": "d6f698380b0d",
       "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-      "score": 164.3,
-      "days": 2
-    },
-    {
-      "topic_id": "eb32797427a0",
-      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-      "score": 152.8,
+      "score": 147.3,
       "days": 1
     },
     {
@@ -107,6 +95,12 @@
       "days": 2
     },
     {
+      "topic_id": "3f413088fefe",
+      "title": "Asteroid samples suggest half of Earth's mercury came from the outer solar system",
+      "score": 121.7,
+      "days": 1
+    },
+    {
       "topic_id": "bfbb963349b6",
       "title": "Galaxy Groups Seem to Hasten the End of Star Formation",
       "score": 119.7,
@@ -117,15 +111,15 @@
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
       "score": 102.8,
       "days": 2
+    },
+    {
+      "topic_id": "99562c487ab8",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "score": 95.9,
+      "days": 2
     }
   ],
   "sustainedTopics": [
-    {
-      "topic_id": "1b357f3f7997",
-      "title": "The nature of the Norma arm as a bar-driven star-forming shock front",
-      "days": 3,
-      "score": 193.7
-    },
     {
       "topic_id": "35053b8a305d",
       "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",

@@ -1,36 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T03:21:20.413380+00:00",
-  "weekStart": "2026-12-16",
+  "generatedAt": "2026-12-22T17:34:53.642852+00:00",
+  "weekStart": "2026-12-17",
   "windowDays": 7,
-  "windowStart": "2026-12-16",
-  "windowEnd": "2026-12-22",
-  "prevStart": "2026-12-09",
-  "prevEnd": "2026-12-15",
+  "windowStart": "2026-12-17",
+  "windowEnd": "2026-12-23",
+  "prevStart": "2026-12-10",
+  "prevEnd": "2026-12-16",
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 2401.3,
-      "lastWeek": 2207.8,
-      "deltaPct": 8.8
+      "thisWeek": 2396.9,
+      "lastWeek": 2459.9,
+      "deltaPct": -2.6
     },
     {
       "category": "其他",
-      "thisWeek": 1821.4,
-      "lastWeek": 924.5,
-      "deltaPct": 97.0
+      "thisWeek": 1658.6,
+      "lastWeek": 1169.2,
+      "deltaPct": 41.9
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 836.7,
-      "lastWeek": 382.2,
-      "deltaPct": 118.9
+      "thisWeek": 687.0,
+      "lastWeek": 589.2,
+      "deltaPct": 16.6
     },
     {
       "category": "量子信息与计算",
-      "thisWeek": 300.8,
-      "lastWeek": 282.8,
-      "deltaPct": 6.4
+      "thisWeek": 351.8,
+      "lastWeek": 170.2,
+      "deltaPct": 106.7
     },
     {
       "category": "高能与粒子物理",
@@ -65,6 +65,12 @@
       "days": 1
     },
     {
+      "topic_id": "0deb9dc0deb3",
+      "title": "Anomalous mass renormalization in two-dimensional electron systems on ultra-wide bandgap semiconductor β-Ga2O3",
+      "score": 124.4,
+      "days": 1
+    },
+    {
       "topic_id": "98ccae11f052",
       "title": "Electron energy transport at the inflow edge of the electron diffusion region in three-dimensional magnetic reconnection",
       "score": 123.8,
@@ -80,6 +86,12 @@
       "topic_id": "3e5d4a8ed4e5",
       "title": "Interplay of pressure, modulation, and disorder in the superconductivity of AuAgTe4",
       "score": 114.9,
+      "days": 1
+    },
+    {
+      "topic_id": "50b536be08d2",
+      "title": "On the equivariant learning of the Q-tensor order parameter",
+      "score": 114.6,
       "days": 1
     },
     {
@@ -105,18 +117,6 @@
       "title": "Spin-selective charge transport in 2D chiral perovskites for next-generation solar cells",
       "score": 113.8,
       "days": 2
-    },
-    {
-      "topic_id": "924491214c4e",
-      "title": "RECA: retransmission-aware effective-energy clustering for robust performance across reliable and lossy links in wireless sensor networks",
-      "score": 113.4,
-      "days": 1
-    },
-    {
-      "topic_id": "d7e3570f275f",
-      "title": "Analysis of an efficient sixth-order cubic B-spline collocation method for numerical solution of the viscous Burgers’ equation",
-      "score": 108.5,
-      "days": 1
     }
   ],
   "sustainedTopics": []
