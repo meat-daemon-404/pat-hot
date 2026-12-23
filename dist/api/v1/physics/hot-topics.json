@@ -1,8 +1,286 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T17:34:53.642852+00:00",
-  "count": 7,
+  "generatedAt": "2026-12-23T02:19:43.874502+00:00",
+  "count": 10,
   "items": [
+    {
+      "terms": [
+        "colouring",
+        "computers",
+        "efficient",
+        "gate-based",
+        "graph",
+        "inverse",
+        "neural",
+        "optical",
+        "physics-inspired",
+        "quantum"
+      ],
+      "source_count": 2,
+      "signal_count": 2,
+      "sources": [
+        "Nature Physics 学科聚合",
+        "arXiv quant-ph 论文速递"
+      ],
+      "score": 42.0,
+      "latest_at": "2026-12-23T02:19:43.874502+00:00",
+      "representative": {
+        "title": "Inverse design of optical neural networks with gate-based quantum computers",
+        "url": "https://arxiv.org/abs/2612.31518",
+        "source": "arXiv quant-ph 论文速递",
+        "published_at": "2026-12-22T05:00:00+00:00",
+        "score": 47.1,
+        "summary": "arXiv:2612.31518v1 Announce Type: new Abstract: Designing optical neural networks requires computationally intensive optimisation, while exploring alternative architectures can demand costly experimental modifications. Here, we introduce a ",
+        "zh_full": null,
+        "refs": {
+          "arxiv": "2612.31518",
+          "via": "feed_text",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "Inverse design of optical neural networks with gate-based quantum computers",
+      "id": "0924bef8d359",
+      "links": [
+        {
+          "title": "Physics-inspired neural networks enable efficient graph colouring",
+          "url": "https://www.nature.com/articles/s42256-026-01360-3",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.4,
+          "published_at": "2026-12-22T00:00:00+00:00"
+        },
+        {
+          "title": "Inverse design of optical neural networks with gate-based quantum computers",
+          "url": "https://arxiv.org/abs/2612.31518",
+          "source": "arXiv quant-ph 论文速递",
+          "score": 47.1,
+          "published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "neural",
+        "physics",
+        "inspired",
+        "efficient",
+        "graph"
+      ],
+      "rank": 1,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 42.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "drift-corrected",
+        "dynamics",
+        "equivariant",
+        "floquet",
+        "ising",
+        "magnets",
+        "parameter",
+        "prethermal",
+        "q-tensor",
+        "tensor"
+      ],
+      "source_count": 2,
+      "signal_count": 2,
+      "sources": [
+        "Nature Physics 学科聚合",
+        "arXiv quant-ph 论文速递"
+      ],
+      "score": 42.0,
+      "latest_at": "2026-12-23T02:19:43.874502+00:00",
+      "representative": {
+        "title": "Prethermal Floquet dynamics of Ising magnets with drift-corrected tensor networks",
+        "url": "https://arxiv.org/abs/2612.31620",
+        "source": "arXiv quant-ph 论文速递",
+        "published_at": "2026-12-22T05:00:00+00:00",
+        "score": 47.1,
+        "summary": "arXiv:2612.31620v1 Announce Type: new Abstract: Recent experiments on error-mitigated quantum processors revealed long-lived magnetization oscillations in a periodically driven Ising magnet on heavy-hex lattices of up to 74 qubits, in a reg",
+        "zh_full": null,
+        "refs": {
+          "arxiv": "2612.31620",
+          "via": "feed_text",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "Prethermal Floquet dynamics of Ising magnets with drift-corrected tensor networks",
+      "id": "18031077159c",
+      "links": [
+        {
+          "title": "On the equivariant learning of the Q-tensor order parameter",
+          "url": "https://www.nature.com/articles/s41598-026-81878-z",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.4,
+          "published_at": "2026-12-22T00:00:00+00:00"
+        },
+        {
+          "title": "Prethermal Floquet dynamics of Ising magnets with drift-corrected tensor networks",
+          "url": "https://arxiv.org/abs/2612.31620",
+          "source": "arXiv quant-ph 论文速递",
+          "score": 47.1,
+          "published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "tensor",
+        "equivariant",
+        "parameter",
+        "prethermal",
+        "floquet"
+      ],
+      "rank": 2,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 42.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "exact",
+        "fidelity",
+        "laws",
+        "noise",
+        "quantum",
+        "speedup",
+        "states",
+        "transfer",
+        "well-formed"
+      ],
+      "source_count": 2,
+      "signal_count": 2,
+      "sources": [
+        "Nature Physics 学科聚合",
+        "arXiv quant-ph 论文速递"
+      ],
+      "score": 42.0,
+      "latest_at": "2026-12-23T02:19:43.874502+00:00",
+      "representative": {
+        "title": "Exact transfer fidelity laws for well-formed quantum states under iid noise",
+        "url": "https://arxiv.org/abs/2612.31591",
+        "source": "arXiv quant-ph 论文速递",
+        "published_at": "2026-12-22T05:00:00+00:00",
+        "score": 47.1,
+        "summary": "arXiv:2612.31591v1 Announce Type: new Abstract: In a well-formed state, a single site in a lattice acts as an interface that carries the logical qubit. The rest of the lattice forms a background whose state depends only on the interface pos",
+        "zh_full": null,
+        "refs": {
+          "arxiv": "2612.31591",
+          "via": "feed_text",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "Exact transfer fidelity laws for well-formed quantum states under iid noise",
+      "id": "66b1125078d4",
+      "links": [
+        {
+          "title": "Quantum speedup in transfer of quantum states",
+          "url": "https://www.nature.com/articles/s41534-026-01445-2",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.4,
+          "published_at": "2026-12-22T00:00:00+00:00"
+        },
+        {
+          "title": "Exact transfer fidelity laws for well-formed quantum states under iid noise",
+          "url": "https://arxiv.org/abs/2612.31591",
+          "source": "arXiv quant-ph 论文速递",
+          "score": 47.1,
+          "published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "quantum",
+        "transfer",
+        "states",
+        "speedup",
+        "exact"
+      ],
+      "rank": 3,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 42.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "axis-aligned",
+        "configurations",
+        "cubes",
+        "density-modulated",
+        "finding",
+        "higher-order",
+        "ising",
+        "lattice",
+        "mechanically-induced",
+        "order-parameter",
+        "quantum",
+        "quantum-classical",
+        "squares",
+        "stiffening",
+        "topology",
+        "tunable",
+        "vesicles"
+      ],
+      "source_count": 2,
+      "signal_count": 2,
+      "sources": [
+        "Nature Physics 学科聚合",
+        "arXiv quant-ph 论文速递"
+      ],
+      "score": 42.0,
+      "latest_at": "2026-12-23T02:19:43.874502+00:00",
+      "representative": {
+        "title": "A hybrid quantum-classical method based on a higher-order Ising model for finding lattice configurations without axis-aligned squares or cubes",
+        "url": "https://arxiv.org/abs/2612.31516",
+        "source": "arXiv quant-ph 论文速递",
+        "published_at": "2026-12-22T05:00:00+00:00",
+        "score": 47.1,
+        "summary": "arXiv:2612.31516v1 Announce Type: new Abstract: We study the combinatorial problem of marking the maximum number of sites on a square or cubic integer lattice without marking all vertices of any axis-aligned square or cube. In spin variable",
+        "zh_full": null,
+        "refs": {
+          "arxiv": "2612.31516",
+          "via": "feed_text",
+          "confidence": "verified"
+        }
+      },
+      "folded_count": 1,
+      "title": "A hybrid quantum-classical method based on a higher-order Ising model for finding lattice configurations without axis-aligned squares or cubes",
+      "id": "4cf311bcc0ab",
+      "links": [
+        {
+          "title": "Tunable topology and mechanically-induced order-parameter stiffening in density-modulated vesicles",
+          "url": "https://www.nature.com/articles/s43246-026-01473-7",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.4,
+          "published_at": "2026-12-22T00:00:00+00:00"
+        },
+        {
+          "title": "A hybrid quantum-classical method based on a higher-order Ising model for finding lattice configurations without axis-aligned squares or cubes",
+          "url": "https://arxiv.org/abs/2612.31516",
+          "source": "arXiv quant-ph 论文速递",
+          "score": 47.1,
+          "published_at": "2026-12-22T05:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "tunable",
+        "topology",
+        "mechanically",
+        "induced",
+        "parameter"
+      ],
+      "rank": 4,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 42.0,
+      "status": "关注中"
+    },
     {
       "terms": [
         "addressable",
@@ -41,13 +319,13 @@
         "Nature 量子物理"
       ],
       "score": 24.5,
-      "latest_at": "2026-12-22T17:34:53.642852+00:00",
+      "latest_at": "2026-12-23T02:19:43.874502+00:00",
       "representative": {
         "title": "Anomalous mass renormalization in two-dimensional electron systems on ultra-wide bandgap semiconductor β-Ga2O3",
         "url": "https://www.nature.com/articles/s43246-026-01468-4",
         "source": "Nature Physics 学科聚合",
         "published_at": "2026-12-22T00:00:00+00:00",
-        "score": 62.2,
+        "score": 61.9,
         "summary": "",
         "zh_full": null,
         "refs": {
@@ -64,21 +342,21 @@
           "title": "Anomalous mass renormalization in two-dimensional electron systems on ultra-wide bandgap semiconductor β-Ga2O3",
           "url": "https://www.nature.com/articles/s43246-026-01468-4",
           "source": "Nature Physics 学科聚合",
-          "score": 62.2,
+          "score": 61.9,
           "published_at": "2026-12-22T00:00:00+00:00"
         },
         {
           "title": "Tuning optical anisotropy and dielectric permittivity of E7 nematic liquid crystals via BaTiO3 nanodoping: role of orientational order",
           "url": "https://www.nature.com/articles/s41598-026-82652-x",
           "source": "Nature Physics 学科聚合",
-          "score": 62.2,
+          "score": 61.9,
           "published_at": "2026-12-22T00:00:00+00:00"
         },
         {
           "title": "Optically addressable molecular spin ensembles on two-dimensional hexagonal boron nitride",
           "url": "https://www.nature.com/articles/s41565-026-02321-y",
           "source": "Nature 量子物理",
-          "score": 53.5,
+          "score": 53.3,
           "published_at": "2026-12-09T00:00:00+00:00"
         }
       ],
@@ -89,26 +367,161 @@
         "renormalization",
         "ultra"
       ],
-      "rank": 1,
-      "trend": "new",
-      "trendPct": null,
+      "rank": 5,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 24.5,
       "status": "关注中"
     },
     {
       "terms": [
-        "align",
-        "discovering",
-        "future",
-        "interpretable",
-        "machine",
-        "machine-learning",
-        "mirrors",
-        "phenomena",
+        "century",
+        "computers",
+        "discovered",
+        "efficient",
+        "energy",
+        "less",
+        "matter",
+        "more",
+        "sandwich",
+        "superconducting",
+        "than",
+        "tiny"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "MIT News 物理",
+        "Phys.org 物理新闻"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-23T02:19:43.874502+00:00",
+      "representative": {
+        "title": "A tiny superconducting sandwich could help computers use less energy",
+        "url": "https://news.mit.edu/2026/tiny-superconducting-sandwich-could-help-computers-use-less-energy-1120",
+        "source": "MIT News 物理",
+        "published_at": "2026-11-20T21:00:00+00:00",
+        "score": 41.2,
+        "summary": "MIT researchers combined superconducting and magnetic layers in a tiny device offering persistent memory and signal control for more energy-efficient computing.",
+        "zh_full": null
+      },
+      "folded_count": 1,
+      "title": "A tiny superconducting sandwich could help computers use less energy",
+      "id": "a79d824644b1",
+      "links": [
+        {
+          "title": "A tiny superconducting sandwich could help computers use less energy",
+          "url": "https://news.mit.edu/2026/tiny-superconducting-sandwich-could-help-computers-use-less-energy-1120",
+          "source": "MIT News 物理",
+          "score": 41.2,
+          "published_at": "2026-11-20T21:00:00+00:00"
+        },
+        {
+          "title": "A phase of matter discovered more than a century ago could help make computers more energy efficient",
+          "url": "https://phys.org/news/2026-12-phase-century-energy-efficient.html",
+          "source": "Phys.org 物理新闻",
+          "score": 36.6,
+          "published_at": "2026-12-22T22:00:06+00:00"
+        }
+      ],
+      "top_terms": [
+        "computers",
+        "energy",
+        "more",
+        "matter",
+        "discovered"
+      ],
+      "rank": 6,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "baryon",
+        "bind",
+        "charm",
+        "clues",
+        "cools",
+        "flow",
+        "fluid",
+        "measurement",
+        "pinning",
+        "plasma",
+        "quark-gluon",
+        "quarks",
+        "together",
+        "universe"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "MIT News 物理",
+        "Phys.org 物理新闻"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-23T02:19:43.874502+00:00",
+      "representative": {
+        "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
+        "url": "https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105",
+        "source": "MIT News 物理",
+        "published_at": "2026-11-05T16:20:00+00:00",
+        "score": 41.2,
+        "summary": "A new method picks up where Einstein left off, to predict how particles move through fluid under extreme conditions.",
+        "zh_full": null
+      },
+      "folded_count": 1,
+      "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
+      "id": "3262ad079bc2",
+      "links": [
+        {
+          "title": "First measurement of charm baryon flow offers clues to how quarks bind together as plasma cools",
+          "url": "https://phys.org/news/2026-12-charm-baryon-clues-quarks-plasma.html",
+          "source": "Phys.org 物理新闻",
+          "score": 61.0,
+          "published_at": "2026-12-22T20:50:01+00:00"
+        },
+        {
+          "title": "Pinning down the structure of quark-gluon plasma, the universe’s first fluid",
+          "url": "https://news.mit.edu/2026/pinning-down-quark-gluon-plasma-structure-1105",
+          "source": "MIT News 物理",
+          "score": 41.2,
+          "published_at": "2026-11-05T16:20:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "plasma",
+        "measurement",
+        "charm",
+        "baryon",
+        "flow"
+      ],
+      "rank": 7,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "absorption",
+        "flaws",
+        "intracavity",
+        "laser",
+        "magnetic",
+        "magnetometry",
+        "nanoscale",
+        "next-gen",
+        "optical",
         "quantum",
-        "scientists",
-        "telescopes"
+        "reveal",
+        "sensing",
+        "tiny",
+        "whirlwinds"
       ],
       "source_count": 2,
       "signal_count": 1,
@@ -117,122 +530,48 @@
         "Phys.org 物理新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-22T17:34:53.642852+00:00",
+      "latest_at": "2026-12-23T02:19:43.874502+00:00",
       "representative": {
-        "title": "Discovering quantum phenomena with interpretable machine learning",
-        "url": "https://www.nature.com/articles/s42005-026-02977-x",
+        "title": "Laser intracavity absorption magnetometry for optical quantum sensing",
+        "url": "https://www.nature.com/articles/s41467-026-80051-4",
         "source": "Nature 量子物理",
-        "published_at": "2026-12-10T00:00:00+00:00",
-        "score": 52.7,
+        "published_at": "2026-12-17T00:00:00+00:00",
+        "score": 57.1,
         "summary": "",
         "zh_full": null,
         "refs": {
-          "doi": "10.1038/s42005-026-02977-x",
+          "doi": "10.1038/s41467-026-80051-4",
           "via": "self_meta",
           "confidence": "verified"
         }
       },
       "folded_count": 1,
-      "title": "Discovering quantum phenomena with interpretable machine learning",
-      "id": "2aeb6a798447",
+      "title": "Laser intracavity absorption magnetometry for optical quantum sensing",
+      "id": "21bfe5339981",
       "links": [
-        {
-          "title": "Discovering quantum phenomena with interpretable machine learning",
-          "url": "https://www.nature.com/articles/s42005-026-02977-x",
-          "source": "Nature 量子物理",
-          "score": 52.7,
-          "published_at": "2026-12-10T00:00:00+00:00"
-        },
-        {
-          "title": "Scientists develop machine-learning technique to align the mirrors of future large telescopes",
-          "url": "https://phys.org/news/2026-12-scientists-machine-technique-align-mirrors.html",
-          "source": "Phys.org 物理新闻",
-          "score": 36.3,
-          "published_at": "2026-12-21T19:50:01+00:00"
-        }
-      ],
-      "top_terms": [
-        "machine",
-        "scientists",
-        "align",
-        "mirrors",
-        "future"
-      ],
-      "rank": 2,
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "absorption",
-        "antenna",
-        "array",
-        "communication",
-        "cross-medium",
-        "environment",
-        "intracavity",
-        "laser",
-        "magnetoelectric",
-        "magnetometry",
-        "mine",
-        "mobile",
-        "optical",
-        "quantum",
-        "record-long-distance",
-        "sensing"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "Nature Physics 学科聚合",
-        "Nature 量子物理"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-22T17:34:53.642852+00:00",
-      "representative": {
-        "title": "A mobile ULF magnetoelectric antenna array with record-long-distance communication in cross-medium mine environment",
-        "url": "https://www.nature.com/articles/s41467-026-80526-4",
-        "source": "Nature Physics 学科聚合",
-        "published_at": "2026-12-22T00:00:00+00:00",
-        "score": 60.7,
-        "summary": "",
-        "zh_full": null,
-        "refs": {
-          "doi": "10.1038/s41467-026-80526-4",
-          "via": "self_meta",
-          "confidence": "verified"
-        }
-      },
-      "folded_count": 1,
-      "title": "A mobile ULF magnetoelectric antenna array with record-long-distance communication in cross-medium mine environment",
-      "id": "5c6c57103e49",
-      "links": [
-        {
-          "title": "A mobile ULF magnetoelectric antenna array with record-long-distance communication in cross-medium mine environment",
-          "url": "https://www.nature.com/articles/s41467-026-80526-4",
-          "source": "Nature Physics 学科聚合",
-          "score": 60.7,
-          "published_at": "2026-12-22T00:00:00+00:00"
-        },
         {
           "title": "Laser intracavity absorption magnetometry for optical quantum sensing",
           "url": "https://www.nature.com/articles/s41467-026-80051-4",
           "source": "Nature 量子物理",
-          "score": 57.3,
+          "score": 57.1,
           "published_at": "2026-12-17T00:00:00+00:00"
+        },
+        {
+          "title": "Tiny magnetic whirlwinds reveal nanoscale flaws inside next-gen quantum devices",
+          "url": "https://phys.org/news/2026-12-tiny-magnetic-whirlwinds-reveal-nanoscale.html",
+          "source": "Phys.org 物理新闻",
+          "score": 36.6,
+          "published_at": "2026-12-22T20:10:01+00:00"
         }
       ],
       "top_terms": [
-        "mobile",
-        "ulf",
-        "magnetoelectric",
-        "antenna",
-        "array"
+        "quantum",
+        "tiny",
+        "magnetic",
+        "whirlwinds",
+        "reveal"
       ],
-      "rank": 3,
+      "rank": 8,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -258,13 +597,13 @@
         "Nature 量子物理"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-22T17:34:53.642852+00:00",
+      "latest_at": "2026-12-23T02:19:43.874502+00:00",
       "representative": {
         "title": "Generating and manipulating multipoles in a magnetic Van der Waals heterointerface",
         "url": "https://www.nature.com/articles/s41467-026-80786-0",
         "source": "Nature Physics 学科聚合",
         "published_at": "2026-12-22T00:00:00+00:00",
-        "score": 60.7,
+        "score": 60.4,
         "summary": "",
         "zh_full": null,
         "refs": {
@@ -281,14 +620,14 @@
           "title": "Generating and manipulating multipoles in a magnetic Van der Waals heterointerface",
           "url": "https://www.nature.com/articles/s41467-026-80786-0",
           "source": "Nature Physics 学科聚合",
-          "score": 60.7,
+          "score": 60.4,
           "published_at": "2026-12-22T00:00:00+00:00"
         },
         {
           "title": "Room-temperature quantum entanglement in a van der Waals material",
           "url": "https://www.nature.com/articles/s41563-026-02805-1",
           "source": "Nature 量子物理",
-          "score": 48.7,
+          "score": 48.4,
           "published_at": "2026-12-04T00:00:00+00:00"
         }
       ],
@@ -299,136 +638,7 @@
         "generating",
         "manipulating"
       ],
-      "rank": 4,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "demonstration",
-        "entanglement",
-        "experimental",
-        "flash",
-        "gamma",
-        "laser",
-        "laser-driven",
-        "nano-size",
-        "photon"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "Nature Physics 学科聚合",
-        "Nature 量子物理"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-22T17:34:53.642852+00:00",
-      "representative": {
-        "title": "Demonstration of a laser-driven nano-size Gamma Flash",
-        "url": "https://www.nature.com/articles/s41566-026-02057-0",
-        "source": "Nature Physics 学科聚合",
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "score": 60.0,
-        "summary": "",
-        "zh_full": null,
-        "refs": {
-          "doi": "10.1038/s41566-026-02057-0",
-          "via": "self_meta",
-          "confidence": "verified"
-        }
-      },
-      "folded_count": 1,
-      "title": "Demonstration of a laser-driven nano-size Gamma Flash",
-      "id": "8210ec470d28",
-      "links": [
-        {
-          "title": "Demonstration of a laser-driven nano-size Gamma Flash",
-          "url": "https://www.nature.com/articles/s41566-026-02057-0",
-          "source": "Nature Physics 学科聚合",
-          "score": 60.0,
-          "published_at": "2026-12-21T00:00:00+00:00"
-        },
-        {
-          "title": "Experimental demonstration of electron–photon entanglement",
-          "url": "https://www.nature.com/articles/s41567-026-03506-x",
-          "source": "Nature 量子物理",
-          "score": 52.0,
-          "published_at": "2026-12-09T00:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "demonstration",
-        "laser",
-        "driven",
-        "nano",
-        "size"
-      ],
-      "rank": 5,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "correction",
-        "decoding",
-        "error",
-        "parallel",
-        "quantum",
-        "real",
-        "real-time",
-        "work",
-        "world"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "MIT News 物理",
-        "Nature 量子物理"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-22T17:34:53.642852+00:00",
-      "representative": {
-        "title": "AI helps design new materials that work in the real world",
-        "url": "https://news.mit.edu/2026/ai-helps-design-new-materials-that-work-in-real-world-0826",
-        "source": "MIT News 物理",
-        "published_at": "2026-08-26T09:00:00+00:00",
-        "score": 41.2,
-        "summary": "The “CrysVCD” tool developed at MIT could cut the huge amounts of time and money spent on screening out chemically unstable designs.",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "AI helps design new materials that work in the real world",
-      "id": "3a44244105fb",
-      "links": [
-        {
-          "title": "Learning parallel decoding for real-time quantum error correction",
-          "url": "https://www.nature.com/articles/s42256-026-01337-2",
-          "source": "Nature 量子物理",
-          "score": 60.0,
-          "published_at": "2026-12-21T00:00:00+00:00"
-        },
-        {
-          "title": "AI helps design new materials that work in the real world",
-          "url": "https://news.mit.edu/2026/ai-helps-design-new-materials-that-work-in-real-world-0826",
-          "source": "MIT News 物理",
-          "score": 41.2,
-          "published_at": "2026-08-26T09:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "real",
-        "parallel",
-        "decoding",
-        "quantum",
-        "error"
-      ],
-      "rank": 6,
+      "rank": 9,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -437,67 +647,72 @@
     },
     {
       "terms": [
-        "approaching",
-        "conditional",
-        "largest",
-        "mechanical",
-        "object",
-        "oscillator",
-        "physicists",
-        "quantum",
-        "regime",
-        "squeeze",
-        "squeezing",
-        "state"
+        "biphoton",
+        "buried",
+        "cores",
+        "electrical",
+        "imaging",
+        "landscapes",
+        "magnetic",
+        "packet",
+        "pinning",
+        "spatiotemporal",
+        "vortex",
+        "wave"
       ],
       "source_count": 2,
-      "signal_count": 0,
+      "signal_count": 1,
       "sources": [
-        "MIT News 物理",
+        "Nature Physics 学科聚合",
         "Nature 量子物理"
       ],
-      "score": 0.0,
-      "latest_at": "2026-12-22T17:34:53.642852+00:00",
+      "score": 21.0,
+      "latest_at": "2026-12-23T02:19:43.874502+00:00",
       "representative": {
-        "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-        "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
-        "source": "MIT News 物理",
-        "published_at": "2026-12-07T10:00:00+00:00",
-        "score": 51.0,
-        "summary": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
-        "zh_full": null
+        "title": "Electrical imaging of buried pinning landscapes using magnetic vortex cores",
+        "url": "https://www.nature.com/articles/s44306-026-00165-9",
+        "source": "Nature Physics 学科聚合",
+        "published_at": "2026-12-22T00:00:00+00:00",
+        "score": 60.4,
+        "summary": "",
+        "zh_full": null,
+        "refs": {
+          "doi": "10.1038/s44306-026-00165-9",
+          "via": "self_meta",
+          "confidence": "verified"
+        }
       },
       "folded_count": 1,
-      "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-      "id": "5f55409acb52",
+      "title": "Electrical imaging of buried pinning landscapes using magnetic vortex cores",
+      "id": "67ab3c679c1c",
       "links": [
         {
-          "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-          "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
-          "source": "MIT News 物理",
-          "score": 51.0,
-          "published_at": "2026-12-07T10:00:00+00:00"
+          "title": "Electrical imaging of buried pinning landscapes using magnetic vortex cores",
+          "url": "https://www.nature.com/articles/s44306-026-00165-9",
+          "source": "Nature Physics 学科聚合",
+          "score": 60.4,
+          "published_at": "2026-12-22T00:00:00+00:00"
         },
         {
-          "title": "Conditional squeezing of a mechanical oscillator approaching the quantum regime",
-          "url": "https://www.nature.com/articles/s41567-026-03537-4",
+          "title": "3D imaging of the biphoton spatiotemporal wave packet",
+          "url": "https://www.nature.com/articles/s41467-026-80410-1",
           "source": "Nature 量子物理",
-          "score": 50.7,
-          "published_at": "2026-12-07T00:00:00+00:00"
+          "score": 57.1,
+          "published_at": "2026-12-17T00:00:00+00:00"
         }
       ],
       "top_terms": [
-        "approaching",
-        "quantum",
-        "conditional",
-        "squeezing",
-        "mechanical"
+        "imaging",
+        "electrical",
+        "buried",
+        "pinning",
+        "landscapes"
       ],
-      "rank": 7,
+      "rank": 10,
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "heat": 0.0,
+      "heat": 21.0,
       "status": "关注中"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T17:34:53.642852+00:00",
+  "generatedAt": "2026-12-23T02:19:43.874502+00:00",
   "weekStart": "2026-12-17",
   "windowDays": 7,
   "windowStart": "2026-12-17",
@@ -10,69 +10,69 @@
   "categoryDelta": [
     {
       "category": "产业与资本",
-      "thisWeek": 2860.1,
+      "thisWeek": 2812.1,
       "lastWeek": 1341.4,
-      "deltaPct": 113.2
-    },
-    {
-      "category": "光通信",
-      "thisWeek": 2427.5,
-      "lastWeek": 931.8,
-      "deltaPct": 160.5
-    },
-    {
-      "category": "其他",
-      "thisWeek": 2138.4,
-      "lastWeek": 1243.0,
-      "deltaPct": 72.0
+      "deltaPct": 109.6
     },
     {
       "category": "科研进展",
-      "thisWeek": 2049.7,
+      "thisWeek": 2580.6,
       "lastWeek": 1181.0,
-      "deltaPct": 73.6
+      "deltaPct": 118.5
+    },
+    {
+      "category": "光通信",
+      "thisWeek": 2560.8,
+      "lastWeek": 931.8,
+      "deltaPct": 174.8
+    },
+    {
+      "category": "其他",
+      "thisWeek": 2180.1,
+      "lastWeek": 1243.0,
+      "deltaPct": 75.4
     },
     {
       "category": "激光",
-      "thisWeek": 1944.0,
+      "thisWeek": 2107.3,
       "lastWeek": 646.8,
-      "deltaPct": 200.6
+      "deltaPct": 225.8
     },
     {
       "category": "光学元件与成像",
-      "thisWeek": 1708.4,
+      "thisWeek": 1779.2,
       "lastWeek": 601.9,
-      "deltaPct": 183.8
+      "deltaPct": 195.6
     },
     {
       "category": "显示与面板",
-      "thisWeek": 1474.8,
+      "thisWeek": 1533.5,
       "lastWeek": 1286.2,
-      "deltaPct": 14.7
+      "deltaPct": 19.2
     },
     {
       "category": "通信与算力",
-      "thisWeek": 1348.0,
+      "thisWeek": 1352.8,
       "lastWeek": 380.8,
-      "deltaPct": 254.0
+      "deltaPct": 255.3
     },
     {
       "category": "光电芯片与半导体",
-      "thisWeek": 428.0,
+      "thisWeek": 487.9,
       "lastWeek": 369.8,
-      "deltaPct": 15.7
+      "deltaPct": 31.9
+    },
+    {
+      "category": "光传感与激光雷达",
+      "thisWeek": 387.1,
+      "lastWeek": 245.8,
+      "deltaPct": 57.5
     },
     {
       "category": "光伏与新能源",
       "thisWeek": 322.0,
       "lastWeek": 92.0,
       "deltaPct": 250.0
-    },
-    {
-      "category": "光传感与激光雷达",
-      "thisWeek": 322.0,
-      "lastWeek": 245.8,
-      "deltaPct": 31.0
     }
   ],
   "newTopics": [
@@ -101,16 +101,16 @@
       "days": 5
     },
     {
+      "topic_id": "b78741174372",
+      "title": "Photonics Hot List: December 18, 2026",
+      "score": 248.4,
+      "days": 1
+    },
+    {
       "topic_id": "33c8f551a076",
       "title": "Photonics Hot List: December 4, 2026",
       "score": 234.8,
       "days": 1
-    },
-    {
-      "topic_id": "b08aedfe1715",
-      "title": "Photonic integration: Advanced packaging enables next-gen applications",
-      "score": 233.8,
-      "days": 7
     },
     {
       "topic_id": "6ca85c5206ca",
@@ -119,21 +119,21 @@
       "days": 2
     },
     {
-      "topic_id": "c3e0fac5a239",
-      "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
-      "score": 171.6,
-      "days": 3
+      "topic_id": "b08aedfe1715",
+      "title": "Photonic integration: Advanced packaging enables next-gen applications",
+      "score": 200.4,
+      "days": 6
     },
     {
-      "topic_id": "034c8aef93f8",
-      "title": "Photonics Hot List: December 18, 2026",
-      "score": 170.2,
+      "topic_id": "12bc7b06b058",
+      "title": "Observation of transitions between quasi-bound and true bound states in the continuum at a metasurface boundary",
+      "score": 189.6,
       "days": 1
     },
     {
-      "topic_id": "be1f472f5d8e",
-      "title": "Deployable quantum computing: A gate-based photonic path beyond cryogenics",
-      "score": 167.1,
+      "topic_id": "c3e0fac5a239",
+      "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
+      "score": 171.6,
       "days": 3
     }
   ],

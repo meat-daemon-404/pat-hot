@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T17:34:53.642852+00:00",
+  "generatedAt": "2026-12-23T02:19:43.874502+00:00",
   "weekStart": "2026-12-17",
   "windowDays": 7,
   "windowStart": "2026-12-17",
@@ -10,59 +10,65 @@
   "categoryDelta": [
     {
       "category": "深空探测",
-      "thisWeek": 1522.8,
+      "thisWeek": 1703.3,
       "lastWeek": 1544.5,
-      "deltaPct": -1.4
+      "deltaPct": 10.3
     },
     {
       "category": "其他",
-      "thisWeek": 1495.3,
+      "thisWeek": 1611.1,
       "lastWeek": 1258.3,
-      "deltaPct": 18.8
+      "deltaPct": 28.0
     },
     {
       "category": "科研进展",
-      "thisWeek": 1156.5,
+      "thisWeek": 1556.5,
       "lastWeek": 1822.1,
-      "deltaPct": -36.5
+      "deltaPct": -14.6
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 786.0,
+      "thisWeek": 1013.8,
       "lastWeek": 806.3,
-      "deltaPct": -2.5
+      "deltaPct": 25.7
     },
     {
       "category": "太阳与空间物理",
-      "thisWeek": 455.6,
+      "thisWeek": 517.5,
       "lastWeek": 109.9,
-      "deltaPct": 314.6
+      "deltaPct": 370.9
     },
     {
       "category": "星系与宇宙学",
-      "thisWeek": 235.3,
+      "thisWeek": 398.3,
       "lastWeek": 468.0,
-      "deltaPct": -49.7
+      "deltaPct": -14.9
+    },
+    {
+      "category": "引力波",
+      "thisWeek": 182.9,
+      "lastWeek": 58.9,
+      "deltaPct": 210.5
     },
     {
       "category": "系外行星",
       "thisWeek": 133.5,
       "lastWeek": 202.1,
       "deltaPct": -33.9
-    },
-    {
-      "category": "引力波",
-      "thisWeek": 120.3,
-      "lastWeek": 58.9,
-      "deltaPct": 104.2
     }
   ],
   "newTopics": [
     {
-      "topic_id": "1c7ed4b8e5f9",
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "score": 350.1,
-      "days": 1
+      "topic_id": "5035558b5d62",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "score": 413.0,
+      "days": 2
+    },
+    {
+      "topic_id": "29383e720b63",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "score": 215.7,
+      "days": 2
     },
     {
       "topic_id": "bb8e2c9986ba",
@@ -74,12 +80,6 @@
       "topic_id": "32c89a80fdd4",
       "title": "Future moon bases could look like ancient pyramids",
       "score": 186.9,
-      "days": 1
-    },
-    {
-      "topic_id": "d6f698380b0d",
-      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-      "score": 147.3,
       "days": 1
     },
     {
@@ -95,10 +95,10 @@
       "days": 2
     },
     {
-      "topic_id": "3f413088fefe",
-      "title": "Asteroid samples suggest half of Earth's mercury came from the outer solar system",
-      "score": 121.7,
-      "days": 1
+      "topic_id": "be633abf253c",
+      "title": "For students with their sights set on space medicine, a new community takes flight",
+      "score": 121.0,
+      "days": 2
     },
     {
       "topic_id": "bfbb963349b6",
@@ -107,16 +107,16 @@
       "days": 1
     },
     {
-      "topic_id": "4f315e66a6d8",
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "score": 102.8,
+      "topic_id": "8edbe57dbe9e",
+      "title": "Samples suggest that meteorite IM1 was part of an interstellar object",
+      "score": 115.2,
       "days": 2
     },
     {
-      "topic_id": "99562c487ab8",
-      "title": "NASA Takes Quantum Communications to Skies",
-      "score": 95.9,
-      "days": 2
+      "topic_id": "ac630176655a",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "score": 108.0,
+      "days": 1
     }
   ],
   "sustainedTopics": [
