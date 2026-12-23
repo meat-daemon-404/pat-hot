@@ -1,54 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T02:19:43.874502+00:00",
-  "weekStart": "2026-12-17",
+  "generatedAt": "2026-12-23T17:17:35.858816+00:00",
+  "weekStart": "2026-12-18",
   "windowDays": 7,
-  "windowStart": "2026-12-17",
-  "windowEnd": "2026-12-23",
-  "prevStart": "2026-12-10",
-  "prevEnd": "2026-12-16",
+  "windowStart": "2026-12-18",
+  "windowEnd": "2026-12-24",
+  "prevStart": "2026-12-11",
+  "prevEnd": "2026-12-17",
   "categoryDelta": [
     {
       "category": "深空探测",
-      "thisWeek": 1703.3,
-      "lastWeek": 1544.5,
-      "deltaPct": 10.3
+      "thisWeek": 1821.3,
+      "lastWeek": 1654.0,
+      "deltaPct": 10.1
     },
     {
       "category": "其他",
-      "thisWeek": 1611.1,
-      "lastWeek": 1258.3,
-      "deltaPct": 28.0
+      "thisWeek": 1373.7,
+      "lastWeek": 1531.5,
+      "deltaPct": -10.3
     },
     {
       "category": "科研进展",
-      "thisWeek": 1556.5,
-      "lastWeek": 1822.1,
-      "deltaPct": -14.6
+      "thisWeek": 1333.0,
+      "lastWeek": 2032.1,
+      "deltaPct": -34.4
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 1013.8,
-      "lastWeek": 806.3,
-      "deltaPct": 25.7
+      "thisWeek": 807.5,
+      "lastWeek": 1072.8,
+      "deltaPct": -24.7
     },
     {
       "category": "太阳与空间物理",
-      "thisWeek": 517.5,
-      "lastWeek": 109.9,
-      "deltaPct": 370.9
+      "thisWeek": 398.3,
+      "lastWeek": 179.6,
+      "deltaPct": 121.8
     },
     {
       "category": "星系与宇宙学",
-      "thisWeek": 398.3,
-      "lastWeek": 468.0,
-      "deltaPct": -14.9
+      "thisWeek": 397.9,
+      "lastWeek": 409.6,
+      "deltaPct": -2.9
     },
     {
       "category": "引力波",
-      "thisWeek": 182.9,
+      "thisWeek": 182.5,
       "lastWeek": 58.9,
-      "deltaPct": 210.5
+      "deltaPct": 209.8
     },
     {
       "category": "系外行星",
@@ -59,16 +59,16 @@
   ],
   "newTopics": [
     {
-      "topic_id": "5035558b5d62",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "score": 413.0,
-      "days": 2
+      "topic_id": "10d14ce181a4",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "score": 300.0,
+      "days": 1
     },
     {
-      "topic_id": "29383e720b63",
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "score": 215.7,
-      "days": 2
+      "topic_id": "5035558b5d62",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "score": 272.3,
+      "days": 1
     },
     {
       "topic_id": "bb8e2c9986ba",
@@ -80,6 +80,12 @@
       "topic_id": "32c89a80fdd4",
       "title": "Future moon bases could look like ancient pyramids",
       "score": 186.9,
+      "days": 1
+    },
+    {
+      "topic_id": "29383e720b63",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "score": 143.5,
       "days": 1
     },
     {
@@ -95,10 +101,10 @@
       "days": 2
     },
     {
-      "topic_id": "be633abf253c",
-      "title": "For students with their sights set on space medicine, a new community takes flight",
-      "score": 121.0,
-      "days": 2
+      "topic_id": "b55c0553f846",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "score": 121.7,
+      "days": 1
     },
     {
       "topic_id": "bfbb963349b6",
@@ -107,15 +113,9 @@
       "days": 1
     },
     {
-      "topic_id": "8edbe57dbe9e",
-      "title": "Samples suggest that meteorite IM1 was part of an interstellar object",
-      "score": 115.2,
-      "days": 2
-    },
-    {
-      "topic_id": "ac630176655a",
-      "title": "Space Out in the Large Magellanic Cloud",
-      "score": 108.0,
+      "topic_id": "65da607560b6",
+      "title": "Dec. 23, 1672: Saturn’s moon Rhea is discovered",
+      "score": 118.3,
       "days": 1
     }
   ],

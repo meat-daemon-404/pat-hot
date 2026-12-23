@@ -1,78 +1,78 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T02:19:43.874502+00:00",
-  "weekStart": "2026-12-17",
+  "generatedAt": "2026-12-23T17:17:35.858816+00:00",
+  "weekStart": "2026-12-18",
   "windowDays": 7,
-  "windowStart": "2026-12-17",
-  "windowEnd": "2026-12-23",
-  "prevStart": "2026-12-10",
-  "prevEnd": "2026-12-16",
+  "windowStart": "2026-12-18",
+  "windowEnd": "2026-12-24",
+  "prevStart": "2026-12-11",
+  "prevEnd": "2026-12-17",
   "categoryDelta": [
     {
       "category": "产业与资本",
-      "thisWeek": 2812.1,
-      "lastWeek": 1341.4,
-      "deltaPct": 109.6
-    },
-    {
-      "category": "科研进展",
-      "thisWeek": 2580.6,
-      "lastWeek": 1181.0,
-      "deltaPct": 118.5
+      "thisWeek": 2860.1,
+      "lastWeek": 1756.6,
+      "deltaPct": 62.8
     },
     {
       "category": "光通信",
-      "thisWeek": 2560.8,
-      "lastWeek": 931.8,
-      "deltaPct": 174.8
+      "thisWeek": 2596.4,
+      "lastWeek": 1105.0,
+      "deltaPct": 135.0
     },
     {
-      "category": "其他",
-      "thisWeek": 2180.1,
-      "lastWeek": 1243.0,
-      "deltaPct": 75.4
+      "category": "科研进展",
+      "thisWeek": 2530.5,
+      "lastWeek": 1446.1,
+      "deltaPct": 75.0
     },
     {
       "category": "激光",
-      "thisWeek": 2107.3,
-      "lastWeek": 646.8,
-      "deltaPct": 225.8
+      "thisWeek": 2267.4,
+      "lastWeek": 867.6,
+      "deltaPct": 161.3
+    },
+    {
+      "category": "其他",
+      "thisWeek": 2001.1,
+      "lastWeek": 1649.9,
+      "deltaPct": 21.3
     },
     {
       "category": "光学元件与成像",
-      "thisWeek": 1779.2,
-      "lastWeek": 601.9,
-      "deltaPct": 195.6
+      "thisWeek": 1885.8,
+      "lastWeek": 785.9,
+      "deltaPct": 140.0
     },
     {
       "category": "显示与面板",
-      "thisWeek": 1533.5,
-      "lastWeek": 1286.2,
-      "deltaPct": 19.2
+      "thisWeek": 1523.0,
+      "lastWeek": 1313.1,
+      "deltaPct": 16.0
     },
     {
       "category": "通信与算力",
-      "thisWeek": 1352.8,
-      "lastWeek": 380.8,
-      "deltaPct": 255.3
+      "thisWeek": 1500.4,
+      "lastWeek": 494.4,
+      "deltaPct": 203.5
     },
     {
       "category": "光电芯片与半导体",
-      "thisWeek": 487.9,
-      "lastWeek": 369.8,
-      "deltaPct": 31.9
+      "thisWeek": 487.5,
+      "lastWeek": 415.8,
+      "deltaPct": 17.2
     },
     {
       "category": "光传感与激光雷达",
       "thisWeek": 387.1,
-      "lastWeek": 245.8,
-      "deltaPct": 57.5
+      "lastWeek": 228.9,
+      "deltaPct": 69.1
     },
     {
       "category": "光伏与新能源",
       "thisWeek": 322.0,
-      "lastWeek": 92.0,
-      "deltaPct": 250.0
+      "lastWeek": 138.0,
+      "deltaPct": 133.3
     }
   ],
   "newTopics": [
@@ -83,28 +83,16 @@
       "days": 3
     },
     {
-      "topic_id": "4f091d2f637b",
-      "title": "PODCAST: Meet Sujatha Ramanujan, CEO of NSF STELLAR Engine (PART TWO)",
-      "score": 439.6,
-      "days": 7
-    },
-    {
       "topic_id": "c20a3b3e4e88",
       "title": "前三季度营收超78亿！激光巨头净利激增214%",
-      "score": 361.2,
-      "days": 6
-    },
-    {
-      "topic_id": "cb28319c64a2",
-      "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
-      "score": 279.0,
-      "days": 5
+      "score": 421.4,
+      "days": 7
     },
     {
       "topic_id": "b78741174372",
       "title": "Photonics Hot List: December 18, 2026",
-      "score": 248.4,
-      "days": 1
+      "score": 248.0,
+      "days": 2
     },
     {
       "topic_id": "33c8f551a076",
@@ -119,72 +107,84 @@
       "days": 2
     },
     {
-      "topic_id": "b08aedfe1715",
-      "title": "Photonic integration: Advanced packaging enables next-gen applications",
-      "score": 200.4,
-      "days": 6
-    },
-    {
       "topic_id": "12bc7b06b058",
       "title": "Observation of transitions between quasi-bound and true bound states in the continuum at a metasurface boundary",
       "score": 189.6,
       "days": 1
     },
     {
-      "topic_id": "c3e0fac5a239",
-      "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
-      "score": 171.6,
+      "topic_id": "26825e9d5656",
+      "title": "AI feature detection designed for routine microscopic inspection",
+      "score": 167.1,
       "days": 3
+    },
+    {
+      "topic_id": "e876371a28f3",
+      "title": "新疆通信管理局召开党组（扩大）会议传达学习近期重要会议精神",
+      "score": 156.9,
+      "days": 3
+    },
+    {
+      "topic_id": "62d26f5dc9cb",
+      "title": "一周热点：雷鸟、星钥半导体推进全彩Micro LED微显示发展",
+      "score": 131.0,
+      "days": 1
+    },
+    {
+      "topic_id": "20a0eb8d9aea",
+      "title": "Coherent control in the extreme ultraviolet",
+      "score": 125.2,
+      "days": 2
     }
   ],
   "sustainedTopics": [
     {
-      "topic_id": "b0bbcd7062bb",
-      "title": "广和通上半年营收37.78亿元增长1.92% 净利润同比下降71.63%",
-      "days": 10,
-      "score": 910.0
-    },
-    {
       "topic_id": "9f8710ab3d29",
       "title": "华工科技：2026年上半年，光互联业务营收38.03亿元",
-      "days": 10,
-      "score": 909.4
+      "days": 11,
+      "score": 1011.7
+    },
+    {
+      "topic_id": "b0bbcd7062bb",
+      "title": "广和通上半年营收37.78亿元增长1.92% 净利润同比下降71.63%",
+      "days": 11,
+      "score": 1001.0
     },
     {
       "topic_id": "8579455b5d54",
       "title": "华为全联接大会2026全光峰会举办，F5G-A全光网加速AI普惠千行万业",
-      "days": 10,
-      "score": 819.0
+      "days": 11,
+      "score": 910.0
     },
     {
       "topic_id": "ff9baccacead",
       "title": "欧盟否认重新评估对美国科技巨头调查，但未来走向不明",
-      "days": 10,
-      "score": 628.0
+      "days": 11,
+      "score": 690.8
     },
     {
       "topic_id": "b60b7f7c9968",
       "title": "华为全联接大会2026丨鲲鹏携手伙伴深化硬件开放与生态繁荣，共启算力产业新征程",
-      "days": 10,
-      "score": 341.0
+      "days": 11,
+      "score": 375.1
     },
     {
       "topic_id": "da7b21634030",
       "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
-      "days": 9,
-      "score": 1260.9
+      "days": 10,
+      "score": 1401.0
     },
     {
       "topic_id": "3db37b135ae4",
       "title": "苹果税惹麻烦：苹果在英国面临15亿英镑集体诉讼",
-      "days": 9,
-      "score": 565.2
+      "days": 10,
+      "score": 628.0
     },
     {
       "topic_id": "5bc32d86db90",
       "title": "大招齐发，英特尔直击网络转型",
-      "days": 8,
-      "score": 772.4
+      "days": 9,
+      "score": 823.5
     },
     {
       "topic_id": "0698bac5ca93",
