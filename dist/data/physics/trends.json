@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T17:17:35.858816+00:00",
+  "generatedAt": "2026-12-24T02:39:03.389816+00:00",
   "weekStart": "2026-12-18",
   "windowDays": 7,
   "windowStart": "2026-12-18",
@@ -10,21 +10,21 @@
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 2520.4,
+      "thisWeek": 2515.2,
       "lastWeek": 2729.1,
-      "deltaPct": -7.6
+      "deltaPct": -7.8
     },
     {
       "category": "其他",
-      "thisWeek": 1535.3,
+      "thisWeek": 1718.3,
       "lastWeek": 1495.7,
-      "deltaPct": 2.6
+      "deltaPct": 14.9
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 480.9,
+      "thisWeek": 591.8,
       "lastWeek": 1114.5,
-      "deltaPct": -56.9
+      "deltaPct": -46.9
     },
     {
       "category": "量子信息与计算",
@@ -34,9 +34,9 @@
     },
     {
       "category": "等离子体",
-      "thisWeek": 156.0,
+      "thisWeek": 155.8,
       "lastWeek": 170.7,
-      "deltaPct": -8.6
+      "deltaPct": -8.7
     },
     {
       "category": "高能与粒子物理",
@@ -59,6 +59,12 @@
   ],
   "newTopics": [
     {
+      "topic_id": "8cd928c22490",
+      "title": "Controlling the dynamics of an electric-field-driven droplet on a lubricant-infused micropillar surface",
+      "score": 175.8,
+      "days": 1
+    },
+    {
       "topic_id": "98ccae11f052",
       "title": "Electron energy transport at the inflow edge of the electron diffusion region in three-dimensional magnetic reconnection",
       "score": 123.8,
@@ -71,14 +77,14 @@
       "days": 1
     },
     {
-      "topic_id": "152f954a0a9a",
-      "title": "Near field enhancement and angular sensitivity of two dimensional material coated SPR biosensors from combined TMM and FDTD simulations",
-      "score": 117.8,
+      "topic_id": "289b313e2c07",
+      "title": "Differentiable free-energy surface as a variational approach to directly observing rare events using generative deep learning models",
+      "score": 114.2,
       "days": 1
     },
     {
-      "topic_id": "289b313e2c07",
-      "title": "Differentiable free-energy surface as a variational approach to directly observing rare events using generative deep learning models",
+      "topic_id": "56990141d109",
+      "title": "Antiferromagnetic dimers in the parent phase of a correlated kagome superconductor",
       "score": 114.2,
       "days": 1
     },
@@ -109,13 +115,7 @@
     {
       "topic_id": "4c6e5069d546",
       "title": "Silicon nanoparticles-based surface enhanced fluorescence of a few dye molecules and quantum dots",
-      "score": 97.0,
-      "days": 1
-    },
-    {
-      "topic_id": "1179850aa881",
-      "title": "Stretchable morph-interactive locking electronics driven by phase transition utilizing a strain-insensitive liquid metal particle Joule heater",
-      "score": 90.0,
+      "score": 96.6,
       "days": 1
     }
   ],
