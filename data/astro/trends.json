@@ -1,60 +1,60 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T02:39:03.389816+00:00",
-  "weekStart": "2026-12-18",
+  "generatedAt": "2026-12-24T17:17:09.401722+00:00",
+  "weekStart": "2026-12-19",
   "windowDays": 7,
-  "windowStart": "2026-12-18",
-  "windowEnd": "2026-12-24",
-  "prevStart": "2026-12-11",
-  "prevEnd": "2026-12-17",
+  "windowStart": "2026-12-19",
+  "windowEnd": "2026-12-25",
+  "prevStart": "2026-12-12",
+  "prevEnd": "2026-12-18",
   "categoryDelta": [
     {
       "category": "深空探测",
-      "thisWeek": 2114.2,
-      "lastWeek": 1654.0,
-      "deltaPct": 27.8
-    },
-    {
-      "category": "其他",
-      "thisWeek": 1403.3,
-      "lastWeek": 1531.5,
-      "deltaPct": -8.4
+      "thisWeek": 1952.1,
+      "lastWeek": 1460.7,
+      "deltaPct": 33.6
     },
     {
       "category": "科研进展",
-      "thisWeek": 1398.8,
-      "lastWeek": 2032.1,
-      "deltaPct": -31.2
+      "thisWeek": 1369.0,
+      "lastWeek": 2086.0,
+      "deltaPct": -34.4
+    },
+    {
+      "category": "其他",
+      "thisWeek": 1143.0,
+      "lastWeek": 1629.8,
+      "deltaPct": -29.9
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 805.8,
-      "lastWeek": 1072.8,
-      "deltaPct": -24.9
+      "thisWeek": 695.0,
+      "lastWeek": 916.3,
+      "deltaPct": -24.2
     },
     {
       "category": "星系与宇宙学",
-      "thisWeek": 455.4,
-      "lastWeek": 409.6,
-      "deltaPct": 11.2
+      "thisWeek": 459.8,
+      "lastWeek": 282.3,
+      "deltaPct": 62.9
     },
     {
       "category": "太阳与空间物理",
-      "thisWeek": 398.1,
-      "lastWeek": 179.6,
-      "deltaPct": 121.7
+      "thisWeek": 325.3,
+      "lastWeek": 252.4,
+      "deltaPct": 28.9
     },
     {
       "category": "引力波",
-      "thisWeek": 182.2,
-      "lastWeek": 58.9,
-      "deltaPct": 209.3
+      "thisWeek": 122.3,
+      "lastWeek": 118.8,
+      "deltaPct": 2.9
     },
     {
       "category": "系外行星",
-      "thisWeek": 133.5,
-      "lastWeek": 202.1,
-      "deltaPct": -33.9
+      "thisWeek": 60.8,
+      "lastWeek": 225.5,
+      "deltaPct": -73.0
     }
   ],
   "newTopics": [
@@ -71,15 +71,15 @@
       "days": 1
     },
     {
-      "topic_id": "bb8e2c9986ba",
-      "title": "Newly discovered Earth-sized planet may lack an atmosphere",
-      "score": 189.2,
-      "days": 2
-    },
-    {
       "topic_id": "32c89a80fdd4",
       "title": "Future moon bases could look like ancient pyramids",
       "score": 186.9,
+      "days": 1
+    },
+    {
+      "topic_id": "707fc4015e9b",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "score": 186.1,
       "days": 1
     },
     {
@@ -95,28 +95,28 @@
       "days": 1
     },
     {
-      "topic_id": "a7655c403cdb",
-      "title": "Future Moon Bases Could Look Like Ancient Pyramids",
-      "score": 136.1,
-      "days": 2
-    },
-    {
-      "topic_id": "135705ecc70f",
-      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "score": 131.5,
+      "topic_id": "b55c0553f846",
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "score": 121.3,
       "days": 1
-    },
-    {
-      "topic_id": "ab9240038b31",
-      "title": "This Moon rock could be long-sought piece of lunar mantle",
-      "score": 129.5,
-      "days": 2
     },
     {
       "topic_id": "ee48ee2ec93a",
       "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "score": 121.9,
+      "score": 121.1,
       "days": 1
+    },
+    {
+      "topic_id": "bfbb963349b6",
+      "title": "Galaxy Groups Seem to Hasten the End of Star Formation",
+      "score": 119.7,
+      "days": 1
+    },
+    {
+      "topic_id": "8edbe57dbe9e",
+      "title": "Samples suggest that meteorite IM1 was part of an interstellar object",
+      "score": 114.5,
+      "days": 2
     }
   ],
   "sustainedTopics": [

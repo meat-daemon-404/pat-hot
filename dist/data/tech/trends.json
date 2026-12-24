@@ -1,78 +1,78 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T02:39:03.389816+00:00",
-  "weekStart": "2026-12-18",
+  "generatedAt": "2026-12-24T17:17:09.401722+00:00",
+  "weekStart": "2026-12-19",
   "windowDays": 7,
-  "windowStart": "2026-12-18",
-  "windowEnd": "2026-12-24",
-  "prevStart": "2026-12-11",
-  "prevEnd": "2026-12-17",
+  "windowStart": "2026-12-19",
+  "windowEnd": "2026-12-25",
+  "prevStart": "2026-12-12",
+  "prevEnd": "2026-12-18",
   "categoryDelta": [
     {
       "category": "产业与资本",
-      "thisWeek": 2859.7,
-      "lastWeek": 1756.6,
-      "deltaPct": 62.8
+      "thisWeek": 2861.2,
+      "lastWeek": 1984.1,
+      "deltaPct": 44.2
     },
     {
       "category": "光通信",
-      "thisWeek": 2563.1,
-      "lastWeek": 1105.0,
-      "deltaPct": 132.0
+      "thisWeek": 2552.8,
+      "lastWeek": 1389.9,
+      "deltaPct": 83.7
     },
     {
       "category": "科研进展",
-      "thisWeek": 2529.1,
-      "lastWeek": 1446.1,
-      "deltaPct": 74.9
+      "thisWeek": 2368.7,
+      "lastWeek": 1729.0,
+      "deltaPct": 37.0
     },
     {
       "category": "激光",
-      "thisWeek": 2267.6,
-      "lastWeek": 867.6,
-      "deltaPct": 161.4
+      "thisWeek": 2310.9,
+      "lastWeek": 1066.5,
+      "deltaPct": 116.7
     },
     {
       "category": "其他",
-      "thisWeek": 2000.7,
-      "lastWeek": 1649.9,
-      "deltaPct": 21.3
+      "thisWeek": 2080.2,
+      "lastWeek": 1877.7,
+      "deltaPct": 10.8
     },
     {
       "category": "光学元件与成像",
-      "thisWeek": 1898.1,
-      "lastWeek": 785.9,
-      "deltaPct": 141.5
-    },
-    {
-      "category": "显示与面板",
-      "thisWeek": 1521.9,
-      "lastWeek": 1313.1,
-      "deltaPct": 15.9
+      "thisWeek": 1747.4,
+      "lastWeek": 1012.1,
+      "deltaPct": 72.7
     },
     {
       "category": "通信与算力",
-      "thisWeek": 1506.4,
-      "lastWeek": 494.4,
-      "deltaPct": 204.7
+      "thisWeek": 1545.0,
+      "lastWeek": 608.0,
+      "deltaPct": 154.1
+    },
+    {
+      "category": "显示与面板",
+      "thisWeek": 1326.4,
+      "lastWeek": 1567.1,
+      "deltaPct": -15.4
     },
     {
       "category": "光电芯片与半导体",
       "thisWeek": 487.2,
-      "lastWeek": 415.8,
-      "deltaPct": 17.2
+      "lastWeek": 358.7,
+      "deltaPct": 35.8
     },
     {
       "category": "光传感与激光雷达",
       "thisWeek": 387.1,
-      "lastWeek": 228.9,
-      "deltaPct": 69.1
+      "lastWeek": 230.0,
+      "deltaPct": 68.3
     },
     {
       "category": "光伏与新能源",
       "thisWeek": 322.0,
-      "lastWeek": 138.0,
-      "deltaPct": 133.3
+      "lastWeek": 184.0,
+      "deltaPct": 75.0
     }
   ],
   "newTopics": [
@@ -83,21 +83,27 @@
       "days": 3
     },
     {
-      "topic_id": "c20a3b3e4e88",
-      "title": "前三季度营收超78亿！激光巨头净利激增214%",
-      "score": 421.4,
-      "days": 7
+      "topic_id": "b78741174372",
+      "title": "Photonics Hot List: December 18, 2026",
+      "score": 241.2,
+      "days": 2
     },
     {
-      "topic_id": "33c8f551a076",
-      "title": "Photonics Hot List: December 4, 2026",
-      "score": 234.8,
-      "days": 1
+      "topic_id": "26825e9d5656",
+      "title": "AI feature detection designed for routine microscopic inspection",
+      "score": 222.8,
+      "days": 4
     },
     {
       "topic_id": "6ca85c5206ca",
       "title": "工业和信息化部召开新一代通信网建设推进会",
       "score": 209.2,
+      "days": 2
+    },
+    {
+      "topic_id": "70272a4437ab",
+      "title": "PODCAST: Meet Chris Walker, CEO of Optalysys",
+      "score": 193.8,
       "days": 2
     },
     {
@@ -107,22 +113,10 @@
       "days": 1
     },
     {
-      "topic_id": "26825e9d5656",
-      "title": "AI feature detection designed for routine microscopic inspection",
-      "score": 167.1,
-      "days": 3
-    },
-    {
       "topic_id": "e876371a28f3",
       "title": "新疆通信管理局召开党组（扩大）会议传达学习近期重要会议精神",
       "score": 156.9,
       "days": 3
-    },
-    {
-      "topic_id": "62d26f5dc9cb",
-      "title": "一周热点：雷鸟、星钥半导体推进全彩Micro LED微显示发展",
-      "score": 131.0,
-      "days": 1
     },
     {
       "topic_id": "20a0eb8d9aea",
@@ -135,44 +129,50 @@
       "title": "Spatiotemporal Reconstruction of Transient Temperature Fields during Nanosecond Laser-Induced Damage in KDP Crystals Using Sparse Temporal Data",
       "score": 123.4,
       "days": 1
+    },
+    {
+      "topic_id": "be1f472f5d8e",
+      "title": "Deployable quantum computing: A gate-based photonic path beyond cryogenics",
+      "score": 111.4,
+      "days": 2
     }
   ],
   "sustainedTopics": [
     {
       "topic_id": "9f8710ab3d29",
       "title": "华工科技：2026年上半年，光互联业务营收38.03亿元",
-      "days": 11,
-      "score": 1011.7
+      "days": 12,
+      "score": 1114.0
     },
     {
       "topic_id": "b0bbcd7062bb",
       "title": "广和通上半年营收37.78亿元增长1.92% 净利润同比下降71.63%",
-      "days": 11,
-      "score": 1001.0
+      "days": 12,
+      "score": 1092.0
     },
     {
       "topic_id": "8579455b5d54",
       "title": "华为全联接大会2026全光峰会举办，F5G-A全光网加速AI普惠千行万业",
-      "days": 11,
-      "score": 910.0
+      "days": 12,
+      "score": 1001.0
     },
     {
       "topic_id": "ff9baccacead",
       "title": "欧盟否认重新评估对美国科技巨头调查，但未来走向不明",
-      "days": 11,
-      "score": 690.8
+      "days": 12,
+      "score": 753.6
     },
     {
       "topic_id": "b60b7f7c9968",
       "title": "华为全联接大会2026丨鲲鹏携手伙伴深化硬件开放与生态繁荣，共启算力产业新征程",
-      "days": 11,
-      "score": 375.1
+      "days": 12,
+      "score": 409.2
     },
     {
       "topic_id": "da7b21634030",
       "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
-      "days": 10,
-      "score": 1401.0
+      "days": 11,
+      "score": 1541.1
     },
     {
       "topic_id": "3db37b135ae4",
@@ -184,13 +184,13 @@
       "topic_id": "5bc32d86db90",
       "title": "大招齐发，英特尔直击网络转型",
       "days": 9,
-      "score": 880.3
+      "score": 823.5
     },
     {
-      "topic_id": "0698bac5ca93",
-      "title": "PODCAST | Expert Insights: Photonics & Data Centers",
+      "topic_id": "c20a3b3e4e88",
+      "title": "前三季度营收超78亿！激光巨头净利激增214%",
       "days": 8,
-      "score": 488.6
+      "score": 481.6
     },
     {
       "topic_id": "4f091d2f637b",

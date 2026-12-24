@@ -1,16 +1,58 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T02:39:03.389816+00:00",
+  "generatedAt": "2026-12-24T17:17:09.401722+00:00",
   "count": 10,
   "items": [
+    {
+      "id": "707fc4015e9b",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "status": "关注中",
+      "heat": 45.5,
+      "sourceCount": 2,
+      "signalCount": 3,
+      "latestAt": "2026-12-24T17:17:09.401722+00:00",
+      "sources": [
+        "NASA 快讯",
+        "Phys.org 太空新闻"
+      ],
+      "links": [
+        {
+          "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+          "source": "NASA 快讯",
+          "score": 62.1,
+          "published_at": "2026-12-23T22:42:08+00:00"
+        },
+        {
+          "title": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
+          "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
+          "source": "Phys.org 太空新闻",
+          "score": 62.0,
+          "published_at": "2026-12-23T18:30:01+00:00"
+        },
+        {
+          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+          "source": "NASA 快讯",
+          "score": 62.0,
+          "published_at": "2026-12-23T16:02:41+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null,
+      "llmScore": 15.0
+    },
     {
       "id": "3b8ac53f5c19",
       "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
       "status": "关注中",
       "heat": 45.5,
       "sourceCount": 2,
-      "signalCount": 4,
-      "latestAt": "2026-12-24T02:39:03.389816+00:00",
+      "signalCount": 3,
+      "latestAt": "2026-12-24T17:17:09.401722+00:00",
       "sources": [
         "Phys.org 太空新闻",
         "Universe Today"
@@ -20,33 +62,67 @@
           "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
           "url": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
           "source": "Phys.org 太空新闻",
-          "score": 38.2,
+          "score": 37.9,
           "published_at": "2026-12-23T06:07:50+00:00"
         },
         {
           "title": "SpaceX catches Starship booster, setting stage for a rocket milestone",
           "url": "https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html",
           "source": "Phys.org 太空新闻",
-          "score": 38.0,
+          "score": 37.8,
           "published_at": "2026-12-22T21:20:01+00:00"
         },
         {
           "title": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
           "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
           "source": "Universe Today",
-          "score": 38.0,
+          "score": 37.8,
           "published_at": "2026-12-22T21:30:00+00:00"
         },
         {
           "title": "SpaceX Starship blasts off on a test flight redo, booster returns to pad this time",
           "url": "https://phys.org/news/2026-12-spacex-starship-blasts-flight-redo.html",
           "source": "Phys.org 太空新闻",
-          "score": 37.8,
+          "score": 37.5,
           "published_at": "2026-12-22T07:23:27+00:00"
         }
       ],
       "trend": "flat",
       "trendPct": 0.0,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "fab87e671103",
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "status": "关注中",
+      "heat": 42.0,
+      "sourceCount": 2,
+      "signalCount": 2,
+      "latestAt": "2026-12-24T17:17:09.401722+00:00",
+      "sources": [
+        "NASA 快讯",
+        "Phys.org 太空新闻"
+      ],
+      "links": [
+        {
+          "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+          "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+          "source": "NASA 快讯",
+          "score": 60.0,
+          "published_at": "2026-12-22T21:57:06+00:00"
+        },
+        {
+          "title": "Astronauts make Christmas Eve spacewalk to replace ISS cooling pump",
+          "url": "https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html",
+          "source": "Phys.org 太空新闻",
+          "score": 36.7,
+          "published_at": "2026-12-24T17:12:28+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
       "digest": null,
       "digestTitle": null
@@ -58,7 +134,7 @@
       "heat": 42.0,
       "sourceCount": 2,
       "signalCount": 2,
-      "latestAt": "2026-12-24T02:39:03.389816+00:00",
+      "latestAt": "2026-12-24T17:17:09.401722+00:00",
       "sources": [
         "NASA 快讯",
         "Phys.org 太空新闻"
@@ -68,19 +144,19 @@
           "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
           "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
           "source": "Phys.org 太空新闻",
-          "score": 61.0,
+          "score": 60.6,
           "published_at": "2026-12-23T20:20:08+00:00"
         },
         {
           "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
           "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
           "source": "NASA 快讯",
-          "score": 60.9,
+          "score": 60.5,
           "published_at": "2026-12-23T17:00:09+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null
@@ -92,7 +168,7 @@
       "heat": 42.0,
       "sourceCount": 2,
       "signalCount": 2,
-      "latestAt": "2026-12-24T02:39:03.389816+00:00",
+      "latestAt": "2026-12-24T17:17:09.401722+00:00",
       "sources": [
         "NASA 快讯",
         "Phys.org 太空新闻"
@@ -102,14 +178,14 @@
           "title": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
           "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
           "source": "Phys.org 太空新闻",
-          "score": 60.9,
+          "score": 60.4,
           "published_at": "2026-12-23T15:20:05+00:00"
         },
         {
           "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
           "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
           "source": "NASA 快讯",
-          "score": 60.4,
+          "score": 60.0,
           "published_at": "2026-12-22T22:28:49+00:00"
         }
       ],
@@ -120,144 +196,39 @@
       "digestTitle": null
     },
     {
-      "id": "fbde68f2c5c2",
-      "title": "New map of Lagoon Nebula solves decades-old cosmic mystery",
-      "status": "关注中",
-      "heat": 42.0,
-      "sourceCount": 2,
+      "id": "87b36420c81e",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "status": "发酵中",
+      "heat": 35.3,
+      "sourceCount": 3,
       "signalCount": 2,
-      "latestAt": "2026-12-24T02:39:03.389816+00:00",
+      "latestAt": "2026-12-24T17:17:09.401722+00:00",
       "sources": [
-        "Astronomy Magazine",
+        "MIT News 太空探索",
+        "NASA 快讯",
         "Phys.org 太空新闻"
       ],
       "links": [
         {
-          "title": "New map of Lagoon Nebula solves decades-old cosmic mystery",
-          "url": "https://phys.org/news/2026-12-lagoon-nebula-decades-cosmic-mystery.html",
-          "source": "Phys.org 太空新闻",
-          "score": 60.3,
-          "published_at": "2026-12-22T18:00:01+00:00"
-        },
-        {
-          "title": "Across the Lagoon",
-          "url": "https://www.astronomy.com/picture-of-the-day/photo/across-the-lagoon/",
-          "source": "Astronomy Magazine",
-          "score": 36.0,
-          "published_at": "2026-12-22T09:00:00+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "5c30abee9da7",
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "status": "发酵中",
-      "heat": 38.8,
-      "sourceCount": 3,
-      "signalCount": 5,
-      "latestAt": "2026-12-24T02:39:03.389816+00:00",
-      "sources": [
-        "Astronomy Magazine",
-        "NASA 快讯",
-        "Universe Today"
-      ],
-      "links": [
-        {
-          "title": "Dec. 23, 1672: Saturn’s moon Rhea is discovered",
-          "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-23-1672-saturns-moon-rhea-is-discovered/",
-          "source": "Astronomy Magazine",
-          "score": 70.1,
-          "published_at": "2026-12-23T14:00:00+00:00"
-        },
-        {
-          "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-          "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
-          "source": "Astronomy Magazine",
-          "score": 70.1,
-          "published_at": "2026-12-23T13:42:51+00:00"
-        },
-        {
-          "title": "The Sky Today on Wednesday, December 23: December’s Full Cold Super Moon shines",
-          "url": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-23-2026/",
-          "source": "Astronomy Magazine",
-          "score": 70.0,
-          "published_at": "2026-12-23T09:00:00+00:00"
-        },
-        {
-          "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-          "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
           "source": "NASA 快讯",
-          "score": 69.7,
-          "published_at": "2026-12-22T20:29:55+00:00"
+          "score": 65.8,
+          "published_at": "2026-12-24T10:00:00+00:00"
         },
         {
-          "title": "Future Moon Bases Could Look Like Ancient Pyramids",
-          "url": "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids",
-          "source": "Universe Today",
-          "score": 67.4,
-          "published_at": "2026-12-19T12:33:01+00:00"
-        }
-      ],
-      "trend": "down",
-      "trendPct": -45.4,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "7db370bfa261",
-      "title": "Lincoln Laboratory laser communications terminal launches on historic Artemis II moon mission",
-      "status": "发酵中",
-      "heat": 35.5,
-      "sourceCount": 4,
-      "signalCount": 3,
-      "latestAt": "2026-12-24T02:39:03.389816+00:00",
-      "sources": [
-        "MIT News 太空探索",
-        "Nature 天文和天体物理",
-        "Phys.org 太空新闻",
-        "Universe Today"
-      ],
-      "links": [
-        {
-          "title": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
-          "url": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
-          "source": "Universe Today",
-          "score": 72.0,
-          "published_at": "2026-12-23T15:11:54+00:00"
-        },
-        {
-          "title": "NASA Selects Voyager Technologies To Deliver Technology Demonstrator For Their Moon Base",
-          "url": "https://www.universetoday.com/articles/nasa-selects-voyager-technologies-to-deliver-technology-demonstrator-for-their-moon-base",
-          "source": "Universe Today",
-          "score": 71.5,
-          "published_at": "2026-12-22T20:09:32+00:00"
-        },
-        {
-          "title": "How NASA flies moon spacecraft for decades on 1 tank of fuel",
-          "url": "https://phys.org/news/2026-12-nasa-flies-moon-spacecraft-decades.html",
+          "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
+          "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
           "source": "Phys.org 太空新闻",
-          "score": 71.4,
-          "published_at": "2026-12-22T15:40:03+00:00"
+          "score": 39.6,
+          "published_at": "2026-12-24T15:47:12+00:00"
         },
         {
-          "title": "The rock-star NASA geologist who sparked ‘Moon joy’ during the historic Artemis II mission",
-          "url": "https://www.nature.com/articles/d41586-026-03733-5",
-          "source": "Nature 天文和天体物理",
-          "score": 60.9,
-          "published_at": "2026-12-07T00:00:00+00:00"
-        },
-        {
-          "title": "Lincoln Laboratory laser communications terminal launches on historic Artemis II moon mission",
-          "url": "https://news.mit.edu/2026/lincoln-laboratory-laser-communications-terminal-launches-artemis-ii-0402",
+          "title": "Newly discovered Earth-sized planet may lack an atmosphere",
+          "url": "https://news.mit.edu/2024/newly-discovered-earth-sized-planet-may-lack-atmosphere-0515",
           "source": "MIT News 太空探索",
-          "score": 52.3,
-          "published_at": "2026-04-02T13:00:00+00:00"
+          "score": 27.6,
+          "published_at": "2024-05-15T09:00:00+00:00"
         }
       ],
       "trend": "new",
@@ -267,155 +238,174 @@
       "digestTitle": null
     },
     {
-      "id": "135705ecc70f",
-      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "id": "7236c2dc594b",
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
       "status": "发酵中",
       "heat": 35.3,
       "sourceCount": 3,
       "signalCount": 2,
-      "latestAt": "2026-12-24T02:39:03.389816+00:00",
+      "latestAt": "2026-12-24T17:17:09.401722+00:00",
       "sources": [
-        "MIT News 太空探索",
+        "Astronomy Magazine",
         "NASA 快讯",
-        "Phys.org 太空新闻"
+        "Universe Today"
       ],
       "links": [
         {
-          "title": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
-          "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
-          "source": "Phys.org 太空新闻",
-          "score": 65.8,
-          "published_at": "2026-12-23T18:30:01+00:00"
+          "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+          "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
+          "source": "Astronomy Magazine",
+          "score": 65.2,
+          "published_at": "2026-12-23T13:42:51+00:00"
         },
         {
-          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+          "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+          "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
           "source": "NASA 快讯",
-          "score": 65.7,
-          "published_at": "2026-12-23T16:02:41+00:00"
+          "score": 64.8,
+          "published_at": "2026-12-22T20:29:55+00:00"
         },
         {
-          "title": "Supporting mission-driven space innovation, for Earth and beyond",
-          "url": "https://news.mit.edu/2025/supporting-mission-driven-space-innovation-aurelia-institute-0710",
-          "source": "MIT News 太空探索",
-          "score": 27.6,
-          "published_at": "2025-07-10T04:00:00+00:00"
+          "title": "Future Moon Bases Could Look Like Ancient Pyramids",
+          "url": "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids",
+          "source": "Universe Today",
+          "score": 62.5,
+          "published_at": "2026-12-19T12:33:01+00:00"
         }
       ],
-      "trend": "down",
-      "trendPct": -16.0,
+      "trend": "flat",
+      "trendPct": -9.0,
       "badges": [],
       "digest": null,
       "digestTitle": null
     },
     {
-      "id": "3095043c0f2d",
-      "title": "Science in 2027: the discoveries to watch for in the coming year",
+      "id": "e3da86f53f62",
+      "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
       "status": "关注中",
-      "heat": 21.0,
+      "heat": 24.5,
       "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-24T02:39:03.389816+00:00",
+      "signalCount": 2,
+      "latestAt": "2026-12-24T17:17:09.401722+00:00",
       "sources": [
-        "Nature 天文和天体物理",
-        "Phys.org 太空新闻"
+        "Astronomy Magazine",
+        "MIT News 太空探索"
       ],
       "links": [
         {
-          "title": "Science in 2027: the discoveries to watch for in the coming year",
-          "url": "https://www.nature.com/articles/d41586-026-03975-3",
-          "source": "Nature 天文和天体物理",
-          "score": 56.4,
-          "published_at": "2026-12-17T00:00:00+00:00"
+          "title": "The Sky Today on Thursday, December 24: Ganymede and Io race across Jupiter",
+          "url": "https://www.astronomy.com/observing/the-sky-today-thursday-december-24-2026/",
+          "source": "Astronomy Magazine",
+          "score": 63.9,
+          "published_at": "2026-12-24T09:00:00+00:00"
         },
         {
-          "title": "How to watch the last supermoon of the year",
-          "url": "https://phys.org/news/2026-12-supermoon-year.html",
-          "source": "Phys.org 太空新闻",
-          "score": 36.5,
-          "published_at": "2026-12-23T16:58:11+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/d41586-026-03975-3",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
-    },
-    {
-      "id": "7fa55d712fe9",
-      "title": "Nearly pristine gas in a galaxy one billion years after the Big Bang",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-24T02:39:03.389816+00:00",
-      "sources": [
-        "Nature 天文和天体物理",
-        "Phys.org 太空新闻"
-      ],
-      "links": [
-        {
-          "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
-          "url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html",
-          "source": "Phys.org 太空新闻",
-          "score": 60.8,
-          "published_at": "2026-12-23T13:00:01+00:00"
+          "title": "The Sky Today on Wednesday, December 23: December’s Full Cold Super Moon shines",
+          "url": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-23-2026/",
+          "source": "Astronomy Magazine",
+          "score": 63.3,
+          "published_at": "2026-12-23T09:00:00+00:00"
         },
         {
-          "title": "Nearly pristine gas in a galaxy one billion years after the Big Bang",
-          "url": "https://www.nature.com/articles/s41586-026-11349-y",
-          "source": "Nature 天文和天体物理",
-          "score": 55.8,
-          "published_at": "2026-12-16T00:00:00+00:00"
+          "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
+          "url": "https://news.mit.edu/2026/polar-weather-jupiter-saturn-hints-planets-interior-details-0119",
+          "source": "MIT News 太空探索",
+          "score": 44.2,
+          "published_at": "2026-01-19T20:00:00+00:00"
+        },
+        {
+          "title": "The Sky Today on Tuesday, December 22: Venus stands north of Zubenelgenubi",
+          "url": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-22-2026/",
+          "source": "Astronomy Magazine",
+          "score": 37.6,
+          "published_at": "2026-12-22T09:00:00+00:00"
         }
       ],
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "refs": {
-        "doi": "10.1038/s41586-026-11349-y",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digestTitle": null
     },
     {
-      "id": "2c2aaeadab9d",
-      "title": "Fueling a return journey from Mars",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-24T02:39:03.389816+00:00",
+      "id": "23252c70df56",
+      "title": "Lincoln Laboratory laser communications terminal launches on historic Artemis II moon mission",
+      "status": "发酵中",
+      "heat": 21.2,
+      "sourceCount": 3,
+      "signalCount": 2,
+      "latestAt": "2026-12-24T17:17:09.401722+00:00",
       "sources": [
         "MIT News 太空探索",
-        "Phys.org 太空新闻"
+        "Phys.org 太空新闻",
+        "Universe Today"
       ],
       "links": [
         {
-          "title": "Cosmic dust's journey from near the sun to interstellar space",
-          "url": "https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html",
-          "source": "Phys.org 太空新闻",
-          "score": 60.5,
-          "published_at": "2026-12-23T02:20:01+00:00"
+          "title": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
+          "url": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
+          "source": "Universe Today",
+          "score": 66.8,
+          "published_at": "2026-12-23T15:11:54+00:00"
         },
         {
-          "title": "Fueling a return journey from Mars",
-          "url": "https://news.mit.edu/2026/fueling-return-journey-from-mars-lanie-mckinney-0918",
+          "title": "NASA Selects Voyager Technologies To Deliver Technology Demonstrator For Their Moon Base",
+          "url": "https://www.universetoday.com/articles/nasa-selects-voyager-technologies-to-deliver-technology-demonstrator-for-their-moon-base",
+          "source": "Universe Today",
+          "score": 66.2,
+          "published_at": "2026-12-22T20:09:32+00:00"
+        },
+        {
+          "title": "How NASA flies moon spacecraft for decades on 1 tank of fuel",
+          "url": "https://phys.org/news/2026-12-nasa-flies-moon-spacecraft-decades.html",
+          "source": "Phys.org 太空新闻",
+          "score": 66.1,
+          "published_at": "2026-12-22T15:40:03+00:00"
+        },
+        {
+          "title": "Lincoln Laboratory laser communications terminal launches on historic Artemis II moon mission",
+          "url": "https://news.mit.edu/2026/lincoln-laboratory-laser-communications-terminal-launches-artemis-ii-0402",
           "source": "MIT News 太空探索",
-          "score": 41.2,
-          "published_at": "2026-09-18T04:00:00+00:00"
+          "score": 47.5,
+          "published_at": "2026-04-02T13:00:00+00:00"
         }
       ],
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "down",
+      "trendPct": -40.3,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
+      "id": "044273859f8b",
+      "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-24T17:17:09.401722+00:00",
+      "sources": [
+        "Phys.org 太空新闻",
+        "Universe Today"
+      ],
+      "links": [
+        {
+          "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
+          "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
+          "source": "Universe Today",
+          "score": 59.4,
+          "published_at": "2026-12-22T00:33:48+00:00"
+        },
+        {
+          "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
+          "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
+          "source": "Phys.org 太空新闻",
+          "score": 36.7,
+          "published_at": "2026-12-24T15:40:01+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
       "digest": null,
       "digestTitle": null

@@ -1,54 +1,54 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T02:39:03.389816+00:00",
-  "weekStart": "2026-12-18",
+  "generatedAt": "2026-12-24T17:17:09.401722+00:00",
+  "weekStart": "2026-12-19",
   "windowDays": 7,
-  "windowStart": "2026-12-18",
-  "windowEnd": "2026-12-24",
-  "prevStart": "2026-12-11",
-  "prevEnd": "2026-12-17",
+  "windowStart": "2026-12-19",
+  "windowEnd": "2026-12-25",
+  "prevStart": "2026-12-12",
+  "prevEnd": "2026-12-18",
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 2515.2,
-      "lastWeek": 2729.1,
-      "deltaPct": -7.8
+      "thisWeek": 2106.0,
+      "lastWeek": 2990.1,
+      "deltaPct": -29.6
     },
     {
       "category": "其他",
-      "thisWeek": 1718.3,
-      "lastWeek": 1495.7,
-      "deltaPct": 14.9
+      "thisWeek": 1493.8,
+      "lastWeek": 1526.1,
+      "deltaPct": -2.1
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 591.8,
-      "lastWeek": 1114.5,
-      "deltaPct": -46.9
+      "thisWeek": 527.6,
+      "lastWeek": 1168.6,
+      "deltaPct": -54.9
     },
     {
       "category": "量子信息与计算",
       "thisWeek": 340.8,
-      "lastWeek": 299.5,
-      "deltaPct": 13.8
+      "lastWeek": 240.4,
+      "deltaPct": 41.8
     },
     {
       "category": "等离子体",
-      "thisWeek": 155.8,
-      "lastWeek": 170.7,
-      "deltaPct": -8.7
+      "thisWeek": 104.8,
+      "lastWeek": 171.8,
+      "deltaPct": -39.0
     },
     {
       "category": "高能与粒子物理",
-      "thisWeek": 114.0,
-      "lastWeek": 116.4,
-      "deltaPct": -2.1
+      "thisWeek": 51.5,
+      "lastWeek": 180.8,
+      "deltaPct": -71.5
     },
     {
       "category": "统计物理与软物质",
-      "thisWeek": 104.8,
-      "lastWeek": 0,
-      "deltaPct": 100.0
+      "thisWeek": 50.7,
+      "lastWeek": 54.1,
+      "deltaPct": -6.3
     },
     {
       "category": "原子分子与光物理",
@@ -89,12 +89,6 @@
       "days": 1
     },
     {
-      "topic_id": "471801a55fbc",
-      "title": "Probing ultralight dark matter at the mega-planck scale with the thorium nuclear clock",
-      "score": 114.0,
-      "days": 1
-    },
-    {
       "topic_id": "1159820001c7",
       "title": "Spin-selective charge transport in 2D chiral perovskites for next-generation solar cells",
       "score": 113.8,
@@ -107,16 +101,22 @@
       "days": 1
     },
     {
-      "topic_id": "485af9420756",
-      "title": "Hybrid post‑quantum cryptosystems with entanglement‑assisted decryption: complexity reduction and formal security analysis",
-      "score": 107.7,
-      "days": 2
-    },
-    {
       "topic_id": "4c6e5069d546",
       "title": "Silicon nanoparticles-based surface enhanced fluorescence of a few dye molecules and quantum dots",
       "score": 96.6,
       "days": 1
+    },
+    {
+      "topic_id": "4404cafaca58",
+      "title": "A crystal with handedness could enable low-power brain-inspired computing",
+      "score": 68.7,
+      "days": 1
+    },
+    {
+      "topic_id": "c47ef901a3c6",
+      "title": "Tiny quantum device turns hidden shifts in light into visible images",
+      "score": 68.5,
+      "days": 2
     }
   ],
   "sustainedTopics": []
