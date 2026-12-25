@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T02:35:48.688717+00:00",
-  "weekStart": "2026-12-19",
+  "generatedAt": "2026-12-25T17:15:54.259250+00:00",
+  "weekStart": "2026-12-20",
   "windowDays": 7,
-  "windowStart": "2026-12-19",
-  "windowEnd": "2026-12-25",
-  "prevStart": "2026-12-12",
-  "prevEnd": "2026-12-18",
+  "windowStart": "2026-12-20",
+  "windowEnd": "2026-12-26",
+  "prevStart": "2026-12-13",
+  "prevEnd": "2026-12-19",
   "categoryDelta": [
     {
       "category": "科研进展",
-      "thisWeek": 2106.0,
-      "lastWeek": 2990.1,
-      "deltaPct": -29.6
+      "thisWeek": 1677.6,
+      "lastWeek": 2985.6,
+      "deltaPct": -43.8
     },
     {
       "category": "其他",
-      "thisWeek": 1553.9,
-      "lastWeek": 1526.1,
-      "deltaPct": 1.8
+      "thisWeek": 1329.3,
+      "lastWeek": 1529.3,
+      "deltaPct": -13.1
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 527.4,
-      "lastWeek": 1168.6,
-      "deltaPct": -54.9
+      "thisWeek": 477.1,
+      "lastWeek": 1018.7,
+      "deltaPct": -53.2
     },
     {
       "category": "量子信息与计算",
@@ -33,16 +33,16 @@
       "deltaPct": 41.8
     },
     {
-      "category": "等离子体",
-      "thisWeek": 104.8,
-      "lastWeek": 171.8,
-      "deltaPct": -39.0
-    },
-    {
       "category": "高能与粒子物理",
       "thisWeek": 51.2,
       "lastWeek": 180.8,
       "deltaPct": -71.7
+    },
+    {
+      "category": "等离子体",
+      "thisWeek": 50.7,
+      "lastWeek": 225.9,
+      "deltaPct": -77.6
     },
     {
       "category": "统计物理与软物质",
@@ -89,18 +89,6 @@
       "days": 1
     },
     {
-      "topic_id": "1159820001c7",
-      "title": "Spin-selective charge transport in 2D chiral perovskites for next-generation solar cells",
-      "score": 113.8,
-      "days": 2
-    },
-    {
-      "topic_id": "924491214c4e",
-      "title": "RECA: retransmission-aware effective-energy clustering for robust performance across reliable and lossy links in wireless sensor networks",
-      "score": 113.4,
-      "days": 1
-    },
-    {
       "topic_id": "4c6e5069d546",
       "title": "Silicon nanoparticles-based surface enhanced fluorescence of a few dye molecules and quantum dots",
       "score": 96.6,
@@ -113,9 +101,21 @@
       "days": 1
     },
     {
-      "topic_id": "a357c8f3ef7d",
-      "title": "Artificial cells learn to release their own products as droplets without rupturing",
-      "score": 67.9,
+      "topic_id": "374c28881fff",
+      "title": "Noise-resilient quantum metrology with quantum computing",
+      "score": 60.4,
+      "days": 1
+    },
+    {
+      "topic_id": "3a44244105fb",
+      "title": "AI helps design new materials that work in the real world",
+      "score": 60.4,
+      "days": 1
+    },
+    {
+      "topic_id": "895b584ca7f7",
+      "title": "Dynamical magnetotropic susceptibility as a new probe of Kitaev materials and beyond",
+      "score": 60.4,
       "days": 1
     }
   ],

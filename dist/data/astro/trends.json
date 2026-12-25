@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T02:35:48.688717+00:00",
-  "weekStart": "2026-12-19",
+  "generatedAt": "2026-12-25T17:15:54.259250+00:00",
+  "weekStart": "2026-12-20",
   "windowDays": 7,
-  "windowStart": "2026-12-19",
-  "windowEnd": "2026-12-25",
-  "prevStart": "2026-12-12",
-  "prevEnd": "2026-12-18",
+  "windowStart": "2026-12-20",
+  "windowEnd": "2026-12-26",
+  "prevStart": "2026-12-13",
+  "prevEnd": "2026-12-19",
   "categoryDelta": [
     {
       "category": "深空探测",
-      "thisWeek": 1950.2,
-      "lastWeek": 1460.7,
-      "deltaPct": 33.5
+      "thisWeek": 1718.2,
+      "lastWeek": 1432.1,
+      "deltaPct": 20.0
     },
     {
       "category": "科研进展",
-      "thisWeek": 1368.4,
-      "lastWeek": 2086.0,
-      "deltaPct": -34.4
+      "thisWeek": 1063.2,
+      "lastWeek": 1987.5,
+      "deltaPct": -46.5
     },
     {
       "category": "其他",
-      "thisWeek": 1142.0,
-      "lastWeek": 1629.8,
-      "deltaPct": -29.9
+      "thisWeek": 1041.8,
+      "lastWeek": 1709.0,
+      "deltaPct": -39.0
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 695.0,
-      "lastWeek": 916.3,
-      "deltaPct": -24.2
+      "thisWeek": 575.3,
+      "lastWeek": 1036.0,
+      "deltaPct": -44.5
     },
     {
       "category": "星系与宇宙学",
-      "thisWeek": 510.9,
-      "lastWeek": 282.3,
-      "deltaPct": 81.0
+      "thisWeek": 501.9,
+      "lastWeek": 229.2,
+      "deltaPct": 119.0
     },
     {
       "category": "太阳与空间物理",
-      "thisWeek": 325.3,
-      "lastWeek": 252.4,
-      "deltaPct": 28.9
+      "thisWeek": 274.6,
+      "lastWeek": 303.1,
+      "deltaPct": -9.4
     },
     {
       "category": "引力波",
@@ -107,30 +107,17 @@
       "days": 1
     },
     {
-      "topic_id": "bfbb963349b6",
-      "title": "Galaxy Groups Seem to Hasten the End of Star Formation",
-      "score": 119.7,
-      "days": 1
-    },
-    {
       "topic_id": "8edbe57dbe9e",
       "title": "Samples suggest that meteorite IM1 was part of an interstellar object",
       "score": 114.5,
       "days": 2
-    }
-  ],
-  "sustainedTopics": [
-    {
-      "topic_id": "35053b8a305d",
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-      "days": 3,
-      "score": 160.1
     },
     {
-      "topic_id": "4c5ca431851a",
-      "title": "The Sky Today on Sunday, December 13: Jupiter stands still",
-      "days": 3,
-      "score": 128.3
+      "topic_id": "3b8ac53f5c19",
+      "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
+      "score": 114.2,
+      "days": 1
     }
-  ]
+  ],
+  "sustainedTopics": []
 }

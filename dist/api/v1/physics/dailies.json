@@ -27013,13 +27013,29 @@
       "zh_full": null,
       "reason": null,
       "density": null,
-      "score": 34.6,
+      "score": 34.3,
       "role": "科研",
       "published_at": "2026-12-24T19:00:05+00:00",
       "topic_id": "451931241d49",
       "topic_title": "Custom protein scaffolds guide crystal growth with atomic precision"
     },
     "picks": [
+      {
+        "title": "Which molecular properties allow us to detect smells? It depends on the smell",
+        "url": "https://phys.org/news/2026-12-molecular-properties.html",
+        "source": "Phys.org 物理新闻",
+        "summary": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. Ac",
+        "zh_full": null,
+        "reason": null,
+        "density": null,
+        "score": 30.8,
+        "role": "科研",
+        "published_at": "2026-12-25T12:00:01+00:00",
+        "topic_id": null,
+        "topic_title": null
+      }
+    ],
+    "flash": [
       {
         "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
         "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html",
@@ -27028,14 +27044,12 @@
         "zh_full": null,
         "reason": null,
         "density": null,
-        "score": 30.7,
+        "score": 30.5,
         "role": "科研",
         "published_at": "2026-12-24T17:20:01+00:00",
         "topic_id": null,
         "topic_title": null
-      }
-    ],
-    "flash": [
+      },
       {
         "title": "Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet",
         "url": "https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html",
@@ -27044,7 +27058,7 @@
         "zh_full": null,
         "reason": null,
         "density": null,
-        "score": 30.7,
+        "score": 30.5,
         "role": "科研",
         "published_at": "2026-12-24T16:20:06+00:00",
         "topic_id": null,
@@ -27063,11 +27077,25 @@
             "zh_full": null,
             "reason": null,
             "density": null,
-            "score": 34.6,
+            "score": 34.3,
             "role": "科研",
             "published_at": "2026-12-24T19:00:05+00:00",
             "topic_id": "451931241d49",
             "topic_title": "Custom protein scaffolds guide crystal growth with atomic precision"
+          },
+          {
+            "title": "Which molecular properties allow us to detect smells? It depends on the smell",
+            "url": "https://phys.org/news/2026-12-molecular-properties.html",
+            "source": "Phys.org 物理新闻",
+            "summary": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. Ac",
+            "zh_full": null,
+            "reason": null,
+            "density": null,
+            "score": 30.8,
+            "role": "科研",
+            "published_at": "2026-12-25T12:00:01+00:00",
+            "topic_id": null,
+            "topic_title": null
           },
           {
             "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
@@ -27077,7 +27105,7 @@
             "zh_full": null,
             "reason": null,
             "density": null,
-            "score": 30.7,
+            "score": 30.5,
             "role": "科研",
             "published_at": "2026-12-24T17:20:01+00:00",
             "topic_id": null,
@@ -27091,7 +27119,7 @@
             "zh_full": null,
             "reason": null,
             "density": null,
-            "score": 30.7,
+            "score": 30.5,
             "role": "科研",
             "published_at": "2026-12-24T16:20:06+00:00",
             "topic_id": null,
@@ -27103,7 +27131,7 @@
     "topic_ids": [
       "451931241d49"
     ],
-    "tocCount": 3,
+    "tocCount": 4,
     "readMinutes": 2,
     "amended": 0
   }

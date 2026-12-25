@@ -1,71 +1,71 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T02:35:48.688717+00:00",
+  "generatedAt": "2026-12-25T17:15:54.259250+00:00",
   "count": 1,
   "items": [
     {
       "terms": [
-        "century",
-        "computers",
-        "discovered",
-        "efficient",
-        "energy",
-        "less",
+        "antihelium",
+        "baryon",
+        "cosmic",
+        "dark",
+        "detected",
+        "finally",
         "matter",
-        "more",
-        "sandwich",
-        "superconducting",
-        "than",
-        "tiny"
+        "missing",
+        "number",
+        "piece",
+        "puzzle",
+        "suggests"
       ],
       "source_count": 2,
-      "signal_count": 0,
+      "signal_count": 1,
       "sources": [
-        "MIT News 物理",
+        "New Scientist 物理",
         "Phys.org 物理新闻"
       ],
-      "score": 0.0,
-      "latest_at": "2026-12-25T02:35:48.688717+00:00",
+      "score": 21.0,
+      "latest_at": "2026-12-25T17:15:54.259250+00:00",
       "representative": {
-        "title": "A tiny superconducting sandwich could help computers use less energy",
-        "url": "https://news.mit.edu/2026/tiny-superconducting-sandwich-could-help-computers-use-less-energy-1120",
-        "source": "MIT News 物理",
-        "published_at": "2026-11-20T21:00:00+00:00",
-        "score": 41.2,
-        "summary": "MIT researchers combined superconducting and magnetic layers in a tiny device offering persistent memory and signal control for more energy-efficient computing.",
-        "zh_full": null
+        "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
+        "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
+        "source": "Phys.org 物理新闻",
+        "published_at": "2026-12-24T15:40:01+00:00",
+        "score": 60.5,
+        "summary": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 expe",
+        "zh_full": "一项发表在《物理评论快报》（Physical Review Letters）上的最新研究提出了一类模型，认为暗物质湮灭会产生携带重子数的粒子。该研究为AMS-02实验暂时探测到的异常反物质原子核提供了一种潜在的解释。重子数可能是解开宇宙反氦之谜的关键缺失环节。"
       },
       "folded_count": 1,
-      "title": "A tiny superconducting sandwich could help computers use less energy",
-      "id": "a79d824644b1",
+      "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
+      "id": "58a19706f395",
       "links": [
         {
-          "title": "A tiny superconducting sandwich could help computers use less energy",
-          "url": "https://news.mit.edu/2026/tiny-superconducting-sandwich-could-help-computers-use-less-energy-1120",
-          "source": "MIT News 物理",
-          "score": 41.2,
-          "published_at": "2026-11-20T21:00:00+00:00"
+          "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
+          "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
+          "source": "Phys.org 物理新闻",
+          "score": 60.5,
+          "published_at": "2026-12-24T15:40:01+00:00"
         },
         {
-          "title": "A phase of matter discovered more than a century ago could help make computers more energy efficient",
-          "url": "https://phys.org/news/2026-12-phase-century-energy-efficient.html",
-          "source": "Phys.org 物理新闻",
-          "score": 35.8,
-          "published_at": "2026-12-22T22:00:06+00:00"
+          "title": "Dark matter may have finally been detected this year",
+          "url": "https://www.newscientist.com/article/2593996-dark-matter-may-have-finally-been-detected-this-year/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist 物理",
+          "score": 51.5,
+          "published_at": "2026-12-11T07:00:00+00:00"
         }
       ],
       "top_terms": [
-        "computers",
-        "energy",
-        "more",
-        "tiny",
-        "superconducting"
+        "dark",
+        "matter",
+        "baryon",
+        "number",
+        "missing"
       ],
       "rank": 1,
-      "trend": "down",
-      "trendPct": -100.0,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
-      "heat": 0.0,
+      "heat": 21.0,
       "status": "关注中"
     }
   ]
