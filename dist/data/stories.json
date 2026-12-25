@@ -1,65 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T17:17:09.401722+00:00",
+  "generatedAt": "2026-12-25T02:35:48.688717+00:00",
   "count": 10,
   "items": [
-    {
-      "id": "6694076d8967",
-      "title": "Photonics Hot List: December 4, 2026",
-      "status": "发酵中",
-      "heat": 38.8,
-      "sourceCount": 3,
-      "signalCount": 4,
-      "latestAt": "2026-12-24T17:17:09.401722+00:00",
-      "sources": [
-        "Laser Focus World",
-        "YouTube·Photonics Media",
-        "YouTube·SPIETV"
-      ],
-      "links": [
-        {
-          "title": "Photonics Hot List: December 4, 2026",
-          "url": "https://www.laserfocusworld.com/resources/video/55422793/photonics-hot-list-december-4-2026",
-          "source": "Laser Focus World",
-          "score": 63.5,
-          "published_at": null
-        },
-        {
-          "title": "Photonics Hot List: November 20, 2026",
-          "url": "https://www.laserfocusworld.com/resources/video/55420627/photonics-hot-list-november-20-2026",
-          "source": "Laser Focus World",
-          "score": 63.5,
-          "published_at": null
-        },
-        {
-          "title": "A Photonics Wish List Just in Time for the Holidays",
-          "url": "https://www.youtube.com/watch?v=bFFAe5U4Br8",
-          "source": "YouTube·Photonics Media",
-          "score": 63.2,
-          "published_at": "2026-12-22T19:09:02+00:00"
-        },
-        {
-          "title": "Photonics Hot List: December 18, 2026",
-          "url": "https://www.laserfocusworld.com/resources/video/55426197/photonics-hot-list-december-18-2026",
-          "source": "Laser Focus World",
-          "score": 57.1,
-          "published_at": null
-        },
-        {
-          "title": "A Look Back on Photonics West 2026",
-          "url": "https://www.youtube.com/shorts/ne-cuXI4otA",
-          "source": "YouTube·SPIETV",
-          "score": 44.5,
-          "published_at": "2026-10-16T21:37:37+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": "SPIETV 在 YouTube 发布了 Photonics West 2026 的回顾视频。同期 Laser Focus World 的 Photonics Hot List 栏目还报道了多项光子学进展，包括可计数至 9,000 余个单光子的探测系统、用于不透明材料光学诊断的超快光声技术、有望简化太阳能板回收的纤维激光装置，以及用于水下数据传输的光伏器件。",
-      "digestTitle": "Photonics West 2026 回顾视频发布",
-      "llmScore": 23.5
-    },
     {
       "id": "da7b21634030",
       "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
@@ -67,7 +10,7 @@
       "heat": 34.5,
       "sourceCount": 1,
       "signalCount": 3,
-      "latestAt": "2026-12-24T17:17:09.401722+00:00",
+      "latestAt": "2026-12-25T02:35:48.688717+00:00",
       "sources": [
         "C114中国通信网_通信财经"
       ],
@@ -107,7 +50,7 @@
       "heat": 34.5,
       "sourceCount": 1,
       "signalCount": 3,
-      "latestAt": "2026-12-24T17:17:09.401722+00:00",
+      "latestAt": "2026-12-25T02:35:48.688717+00:00",
       "sources": [
         "Laser Focus World"
       ],
@@ -141,13 +84,69 @@
       "digestTitle": null
     },
     {
+      "id": "6694076d8967",
+      "title": "Photonics Hot List: December 4, 2026",
+      "status": "发酵中",
+      "heat": 21.2,
+      "sourceCount": 3,
+      "signalCount": 3,
+      "latestAt": "2026-12-25T02:35:48.688717+00:00",
+      "sources": [
+        "Laser Focus World",
+        "YouTube·Photonics Media",
+        "YouTube·SPIETV"
+      ],
+      "links": [
+        {
+          "title": "Photonics Hot List: December 4, 2026",
+          "url": "https://www.laserfocusworld.com/resources/video/55422793/photonics-hot-list-december-4-2026",
+          "source": "Laser Focus World",
+          "score": 63.5,
+          "published_at": null
+        },
+        {
+          "title": "Photonics Hot List: November 20, 2026",
+          "url": "https://www.laserfocusworld.com/resources/video/55420627/photonics-hot-list-november-20-2026",
+          "source": "Laser Focus World",
+          "score": 63.5,
+          "published_at": null
+        },
+        {
+          "title": "Photonics Hot List: December 18, 2026",
+          "url": "https://www.laserfocusworld.com/resources/video/55426197/photonics-hot-list-december-18-2026",
+          "source": "Laser Focus World",
+          "score": 57.1,
+          "published_at": null
+        },
+        {
+          "title": "A Photonics Wish List Just in Time for the Holidays",
+          "url": "https://www.youtube.com/watch?v=bFFAe5U4Br8",
+          "source": "YouTube·Photonics Media",
+          "score": 56.7,
+          "published_at": "2026-12-22T19:09:02+00:00"
+        },
+        {
+          "title": "A Look Back on Photonics West 2026",
+          "url": "https://www.youtube.com/shorts/ne-cuXI4otA",
+          "source": "YouTube·SPIETV",
+          "score": 44.5,
+          "published_at": "2026-10-16T21:37:37+00:00"
+        }
+      ],
+      "trend": "down",
+      "trendPct": -45.4,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
+    },
+    {
       "id": "c20a3b3e4e88",
       "title": "前三季度营收超78亿！激光巨头净利激增214%",
       "status": "关注中",
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-24T17:17:09.401722+00:00",
+      "latestAt": "2026-12-25T02:35:48.688717+00:00",
       "sources": [
         "C114中国通信网_通信财经",
         "COEMA 中国光电子行业协会"
@@ -181,7 +180,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-24T17:17:09.401722+00:00",
+      "latestAt": "2026-12-25T02:35:48.688717+00:00",
       "sources": [
         "Laser Focus World",
         "YouTube·Photonics Media"
@@ -191,7 +190,7 @@
           "title": "LLNL, Interia Enterprise Team Up on Next-Gen Fusion Laser",
           "url": "https://www.youtube.com/shorts/SR9SEiao9nM",
           "source": "YouTube·Photonics Media",
-          "score": 47.8,
+          "score": 47.5,
           "published_at": "2026-12-11T10:00:17+00:00"
         },
         {
@@ -202,8 +201,8 @@
           "published_at": null
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null
@@ -215,7 +214,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-24T17:17:09.401722+00:00",
+      "latestAt": "2026-12-25T02:35:48.688717+00:00",
       "sources": [
         "Laser Focus World",
         "YouTube·Photonics Media"
@@ -232,23 +231,22 @@
           "title": "Photonic Chip Sorts Partially Coherent Light into Clear, Discrete Beams",
           "url": "https://www.youtube.com/shorts/TFgszS3-blg",
           "source": "YouTube·Photonics Media",
-          "score": 44.6,
+          "score": 44.4,
           "published_at": "2026-12-04T10:00:34+00:00"
         },
         {
           "title": "Thankful for Photonics!",
           "url": "https://www.youtube.com/watch?v=yA_LBj3RbQw",
           "source": "YouTube·Photonics Media",
-          "score": 38.6,
+          "score": 38.4,
           "published_at": "2026-11-25T10:00:39+00:00"
         }
       ],
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "llmScore": 37.5
+      "digestTitle": null
     },
     {
       "id": "26825e9d5656",
@@ -257,7 +255,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-24T17:17:09.401722+00:00",
+      "latestAt": "2026-12-25T02:35:48.688717+00:00",
       "sources": [
         "Laser Focus World",
         "Physics World（关键词过滤）"
@@ -282,8 +280,41 @@
       "trendPct": 0.0,
       "badges": [],
       "digest": null,
-      "digestTitle": null,
-      "llmScore": 17.0
+      "digestTitle": null
+    },
+    {
+      "id": "b91514d832bd",
+      "title": "天璇新材料完成新一轮融资，布局AR光学材料",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-25T02:35:48.688717+00:00",
+      "sources": [
+        "LEDinside 中文",
+        "OFweek 光电频道"
+      ],
+      "links": [
+        {
+          "title": "天璇新材料完成新一轮融资，布局AR光学材料",
+          "url": "https://www.ledinside.cn/news/20261225-63380.html",
+          "source": "LEDinside 中文",
+          "score": 69.9,
+          "published_at": "2026-12-25"
+        },
+        {
+          "title": "聚焦光学界面！天璇新材料完成新一轮融资",
+          "url": "https://optics.ofweek.com/2026-12/ART-8100-2500-30718150.html",
+          "source": "OFweek 光电频道",
+          "score": 56.5,
+          "published_at": "2026-12"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": null,
+      "digestTitle": null
     },
     {
       "id": "13ec96d9eb89",
@@ -292,7 +323,7 @@
       "heat": 17.7,
       "sourceCount": 3,
       "signalCount": 1,
-      "latestAt": "2026-12-24T17:17:09.401722+00:00",
+      "latestAt": "2026-12-25T02:35:48.688717+00:00",
       "sources": [
         "Phys.org 物理新闻",
         "Physics World（关键词过滤）",
@@ -303,14 +334,14 @@
           "title": "Detector that misses almost half its photons is all it takes to prove quantum spookiness",
           "url": "https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html",
           "source": "Phys.org 物理新闻",
-          "score": 62.3,
+          "score": 62.0,
           "published_at": "2026-12-23T16:00:06+00:00"
         },
         {
           "title": "The single-photon challenge: an integrated approach to verifying quantum emitters",
           "url": "https://physicsworld.com/a/the-single-photon-challenge-an-integrated-approach-to-verifying-quantum-emitters/",
           "source": "Physics World（关键词过滤）",
-          "score": 48.8,
+          "score": 48.5,
           "published_at": "2026-11-26T15:21:09+00:00"
         },
         {
@@ -328,8 +359,8 @@
           "published_at": "2026-03-25T12:31:36+00:00"
         }
       ],
-      "trend": "down",
-      "trendPct": -15.7,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "digest": null,
       "digestTitle": null
@@ -341,7 +372,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2026-12-24T17:17:09.401722+00:00",
+      "latestAt": "2026-12-25T02:35:48.688717+00:00",
       "sources": [
         "Physics World（关键词过滤）",
         "YouTube·Photonics Media"
@@ -358,42 +389,8 @@
           "title": "BioPhotonics Multiphoton Microscopy Summit 2026",
           "url": "https://www.youtube.com/watch?v=3BYAG4VLJcs",
           "source": "YouTube·Photonics Media",
-          "score": 27.5,
+          "score": 27.3,
           "published_at": "2026-12-08T10:00:03+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "3dada68387f5",
-      "title": "From quantum cascade lasers to flat optics: a conversation with Federico Capasso",
-      "status": "关注中",
-      "heat": 0.0,
-      "sourceCount": 2,
-      "signalCount": 0,
-      "latestAt": "2026-12-24T17:17:09.401722+00:00",
-      "sources": [
-        "YouTube·Photonics Media",
-        "YouTube·SPIETV"
-      ],
-      "links": [
-        {
-          "title": "From quantum cascade lasers to flat optics: a conversation with Federico Capasso",
-          "url": "https://www.youtube.com/watch?v=Ziro_28qwxc",
-          "source": "YouTube·SPIETV",
-          "score": 52.2,
-          "published_at": "2026-12-17T23:41:30+00:00"
-        },
-        {
-          "title": "Semiconductor Lasers Advance Quantum, Several Startups Emerging From Stealth",
-          "url": "https://www.youtube.com/watch?v=x8UYSJO129c",
-          "source": "YouTube·Photonics Media",
-          "score": 51.8,
-          "published_at": "2026-12-17T10:00:25+00:00"
         }
       ],
       "trend": "new",

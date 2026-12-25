@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T17:17:09.401722+00:00",
+  "generatedAt": "2026-12-25T02:35:48.688717+00:00",
   "count": 1,
   "items": [
     {
@@ -19,13 +19,13 @@
         "tiny"
       ],
       "source_count": 2,
-      "signal_count": 1,
+      "signal_count": 0,
       "sources": [
         "MIT News 物理",
         "Phys.org 物理新闻"
       ],
-      "score": 21.0,
-      "latest_at": "2026-12-24T17:17:09.401722+00:00",
+      "score": 0.0,
+      "latest_at": "2026-12-25T02:35:48.688717+00:00",
       "representative": {
         "title": "A tiny superconducting sandwich could help computers use less energy",
         "url": "https://news.mit.edu/2026/tiny-superconducting-sandwich-could-help-computers-use-less-energy-1120",
@@ -50,7 +50,7 @@
           "title": "A phase of matter discovered more than a century ago could help make computers more energy efficient",
           "url": "https://phys.org/news/2026-12-phase-century-energy-efficient.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.0,
+          "score": 35.8,
           "published_at": "2026-12-22T22:00:06+00:00"
         }
       ],
@@ -58,14 +58,14 @@
         "computers",
         "energy",
         "more",
-        "matter",
-        "discovered"
+        "tiny",
+        "superconducting"
       ],
       "rank": 1,
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "down",
+      "trendPct": -100.0,
       "badges": [],
-      "heat": 21.0,
+      "heat": 0.0,
       "status": "关注中"
     }
   ]
