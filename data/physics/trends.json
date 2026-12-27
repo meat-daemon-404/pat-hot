@@ -1,48 +1,42 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T01:31:19.633379+00:00",
-  "weekStart": "2026-12-21",
+  "generatedAt": "2026-12-27T16:59:54.711058+00:00",
+  "weekStart": "2026-12-22",
   "windowDays": 7,
-  "windowStart": "2026-12-21",
-  "windowEnd": "2026-12-27",
-  "prevStart": "2026-12-14",
-  "prevEnd": "2026-12-20",
+  "windowStart": "2026-12-22",
+  "windowEnd": "2026-12-28",
+  "prevStart": "2026-12-15",
+  "prevEnd": "2026-12-21",
   "categoryDelta": [
     {
-      "category": "科研进展",
-      "thisWeek": 1468.1,
-      "lastWeek": 2861.5,
-      "deltaPct": -48.7
+      "category": "其他",
+      "thisWeek": 1131.1,
+      "lastWeek": 1820.5,
+      "deltaPct": -37.9
     },
     {
-      "category": "其他",
-      "thisWeek": 1191.9,
-      "lastWeek": 1666.4,
-      "deltaPct": -28.5
+      "category": "科研进展",
+      "thisWeek": 1068.2,
+      "lastWeek": 2872.4,
+      "deltaPct": -62.8
     },
     {
       "category": "凝聚态物理",
       "thisWeek": 477.1,
-      "lastWeek": 1018.7,
-      "deltaPct": -53.2
+      "lastWeek": 900.0,
+      "deltaPct": -47.0
     },
     {
       "category": "量子信息与计算",
-      "thisWeek": 340.8,
-      "lastWeek": 240.4,
-      "deltaPct": 41.8
+      "thisWeek": 169.3,
+      "lastWeek": 411.9,
+      "deltaPct": -58.9
     },
     {
       "category": "高能与粒子物理",
       "thisWeek": 51.2,
       "lastWeek": 180.8,
       "deltaPct": -71.7
-    },
-    {
-      "category": "统计物理与软物质",
-      "thisWeek": 50.7,
-      "lastWeek": 54.1,
-      "deltaPct": -6.3
     },
     {
       "category": "等离子体",
@@ -55,6 +49,12 @@
       "thisWeek": 0,
       "lastWeek": 37.4,
       "deltaPct": -100.0
+    },
+    {
+      "category": "统计物理与软物质",
+      "thisWeek": 0,
+      "lastWeek": 104.8,
+      "deltaPct": -100.0
     }
   ],
   "newTopics": [
@@ -65,21 +65,9 @@
       "days": 1
     },
     {
-      "topic_id": "98ccae11f052",
-      "title": "Electron energy transport at the inflow edge of the electron diffusion region in three-dimensional magnetic reconnection",
-      "score": 123.8,
-      "days": 1
-    },
-    {
       "topic_id": "0deb9dc0deb3",
       "title": "Anomalous mass renormalization in two-dimensional electron systems on ultra-wide bandgap semiconductor β-Ga2O3",
       "score": 123.8,
-      "days": 1
-    },
-    {
-      "topic_id": "289b313e2c07",
-      "title": "Differentiable free-energy surface as a variational approach to directly observing rare events using generative deep learning models",
-      "score": 114.2,
       "days": 1
     },
     {
@@ -101,20 +89,32 @@
       "days": 1
     },
     {
-      "topic_id": "374c28881fff",
-      "title": "Noise-resilient quantum metrology with quantum computing",
+      "topic_id": "4cf311bcc0ab",
+      "title": "A hybrid quantum-classical method based on a higher-order Ising model for finding lattice configurations without axis-aligned squares or cubes",
       "score": 60.4,
       "days": 1
     },
     {
-      "topic_id": "3a44244105fb",
-      "title": "AI helps design new materials that work in the real world",
+      "topic_id": "c3985b8018a9",
+      "title": "Generating and manipulating multipoles in a magnetic Van der Waals heterointerface",
       "score": 60.4,
       "days": 1
     },
     {
-      "topic_id": "895b584ca7f7",
-      "title": "Dynamical magnetotropic susceptibility as a new probe of Kitaev materials and beyond",
+      "topic_id": "0924bef8d359",
+      "title": "Inverse design of optical neural networks with gate-based quantum computers",
+      "score": 60.4,
+      "days": 1
+    },
+    {
+      "topic_id": "18031077159c",
+      "title": "Prethermal Floquet dynamics of Ising magnets with drift-corrected tensor networks",
+      "score": 60.4,
+      "days": 1
+    },
+    {
+      "topic_id": "66b1125078d4",
+      "title": "Exact transfer fidelity laws for well-formed quantum states under iid noise",
       "score": 60.4,
       "days": 1
     }

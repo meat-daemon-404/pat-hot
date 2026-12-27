@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T01:31:19.633379+00:00",
-  "weekStart": "2026-12-21",
+  "generatedAt": "2026-12-27T16:59:54.711058+00:00",
+  "weekStart": "2026-12-22",
   "windowDays": 7,
-  "windowStart": "2026-12-21",
-  "windowEnd": "2026-12-27",
-  "prevStart": "2026-12-14",
-  "prevEnd": "2026-12-20",
+  "windowStart": "2026-12-22",
+  "windowEnd": "2026-12-28",
+  "prevStart": "2026-12-15",
+  "prevEnd": "2026-12-21",
   "categoryDelta": [
     {
       "category": "深空探测",
-      "thisWeek": 1887.4,
-      "lastWeek": 1310.9,
-      "deltaPct": 44.0
+      "thisWeek": 1641.1,
+      "lastWeek": 1391.8,
+      "deltaPct": 17.9
     },
     {
       "category": "其他",
-      "thisWeek": 1071.2,
-      "lastWeek": 1652.4,
-      "deltaPct": -35.2
+      "thisWeek": 1107.2,
+      "lastWeek": 1626.3,
+      "deltaPct": -31.9
     },
     {
       "category": "科研进展",
-      "thisWeek": 953.7,
-      "lastWeek": 2093.4,
-      "deltaPct": -54.4
+      "thisWeek": 957.0,
+      "lastWeek": 1710.0,
+      "deltaPct": -44.0
     },
     {
       "category": "恒星与星际介质",
       "thisWeek": 575.3,
-      "lastWeek": 975.6,
-      "deltaPct": -41.0
+      "lastWeek": 782.4,
+      "deltaPct": -26.5
     },
     {
       "category": "星系与宇宙学",
-      "thisWeek": 501.4,
-      "lastWeek": 229.2,
-      "deltaPct": 118.8
+      "thisWeek": 450.5,
+      "lastWeek": 280.1,
+      "deltaPct": 60.8
     },
     {
       "category": "太阳与空间物理",
-      "thisWeek": 274.6,
-      "lastWeek": 303.1,
-      "deltaPct": -9.4
+      "thisWeek": 173.4,
+      "lastWeek": 404.3,
+      "deltaPct": -57.1
     },
     {
       "category": "引力波",
@@ -52,9 +52,9 @@
     },
     {
       "category": "系外行星",
-      "thisWeek": 60.8,
-      "lastWeek": 225.5,
-      "deltaPct": -73.0
+      "thisWeek": 0,
+      "lastWeek": 286.3,
+      "deltaPct": -100.0
     }
   ],
   "newTopics": [
@@ -68,12 +68,6 @@
       "topic_id": "5035558b5d62",
       "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
       "score": 272.3,
-      "days": 1
-    },
-    {
-      "topic_id": "32c89a80fdd4",
-      "title": "Future moon bases could look like ancient pyramids",
-      "score": 186.9,
       "days": 1
     },
     {
@@ -116,6 +110,12 @@
       "topic_id": "3b8ac53f5c19",
       "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
       "score": 114.2,
+      "days": 1
+    },
+    {
+      "topic_id": "ac630176655a",
+      "title": "Space Out in the Large Magellanic Cloud",
+      "score": 108.0,
       "days": 1
     }
   ],
