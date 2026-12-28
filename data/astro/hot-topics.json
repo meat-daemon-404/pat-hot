@@ -1,95 +1,158 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T16:59:54.711058+00:00",
+  "generatedAt": "2026-12-28T02:10:21.200779+00:00",
   "count": 10,
   "items": [
     {
       "terms": [
         "acid",
-        "arrival",
         "back",
         "bold",
         "bring",
         "clouds",
-        "coronagraph",
+        "details",
         "earth",
         "funded",
-        "glare",
-        "goal",
+        "hints",
+        "interior",
+        "jupiter",
         "just",
-        "millionfold",
-        "minutes",
-        "more",
-        "nailed",
         "nasa",
         "plan",
-        "quartet",
-        "roman",
+        "planets",
+        "polar",
+        "saturn",
         "scoop",
-        "solar",
-        "stellar",
-        "storm",
-        "sun-watching",
-        "suppressing",
-        "than",
         "them",
-        "venus"
+        "venus",
+        "weather"
       ],
       "source_count": 2,
       "signal_count": 1,
       "sources": [
-        "Phys.org 太空新闻",
+        "MIT News 太空探索",
         "Universe Today"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-27T16:59:54.711058+00:00",
+      "latest_at": "2026-12-28T02:10:21.200779+00:00",
       "representative": {
-        "title": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
-        "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
-        "source": "Phys.org 太空新闻",
-        "published_at": "2026-12-23T15:20:05+00:00",
-        "score": 60.0,
-        "summary": "The Coronagraph Instrument on NASA's Nancy Grace Roman Space Telescope has passed a key milestone. The instrument, which suppresses the light from distant stars to reveal faint planets around them, blocked the light from a star by a factor ",
+        "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
+        "url": "https://news.mit.edu/2026/polar-weather-jupiter-saturn-hints-planets-interior-details-0119",
+        "source": "MIT News 太空探索",
+        "published_at": "2026-01-19T20:00:00+00:00",
+        "score": 41.2,
+        "summary": "New research may explain the striking differences between the two planets’ polar vortex patterns.",
         "zh_full": null
       },
       "folded_count": 1,
-      "title": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
-      "id": "8930caa70be1",
+      "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
+      "id": "d94cfa06b7ba",
       "links": [
         {
-          "title": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
-          "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
-          "source": "Phys.org 太空新闻",
-          "score": 60.0,
-          "published_at": "2026-12-23T15:20:05+00:00"
-        },
-        {
-          "title": "NASA’s New Sun-Watching Quartet Just Nailed a Solar Storm Arrival Time to Within 30 Minutes",
-          "url": "https://www.universetoday.com/articles/nasas-new-sun-watching-quartet-just-nailed-a-solar-storm-arrival-time-to-within-30-minutes",
-          "source": "Universe Today",
-          "score": 57.2,
-          "published_at": "2026-12-19T12:41:52+00:00"
+          "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
+          "url": "https://news.mit.edu/2026/polar-weather-jupiter-saturn-hints-planets-interior-details-0119",
+          "source": "MIT News 太空探索",
+          "score": 41.2,
+          "published_at": "2026-01-19T20:00:00+00:00"
         },
         {
           "title": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth",
           "url": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
           "source": "Universe Today",
-          "score": 37.5,
+          "score": 36.5,
           "published_at": "2026-12-27T13:11:16+00:00"
         }
       ],
       "top_terms": [
         "nasa",
         "just",
-        "roman",
-        "coronagraph",
-        "goal"
+        "funded",
+        "bold",
+        "plan"
       ],
       "rank": 1,
       "trend": "new",
       "trendPct": null,
       "badges": [],
       "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "already",
+        "bang",
+        "billion",
+        "confirmed",
+        "forming",
+        "gaia",
+        "galaxies",
+        "galaxy",
+        "intensely",
+        "less",
+        "massive",
+        "star-forming",
+        "stars",
+        "stopped",
+        "than",
+        "two-billion-star",
+        "universe",
+        "unveils"
+      ],
+      "source_count": 2,
+      "signal_count": 0,
+      "sources": [
+        "ESA 空间科学",
+        "Phys.org 太空新闻"
+      ],
+      "score": 0.0,
+      "latest_at": "2026-12-28T02:10:21.200779+00:00",
+      "representative": {
+        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "source": "ESA 空间科学",
+        "published_at": "2026-12-02T09:00:00+00:00",
+        "score": 45.5,
+        "summary": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ bl",
+        "zh_full": null
+      },
+      "folded_count": 1,
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "id": "8a58da613d70",
+      "links": [
+        {
+          "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+          "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+          "source": "Phys.org 太空新闻",
+          "score": 61.0,
+          "published_at": "2026-12-25T14:30:01+00:00"
+        },
+        {
+          "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
+          "url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html",
+          "source": "Phys.org 太空新闻",
+          "score": 59.6,
+          "published_at": "2026-12-23T13:00:01+00:00"
+        },
+        {
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+          "source": "ESA 空间科学",
+          "score": 45.5,
+          "published_at": "2026-12-02T09:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "billion",
+        "star",
+        "forming",
+        "galaxies",
+        "intensely"
+      ],
+      "rank": 2,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 0.0,
       "status": "关注中"
     },
     {
@@ -120,13 +183,13 @@
         "Phys.org 太空新闻"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-27T16:59:54.711058+00:00",
+      "latest_at": "2026-12-28T02:10:21.200779+00:00",
       "representative": {
         "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
         "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
         "source": "NASA 快讯",
         "published_at": "2026-12-24T10:00:00+00:00",
-        "score": 63.8,
+        "score": 63.6,
         "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
         "zh_full": null
       },
@@ -138,14 +201,14 @@
           "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
           "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
           "source": "NASA 快讯",
-          "score": 63.8,
+          "score": 63.6,
           "published_at": "2026-12-24T10:00:00+00:00"
         },
         {
           "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
           "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
           "source": "Phys.org 太空新闻",
-          "score": 38.4,
+          "score": 38.2,
           "published_at": "2026-12-24T15:47:12+00:00"
         },
         {
@@ -163,7 +226,7 @@
         "spots",
         "star"
       ],
-      "rank": 2,
+      "rank": 3,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -194,13 +257,13 @@
         "Universe Today"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-27T16:59:54.711058+00:00",
+      "latest_at": "2026-12-28T02:10:21.200779+00:00",
       "representative": {
         "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
         "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
         "source": "Universe Today",
         "published_at": "2026-12-22T00:33:48+00:00",
-        "score": 57.4,
+        "score": 57.1,
         "summary": "A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the properties of dark matter to early galaxy formation and to observables of cosmic reionizat",
         "zh_full": null
       },
@@ -212,14 +275,14 @@
           "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
           "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
           "source": "Universe Today",
-          "score": 57.4,
+          "score": 57.1,
           "published_at": "2026-12-22T00:33:48+00:00"
         },
         {
           "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
           "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
           "source": "Phys.org 太空新闻",
-          "score": 35.5,
+          "score": 35.3,
           "published_at": "2026-12-24T15:40:01+00:00"
         }
       ],
@@ -230,7 +293,7 @@
         "baryon",
         "number"
       ],
-      "rank": 3,
+      "rank": 4,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -259,13 +322,13 @@
         "Phys.org 太空新闻"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-27T16:59:54.711058+00:00",
+      "latest_at": "2026-12-28T02:10:21.200779+00:00",
       "representative": {
         "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
         "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
         "source": "NASA 快讯",
         "published_at": "2026-12-23T17:00:09+00:00",
-        "score": 58.5,
+        "score": 58.2,
         "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laborator",
         "zh_full": null
       },
@@ -277,14 +340,14 @@
           "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
           "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
           "source": "Phys.org 太空新闻",
-          "score": 58.6,
+          "score": 58.3,
           "published_at": "2026-12-23T20:20:08+00:00"
         },
         {
           "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
           "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
           "source": "NASA 快讯",
-          "score": 58.5,
+          "score": 58.2,
           "published_at": "2026-12-23T17:00:09+00:00"
         }
       ],
@@ -295,7 +358,7 @@
         "lunar",
         "take"
       ],
-      "rank": 4,
+      "rank": 5,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -327,13 +390,13 @@
         "Phys.org 太空新闻"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-27T16:59:54.711058+00:00",
+      "latest_at": "2026-12-28T02:10:21.200779+00:00",
       "representative": {
         "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
         "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
         "source": "NASA 快讯",
         "published_at": "2026-12-23T22:42:08+00:00",
-        "score": 60.2,
+        "score": 59.9,
         "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, an",
         "zh_full": null
       },
@@ -345,21 +408,21 @@
           "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
           "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
           "source": "NASA 快讯",
-          "score": 60.2,
+          "score": 59.9,
           "published_at": "2026-12-23T22:42:08+00:00"
         },
         {
           "title": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
           "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
           "source": "Phys.org 太空新闻",
-          "score": 60.0,
+          "score": 59.8,
           "published_at": "2026-12-23T18:30:01+00:00"
         },
         {
           "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
           "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
           "source": "NASA 快讯",
-          "score": 60.0,
+          "score": 59.7,
           "published_at": "2026-12-23T16:02:41+00:00"
         }
       ],
@@ -370,7 +433,7 @@
         "nasa",
         "longest"
       ],
-      "rank": 5,
+      "rank": 6,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -396,7 +459,7 @@
         "Phys.org 太空新闻"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-27T16:59:54.711058+00:00",
+      "latest_at": "2026-12-28T02:10:21.200779+00:00",
       "representative": {
         "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
         "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
@@ -421,7 +484,7 @@
           "title": "How to watch the last supermoon of the year",
           "url": "https://phys.org/news/2026-12-supermoon-year.html",
           "source": "Phys.org 太空新闻",
-          "score": 35.1,
+          "score": 34.9,
           "published_at": "2026-12-23T16:58:11+00:00"
         }
       ],
@@ -432,7 +495,7 @@
         "gaia",
         "releases"
       ],
-      "rank": 6,
+      "rank": 7,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -473,7 +536,7 @@
         "Universe Today"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-27T16:59:54.711058+00:00",
+      "latest_at": "2026-12-28T02:10:21.200779+00:00",
       "representative": {
         "title": "Supporting mission-driven space innovation, for Earth and beyond",
         "url": "https://news.mit.edu/2025/supporting-mission-driven-space-innovation-aurelia-institute-0710",
@@ -491,21 +554,21 @@
           "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
           "url": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
           "source": "Phys.org 太空新闻",
-          "score": 38.7,
+          "score": 38.6,
           "published_at": "2026-12-23T06:07:50+00:00"
         },
         {
           "title": "SpaceX catches Starship booster, setting stage for a rocket milestone",
           "url": "https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html",
           "source": "Phys.org 太空新闻",
-          "score": 38.6,
+          "score": 38.4,
           "published_at": "2026-12-22T21:20:01+00:00"
         },
         {
           "title": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
           "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
           "source": "Universe Today",
-          "score": 38.6,
+          "score": 38.4,
           "published_at": "2026-12-22T21:30:00+00:00"
         },
         {
@@ -523,7 +586,7 @@
         "double",
         "catch"
       ],
-      "rank": 7,
+      "rank": 8,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -549,7 +612,7 @@
         "Phys.org 太空新闻"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-27T16:59:54.711058+00:00",
+      "latest_at": "2026-12-28T02:10:21.200779+00:00",
       "representative": {
         "title": "Fueling a return journey from Mars",
         "url": "https://news.mit.edu/2026/fueling-return-journey-from-mars-lanie-mckinney-0918",
@@ -567,7 +630,7 @@
           "title": "Cosmic dust's journey from near the sun to interstellar space",
           "url": "https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html",
           "source": "Phys.org 太空新闻",
-          "score": 58.1,
+          "score": 57.8,
           "published_at": "2026-12-23T02:20:01+00:00"
         },
         {
@@ -585,7 +648,7 @@
         "near",
         "sun"
       ],
-      "rank": 8,
+      "rank": 9,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -619,7 +682,7 @@
         "Phys.org 太空新闻"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-27T16:59:54.711058+00:00",
+      "latest_at": "2026-12-28T02:10:21.200779+00:00",
       "representative": {
         "title": "Gravitational wave detectors can now ‘autotune’ their signals",
         "url": "https://ligo.org/gravitational-wave-detectors-can-now-autotune-their-signals/",
@@ -637,7 +700,7 @@
           "title": "Gravitational wave simulations can now start with chosen energy and angular momentum",
           "url": "https://phys.org/news/2026-12-gravitational-simulations-chosen-energy-angular.html",
           "source": "Phys.org 太空新闻",
-          "score": 59.5,
+          "score": 59.3,
           "published_at": "2026-12-22T23:20:02+00:00"
         },
         {
@@ -662,105 +725,12 @@
         "simulations",
         "start"
       ],
-      "rank": 9,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 0.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "astronomers",
-        "black",
-        "black hole",
-        "candidates",
-        "discovered",
-        "distinct",
-        "early",
-        "evolution",
-        "formation",
-        "hole",
-        "hundreds",
-        "measure",
-        "mergers",
-        "nature",
-        "pair",
-        "radio-loud",
-        "sheds",
-        "smallest",
-        "spin",
-        "stellar",
-        "supermassive",
-        "thing",
-        "universe",
-        "wobbling"
-      ],
-      "source_count": 4,
-      "signal_count": 0,
-      "sources": [
-        "LIGO",
-        "MIT News 太空探索",
-        "New Scientist 太空",
-        "Phys.org 太空新闻"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-27T16:59:54.711058+00:00",
-      "representative": {
-        "title": "Using wobbling stellar material, astronomers measure the spin of a supermassive black hole for the first time",
-        "url": "https://news.mit.edu/2024/using-wobbling-stellar-material-astronomers-measure-supermassive-black-hole-spin-0522",
-        "source": "MIT News 太空探索",
-        "published_at": "2024-05-22T15:00:00+00:00",
-        "score": 50.8,
-        "summary": "The results offer a new way to probe supermassive black holes and their evolution across the universe.",
-        "zh_full": null
-      },
-      "folded_count": 3,
-      "title": "Using wobbling stellar material, astronomers measure the spin of a supermassive black hole for the first time",
-      "id": "1af3e7c035e9",
-      "links": [
-        {
-          "title": "Hundreds of radio-loud supermassive black hole candidates discovered in the early universe",
-          "url": "https://phys.org/news/2026-12-hundreds-radio-loud-supermassive-black.html",
-          "source": "Phys.org 太空新闻",
-          "score": 67.5,
-          "published_at": "2026-12-22T18:20:06+00:00"
-        },
-        {
-          "title": "The smallest thing in the universe could be a black hole",
-          "url": "https://www.newscientist.com/article/2604035-the-smallest-thing-in-the-universe-could-be-a-black-hole/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist 太空",
-          "score": 62.6,
-          "published_at": "2026-12-15T09:00:00+00:00"
-        },
-        {
-          "title": "Using wobbling stellar material, astronomers measure the spin of a supermassive black hole for the first time",
-          "url": "https://news.mit.edu/2024/using-wobbling-stellar-material-astronomers-measure-supermassive-black-hole-spin-0522",
-          "source": "MIT News 太空探索",
-          "score": 50.8,
-          "published_at": "2024-05-22T15:00:00+00:00"
-        },
-        {
-          "title": "Pair of distinct black hole mergers sheds new light on nature of their formation and evolution",
-          "url": "https://ligo.org/pair-of-distinct-black-hole-mergers-sheds-new-light-on-nature-of-their-formation-and-evolution/",
-          "source": "LIGO",
-          "score": 50.8,
-          "published_at": "2025-10-28T15:01:12+00:00"
-        }
-      ],
-      "top_terms": [
-        "black",
-        "hole",
-        "supermassive",
-        "universe",
-        "hundreds"
-      ],
       "rank": 10,
       "trend": "new",
       "trendPct": null,
       "badges": [],
       "heat": 0.0,
-      "status": "发酵中"
+      "status": "关注中"
     }
   ]
 }
