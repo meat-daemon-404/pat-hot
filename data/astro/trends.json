@@ -1,48 +1,48 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T02:10:21.200779+00:00",
-  "weekStart": "2026-12-22",
+  "generatedAt": "2026-12-28T20:51:30.553096+00:00",
+  "weekStart": "2026-12-23",
   "windowDays": 7,
-  "windowStart": "2026-12-22",
-  "windowEnd": "2026-12-28",
-  "prevStart": "2026-12-15",
-  "prevEnd": "2026-12-21",
+  "windowStart": "2026-12-23",
+  "windowEnd": "2026-12-29",
+  "prevStart": "2026-12-16",
+  "prevEnd": "2026-12-22",
   "categoryDelta": [
     {
       "category": "深空探测",
-      "thisWeek": 1640.8,
-      "lastWeek": 1391.8,
-      "deltaPct": 17.9
+      "thisWeek": 1365.9,
+      "lastWeek": 1685.7,
+      "deltaPct": -19.0
     },
     {
       "category": "其他",
-      "thisWeek": 1105.3,
-      "lastWeek": 1626.3,
-      "deltaPct": -32.0
+      "thisWeek": 921.9,
+      "lastWeek": 1703.6,
+      "deltaPct": -45.9
     },
     {
       "category": "科研进展",
-      "thisWeek": 956.7,
-      "lastWeek": 1710.0,
-      "deltaPct": -44.1
+      "thisWeek": 673.3,
+      "lastWeek": 1876.6,
+      "deltaPct": -64.1
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 575.3,
-      "lastWeek": 782.4,
-      "deltaPct": -26.5
+      "thisWeek": 593.5,
+      "lastWeek": 820.1,
+      "deltaPct": -27.6
     },
     {
       "category": "星系与宇宙学",
-      "thisWeek": 450.5,
-      "lastWeek": 280.1,
-      "deltaPct": 60.8
+      "thisWeek": 272.2,
+      "lastWeek": 401.3,
+      "deltaPct": -32.2
     },
     {
       "category": "太阳与空间物理",
-      "thisWeek": 224.8,
-      "lastWeek": 404.3,
-      "deltaPct": -44.4
+      "thisWeek": 178.0,
+      "lastWeek": 451.7,
+      "deltaPct": -60.6
     },
     {
       "category": "引力波",
@@ -65,21 +65,9 @@
       "days": 1
     },
     {
-      "topic_id": "5035558b5d62",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "score": 272.3,
-      "days": 1
-    },
-    {
       "topic_id": "707fc4015e9b",
       "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
       "score": 185.4,
-      "days": 1
-    },
-    {
-      "topic_id": "29383e720b63",
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "score": 143.5,
       "days": 1
     },
     {
@@ -87,6 +75,12 @@
       "title": "Lincoln Laboratory laser communications terminal launches on historic Artemis II moon mission",
       "score": 143.5,
       "days": 1
+    },
+    {
+      "topic_id": "62759fee358e",
+      "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
+      "score": 121.8,
+      "days": 2
     },
     {
       "topic_id": "b55c0553f846",
@@ -101,21 +95,27 @@
       "days": 1
     },
     {
-      "topic_id": "8edbe57dbe9e",
-      "title": "Samples suggest that meteorite IM1 was part of an interstellar object",
-      "score": 114.5,
-      "days": 2
-    },
-    {
       "topic_id": "3b8ac53f5c19",
       "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
       "score": 114.2,
       "days": 1
     },
     {
-      "topic_id": "ac630176655a",
-      "title": "Space Out in the Large Magellanic Cloud",
-      "score": 108.0,
+      "topic_id": "87b36420c81e",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "score": 104.9,
+      "days": 1
+    },
+    {
+      "topic_id": "3a2bdae4e7c2",
+      "title": "The Sky Today on Thursday, December 24: Ganymede and Io race across Jupiter",
+      "score": 72.4,
+      "days": 1
+    },
+    {
+      "topic_id": "1af3e7c035e9",
+      "title": "Using wobbling stellar material, astronomers measure the spin of a supermassive black hole for the first time",
+      "score": 69.9,
       "days": 1
     }
   ],

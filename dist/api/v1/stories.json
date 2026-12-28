@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T02:10:21.200779+00:00",
+  "generatedAt": "2026-12-28T20:51:30.553096+00:00",
   "count": 10,
   "items": [
     {
@@ -10,7 +10,7 @@
       "heat": 34.5,
       "sourceCount": 1,
       "signalCount": 3,
-      "latestAt": "2026-12-28T02:10:21.200779+00:00",
+      "latestAt": "2026-12-28T20:51:30.553096+00:00",
       "sources": [
         "C114中国通信网_通信财经"
       ],
@@ -50,7 +50,7 @@
       "heat": 34.5,
       "sourceCount": 1,
       "signalCount": 3,
-      "latestAt": "2026-12-28T02:10:21.200779+00:00",
+      "latestAt": "2026-12-28T20:51:30.553096+00:00",
       "sources": [
         "Laser Focus World"
       ],
@@ -84,44 +84,45 @@
       "digestTitle": null
     },
     {
-      "id": "1db746bf4cb9",
-      "title": "河北通信管理局党组传达学习中央经济工作会议精神",
+      "id": "6ef1f3f721f2",
+      "title": "工业和信息化部召开新一代通信网建设推进会",
       "status": "关注中",
       "heat": 34.5,
       "sourceCount": 1,
       "signalCount": 3,
-      "latestAt": "2026-12-28T02:10:21.200779+00:00",
+      "latestAt": "2026-12-28T20:51:30.553096+00:00",
       "sources": [
         "工信部要闻"
       ],
       "links": [
         {
-          "title": "河北通信管理局党组传达学习中央经济工作会议精神",
-          "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_7ff83617e5774d12bd114a2e8ad64a37.html",
+          "title": "工业和信息化部召开新一代通信网建设推进会",
+          "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_d0d8728ee2f14cc6bf0cebdcc30eb1a7.html",
           "source": "工信部要闻",
-          "score": 53.8,
+          "score": 55.3,
           "published_at": null
         },
         {
-          "title": "天津通信管理局传达学习中央经济工作会议精神",
-          "url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_3d58608222164b90b0c08d625a74d294.html",
+          "title": "全国工业和信息化人才工作会议在京召开",
+          "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_4a42f60902af42b9ba278234217424a4.html",
           "source": "工信部要闻",
-          "score": 53.8,
+          "score": 33.2,
           "published_at": null
         },
         {
-          "title": "工业和信息化部党组传达学习中央经济工作会议精神",
-          "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_bbedf3069e654b9ca9d6c62811ccbb9a.html",
+          "title": "全国工业和信息化工作会议在京召开",
+          "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html",
           "source": "工信部要闻",
-          "score": 32.3,
+          "score": 33.2,
           "published_at": null
         }
       ],
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
       "digest": null,
-      "digestTitle": null
+      "digestTitle": null,
+      "llmScore": 58.5
     },
     {
       "id": "6694076d8967",
@@ -130,7 +131,7 @@
       "heat": 21.2,
       "sourceCount": 3,
       "signalCount": 3,
-      "latestAt": "2026-12-28T02:10:21.200779+00:00",
+      "latestAt": "2026-12-28T20:51:30.553096+00:00",
       "sources": [
         "Laser Focus World",
         "YouTube·Photonics Media",
@@ -162,7 +163,7 @@
           "title": "A Photonics Wish List Just in Time for the Holidays",
           "url": "https://www.youtube.com/watch?v=bFFAe5U4Br8",
           "source": "YouTube·Photonics Media",
-          "score": 54.9,
+          "score": 54.4,
           "published_at": "2026-12-22T19:09:02+00:00"
         },
         {
@@ -176,8 +177,44 @@
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
-      "digest": null,
-      "digestTitle": null
+      "digest": "2026年12月，光子学领域多项技术取得进展：一套探测系统实现从零到9000多个单光子的计数，为高灵敏度光学测量提供新工具；一种光纤激光器配置在太阳能电池板回收中展现出简化工艺的潜力；一种光伏器件提升了水下数据传输能力。此外，一种“光束合成器”光子集成电路在天文观测中被证明有效，手性在光源产生中的应用也显示出前景。这些成果分别由相关研究团队在11月至12月期间公布，尚处于实验或验证阶段，未投入实际应用。",
+      "digestTitle": null,
+      "llmScore": 23.5
+    },
+    {
+      "id": "5c4346bc32b6",
+      "title": "Researchers propose a new method for detecting quantum coherence",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-28T20:51:30.553096+00:00",
+      "sources": [
+        "Phys.org 物理新闻",
+        "YouTube·Thorlabs"
+      ],
+      "links": [
+        {
+          "title": "Researchers propose a new method for detecting quantum coherence",
+          "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
+          "source": "Phys.org 物理新闻",
+          "score": 56.5,
+          "published_at": "2026-12-28T15:40:01+00:00"
+        },
+        {
+          "title": "Optical Coherence Tomography (OCT) | Inside Thorlabs",
+          "url": "https://www.youtube.com/watch?v=2v2H2Emt0RM",
+          "source": "YouTube·Thorlabs",
+          "score": 22.0,
+          "published_at": "2026-09-22T13:00:21+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": "研究人员提出一种检测量子相干性的新方法，该方法利用光学相干断层扫描技术，能够更有效地验证量子系统是否真正处于叠加态。该技术有望提升量子计算机和传感器的可靠性，但尚需实验验证。",
+      "digestTitle": "新型量子相干检测方法提出",
+      "llmScore": 63.5
     },
     {
       "id": "c20a3b3e4e88",
@@ -186,7 +223,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-28T02:10:21.200779+00:00",
+      "latestAt": "2026-12-28T20:51:30.553096+00:00",
       "sources": [
         "C114中国通信网_通信财经",
         "COEMA 中国光电子行业协会"
@@ -210,8 +247,8 @@
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
-      "digest": null,
-      "digestTitle": null
+      "digest": "频准激光于8月26日披露上市后的首份半年度报告，2026年上半年实现营业收入2.56亿元，同比增长42.13%；归母净利润8833.57万元，同比增长24.58%。该公司于本月18日刚刚上市。",
+      "digestTitle": "频准激光上市后首份半年报：营收2.56亿元增42%"
     },
     {
       "id": "d50be14fe7d9",
@@ -220,7 +257,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-28T02:10:21.200779+00:00",
+      "latestAt": "2026-12-28T20:51:30.553096+00:00",
       "sources": [
         "C114中国通信网_通信财经",
         "CIOE 中国光博会"
@@ -230,7 +267,7 @@
           "title": "行业资讯 | Yole预测：2031年全球硅光模块市场将达2100亿美元",
           "url": "https://cioe.cn/news/3087_info.html",
           "source": "CIOE 中国光博会",
-          "score": 60.5,
+          "score": 60.0,
           "published_at": "2026-12-14"
         },
         {
@@ -244,8 +281,9 @@
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
-      "digest": null,
-      "digestTitle": null
+      "digest": "Yole预测，到2031年全球硅光模块市场规模将达2100亿美元。这一增长源于AI集群规模扩大，芯片间跨节点数据传输量指数级上升，传统铜线互连在带宽和功耗上逼近物理极限，行业技术路线正从电互连转向光互连。超大规模数据中心建设AI集群的速度已超出此前预期。",
+      "digestTitle": "硅光模块市场预计2031年达2100亿美元",
+      "llmScore": 72.0
     },
     {
       "id": "2103eb955913",
@@ -254,7 +292,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-28T02:10:21.200779+00:00",
+      "latestAt": "2026-12-28T20:51:30.553096+00:00",
       "sources": [
         "C114中国通信网_IT资讯",
         "OFweek 光电频道"
@@ -264,7 +302,7 @@
           "title": "舜宇看好的这家光学企业，今日正式登陆科创板",
           "url": "https://optics.ofweek.com/2026-12/ART-8100-2500-30718544.html",
           "source": "OFweek 光电频道",
-          "score": 55.5,
+          "score": 55.3,
           "published_at": "2026-12"
         },
         {
@@ -278,8 +316,8 @@
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
-      "digest": null,
-      "digestTitle": null
+      "digest": "宇树科技正式登陆科创板，中国移动已投资该公司。此前，舜宇光学也看好并投资了这家企业。此次上市旨在推动公司发展，具体融资规模尚未披露。",
+      "digestTitle": "宇树科技登陆科创板，中国移动已投资"
     },
     {
       "id": "b08aedfe1715",
@@ -288,7 +326,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-28T02:10:21.200779+00:00",
+      "latestAt": "2026-12-28T20:51:30.553096+00:00",
       "sources": [
         "Laser Focus World",
         "YouTube·Photonics Media"
@@ -298,7 +336,7 @@
           "title": "LLNL, Interia Enterprise Team Up on Next-Gen Fusion Laser",
           "url": "https://www.youtube.com/shorts/SR9SEiao9nM",
           "source": "YouTube·Photonics Media",
-          "score": 45.5,
+          "score": 45.0,
           "published_at": "2026-12-11T10:00:17+00:00"
         },
         {
@@ -312,8 +350,8 @@
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
-      "digest": null,
-      "digestTitle": null
+      "digest": "美国劳伦斯利弗莫尔国家实验室（LLNL）与Inertia Enterprise公司宣布合作，共同开发下一代聚变激光技术。LLNL将提供其激光聚变研究设施和专业知识，Inertia则负责工程化和商业化。双方称该合作旨在提升聚变点火效率并降低成本，但尚未公布具体技术路线或时间表。此前LLNL已实现聚变点火，但该成果的重复性和经济性仍是挑战。",
+      "digestTitle": "LLNL与Inertia合作开发下一代聚变激光器"
     },
     {
       "id": "c3e0fac5a239",
@@ -322,7 +360,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-28T02:10:21.200779+00:00",
+      "latestAt": "2026-12-28T20:51:30.553096+00:00",
       "sources": [
         "Laser Focus World",
         "YouTube·Photonics Media"
@@ -339,7 +377,7 @@
           "title": "Photonic Chip Sorts Partially Coherent Light into Clear, Discrete Beams",
           "url": "https://www.youtube.com/shorts/TFgszS3-blg",
           "source": "YouTube·Photonics Media",
-          "score": 42.4,
+          "score": 41.9,
           "published_at": "2026-12-04T10:00:34+00:00"
         },
         {
@@ -353,42 +391,9 @@
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
-      "digest": null,
-      "digestTitle": null
-    },
-    {
-      "id": "26825e9d5656",
-      "title": "AI feature detection designed for routine microscopic inspection",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-28T02:10:21.200779+00:00",
-      "sources": [
-        "Laser Focus World",
-        "Physics World（关键词过滤）"
-      ],
-      "links": [
-        {
-          "title": "AI feature detection designed for routine microscopic inspection",
-          "url": "https://www.laserfocusworld.com/detectors-imaging/article/55419964/leica-microsystems-gmbh-ai-feature-detection-designed-for-routine-microscopic-inspection",
-          "source": "Laser Focus World",
-          "score": 55.7,
-          "published_at": null
-        },
-        {
-          "title": "Multiphysics moves to the heart of semiconductor design as Synopsys brings multiphysics into the chip-design workflow",
-          "url": "https://physicsworld.com/a/multiphysics-moves-to-the-heart-of-semiconductor-design-as-synopsys-brings-multiphysics-into-the-chip-design-workflow/",
-          "source": "Physics World（关键词过滤）",
-          "score": 41.2,
-          "published_at": "2026-11-09T14:11:32+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": null,
-      "digestTitle": null
+      "digest": "Beacon Photonics公司从隐身模式中亮相，推出由代工厂制造的芯片级激光器，旨在扩展精密激光器的生产规模，并瞄准人工智能、量子和国防应用。公司联合创始人兼首席执行官Gordon Keeler介绍了这一技术，称其能通过光子芯片将部分相干光分离成清晰、离散的光束。该技术目前处于早期阶段，具体性能指标和商业化时间表尚未披露。",
+      "digestTitle": null,
+      "llmScore": 37.5
     }
   ]
 }

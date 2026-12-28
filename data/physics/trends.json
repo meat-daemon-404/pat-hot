@@ -1,36 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T02:10:21.200779+00:00",
-  "weekStart": "2026-12-22",
+  "generatedAt": "2026-12-28T20:51:30.553096+00:00",
+  "weekStart": "2026-12-23",
   "windowDays": 7,
-  "windowStart": "2026-12-22",
-  "windowEnd": "2026-12-28",
-  "prevStart": "2026-12-15",
-  "prevEnd": "2026-12-21",
+  "windowStart": "2026-12-23",
+  "windowEnd": "2026-12-29",
+  "prevStart": "2026-12-16",
+  "prevEnd": "2026-12-22",
   "categoryDelta": [
     {
       "category": "其他",
-      "thisWeek": 1129.9,
-      "lastWeek": 1820.5,
-      "deltaPct": -37.9
+      "thisWeek": 1082.2,
+      "lastWeek": 1807.4,
+      "deltaPct": -40.1
     },
     {
       "category": "科研进展",
-      "thisWeek": 1068.0,
-      "lastWeek": 2872.4,
-      "deltaPct": -62.8
+      "thisWeek": 585.1,
+      "lastWeek": 2884.2,
+      "deltaPct": -79.7
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 477.1,
-      "lastWeek": 900.0,
-      "deltaPct": -47.0
-    },
-    {
-      "category": "量子信息与计算",
-      "thisWeek": 169.3,
-      "lastWeek": 411.9,
-      "deltaPct": -58.9
+      "thisWeek": 327.3,
+      "lastWeek": 1045.8,
+      "deltaPct": -68.7
     },
     {
       "category": "高能与粒子物理",
@@ -51,6 +45,12 @@
       "deltaPct": -100.0
     },
     {
+      "category": "量子信息与计算",
+      "thisWeek": 0,
+      "lastWeek": 470.1,
+      "deltaPct": -100.0
+    },
+    {
       "category": "统计物理与软物质",
       "thisWeek": 0,
       "lastWeek": 104.8,
@@ -62,12 +62,6 @@
       "topic_id": "8cd928c22490",
       "title": "Controlling the dynamics of an electric-field-driven droplet on a lubricant-infused micropillar surface",
       "score": 175.8,
-      "days": 1
-    },
-    {
-      "topic_id": "0deb9dc0deb3",
-      "title": "Anomalous mass renormalization in two-dimensional electron systems on ultra-wide bandgap semiconductor β-Ga2O3",
-      "score": 123.8,
       "days": 1
     },
     {
@@ -83,39 +77,45 @@
       "days": 1
     },
     {
+      "topic_id": "acb81b211d62",
+      "title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
+      "score": 71.1,
+      "days": 2
+    },
+    {
       "topic_id": "4404cafaca58",
       "title": "A crystal with handedness could enable low-power brain-inspired computing",
       "score": 68.7,
       "days": 1
     },
     {
-      "topic_id": "4cf311bcc0ab",
-      "title": "A hybrid quantum-classical method based on a higher-order Ising model for finding lattice configurations without axis-aligned squares or cubes",
+      "topic_id": "60f6a54164ca",
+      "title": "Learning unresolved coastal dynamics in hydrodynamic models",
       "score": 60.4,
       "days": 1
     },
     {
-      "topic_id": "c3985b8018a9",
-      "title": "Generating and manipulating multipoles in a magnetic Van der Waals heterointerface",
+      "topic_id": "91bcbcafaf1e",
+      "title": "Interpretable patterning rules by integrating mechanistic modeling and deep learning",
       "score": 60.4,
       "days": 1
     },
     {
-      "topic_id": "0924bef8d359",
-      "title": "Inverse design of optical neural networks with gate-based quantum computers",
+      "topic_id": "02641726041a",
+      "title": "Observations reveal a well-ordered structure of the downstream magnetic field in quasi-parallel shocks",
       "score": 60.4,
       "days": 1
     },
     {
-      "topic_id": "18031077159c",
-      "title": "Prethermal Floquet dynamics of Ising magnets with drift-corrected tensor networks",
-      "score": 60.4,
+      "topic_id": "ee29bca93d44",
+      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+      "score": 59.3,
       "days": 1
     },
     {
-      "topic_id": "66b1125078d4",
-      "title": "Exact transfer fidelity laws for well-formed quantum states under iid noise",
-      "score": 60.4,
+      "topic_id": "5601ba2f2e1a",
+      "title": "OpenAI称证明千禧年难题BSD猜想，突破口竟在六十多年前的实验？",
+      "score": 57.5,
       "days": 1
     }
   ],

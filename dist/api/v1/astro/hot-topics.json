@@ -1,8 +1,104 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T02:10:21.200779+00:00",
+  "generatedAt": "2026-12-28T20:51:30.553096+00:00",
   "count": 10,
   "items": [
+    {
+      "terms": [
+        "ahead",
+        "another",
+        "banner",
+        "calendar",
+        "china",
+        "delayed",
+        "drones",
+        "full",
+        "lunar",
+        "mission",
+        "moon",
+        "moonfall",
+        "phases",
+        "pole",
+        "scheduled",
+        "scout",
+        "shape",
+        "south",
+        "space",
+        "spectaculars",
+        "take",
+        "team",
+        "uncrewed",
+        "when"
+      ],
+      "source_count": 2,
+      "signal_count": 2,
+      "sources": [
+        "Astronomy Magazine",
+        "Phys.org 太空新闻"
+      ],
+      "score": 42.0,
+      "latest_at": "2026-12-28T20:51:30.553096+00:00",
+      "representative": {
+        "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
+        "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
+        "source": "Phys.org 太空新闻",
+        "published_at": "2026-12-28T20:40:01+00:00",
+        "score": 64.2,
+        "summary": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
+        "zh_full": "（无摘要，仅标题）2027年，月球和太阳将再次联手，为地球带来一系列壮观的天象。这将是又一个精彩纷呈的太空奇观年份。",
+        "llm_summary": "2027年将迎来月球和太阳共同呈现的多个壮观天象，成为太空观测的又一个亮点年份。",
+        "density": "低",
+        "llm_score": 26.5
+      },
+      "folded_count": 1,
+      "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
+      "id": "62759fee358e",
+      "links": [
+        {
+          "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
+          "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
+          "source": "Phys.org 太空新闻",
+          "score": 64.2,
+          "published_at": "2026-12-28T20:40:01+00:00"
+        },
+        {
+          "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+          "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
+          "source": "Astronomy Magazine",
+          "score": 64.0,
+          "published_at": "2026-12-28T14:02:27+00:00"
+        },
+        {
+          "title": "China's delayed uncrewed moon mission scheduled for 2027",
+          "url": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html",
+          "source": "Phys.org 太空新闻",
+          "score": 61.3,
+          "published_at": "2026-12-24T15:02:33+00:00"
+        },
+        {
+          "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
+          "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
+          "source": "Phys.org 太空新闻",
+          "score": 60.8,
+          "published_at": "2026-12-23T20:20:08+00:00"
+        }
+      ],
+      "top_terms": [
+        "moon",
+        "mission",
+        "full",
+        "sun",
+        "team"
+      ],
+      "digest": "中国载人航天工程办公室称，原定于2026年发射的无人月球采样任务已推迟至2027年，该任务旨在为后续载人登月铺路。与此同时，美国国家航空航天局（NASA）喷气推进实验室正在推进一项计划于2028年发射的月球南极无人机探测任务，其设计参考了火星直升机“机智号”的飞行经验。此外，2027年将出现多次日食、月食及满月等天文现象，月球与太阳的排列周期为观测提供了良好条件。",
+      "digestTitle": "2027年多国月球任务与天文现象预告",
+      "rank": 1,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 42.0,
+      "status": "关注中"
+    },
     {
       "terms": [
         "acid",
@@ -34,7 +130,7 @@
         "Universe Today"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-28T02:10:21.200779+00:00",
+      "latest_at": "2026-12-28T20:51:30.553096+00:00",
       "representative": {
         "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
         "url": "https://news.mit.edu/2026/polar-weather-jupiter-saturn-hints-planets-interior-details-0119",
@@ -42,7 +138,9 @@
         "published_at": "2026-01-19T20:00:00+00:00",
         "score": 41.2,
         "summary": "New research may explain the striking differences between the two planets’ polar vortex patterns.",
-        "zh_full": null
+        "zh_full": "（无摘要，仅标题）",
+        "llm_summary": "（无摘要，仅标题）",
+        "density": "低"
       },
       "folded_count": 1,
       "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
@@ -59,7 +157,7 @@
           "title": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth",
           "url": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
           "source": "Universe Today",
-          "score": 36.5,
+          "score": 36.2,
           "published_at": "2026-12-27T13:11:16+00:00"
         }
       ],
@@ -70,12 +168,247 @@
         "bold",
         "plan"
       ],
-      "rank": 1,
+      "digest": "新研究解释了木星与土星极地涡旋模式的显著差异，表明这两颗气态巨行星的内部结构不同。该发现基于对两行星极地天气的观测，为理解其内部动力学提供了新线索。",
+      "digestTitle": "木星与土星极地涡旋差异揭示内部结构",
+      "rank": 2,
+      "trend": "flat",
+      "trendPct": 0.0,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "brings",
+        "details",
+        "evidence",
+        "form",
+        "hidden",
+        "some",
+        "stacks",
+        "stars",
+        "telescope",
+        "webb"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "ESA 空间科学",
+        "NASA 快讯"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-28T20:51:30.553096+00:00",
+      "representative": {
+        "title": "Webb Telescope Brings Hidden Stars to Light",
+        "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+        "source": "NASA 快讯",
+        "published_at": "2026-12-28T15:13:01+00:00",
+        "score": 61.0,
+        "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashe",
+        "zh_full": "NASA詹姆斯·韦伯太空望远镜于12月18日拍摄的NGC 602星团图像，展示了小麦哲伦星系中一个活跃的恒星形成区。该区域大约800万年前开始恒星形成过程，当时两团氢气体壳层相互碰撞。第一批恒星在400万至500万年前开始发光。韦伯望远镜的红外探测能力使其能够穿透尘埃，揭示此前被遮蔽的恒星。这张图像为研究低金属丰度环境下的恒星形成提供了重要数据，有助于理解早期宇宙中恒星诞生的条件。",
+        "llm_summary": "韦伯望远镜拍摄的NGC 602星团图像显示，该区域约800万年前因两团氢气体碰撞开始恒星形成，首批恒星在400-500万年前发光。红外观测揭示了被尘埃遮蔽的恒星。",
+        "llm_reason": "韦伯望远镜揭示隐藏恒星，展示早期宇宙恒星形成",
+        "density": "高",
+        "llm_score": 37.5
+      },
+      "folded_count": 1,
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "id": "b6146b994699",
+      "links": [
+        {
+          "title": "Webb Telescope Brings Hidden Stars to Light",
+          "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+          "source": "NASA 快讯",
+          "score": 61.0,
+          "published_at": "2026-12-28T15:13:01+00:00"
+        },
+        {
+          "title": "Evidence stacks up: Webb details some of first stars to form",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
+          "source": "ESA 空间科学",
+          "score": 54.3,
+          "published_at": "2026-12-18T13:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "webb",
+        "stars",
+        "telescope",
+        "brings",
+        "hidden"
+      ],
+      "digest": "NASA的詹姆斯·韦伯太空望远镜在12月18日发布的图像中，展示了小麦哲伦星系中的星团NGC 602，该区域约800万年前开始恒星形成过程，当时两团氢气体壳层发生碰撞。欧洲航天局报告称，天文学家利用韦伯望远镜的数据，为宇宙大爆炸后数亿年间存在的原始气体云（由氢和氦组成）最终坍缩形成恒星的理论提供了详细观测证据。",
+      "digestTitle": "韦伯望远镜揭示早期恒星形成证据",
+      "rank": 3,
       "trend": "new",
       "trendPct": null,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
+    },
+    {
+      "terms": [
+        "astronomy",
+        "digital",
+        "february",
+        "guide",
+        "issue",
+        "magazine",
+        "read",
+        "star",
+        "stargazing",
+        "wheel",
+        "your"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "Astronomy Magazine",
+        "New Scientist 太空"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-28T20:51:30.553096+00:00",
+      "representative": {
+        "title": "How to read the February 2027 digital issue of Astronomy magazine",
+        "url": "https://www.astronomy.com/observing/how-to-read-the-february-digital-issue-of-astronomy-magazine/",
+        "source": "Astronomy Magazine",
+        "published_at": "2026-12-28T05:50:16+00:00",
+        "score": 36.4,
+        "summary": "The February 2027 issue of Astronomy is our second digital-only issue, with all the content you expect in formats for all devices — now available as a seamless, single-page experience. The issue is now live for all subscribers. Here’s how t",
+        "zh_full": "《天文学》杂志 2027 年 2 月刊是该杂志的第二期数字版，所有内容以适用于各种设备的格式呈现，现在提供无缝的单页阅读体验。该期杂志已对所有订阅者开放。文章介绍了如何阅读这期数字杂志，包括从数字版开始阅读的指引。这是《天文学》杂志向数字出版转型的一部分，为读者提供了更便捷的阅读方式。",
+        "llm_summary": "《天文学》杂志 2027 年 2 月刊是第二期数字版，提供单页阅读体验，已对所有订阅者开放。文章介绍了如何阅读这期数字杂志。",
+        "llm_reason": "杂志数字版发布通知，无实质技术内容",
+        "density": "低"
+      },
+      "folded_count": 1,
+      "title": "How to read the February 2027 digital issue of Astronomy magazine",
+      "id": "a8b950752df5",
+      "links": [
+        {
+          "title": "How to read the February 2027 digital issue of Astronomy magazine",
+          "url": "https://www.astronomy.com/observing/how-to-read-the-february-digital-issue-of-astronomy-magazine/",
+          "source": "Astronomy Magazine",
+          "score": 36.4,
+          "published_at": "2026-12-28T05:50:16+00:00"
+        },
+        {
+          "title": "How to make a star wheel and your guide to stargazing in 2027",
+          "url": "https://www.newscientist.com/article/2595511-how-to-make-star-wheel-your-guide-stargazing-2027/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist 太空",
+          "score": 31.8,
+          "published_at": "2026-12-16T17:33:25+00:00"
+        }
+      ],
+      "top_terms": [
+        "read",
+        "february",
+        "digital",
+        "issue",
+        "astronomy"
+      ],
+      "digest": "2027年将迎来一次日全食及多场流星雨，相关观测指南已发布。\n\n《天文学》杂志2月号已上线，为订阅者提供全年观测信息；《新科学家》则发布2027年观星指南，涵盖日食、流星雨等天象，并介绍自制星盘的方法。",
+      "digestTitle": "2027年天文指南发布：日食与流星雨展望",
+      "rank": 4,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "booster",
+        "catch",
+        "catches",
+        "completes",
+        "double",
+        "drive",
+        "elon",
+        "full",
+        "launch",
+        "milestone",
+        "musk",
+        "opens",
+        "reusability",
+        "rocket",
+        "scores",
+        "setting",
+        "spacex",
+        "stage",
+        "starship",
+        "ushering",
+        "vega"
+      ],
+      "source_count": 3,
+      "signal_count": 1,
+      "sources": [
+        "Astronomy Magazine",
+        "Phys.org 太空新闻",
+        "Universe Today"
+      ],
+      "score": 17.7,
+      "latest_at": "2026-12-28T20:51:30.553096+00:00",
+      "representative": {
+        "title": "Vega C opens launch week after Starship double catch",
+        "url": "https://www.astronomy.com/whats-launching-this-week/vega-c-opens-launch-week-after-starship-double-catch/",
+        "source": "Astronomy Magazine",
+        "published_at": "2026-12-28T17:10:29+00:00",
+        "score": 67.4,
+        "summary": "Rocket launches this week On Monday, Dec. 28, Avio launched a Vega C rocket from the Guiana Space Centre in French Guiana at 4:44 a.m. EST, carrying six radar satellites for IRIDE, Italy’s Earth-observation constellation. The satellites use",
+        "zh_full": "本周一（12月28日）美国东部时间凌晨4:44，Avio公司从法属圭亚那的圭亚那航天中心发射了一枚Vega C火箭，成功将六颗雷达卫星送入轨道。这些卫星属于IRIDE星座，这是意大利的地球观测卫星系统。卫星搭载合成孔径雷达，能够向地面发射微波并接收反射信号来生成图像，这种技术可以穿透云层，实现全天候观测。此次发射标志着Vega C火箭在2025年底的又一次成功任务，也开启了本周的发射窗口。此前，SpaceX的星舰飞船完成了双次捕获回收，成为航天界关注的焦点。Vega C的这次发射为意大利的IRIDE星座增添了重要组成部分，该星座旨在提供环境监测、灾害响应和土地管理等服务。",
+        "llm_summary": "Avio公司于12月28日从法属圭亚那成功发射Vega C火箭，将六颗携带合成孔径雷达的卫星送入轨道，用于意大利IRIDE地球观测星座。这些卫星能穿透云层成像，支持全天候环境监测。此次发射紧随SpaceX星舰双次捕获之后，开启本周发射活动。",
+        "llm_reason": "Vega C成功发射，为意大利IRIDE星座增添六颗雷达卫星，具技术进展意义。",
+        "density": "高",
+        "llm_score": 61.5
+      },
+      "folded_count": 2,
+      "title": "Vega C opens launch week after Starship double catch",
+      "id": "c7f4fe345f7b",
+      "links": [
+        {
+          "title": "Vega C opens launch week after Starship double catch",
+          "url": "https://www.astronomy.com/whats-launching-this-week/vega-c-opens-launch-week-after-starship-double-catch/",
+          "source": "Astronomy Magazine",
+          "score": 67.4,
+          "published_at": "2026-12-28T17:10:29+00:00"
+        },
+        {
+          "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
+          "url": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
+          "source": "Phys.org 太空新闻",
+          "score": 38.3,
+          "published_at": "2026-12-23T06:07:50+00:00"
+        },
+        {
+          "title": "SpaceX catches Starship booster, setting stage for a rocket milestone",
+          "url": "https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html",
+          "source": "Phys.org 太空新闻",
+          "score": 38.1,
+          "published_at": "2026-12-22T21:20:01+00:00"
+        },
+        {
+          "title": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
+          "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
+          "source": "Universe Today",
+          "score": 38.1,
+          "published_at": "2026-12-22T21:30:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "starship",
+        "spacex",
+        "double",
+        "catch",
+        "rocket"
+      ],
+      "digest": "SpaceX于12月28日首次同时捕获星舰上级和超重助推器，实现火箭完全可重复使用。该公司在得克萨斯州发射塔用机械臂接住返回的上级，此前助推器已被成功捕获。Avio同日在法属圭亚那发射Vega C火箭，为意大利IRIDE星座部署六颗雷达卫星。",
+      "digestTitle": "SpaceX实现星舰双回收，Avio发射Vega C卫星",
+      "rank": 5,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 17.7,
+      "status": "发酵中"
     },
     {
       "terms": [
@@ -105,15 +438,18 @@
         "Phys.org 太空新闻"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-28T02:10:21.200779+00:00",
+      "latest_at": "2026-12-28T20:51:30.553096+00:00",
       "representative": {
         "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
         "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
         "source": "ESA 空间科学",
         "published_at": "2026-12-02T09:00:00+00:00",
-        "score": 45.5,
+        "score": 45.0,
         "summary": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ bl",
-        "zh_full": null
+        "zh_full": "欧洲空间局（ESA）的银河系测绘卫星“盖亚”（Gaia）发布了一项包含海量宇宙数据的成果：该任务11年寿命期间收集观测数据的一半。这些数据揭示了数千个新的可能系外行星，以及有史以来发现的最多“休眠”黑洞，这些黑洞潜伏在其他天体周围。",
+        "llm_summary": "ESA的盖亚卫星发布11年任务期间一半的观测数据，揭示数千个新可能系外行星，并发现史上最多潜伏在其他天体周围的“休眠”黑洞。",
+        "llm_reason": "盖亚发布海量数据揭示系外行星与黑洞",
+        "density": "高"
       },
       "folded_count": 1,
       "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
@@ -123,21 +459,21 @@
           "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
           "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
           "source": "Phys.org 太空新闻",
-          "score": 61.0,
+          "score": 60.5,
           "published_at": "2026-12-25T14:30:01+00:00"
         },
         {
           "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
           "url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html",
           "source": "Phys.org 太空新闻",
-          "score": 59.6,
+          "score": 59.1,
           "published_at": "2026-12-23T13:00:01+00:00"
         },
         {
           "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
           "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
           "source": "ESA 空间科学",
-          "score": 45.5,
+          "score": 45.0,
           "published_at": "2026-12-02T09:00:00+00:00"
         }
       ],
@@ -148,7 +484,9 @@
         "galaxies",
         "intensely"
       ],
-      "rank": 2,
+      "digest": "天文学家确认了两个在宇宙不到十亿年时已停止形成恒星的巨大星系，以及两个在宇宙早期就活跃的尘埃遮蔽星系。这些发现由詹姆斯·韦伯太空望远镜和盖亚任务的数据支持，揭示了早期星系演化的多样性。研究团队称，这些星系的存在挑战了现有模型，表明恒星形成在宇宙早期可能比预期更早结束或更剧烈。",
+      "digestTitle": "早期星系形成与恒星活动的新发现",
+      "rank": 6,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -158,80 +496,91 @@
     {
       "terms": [
         "atmosphere",
-        "discovered",
-        "earth-sized",
+        "coronagraph",
         "escaping",
         "field",
+        "glare",
+        "goal",
         "host",
         "hubble",
-        "lack",
         "magnetic",
+        "millionfold",
+        "more",
         "nasa",
         "planet",
+        "roman",
         "signs",
         "siphoning",
         "spots",
         "star",
+        "stellar",
         "stripping",
-        "telescope"
+        "suppressing",
+        "telescope",
+        "than"
       ],
-      "source_count": 3,
+      "source_count": 2,
       "signal_count": 0,
       "sources": [
-        "MIT News 太空探索",
         "NASA 快讯",
         "Phys.org 太空新闻"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-28T02:10:21.200779+00:00",
+      "latest_at": "2026-12-28T20:51:30.553096+00:00",
       "representative": {
         "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
         "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
         "source": "NASA 快讯",
         "published_at": "2026-12-24T10:00:00+00:00",
-        "score": 63.6,
+        "score": 59.7,
         "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-        "zh_full": null
+        "zh_full": "天文学家利用哈勃太空望远镜发现了一颗行星，其大气层正在被剥离并被引导向恒星。这一过程是由恒星的磁场驱动的，磁场将行星大气中的物质引导至恒星方向。这项发现为理解恒星与行星之间的相互作用提供了新的视角，特别是磁场在行星大气损失过程中的作用。",
+        "llm_summary": "哈勃望远镜观测到一颗行星的大气层正被其宿主恒星的磁场剥离并引导向恒星。这一发现揭示了恒星磁场在行星大气损失中的关键作用，为研究恒星-行星相互作用提供了重要线索。",
+        "llm_reason": "揭示恒星磁场对行星大气的影响",
+        "density": "高",
+        "llm_score": 42.0
       },
-      "folded_count": 2,
+      "folded_count": 1,
       "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "id": "87b36420c81e",
+      "id": "872fe7c0b56a",
       "links": [
         {
           "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
           "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
           "source": "NASA 快讯",
-          "score": 63.6,
+          "score": 59.7,
           "published_at": "2026-12-24T10:00:00+00:00"
+        },
+        {
+          "title": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
+          "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
+          "source": "Phys.org 太空新闻",
+          "score": 59.2,
+          "published_at": "2026-12-23T15:20:05+00:00"
         },
         {
           "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
           "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
           "source": "Phys.org 太空新闻",
-          "score": 38.2,
+          "score": 35.9,
           "published_at": "2026-12-24T15:47:12+00:00"
-        },
-        {
-          "title": "Newly discovered Earth-sized planet may lack an atmosphere",
-          "url": "https://news.mit.edu/2024/newly-discovered-earth-sized-planet-may-lack-atmosphere-0515",
-          "source": "MIT News 太空探索",
-          "score": 27.6,
-          "published_at": "2024-05-15T09:00:00+00:00"
         }
       ],
       "top_terms": [
-        "planet",
-        "atmosphere",
         "hubble",
         "spots",
-        "star"
+        "star",
+        "planet",
+        "atmosphere"
       ],
-      "rank": 3,
+      "digest": "天文学家利用哈勃望远镜观测到一颗系外行星的大气正被其宿主恒星的磁场剥离并吸向恒星。该发现首次直接展示了恒星磁场如何驱动行星大气逃逸，为理解行星演化提供了新视角。",
+      "digestTitle": "哈勃发现恒星磁场剥离系外行星大气",
+      "rank": 7,
       "trend": "new",
       "trendPct": null,
       "badges": [],
       "heat": 0.0,
-      "status": "发酵中"
+      "status": "关注中"
     },
     {
       "terms": [
@@ -257,15 +606,19 @@
         "Universe Today"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-28T02:10:21.200779+00:00",
+      "latest_at": "2026-12-28T20:51:30.553096+00:00",
       "representative": {
         "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
         "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
         "source": "Universe Today",
         "published_at": "2026-12-22T00:33:48+00:00",
-        "score": 57.1,
+        "score": 56.6,
         "summary": "A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the properties of dark matter to early galaxy formation and to observables of cosmic reionizat",
-        "zh_full": null
+        "zh_full": "中国科学院上海天文台领衔的一项新研究建立了理论框架，将暗物质性质与早期星系形成及宇宙再电离的可观测特征联系起来。该研究为在极早期宇宙中寻找暗物质提供了新思路。",
+        "llm_summary": "上海天文台领衔的新研究建立理论框架，将暗物质性质与早期星系形成和宇宙再电离观测特征相联系，为探索早期宇宙暗物质提供新途径。",
+        "llm_reason": "国内机构主导的暗物质研究新框架",
+        "density": "中",
+        "llm_score": 48.5
       },
       "folded_count": 1,
       "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
@@ -275,14 +628,14 @@
           "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
           "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
           "source": "Universe Today",
-          "score": 57.1,
+          "score": 56.6,
           "published_at": "2026-12-22T00:33:48+00:00"
         },
         {
           "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
           "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
           "source": "Phys.org 太空新闻",
-          "score": 35.3,
+          "score": 35.0,
           "published_at": "2026-12-24T15:40:01+00:00"
         }
       ],
@@ -293,7 +646,9 @@
         "baryon",
         "number"
       ],
-      "rank": 4,
+      "digest": "中国科学院上海天文台领导的研究团队建立了一个理论框架，将暗物质性质与早期星系形成及宇宙再电离观测联系起来。该研究提出，暗物质湮灭产生携带重子数的粒子，可能解释AMS-02实验探测到的反常反物质原子核。研究人员称，这一模型为暗物质在早期宇宙中的行为提供了新的可检验预测，但尚未获得直接观测证实。",
+      "digestTitle": "暗物质模型连接早期星系形成与反氦异常",
+      "rank": 8,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -302,72 +657,6 @@
     },
     {
       "terms": [
-        "ahead",
-        "drones",
-        "lunar",
-        "mission",
-        "moonfall",
-        "nasa",
-        "pole",
-        "scout",
-        "shape",
-        "south",
-        "take",
-        "taking"
-      ],
-      "source_count": 2,
-      "signal_count": 0,
-      "sources": [
-        "NASA 快讯",
-        "Phys.org 太空新闻"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-28T02:10:21.200779+00:00",
-      "representative": {
-        "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-        "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-        "source": "NASA 快讯",
-        "published_at": "2026-12-23T17:00:09+00:00",
-        "score": 58.2,
-        "summary": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laborator",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "id": "ee48ee2ec93a",
-      "links": [
-        {
-          "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
-          "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
-          "source": "Phys.org 太空新闻",
-          "score": 58.3,
-          "published_at": "2026-12-23T20:20:08+00:00"
-        },
-        {
-          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-          "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-          "source": "NASA 快讯",
-          "score": 58.2,
-          "published_at": "2026-12-23T17:00:09+00:00"
-        }
-      ],
-      "top_terms": [
-        "moonfall",
-        "drones",
-        "shape",
-        "lunar",
-        "take"
-      ],
-      "rank": 5,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 0.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "becomes",
         "blog",
         "curiosity",
         "holiday",
@@ -390,40 +679,37 @@
         "Phys.org 太空新闻"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-28T02:10:21.200779+00:00",
+      "latest_at": "2026-12-28T20:51:30.553096+00:00",
       "representative": {
         "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
         "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
         "source": "NASA 快讯",
         "published_at": "2026-12-23T22:42:08+00:00",
-        "score": 59.9,
+        "score": 57.9,
         "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, an",
-        "zh_full": null
+        "zh_full": "本文由加拿大新不伦瑞克大学高级研究科学家Lucy Thompson撰写，记录了火星车“好奇号”在火星日5111至5124期间的活动。地球计划日期为2026年12月21日星期一。作者表示，她有幸撰写今年的最后一篇博客，当时团队正在规划为期14个火星日的节日活动。文章回顾了“好奇号”及其科学与工程团队在过去一年中的工作，称这一年对团队而言意义非凡。",
+        "llm_summary": "加拿大新不伦瑞克大学科学家Lucy Thompson撰写了“好奇号”火星车在火星日5111至5124期间的博客。地球计划日期为2026年12月21日。作者回顾了团队过去一年的工作，并提到正在规划14个火星日的节日活动。",
+        "llm_reason": "好奇号年度总结与节日活动规划",
+        "density": "中",
+        "llm_score": 15.0
       },
       "folded_count": 1,
       "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "id": "707fc4015e9b",
+      "id": "f07d808f23c5",
       "links": [
         {
           "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
           "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
           "source": "NASA 快讯",
-          "score": 59.9,
+          "score": 57.9,
           "published_at": "2026-12-23T22:42:08+00:00"
         },
         {
           "title": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
           "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
           "source": "Phys.org 太空新闻",
-          "score": 59.8,
+          "score": 57.8,
           "published_at": "2026-12-23T18:30:01+00:00"
-        },
-        {
-          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-          "source": "NASA 快讯",
-          "score": 59.7,
-          "published_at": "2026-12-23T16:02:41+00:00"
         }
       ],
       "top_terms": [
@@ -431,9 +717,11 @@
         "mars",
         "rover",
         "nasa",
-        "longest"
+        "sets"
       ],
-      "rank": 6,
+      "digest": "NASA 的好奇号火星车在火星盖尔陨石坑运行 5112 个火星日后，成为火星表面持续工作时间最长的任务，打破此前由机遇号保持的纪录。该纪录于 2026 年 12 月 23 日确认，当时好奇号正为假期规划 14 个火星日的活动。自 2012 年着陆以来，好奇号一直负责探测盖尔陨石坑的地质与气候历史，其运行时间已超过机遇号的 5111 个火星日。",
+      "digestTitle": "好奇号创火星表面任务最长运行纪录",
+      "rank": 9,
       "trend": "new",
       "trendPct": null,
       "badges": [],
@@ -459,7 +747,7 @@
         "Phys.org 太空新闻"
       ],
       "score": 0.0,
-      "latest_at": "2026-12-28T02:10:21.200779+00:00",
+      "latest_at": "2026-12-28T20:51:30.553096+00:00",
       "representative": {
         "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
         "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/watch-live-gaia-releases-its-largest-ever-goldmine-of-cosmic-data",
@@ -467,7 +755,10 @@
         "published_at": "2026-11-26T12:39:02+00:00",
         "score": 41.2,
         "summary": "Join the European Space Agency and Gaia mission representatives on Wednesday 2 December for the unveiling of Gaia Data Release 4, the mission’s first principal data release.",
-        "zh_full": null
+        "zh_full": "欧洲空间局（ESA）宣布，将于12月2日（周三）与Gaia任务代表共同发布盖亚数据发布4（Gaia Data Release 4），这是该任务的首个主数据发布。Gaia是ESA的恒星测绘卫星，自2013年发射以来，已对银河系内数十亿颗恒星进行高精度位置、距离和运动测量。此次发布将提供迄今最大规模的宇宙数据宝库，涵盖恒星位置、视差、自行、径向速度以及天体物理参数等。这些数据将推动银河系结构、恒星演化、暗物质分布等领域的研究。",
+        "llm_summary": "ESA将于12月2日发布盖亚数据发布4，这是该任务首个主数据发布。Gaia已测量数十亿颗恒星的位置、距离和运动，此次发布将提供迄今最大规模的宇宙数据集，推动银河系结构、恒星演化和暗物质研究。",
+        "llm_reason": "盖亚任务最大规模数据发布，天文学界重要时刻",
+        "density": "高"
       },
       "folded_count": 1,
       "title": "Watch live: Gaia releases its largest-ever goldmine of cosmic data",
@@ -484,7 +775,7 @@
           "title": "How to watch the last supermoon of the year",
           "url": "https://phys.org/news/2026-12-supermoon-year.html",
           "source": "Phys.org 太空新闻",
-          "score": 34.9,
+          "score": 34.6,
           "published_at": "2026-12-23T16:58:11+00:00"
         }
       ],
@@ -495,236 +786,8 @@
         "gaia",
         "releases"
       ],
-      "rank": 7,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 0.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "booster",
-        "catch",
-        "catches",
-        "completes",
-        "double",
-        "drive",
-        "earth",
-        "elon",
-        "full",
-        "innovation",
-        "milestone",
-        "mission-driven",
-        "musk",
-        "reusability",
-        "rocket",
-        "scores",
-        "setting",
-        "space",
-        "spacex",
-        "stage",
-        "starship",
-        "supporting",
-        "ushering"
-      ],
-      "source_count": 3,
-      "signal_count": 0,
-      "sources": [
-        "MIT News 太空探索",
-        "Phys.org 太空新闻",
-        "Universe Today"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-28T02:10:21.200779+00:00",
-      "representative": {
-        "title": "Supporting mission-driven space innovation, for Earth and beyond",
-        "url": "https://news.mit.edu/2025/supporting-mission-driven-space-innovation-aurelia-institute-0710",
-        "source": "MIT News 太空探索",
-        "published_at": "2025-07-10T04:00:00+00:00",
-        "score": 28.5,
-        "summary": "Aurelia Institute, founded by a team from MIT, serves as a research lab, an education and outreach center, and a policy hub for the space industry.",
-        "zh_full": null
-      },
-      "folded_count": 2,
-      "title": "Supporting mission-driven space innovation, for Earth and beyond",
-      "id": "c2c37f3927dd",
-      "links": [
-        {
-          "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
-          "url": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
-          "source": "Phys.org 太空新闻",
-          "score": 38.6,
-          "published_at": "2026-12-23T06:07:50+00:00"
-        },
-        {
-          "title": "SpaceX catches Starship booster, setting stage for a rocket milestone",
-          "url": "https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html",
-          "source": "Phys.org 太空新闻",
-          "score": 38.4,
-          "published_at": "2026-12-22T21:20:01+00:00"
-        },
-        {
-          "title": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
-          "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
-          "source": "Universe Today",
-          "score": 38.4,
-          "published_at": "2026-12-22T21:30:00+00:00"
-        },
-        {
-          "title": "Supporting mission-driven space innovation, for Earth and beyond",
-          "url": "https://news.mit.edu/2025/supporting-mission-driven-space-innovation-aurelia-institute-0710",
-          "source": "MIT News 太空探索",
-          "score": 28.5,
-          "published_at": "2025-07-10T04:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "spacex",
-        "starship",
-        "rocket",
-        "double",
-        "catch"
-      ],
-      "rank": 8,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 0.0,
-      "status": "发酵中"
-    },
-    {
-      "terms": [
-        "cosmic",
-        "dust",
-        "fueling",
-        "interstellar",
-        "journey",
-        "mars",
-        "near",
-        "return",
-        "space"
-      ],
-      "source_count": 2,
-      "signal_count": 0,
-      "sources": [
-        "MIT News 太空探索",
-        "Phys.org 太空新闻"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-28T02:10:21.200779+00:00",
-      "representative": {
-        "title": "Fueling a return journey from Mars",
-        "url": "https://news.mit.edu/2026/fueling-return-journey-from-mars-lanie-mckinney-0918",
-        "source": "MIT News 太空探索",
-        "published_at": "2026-09-18T04:00:00+00:00",
-        "score": 41.2,
-        "summary": "PhD candidate Lanie McKinney is building technology to convert the Red Planet’s atmosphere into propellant for bringing astronauts home.",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "Fueling a return journey from Mars",
-      "id": "2c2aaeadab9d",
-      "links": [
-        {
-          "title": "Cosmic dust's journey from near the sun to interstellar space",
-          "url": "https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html",
-          "source": "Phys.org 太空新闻",
-          "score": 57.8,
-          "published_at": "2026-12-23T02:20:01+00:00"
-        },
-        {
-          "title": "Fueling a return journey from Mars",
-          "url": "https://news.mit.edu/2026/fueling-return-journey-from-mars-lanie-mckinney-0918",
-          "source": "MIT News 太空探索",
-          "score": 41.2,
-          "published_at": "2026-09-18T04:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "journey",
-        "cosmic",
-        "dust",
-        "near",
-        "sun"
-      ],
-      "rank": 9,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 0.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "angular",
-        "autotune",
-        "chosen",
-        "constraints",
-        "detectors",
-        "energy",
-        "glitch",
-        "gravitational",
-        "gravitational wave",
-        "momentum",
-        "pulsar",
-        "signals",
-        "simulations",
-        "start",
-        "vela",
-        "wave",
-        "waves"
-      ],
-      "source_count": 2,
-      "signal_count": 0,
-      "sources": [
-        "LIGO",
-        "Phys.org 太空新闻"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-28T02:10:21.200779+00:00",
-      "representative": {
-        "title": "Gravitational wave detectors can now ‘autotune’ their signals",
-        "url": "https://ligo.org/gravitational-wave-detectors-can-now-autotune-their-signals/",
-        "source": "LIGO",
-        "published_at": "2026-05-13T01:34:22+00:00",
-        "score": 42.7,
-        "summary": "The LIGO–Virgo–KAGRA (LVK) detector network has a new trick up its sleeve to improve the instruments’ sensitivity to gravitational waves: it’s called Astrophysical Calibration and it plays a role similar to auto-tune in music production. Wh",
-        "zh_full": null
-      },
-      "folded_count": 1,
-      "title": "Gravitational wave detectors can now ‘autotune’ their signals",
-      "id": "d2c1efa492d6",
-      "links": [
-        {
-          "title": "Gravitational wave simulations can now start with chosen energy and angular momentum",
-          "url": "https://phys.org/news/2026-12-gravitational-simulations-chosen-energy-angular.html",
-          "source": "Phys.org 太空新闻",
-          "score": 59.3,
-          "published_at": "2026-12-22T23:20:02+00:00"
-        },
-        {
-          "title": "Gravitational wave detectors can now ‘autotune’ their signals",
-          "url": "https://ligo.org/gravitational-wave-detectors-can-now-autotune-their-signals/",
-          "source": "LIGO",
-          "score": 42.7,
-          "published_at": "2026-05-13T01:34:22+00:00"
-        },
-        {
-          "title": "Constraints on gravitational waves from the 2024 Vela pulsar glitch",
-          "url": "https://ligo.org/constraints-on-gravitational-waves-from-the-2024-vela-pulsar-glitch/",
-          "source": "LIGO",
-          "score": 42.7,
-          "published_at": "2026-02-25T04:06:26+00:00"
-        }
-      ],
-      "top_terms": [
-        "gravitational",
-        "wave",
-        "now",
-        "simulations",
-        "start"
-      ],
+      "digest": "欧洲空间局（ESA）于12月2日发布盖亚任务的首个主数据版本（Gaia Data Release 4），这是该任务迄今最大规模的数据发布。此次发布由ESA和盖亚任务代表共同揭晓，包含对银河系及更远宇宙的精确测量结果。该数据版本是盖亚任务在完成主要巡天工作后，首次以主数据形式向公众开放，为天文学家研究恒星运动、星系结构和宇宙演化提供了新的基础资料。",
+      "digestTitle": "盖亚发布迄今最大规模宇宙数据",
       "rank": 10,
       "trend": "new",
       "trendPct": null,

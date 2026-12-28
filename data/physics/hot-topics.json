@@ -1,6 +1,74 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T02:10:21.200779+00:00",
-  "count": 0,
-  "items": []
+  "generatedAt": "2026-12-28T20:51:30.553096+00:00",
+  "count": 1,
+  "items": [
+    {
+      "terms": [
+        "coherence",
+        "detecting",
+        "impossible",
+        "laser",
+        "neutrino",
+        "propose",
+        "quantum",
+        "research",
+        "researchers"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "MIT News 物理",
+        "Phys.org 物理新闻"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-28T20:51:30.553096+00:00",
+      "representative": {
+        "title": "New research shows a neutrino laser is impossible",
+        "url": "https://news.mit.edu/2026/new-research-shows-neutrino-laser-impossible-0902",
+        "source": "MIT News 物理",
+        "published_at": "2026-09-02T14:00:00+00:00",
+        "score": 41.2,
+        "summary": "Due to physical and fundamental limitations, an earlier proposal for producing laserlike beams of neutrinos cannot be achieved, scientists report.",
+        "zh_full": "据MIT News报道，科学家报告称，由于物理和根本性限制，此前关于产生类似激光的中微子束的提案无法实现。这项新研究表明，中微子激光是不可能的。",
+        "llm_summary": "科学家报告称，由于物理和根本性限制，此前关于产生类似激光的中微子束的提案无法实现。这项新研究表明，中微子激光是不可能的。",
+        "llm_reason": "中微子激光可行性研究",
+        "density": "中"
+      },
+      "folded_count": 1,
+      "title": "New research shows a neutrino laser is impossible",
+      "id": "56b47e3c8f8a",
+      "links": [
+        {
+          "title": "New research shows a neutrino laser is impossible",
+          "url": "https://news.mit.edu/2026/new-research-shows-neutrino-laser-impossible-0902",
+          "source": "MIT News 物理",
+          "score": 41.2,
+          "published_at": "2026-09-02T14:00:00+00:00"
+        },
+        {
+          "title": "Researchers propose a new method for detecting quantum coherence",
+          "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
+          "source": "Phys.org 物理新闻",
+          "score": 36.6,
+          "published_at": "2026-12-28T15:40:01+00:00"
+        }
+      ],
+      "top_terms": [
+        "research",
+        "neutrino",
+        "laser",
+        "impossible",
+        "researchers"
+      ],
+      "digest": "研究人员证明，先前提出的产生中微子激光束的方案因物理和基本限制而无法实现。该结论基于对量子相干性检测方法的研究，表明现有技术无法克服中微子相互作用的固有障碍。",
+      "digestTitle": "中微子激光方案被证不可行",
+      "rank": 1,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    }
+  ]
 }
