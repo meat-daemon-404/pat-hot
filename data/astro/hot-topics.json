@@ -1,238 +1,207 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T04:14:56.197027+00:00",
+  "generatedAt": "2026-12-29T18:01:02.061528+00:00",
   "count": 10,
   "items": [
     {
       "terms": [
-        "ahead",
         "another",
         "banner",
         "calendar",
         "china",
+        "cluster",
+        "cruise",
+        "december",
         "delayed",
-        "drones",
         "full",
-        "lunar",
+        "jupiter",
+        "mars",
+        "mingles",
         "mission",
+        "monday",
         "moon",
-        "moonfall",
+        "open",
         "phases",
-        "pole",
         "scheduled",
-        "scout",
-        "shape",
-        "south",
         "space",
         "spectaculars",
-        "take",
         "team",
+        "today",
+        "tuesday",
         "uncrewed",
         "when"
       ],
       "source_count": 2,
-      "signal_count": 2,
+      "signal_count": 4,
       "sources": [
         "Astronomy Magazine",
         "Phys.org 太空新闻"
       ],
-      "score": 42.0,
-      "latest_at": "2026-12-29T04:14:56.197027+00:00",
+      "score": 45.5,
+      "latest_at": "2026-12-29T18:01:02.061528+00:00",
       "representative": {
-        "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
-        "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
-        "source": "Phys.org 太空新闻",
-        "published_at": "2026-12-28T20:40:01+00:00",
-        "score": 64.0,
-        "summary": "The moon and sun team up in 2027 for another banner year of space spectaculars.",
-        "zh_full": "（无摘要，仅标题）2027年，月球和太阳将再次联手，为地球带来一系列壮观的天象。这将是又一个精彩纷呈的太空奇观年份。",
-        "llm_summary": "2027年将迎来月球和太阳共同呈现的多个壮观天象，成为太空观测的又一个亮点年份。",
-        "density": "低",
-        "llm_score": 26.5
+        "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+        "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
+        "source": "Astronomy Magazine",
+        "published_at": "2026-12-29T13:58:57+00:00",
+        "score": 65.6,
+        "summary": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Ear",
+        "zh_full": "满月现象发生在地球恰好位于太阳和月球之间时，这种排列使得月球面向地球的整个半球被阳光照亮。由于月球绕地球运行，阳光照射到月球表面并反射回来的角度不断变化，从而形成了不同的月相。本文提供了2026年全年满月及月相的时间表，帮助天文爱好者规划观测。",
+        "llm_summary": "满月是地球位于太阳和月球之间时，月球正面完全被照亮的现象。本文列出2026年全年满月及月相时间，方便读者安排观测。",
+        "llm_reason": "提供2026年满月日历，实用观测参考。",
+        "density": "中",
+        "llm_score": 16.0
       },
       "folded_count": 1,
-      "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
-      "id": "62759fee358e",
+      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
+      "id": "9bdf16a04cdf",
       "links": [
-        {
-          "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
-          "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
-          "source": "Phys.org 太空新闻",
-          "score": 64.0,
-          "published_at": "2026-12-28T20:40:01+00:00"
-        },
         {
           "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
           "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
           "source": "Astronomy Magazine",
-          "score": 63.8,
-          "published_at": "2026-12-28T14:02:27+00:00"
+          "score": 65.6,
+          "published_at": "2026-12-29T13:58:57+00:00"
+        },
+        {
+          "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
+          "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
+          "source": "Phys.org 太空新闻",
+          "score": 65.1,
+          "published_at": "2026-12-28T20:40:01+00:00"
+        },
+        {
+          "title": "The Sky Today on Monday, December 28: The Moon mingles with Mars and Jupiter",
+          "url": "https://www.astronomy.com/observing/the-sky-today-monday-december-28-2026/",
+          "source": "Astronomy Magazine",
+          "score": 64.7,
+          "published_at": "2026-12-28T09:00:00+00:00"
         },
         {
           "title": "China's delayed uncrewed moon mission scheduled for 2027",
           "url": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html",
           "source": "Phys.org 太空新闻",
-          "score": 61.1,
+          "score": 62.2,
           "published_at": "2026-12-24T15:02:33+00:00"
         },
         {
-          "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
-          "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
-          "source": "Phys.org 太空新闻",
-          "score": 60.6,
-          "published_at": "2026-12-23T20:20:08+00:00"
+          "title": "The Sky Today on Tuesday, December 29: Cruise to open cluster NGC 1662",
+          "url": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-29-2026/",
+          "source": "Astronomy Magazine",
+          "score": 39.2,
+          "published_at": "2026-12-29T09:00:00+00:00"
         }
       ],
       "top_terms": [
         "moon",
-        "mission",
-        "full",
-        "sun",
-        "team"
+        "sky",
+        "today",
+        "december",
+        "full"
       ],
+      "digest": "2027年将迎来一系列天文现象，包括多次满月、行星与月亮的会合，以及中国计划发射的无人月球任务。满月发生在地球位于太阳和月球之间时，月球面向地球的一面完全被阳光照亮。2027年12月28日，月亮将与火星和木星在狮子座附近会合，而12月29日，猎户座升起后，月球将靠近疏散星团NGC 1662。此外，中国载人航天工程办公室宣布，原定于2026年发射的无人月球任务已推迟至2027年，该任务旨在为后续载人登月铺路。",
+      "digestTitle": "2027年天文事件概览：满月、行星合月与中国探月任务",
       "rank": 1,
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 45.5,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "alien",
+        "apod",
+        "brighter",
+        "december",
+        "moons",
+        "planets",
+        "rings",
+        "than",
+        "uranus"
+      ],
+      "source_count": 2,
+      "signal_count": 2,
+      "sources": [
+        "NASA 快讯",
+        "Phys.org 太空新闻"
+      ],
+      "score": 42.0,
+      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "representative": {
+        "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+        "source": "NASA 快讯",
+        "published_at": "2026-12-29T05:05:00+00:00",
+        "score": 60.8,
+        "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascina",
+        "zh_full": "（无摘要，仅标题）今日天文图片（APOD）展示了天王星的光环和卫星。该图片由专业天文学家撰写简短说明，每日呈现宇宙中不同的图像或照片。",
+        "llm_summary": "今日天文图片展示了天王星的光环和卫星，由专业天文学家提供说明。",
+        "density": "低",
+        "llm_score": 32.5
+      },
+      "folded_count": 1,
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "id": "e77a7e089675",
+      "links": [
+        {
+          "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+          "source": "NASA 快讯",
+          "score": 60.8,
+          "published_at": "2026-12-29T05:05:00+00:00"
+        },
+        {
+          "title": "Alien rings could be brighter than their own planets",
+          "url": "https://phys.org/news/2026-12-alien-brighter-planets.html",
+          "source": "Phys.org 太空新闻",
+          "score": 36.6,
+          "published_at": "2026-12-29T13:00:06+00:00"
+        }
+      ],
+      "top_terms": [
+        "rings",
+        "alien",
+        "brighter",
+        "than",
+        "own"
+      ],
+      "digest": "NASA发布天王星环与卫星的最新图像，显示其环系结构比以往更清晰。该图像由哈勃望远镜拍摄，揭示了天王星环的亮度与卫星位置。此前研究曾提出外星环可能比行星本身更亮，但本次观测未证实这一说法。",
+      "digestTitle": "天王星环与卫星新图像发布",
+      "rank": 2,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
       "heat": 42.0,
       "status": "关注中"
     },
     {
       "terms": [
-        "accords",
-        "artemis",
-        "base",
-        "communications",
-        "deliver",
-        "demonstrator",
-        "earthlike",
-        "exoplanets",
-        "exploration",
-        "forward",
-        "historic",
-        "kilometer-wide",
-        "laboratory",
-        "laser",
-        "launches",
-        "lincoln",
-        "lunar",
-        "mission",
-        "momentum",
-        "moon",
-        "moves",
-        "nasa",
-        "observatory",
-        "partners",
-        "selects",
-        "super",
-        "telescope",
-        "terminal",
-        "voyager"
-      ],
-      "source_count": 3,
-      "signal_count": 2,
-      "sources": [
-        "MIT News 太空探索",
-        "NASA 快讯",
-        "Universe Today"
-      ],
-      "score": 35.3,
-      "latest_at": "2026-12-29T04:14:56.197027+00:00",
-      "representative": {
-        "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-        "source": "NASA 快讯",
-        "published_at": "2026-12-28T20:58:44+00:00",
-        "score": 68.8,
-        "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that",
-        "zh_full": null
-      },
-      "folded_count": 2,
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-      "id": "16d5344ec894",
-      "links": [
-        {
-          "title": "NASA Selects The Hybrid Observatory for Earthlike Exoplanets For Phase II Development",
-          "url": "https://www.universetoday.com/articles/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development",
-          "source": "Universe Today",
-          "score": 68.9,
-          "published_at": "2026-12-28T23:28:33+00:00"
-        },
-        {
-          "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-          "source": "NASA 快讯",
-          "score": 68.8,
-          "published_at": "2026-12-28T20:58:44+00:00"
-        },
-        {
-          "title": "NASA Moves Forward on Phase II Design for a Kilometer-Wide \"Super Telescope\" on the Moon",
-          "url": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
-          "source": "Universe Today",
-          "score": 65.3,
-          "published_at": "2026-12-23T15:11:54+00:00"
-        },
-        {
-          "title": "NASA Selects Voyager Technologies To Deliver Technology Demonstrator For Their Moon Base",
-          "url": "https://www.universetoday.com/articles/nasa-selects-voyager-technologies-to-deliver-technology-demonstrator-for-their-moon-base",
-          "source": "Universe Today",
-          "score": 64.8,
-          "published_at": "2026-12-22T20:09:32+00:00"
-        },
-        {
-          "title": "Lincoln Laboratory laser communications terminal launches on historic Artemis II moon mission",
-          "url": "https://news.mit.edu/2026/lincoln-laboratory-laser-communications-terminal-launches-artemis-ii-0402",
-          "source": "MIT News 太空探索",
-          "score": 49.0,
-          "published_at": "2026-04-02T13:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "nasa",
-        "moon",
-        "selects",
-        "artemis",
-        "observatory"
-      ],
-      "rank": 2,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 35.3,
-      "status": "发酵中"
-    },
-    {
-      "terms": [
-        "acid",
-        "back",
-        "bold",
-        "bring",
-        "clouds",
+        "affects",
+        "atmosphere",
         "details",
         "earth",
-        "funded",
         "hints",
         "interior",
         "jupiter",
-        "just",
-        "nasa",
-        "plan",
+        "movement",
         "planets",
         "polar",
+        "radiation",
+        "satellite",
         "saturn",
-        "scoop",
-        "them",
-        "venus",
+        "solar",
+        "upper",
         "weather"
       ],
       "source_count": 2,
       "signal_count": 1,
       "sources": [
         "MIT News 太空探索",
-        "Universe Today"
+        "Phys.org 太空新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-29T04:14:56.197027+00:00",
+      "latest_at": "2026-12-29T18:01:02.061528+00:00",
       "representative": {
         "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
         "url": "https://news.mit.edu/2026/polar-weather-jupiter-saturn-hints-planets-interior-details-0119",
@@ -246,33 +215,397 @@
       },
       "folded_count": 1,
       "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
-      "id": "d94cfa06b7ba",
+      "id": "8cb1d1d3401c",
       "links": [
+        {
+          "title": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
+          "url": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
+          "source": "Phys.org 太空新闻",
+          "score": 61.1,
+          "published_at": "2026-12-29T15:00:06+00:00"
+        },
         {
           "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
           "url": "https://news.mit.edu/2026/polar-weather-jupiter-saturn-hints-planets-interior-details-0119",
           "source": "MIT News 太空探索",
           "score": 41.2,
           "published_at": "2026-01-19T20:00:00+00:00"
-        },
-        {
-          "title": "NASA Just Funded a Bold Plan to Scoop Up Venus’s Acid Clouds and Bring Them Back to Earth",
-          "url": "https://www.universetoday.com/articles/nasa-just-funded-a-bold-plan-to-scoop-up-venuss-acid-clouds-and-bring-them-back-to-earth",
-          "source": "Universe Today",
-          "score": 36.0,
-          "published_at": "2026-12-27T13:11:16+00:00"
         }
       ],
       "top_terms": [
-        "nasa",
-        "just",
-        "funded",
-        "bold",
-        "plan"
+        "solar",
+        "radiation",
+        "affects",
+        "earth",
+        "upper"
       ],
+      "digest": "日本东京科学大学的研究团队利用常规卫星导航数据分析了地球高层大气的变化，发现这种方法能有效监测太空天气。该团队分析了全球导航卫星系统（GNSS）的测量数据，表明这一途径有望改进对地球上层大气动态的观测。这项研究为太空天气监测提供了新的技术手段，但尚未涉及对其他行星的类似应用。",
+      "digestTitle": "卫星导航数据可用于监测高层大气变化",
       "rank": 3,
       "trend": "flat",
       "trendPct": 0.0,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "ahead",
+        "astronauts",
+        "drones",
+        "fleet",
+        "future",
+        "helicopters",
+        "lunar",
+        "mars",
+        "mission",
+        "moonfall",
+        "nasa",
+        "pole",
+        "rocket",
+        "scout",
+        "shape",
+        "south",
+        "take"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "Phys.org 太空新闻",
+        "Universe Today"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "representative": {
+        "title": "NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts",
+        "url": "https://www.universetoday.com/articles/nasas-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts",
+        "source": "Universe Today",
+        "published_at": "2026-12-29T13:39:01+00:00",
+        "score": 61.0,
+        "summary": "We’re beginning to ramp up the human exploration component of our move out into the wider solar system. But there are plenty of unmapped hazards that stand in the way of crewed missions on both the Moon and Mars. To map those out, and prote",
+        "zh_full": "随着人类探索活动向更广阔的太阳系扩展，月球和火星上仍有许多未测绘的危险区域，可能威胁载人任务安全。为绘制这些区域的地图并保护宇航员，NASA计划先派遣机器人侦察。NASA喷气推进实验室（JPL）系统安全工程师Shaun Ryan在一次演示中概述了两个任务概念——用于月球的Moonfall和用于火星的Skyfall。这两个概念旨在让机器人先行侦察，为未来宇航员探路。",
+        "llm_summary": "NASA计划通过机器人侦察任务为未来月球和火星载人任务探路。JPL工程师Shaun Ryan提出了两个任务概念：用于月球的Moonfall和用于火星的Skyfall，旨在绘制未测绘的危险区域，保护宇航员安全。",
+        "llm_reason": "涉及NASA未来载人探索的关键侦察任务概念",
+        "density": "中",
+        "llm_score": 48.5
+      },
+      "folded_count": 1,
+      "title": "NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts",
+      "id": "6895dad80bf0",
+      "links": [
+        {
+          "title": "NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts",
+          "url": "https://www.universetoday.com/articles/nasas-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts",
+          "source": "Universe Today",
+          "score": 61.0,
+          "published_at": "2026-12-29T13:39:01+00:00"
+        },
+        {
+          "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
+          "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
+          "source": "Phys.org 太空新闻",
+          "score": 57.2,
+          "published_at": "2026-12-23T20:20:08+00:00"
+        }
+      ],
+      "top_terms": [
+        "drones",
+        "ahead",
+        "scout",
+        "moonfall",
+        "take"
+      ],
+      "digest": "NASA喷气推进实验室正在推进一项2028年发射的月球南极无人机任务，旨在用多架飞行器为未来宇航员勘测地形与潜在危险。该任务借鉴了火星直升机“机智号”的飞行经验，但尚未公布具体着陆点或载荷细节。",
+      "digestTitle": "NASA月球无人机任务2028年探月南极",
+      "rank": 4,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "exomoons",
+        "found",
+        "hints",
+        "jupiter",
+        "lonely",
+        "nebula",
+        "orion",
+        "planet",
+        "trio"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "Nature 天文和天体物理",
+        "Universe Today"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "representative": {
+        "title": "Light from a lonely planet hints at a trio of exomoons",
+        "url": "https://www.nature.com/articles/d41586-026-04075-y",
+        "source": "Nature 天文和天体物理",
+        "published_at": "2026-12-16T00:00:00+00:00",
+        "score": 52.0,
+        "summary": "",
+        "zh_full": "（无摘要，仅标题）来自一颗孤独行星的光暗示存在三个系外卫星。",
+        "refs": {
+          "doi": "10.1038/d41586-026-04075-y",
+          "via": "self_meta",
+          "confidence": "verified"
+        },
+        "llm_summary": "（无摘要，仅标题）来自一颗孤独行星的光暗示存在三个系外卫星。",
+        "llm_reason": "标题信息有限，仅提示系外卫星候选",
+        "density": "低"
+      },
+      "folded_count": 1,
+      "title": "Light from a lonely planet hints at a trio of exomoons",
+      "id": "722addde5b07",
+      "links": [
+        {
+          "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
+          "url": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
+          "source": "Universe Today",
+          "score": 60.7,
+          "published_at": "2026-12-29T01:59:00+00:00"
+        },
+        {
+          "title": "Light from a lonely planet hints at a trio of exomoons",
+          "url": "https://www.nature.com/articles/d41586-026-04075-y",
+          "source": "Nature 天文和天体物理",
+          "score": 52.0,
+          "published_at": "2026-12-16T00:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "exomoons",
+        "found",
+        "jupiter",
+        "orion",
+        "nebula"
+      ],
+      "digest": "天文学家在猎户座大星云中一颗热木星周围发现三颗可能的系外卫星候选体，这一发现基于对该行星系统光变曲线的分析。\n\n该热木星位于猎户座大星云内，是一颗气态巨行星。研究人员通过分析其光变曲线中周期性的亮度变化，识别出三个独立的信号，每个信号都符合系外卫星绕行星运行的预期特征。\n\n这一发现若得到确认，将首次为系外卫星的存在提供直接证据，并有助于理解行星系统在星云环境中的形成与演化过程。研究团队称，后续观测将用于验证这些候选体是否确为真实存在的系外卫星。",
+      "digestTitle": "猎户座大星云系外行星周围发现三颗系外卫星候选体",
+      "rank": 5,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "early",
+        "exoplanet",
+        "magnetic",
+        "mirrors",
+        "planet",
+        "solar",
+        "star",
+        "tucanae",
+        "young"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "Nature 天文和天体物理",
+        "Universe Today"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "representative": {
+        "title": "Magnetic star–planet interaction in the young exoplanet system DS Tucanae Ab",
+        "url": "https://www.nature.com/articles/s41550-026-03038-7",
+        "source": "Nature 天文和天体物理",
+        "published_at": "2026-12-24T00:00:00+00:00",
+        "score": 57.3,
+        "summary": "",
+        "zh_full": "（无摘要，仅标题）《自然·天文》刊出论文“Magnetic star–planet interaction in the young exoplanet system DS Tucanae Ab”（年轻系外行星系统 DS Tucanae Ab 中的恒星—行星磁相互作用）。标题表明研究聚焦年轻行星系统 DS Tucanae Ab，探讨恒星与行星之间的磁相互作用。",
+        "refs": {
+          "doi": "10.1038/s41550-026-03038-7",
+          "via": "self_meta",
+          "confidence": "verified"
+        },
+        "llm_summary": "《自然·天文》论文标题指出，研究年轻系外行星系统 DS Tucanae Ab 中的恒星—行星磁相互作用。",
+        "llm_reason": "仅标题，无实质内容",
+        "density": "低"
+      },
+      "folded_count": 1,
+      "title": "Magnetic star–planet interaction in the young exoplanet system DS Tucanae Ab",
+      "id": "a63c543e5f06",
+      "links": [
+        {
+          "title": "Young Star System PDS 70 Mirrors Our Early Solar System",
+          "url": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
+          "source": "Universe Today",
+          "score": 60.0,
+          "published_at": "2026-12-27T22:49:33+00:00"
+        },
+        {
+          "title": "Magnetic star–planet interaction in the young exoplanet system DS Tucanae Ab",
+          "url": "https://www.nature.com/articles/s41550-026-03038-7",
+          "source": "Nature 天文和天体物理",
+          "score": 57.3,
+          "published_at": "2026-12-24T00:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "young",
+        "star",
+        "pds",
+        "mirrors",
+        "our"
+      ],
+      "digest": "年轻恒星系统PDS 70的观测显示，其行星形成过程与太阳系早期相似，行星在气体和尘埃盘中形成并迁移。天文学家称，这一发现支持了行星形成于原行星盘、随后向内迁移的理论，为理解太阳系行星排列提供新线索。",
+      "digestTitle": "年轻行星系统揭示行星形成早期阶段",
+      "rank": 6,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "arthur",
+        "birth",
+        "eddington",
+        "planetary",
+        "rebirth"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "Astronomy Magazine",
+        "Nature 天文和天体物理"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "representative": {
+        "title": "The birth and rebirth of planetary systems",
+        "url": "https://www.nature.com/articles/s41550-026-03058-3",
+        "source": "Nature 天文和天体物理",
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "score": 50.7,
+        "summary": "",
+        "zh_full": "（无摘要，仅标题）《自然》杂志刊出关于行星系统诞生与再生的研究文章，探讨行星系统形成与演化的过程。",
+        "refs": {
+          "doi": "10.1038/s41550-026-03058-3",
+          "via": "self_meta",
+          "confidence": "verified"
+        },
+        "llm_summary": "《自然》文章讨论行星系统的诞生与再生。",
+        "density": "低"
+      },
+      "folded_count": 1,
+      "title": "The birth and rebirth of planetary systems",
+      "id": "d7a41c3e2b8c",
+      "links": [
+        {
+          "title": "The birth and rebirth of planetary systems",
+          "url": "https://www.nature.com/articles/s41550-026-03058-3",
+          "source": "Nature 天文和天体物理",
+          "score": 50.7,
+          "published_at": "2026-12-14T00:00:00+00:00"
+        },
+        {
+          "title": "Dec. 28, 1882: The birth of Arthur Eddington",
+          "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-28-1882-the-birth-of-arthur-eddington/",
+          "source": "Astronomy Magazine",
+          "score": 36.2,
+          "published_at": "2026-12-28T14:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "birth",
+        "rebirth",
+        "planetary",
+        "dec",
+        "arthur"
+      ],
+      "digest": "阿瑟·爱丁顿于1882年12月28日出生于英国，后成为天体物理学家，他通过观测1919年日食证实了广义相对论预言的光线弯曲，并率先提出恒星内部核聚变是恒星能源来源。他的工作奠定了现代恒星结构与演化理论的基础，影响了行星系统形成与再生的研究。",
+      "digestTitle": "爱丁顿诞辰与恒星物理奠基",
+      "rank": 7,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "accords",
+        "artemis",
+        "communications",
+        "exploration",
+        "historic",
+        "laboratory",
+        "laser",
+        "launches",
+        "lincoln",
+        "lunar",
+        "mission",
+        "momentum",
+        "moon",
+        "nasa",
+        "partners",
+        "terminal"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "MIT News 太空探索",
+        "NASA 快讯"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "representative": {
+        "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+        "source": "NASA 快讯",
+        "published_at": "2026-12-28T20:58:44+00:00",
+        "score": 60.6,
+        "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that",
+        "zh_full": "NASA 将带着《阿耳忒弥斯协定》的进展进入 2027 年。目前，全球 40% 的国家已通过该协定与 NASA 合作，共同推进透明、和平、负责任且安全的太空探索。随着这一增长，1967 年《外层空间条约》的缔约国中，约有三分之二也已签署《阿耳忒弥斯协定》。此外，20 个国家在近期加入了该协定，这一数字创下了单年新增签署国数量的纪录。这些进展表明，国际社会在月球及更远深空探索方面的合作正在持续扩大。",
+        "llm_summary": "NASA 宣布，到 2027 年，全球 40% 的国家将通过《阿耳忒弥斯协定》与其合作，共同推进和平、透明、负责任的太空探索。目前，约三分之二的《外层空间条约》缔约国也已签署该协定，且近期有 20 个国家加入，创下单年新增签署国数量的纪录。这体现了国际月球探索合作的显著扩展。",
+        "llm_reason": "国际太空合作重大进展，数据清晰。",
+        "density": "中",
+        "llm_score": 42.5
+      },
+      "folded_count": 1,
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "id": "3e116a60d8a7",
+      "links": [
+        {
+          "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+          "source": "NASA 快讯",
+          "score": 60.6,
+          "published_at": "2026-12-28T20:58:44+00:00"
+        },
+        {
+          "title": "Lincoln Laboratory laser communications terminal launches on historic Artemis II moon mission",
+          "url": "https://news.mit.edu/2026/lincoln-laboratory-laser-communications-terminal-launches-artemis-ii-0402",
+          "source": "MIT News 太空探索",
+          "score": 41.2,
+          "published_at": "2026-04-02T13:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "artemis",
+        "nasa",
+        "accords",
+        "partners",
+        "momentum"
+      ],
+      "digest": "美国国家航空航天局（NASA）称，截至2027年，全球约40%的国家已通过《阿尔忒弥斯协定》与其合作，推动透明、和平、负责任的太空探索。\n\n该协定伙伴国数量增长至约全球国家总数的三分之二，NASA表示这一进展将支持其月球探测计划。\n\n此外，在阿尔忒弥斯二号载人绕月任务中，麻省理工学院林肯实验室开发的激光通信终端将首次在载人任务中演示从月球附近向地球发送高清视频和数据。",
+      "digestTitle": "阿尔忒弥斯协定伙伴增至全球四成国家",
+      "rank": 8,
+      "trend": "down",
+      "trendPct": -40.5,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -297,13 +630,13 @@
         "NASA 快讯"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-29T04:14:56.197027+00:00",
+      "latest_at": "2026-12-29T18:01:02.061528+00:00",
       "representative": {
         "title": "Webb Telescope Brings Hidden Stars to Light",
         "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
         "source": "NASA 快讯",
         "published_at": "2026-12-28T15:13:01+00:00",
-        "score": 60.8,
+        "score": 60.4,
         "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashe",
         "zh_full": "NASA詹姆斯·韦伯太空望远镜于12月18日拍摄的NGC 602星团图像，展示了小麦哲伦星系中一个活跃的恒星形成区。该区域大约800万年前开始恒星形成过程，当时两团氢气体壳层相互碰撞。第一批恒星在400万至500万年前开始发光。韦伯望远镜的红外探测能力使其能够穿透尘埃，揭示此前被遮蔽的恒星。这张图像为研究低金属丰度环境下的恒星形成提供了重要数据，有助于理解早期宇宙中恒星诞生的条件。",
         "llm_summary": "韦伯望远镜拍摄的NGC 602星团图像显示，该区域约800万年前因两团氢气体碰撞开始恒星形成，首批恒星在400-500万年前发光。红外观测揭示了被尘埃遮蔽的恒星。",
@@ -319,14 +652,14 @@
           "title": "Webb Telescope Brings Hidden Stars to Light",
           "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
           "source": "NASA 快讯",
-          "score": 60.8,
+          "score": 60.4,
           "published_at": "2026-12-28T15:13:01+00:00"
         },
         {
           "title": "Evidence stacks up: Webb details some of first stars to form",
           "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
           "source": "ESA 空间科学",
-          "score": 54.1,
+          "score": 53.7,
           "published_at": "2026-12-18T13:00:00+00:00"
         }
       ],
@@ -337,7 +670,9 @@
         "brings",
         "hidden"
       ],
-      "rank": 4,
+      "digest": "詹姆斯·韦伯空间望远镜在NGC 602星团中发现了可能由早期宇宙原始气体云形成的恒星，为理解宇宙大爆炸后首批恒星的诞生提供了新线索。该星团位于小麦哲伦星系，约800万年前开始恒星形成过程。天文学家此前理论认为，大爆炸后数亿年间，氢和氦组成的原始气体云长期未受扰动，直到后来才坍缩形成恒星。韦伯望远镜的观测数据支持这一理论，但具体恒星形成机制仍需进一步研究。",
+      "digestTitle": "韦伯望远镜揭示早期恒星形成证据",
+      "rank": 9,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -346,17 +681,17 @@
     },
     {
       "terms": [
-        "astronomy",
-        "digital",
-        "february",
-        "guide",
-        "issue",
-        "magazine",
-        "read",
-        "star",
-        "stargazing",
-        "wheel",
-        "your"
+        "cover-up",
+        "europe",
+        "gemini",
+        "missing",
+        "mystery",
+        "nearby",
+        "negligence",
+        "solving",
+        "south",
+        "spots",
+        "supernova"
       ],
       "source_count": 2,
       "signal_count": 1,
@@ -365,452 +700,52 @@
         "New Scientist 太空"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-29T04:14:56.197027+00:00",
+      "latest_at": "2026-12-29T18:01:02.061528+00:00",
       "representative": {
-        "title": "How to read the February 2027 digital issue of Astronomy magazine",
-        "url": "https://www.astronomy.com/observing/how-to-read-the-february-digital-issue-of-astronomy-magazine/",
+        "title": "Gemini South spots a nearby supernova in NGC 1433",
+        "url": "https://www.astronomy.com/science/gemini-south-spots-a-nearby-supernova-in-ngc-1433/",
         "source": "Astronomy Magazine",
-        "published_at": "2026-12-28T05:50:16+00:00",
-        "score": 36.3,
-        "summary": "The February 2027 issue of Astronomy is our second digital-only issue, with all the content you expect in formats for all devices — now available as a seamless, single-page experience. The issue is now live for all subscribers. Here’s how t",
-        "zh_full": "《天文学》杂志 2027 年 2 月刊是该杂志的第二期数字版，所有内容以适用于各种设备的格式呈现，现在提供无缝的单页阅读体验。该期杂志已对所有订阅者开放。文章介绍了如何阅读这期数字杂志，包括从数字版开始阅读的指引。这是《天文学》杂志向数字出版转型的一部分，为读者提供了更便捷的阅读方式。",
-        "llm_summary": "《天文学》杂志 2027 年 2 月刊是第二期数字版，提供单页阅读体验，已对所有订阅者开放。文章介绍了如何阅读这期数字杂志。",
-        "llm_reason": "杂志数字版发布通知，无实质技术内容",
-        "density": "低"
+        "published_at": "2026-12-29T15:50:03+00:00",
+        "score": 61.1,
+        "summary": "First spotted by the Asteroid Terrestrial-impact Last Alert System (ATLAS) Nov. 2, the bright blue light just to the lower right of this galaxy’s center isn’t a foreground star, but a “new” one: a supernova that recently appeared in NGC 143",
+        "zh_full": "小行星撞击最后警报系统（ATLAS）于11月2日首次发现这颗明亮的蓝色天体，它位于NGC 1433星系中心右下方，并非前景恒星，而是一颗新出现的超新星。该星系距离地球约5000万光年，尽管距离遥远，但它仍是距离我们最近的超新星之一。双子座南望远镜（Gemini South）随后对该超新星进行了观测，获取了其光谱和位置信息。这一发现为研究近邻星系中的恒星爆炸事件提供了宝贵机会，有助于天文学家更深入地了解超新星的物理机制和演化过程。NGC 1433是一个棒旋星系，其中心区域存在活跃的恒星形成活动，这颗超新星的发现也为研究该星系的恒星种群提供了新的视角。",
+        "llm_summary": "ATLAS于11月2日在NGC 1433星系中发现一颗新超新星，距离地球约5000万光年，是距离最近的超新星之一。双子座南望远镜随后进行了观测，为研究恒星爆炸提供了宝贵数据。",
+        "llm_reason": "近邻超新星发现，具有重要科研价值",
+        "density": "高",
+        "llm_score": 50.0
       },
       "folded_count": 1,
-      "title": "How to read the February 2027 digital issue of Astronomy magazine",
-      "id": "a8b950752df5",
+      "title": "Gemini South spots a nearby supernova in NGC 1433",
+      "id": "6ee64b75f151",
       "links": [
         {
-          "title": "How to read the February 2027 digital issue of Astronomy magazine",
-          "url": "https://www.astronomy.com/observing/how-to-read-the-february-digital-issue-of-astronomy-magazine/",
+          "title": "Gemini South spots a nearby supernova in NGC 1433",
+          "url": "https://www.astronomy.com/science/gemini-south-spots-a-nearby-supernova-in-ngc-1433/",
           "source": "Astronomy Magazine",
-          "score": 36.3,
-          "published_at": "2026-12-28T05:50:16+00:00"
+          "score": 61.1,
+          "published_at": "2026-12-29T15:50:03+00:00"
         },
         {
-          "title": "How to make a star wheel and your guide to stargazing in 2027",
-          "url": "https://www.newscientist.com/article/2595511-how-to-make-star-wheel-your-guide-stargazing-2027/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+          "title": "Negligence or cover-up? Solving the mystery of Europe’s missing supernova",
+          "url": "https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 太空",
-          "score": 31.7,
-          "published_at": "2026-12-16T17:33:25+00:00"
+          "score": 49.0,
+          "published_at": "2026-12-11T10:30:00+00:00"
         }
       ],
       "top_terms": [
-        "read",
-        "february",
-        "digital",
-        "issue",
-        "astronomy"
-      ],
-      "rank": 5,
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "booster",
-        "catch",
-        "catches",
-        "completes",
-        "double",
-        "drive",
-        "elon",
-        "full",
-        "launch",
-        "milestone",
-        "musk",
-        "opens",
-        "reusability",
-        "rocket",
-        "scores",
-        "setting",
-        "spacex",
-        "stage",
-        "starship",
-        "ushering",
-        "vega"
-      ],
-      "source_count": 3,
-      "signal_count": 1,
-      "sources": [
-        "Astronomy Magazine",
-        "Phys.org 太空新闻",
-        "Universe Today"
-      ],
-      "score": 17.7,
-      "latest_at": "2026-12-29T04:14:56.197027+00:00",
-      "representative": {
-        "title": "Vega C opens launch week after Starship double catch",
-        "url": "https://www.astronomy.com/whats-launching-this-week/vega-c-opens-launch-week-after-starship-double-catch/",
-        "source": "Astronomy Magazine",
-        "published_at": "2026-12-28T17:10:29+00:00",
-        "score": 67.2,
-        "summary": "Rocket launches this week On Monday, Dec. 28, Avio launched a Vega C rocket from the Guiana Space Centre in French Guiana at 4:44 a.m. EST, carrying six radar satellites for IRIDE, Italy’s Earth-observation constellation. The satellites use",
-        "zh_full": "本周一（12月28日）美国东部时间凌晨4:44，Avio公司从法属圭亚那的圭亚那航天中心发射了一枚Vega C火箭，成功将六颗雷达卫星送入轨道。这些卫星属于IRIDE星座，这是意大利的地球观测卫星系统。卫星搭载合成孔径雷达，能够向地面发射微波并接收反射信号来生成图像，这种技术可以穿透云层，实现全天候观测。此次发射标志着Vega C火箭在2025年底的又一次成功任务，也开启了本周的发射窗口。此前，SpaceX的星舰飞船完成了双次捕获回收，成为航天界关注的焦点。Vega C的这次发射为意大利的IRIDE星座增添了重要组成部分，该星座旨在提供环境监测、灾害响应和土地管理等服务。",
-        "llm_summary": "Avio公司于12月28日从法属圭亚那成功发射Vega C火箭，将六颗携带合成孔径雷达的卫星送入轨道，用于意大利IRIDE地球观测星座。这些卫星能穿透云层成像，支持全天候环境监测。此次发射紧随SpaceX星舰双次捕获之后，开启本周发射活动。",
-        "llm_reason": "Vega C成功发射，为意大利IRIDE星座增添六颗雷达卫星，具技术进展意义。",
-        "density": "高",
-        "llm_score": 61.5
-      },
-      "folded_count": 2,
-      "title": "Vega C opens launch week after Starship double catch",
-      "id": "c7f4fe345f7b",
-      "links": [
-        {
-          "title": "Vega C opens launch week after Starship double catch",
-          "url": "https://www.astronomy.com/whats-launching-this-week/vega-c-opens-launch-week-after-starship-double-catch/",
-          "source": "Astronomy Magazine",
-          "score": 67.2,
-          "published_at": "2026-12-28T17:10:29+00:00"
-        },
-        {
-          "title": "SpaceX scores its first double catch of Starship in Elon Musk's drive for full rocket reusability",
-          "url": "https://phys.org/news/2026-12-spacex-scores-starship-elon-musk.html",
-          "source": "Phys.org 太空新闻",
-          "score": 38.1,
-          "published_at": "2026-12-23T06:07:50+00:00"
-        },
-        {
-          "title": "SpaceX catches Starship booster, setting stage for a rocket milestone",
-          "url": "https://phys.org/news/2026-12-spacex-starship-booster-stage-rocket.html",
-          "source": "Phys.org 太空新闻",
-          "score": 38.0,
-          "published_at": "2026-12-22T21:20:01+00:00"
-        },
-        {
-          "title": "SpaceX Completes Starship Double Catch for the First Time, Ushering In Full Rocket Reusability",
-          "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability",
-          "source": "Universe Today",
-          "score": 38.0,
-          "published_at": "2026-12-22T21:30:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "starship",
-        "spacex",
-        "double",
-        "catch",
-        "rocket"
-      ],
-      "rank": 6,
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "heat": 17.7,
-      "status": "发酵中"
-    },
-    {
-      "terms": [
-        "already",
-        "bang",
-        "billion",
-        "confirmed",
-        "forming",
-        "gaia",
-        "galaxies",
-        "galaxy",
-        "intensely",
-        "less",
-        "massive",
-        "star-forming",
-        "stars",
-        "stopped",
-        "than",
-        "two-billion-star",
-        "universe",
-        "unveils"
-      ],
-      "source_count": 2,
-      "signal_count": 0,
-      "sources": [
-        "ESA 空间科学",
-        "Phys.org 太空新闻"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-29T04:14:56.197027+00:00",
-      "representative": {
-        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-        "source": "ESA 空间科学",
-        "published_at": "2026-12-02T09:00:00+00:00",
-        "score": 44.8,
-        "summary": "ESA's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission’s 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of ‘dormant’ bl",
-        "zh_full": "欧洲空间局（ESA）的银河系测绘卫星“盖亚”（Gaia）发布了一项包含海量宇宙数据的成果：该任务11年寿命期间收集观测数据的一半。这些数据揭示了数千个新的可能系外行星，以及有史以来发现的最多“休眠”黑洞，这些黑洞潜伏在其他天体周围。",
-        "llm_summary": "ESA的盖亚卫星发布11年任务期间一半的观测数据，揭示数千个新可能系外行星，并发现史上最多潜伏在其他天体周围的“休眠”黑洞。",
-        "llm_reason": "盖亚发布海量数据揭示系外行星与黑洞",
-        "density": "高"
-      },
-      "folded_count": 1,
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "id": "8a58da613d70",
-      "links": [
-        {
-          "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
-          "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
-          "source": "Phys.org 太空新闻",
-          "score": 60.3,
-          "published_at": "2026-12-25T14:30:01+00:00"
-        },
-        {
-          "title": "Two massive galaxies had already stopped forming stars less than a billion years after the Big Bang",
-          "url": "https://phys.org/news/2026-12-massive-galaxies-stars-billion-years.html",
-          "source": "Phys.org 太空新闻",
-          "score": 58.9,
-          "published_at": "2026-12-23T13:00:01+00:00"
-        },
-        {
-          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-          "source": "ESA 空间科学",
-          "score": 44.8,
-          "published_at": "2026-12-02T09:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "billion",
-        "star",
-        "forming",
-        "galaxies",
-        "intensely"
-      ],
-      "rank": 7,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 0.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "atmosphere",
-        "coronagraph",
-        "escaping",
-        "field",
-        "glare",
-        "goal",
-        "host",
-        "hubble",
-        "magnetic",
-        "millionfold",
-        "more",
-        "nasa",
-        "planet",
-        "roman",
-        "signs",
-        "siphoning",
+        "supernova",
+        "gemini",
+        "south",
         "spots",
-        "star",
-        "stellar",
-        "stripping",
-        "suppressing",
-        "telescope",
-        "than"
+        "nearby"
       ],
-      "source_count": 2,
-      "signal_count": 0,
-      "sources": [
-        "NASA 快讯",
-        "Phys.org 太空新闻"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-29T04:14:56.197027+00:00",
-      "representative": {
-        "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-        "source": "NASA 快讯",
-        "published_at": "2026-12-24T10:00:00+00:00",
-        "score": 59.5,
-        "summary": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-        "zh_full": "天文学家利用哈勃太空望远镜发现了一颗行星，其大气层正在被剥离并被引导向恒星。这一过程是由恒星的磁场驱动的，磁场将行星大气中的物质引导至恒星方向。这项发现为理解恒星与行星之间的相互作用提供了新的视角，特别是磁场在行星大气损失过程中的作用。",
-        "llm_summary": "哈勃望远镜观测到一颗行星的大气层正被其宿主恒星的磁场剥离并引导向恒星。这一发现揭示了恒星磁场在行星大气损失中的关键作用，为研究恒星-行星相互作用提供了重要线索。",
-        "llm_reason": "揭示恒星磁场对行星大气的影响",
-        "density": "高",
-        "llm_score": 42.0
-      },
-      "folded_count": 1,
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "id": "872fe7c0b56a",
-      "links": [
-        {
-          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-          "source": "NASA 快讯",
-          "score": 59.5,
-          "published_at": "2026-12-24T10:00:00+00:00"
-        },
-        {
-          "title": "NASA's Roman Coronagraph achieves key goal, suppressing stellar glare more than 10 millionfold",
-          "url": "https://phys.org/news/2026-12-nasa-roman-coronagraph-key-goal.html",
-          "source": "Phys.org 太空新闻",
-          "score": 59.0,
-          "published_at": "2026-12-23T15:20:05+00:00"
-        },
-        {
-          "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
-          "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
-          "source": "Phys.org 太空新闻",
-          "score": 35.8,
-          "published_at": "2026-12-24T15:47:12+00:00"
-        }
-      ],
-      "top_terms": [
-        "hubble",
-        "spots",
-        "star",
-        "planet",
-        "atmosphere"
-      ],
-      "rank": 8,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 0.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "antihelium",
-        "baryon",
-        "cosmic",
-        "dark",
-        "early",
-        "looking",
-        "matter",
-        "missing",
-        "number",
-        "piece",
-        "puzzle",
-        "suggests",
-        "universe",
-        "very"
-      ],
-      "source_count": 2,
-      "signal_count": 0,
-      "sources": [
-        "Phys.org 太空新闻",
-        "Universe Today"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-29T04:14:56.197027+00:00",
-      "representative": {
-        "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
-        "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
-        "source": "Universe Today",
-        "published_at": "2026-12-22T00:33:48+00:00",
-        "score": 56.4,
-        "summary": "A new study led by the Shanghai Astronomical Observatory of the Chinese Academy of Sciences has established a theoretical framework that connects the properties of dark matter to early galaxy formation and to observables of cosmic reionizat",
-        "zh_full": "中国科学院上海天文台领衔的一项新研究建立了理论框架，将暗物质性质与早期星系形成及宇宙再电离的可观测特征联系起来。该研究为在极早期宇宙中寻找暗物质提供了新思路。",
-        "llm_summary": "上海天文台领衔的新研究建立理论框架，将暗物质性质与早期星系形成和宇宙再电离观测特征相联系，为探索早期宇宙暗物质提供新途径。",
-        "llm_reason": "国内机构主导的暗物质研究新框架",
-        "density": "中",
-        "llm_score": 48.5
-      },
-      "folded_count": 1,
-      "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
-      "id": "044273859f8b",
-      "links": [
-        {
-          "title": "New Study Suggests Looking for Dark Matter in the Very Early Universe",
-          "url": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
-          "source": "Universe Today",
-          "score": 56.4,
-          "published_at": "2026-12-22T00:33:48+00:00"
-        },
-        {
-          "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
-          "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
-          "source": "Phys.org 太空新闻",
-          "score": 34.9,
-          "published_at": "2026-12-24T15:40:01+00:00"
-        }
-      ],
-      "top_terms": [
-        "dark",
-        "matter",
-        "suggests",
-        "baryon",
-        "number"
-      ],
-      "rank": 9,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 0.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "curiosity",
-        "earth",
-        "innovation",
-        "longest-operating",
-        "mars",
-        "mission",
-        "mission-driven",
-        "nasa",
-        "record",
-        "rover",
-        "sets",
-        "space",
-        "supporting",
-        "surface"
-      ],
-      "source_count": 2,
-      "signal_count": 0,
-      "sources": [
-        "MIT News 太空探索",
-        "Phys.org 太空新闻"
-      ],
-      "score": 0.0,
-      "latest_at": "2026-12-29T04:14:56.197027+00:00",
-      "representative": {
-        "title": "Supporting mission-driven space innovation, for Earth and beyond",
-        "url": "https://news.mit.edu/2025/supporting-mission-driven-space-innovation-aurelia-institute-0710",
-        "source": "MIT News 太空探索",
-        "published_at": "2025-07-10T04:00:00+00:00",
-        "score": 24.7,
-        "summary": "Aurelia Institute, founded by a team from MIT, serves as a research lab, an education and outreach center, and a policy hub for the space industry.",
-        "zh_full": "MIT News 太空探索栏目介绍，由 MIT 团队创立的 Aurelia Institute 作为太空产业的研究实验室、教育与外展中心以及政策枢纽，支持以任务为导向的太空创新，服务地球及更远的目标。该机构整合研究、教育与政策功能，推动太空领域创新。",
-        "llm_summary": "MIT 团队创立的 Aurelia Institute 作为研究实验室、教育外展中心与政策枢纽，支持以任务为导向的太空创新，服务地球及更远目标。",
-        "llm_reason": "太空产业机构介绍",
-        "density": "中"
-      },
-      "folded_count": 1,
-      "title": "Supporting mission-driven space innovation, for Earth and beyond",
-      "id": "15ac0c04c8ab",
-      "links": [
-        {
-          "title": "NASA's Curiosity Mars rover sets record for longest-operating surface mission",
-          "url": "https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html",
-          "source": "Phys.org 太空新闻",
-          "score": 57.6,
-          "published_at": "2026-12-23T18:30:01+00:00"
-        },
-        {
-          "title": "Supporting mission-driven space innovation, for Earth and beyond",
-          "url": "https://news.mit.edu/2025/supporting-mission-driven-space-innovation-aurelia-institute-0710",
-          "source": "MIT News 太空探索",
-          "score": 24.7,
-          "published_at": "2025-07-10T04:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "mission",
-        "nasa",
-        "curiosity",
-        "mars",
-        "rover"
-      ],
+      "digest": "ATLAS 于11月2日在星系 NGC 1433 中心附近发现一颗新超新星，其明亮蓝光并非前景恒星，而是该星系内新爆发的恒星。与此同时，研究人员提出，1054年超新星在欧洲记录缺失可能源于当时的天文学家疏忽或故意隐瞒，而非观测条件限制。",
       "rank": 10,
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "heat": 0.0,
+      "heat": 21.0,
       "status": "关注中"
     }
   ]

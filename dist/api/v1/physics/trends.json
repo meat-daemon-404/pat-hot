@@ -1,30 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T04:14:56.197027+00:00",
-  "weekStart": "2026-12-23",
+  "generatedAt": "2026-12-29T18:01:02.061528+00:00",
+  "weekStart": "2026-12-24",
   "windowDays": 7,
-  "windowStart": "2026-12-23",
-  "windowEnd": "2026-12-29",
-  "prevStart": "2026-12-16",
-  "prevEnd": "2026-12-22",
+  "windowStart": "2026-12-24",
+  "windowEnd": "2026-12-30",
+  "prevStart": "2026-12-17",
+  "prevEnd": "2026-12-23",
   "categoryDelta": [
     {
       "category": "其他",
-      "thisWeek": 1144.9,
-      "lastWeek": 1807.4,
-      "deltaPct": -36.7
-    },
-    {
-      "category": "科研进展",
-      "thisWeek": 585.1,
-      "lastWeek": 2884.2,
-      "deltaPct": -79.7
+      "thisWeek": 962.8,
+      "lastWeek": 1861.0,
+      "deltaPct": -48.3
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 328.6,
-      "lastWeek": 1045.8,
-      "deltaPct": -68.6
+      "thisWeek": 183.0,
+      "lastWeek": 1056.1,
+      "deltaPct": -82.7
+    },
+    {
+      "category": "科研进展",
+      "thisWeek": 57.5,
+      "lastWeek": 2951.3,
+      "deltaPct": -98.1
     },
     {
       "category": "高能与粒子物理",
@@ -33,10 +33,10 @@
       "deltaPct": -71.7
     },
     {
-      "category": "等离子体",
-      "thisWeek": 50.7,
-      "lastWeek": 165.5,
-      "deltaPct": -69.4
+      "category": "原子分子与光物理",
+      "thisWeek": 0,
+      "lastWeek": 37.4,
+      "deltaPct": -100.0
     },
     {
       "category": "统计物理与软物质",
@@ -45,65 +45,29 @@
       "deltaPct": -100.0
     },
     {
-      "category": "量子信息与计算",
+      "category": "等离子体",
       "thisWeek": 0,
-      "lastWeek": 470.1,
+      "lastWeek": 216.2,
       "deltaPct": -100.0
     },
     {
-      "category": "原子分子与光物理",
+      "category": "量子信息与计算",
       "thisWeek": 0,
-      "lastWeek": 37.4,
+      "lastWeek": 470.1,
       "deltaPct": -100.0
     }
   ],
   "newTopics": [
     {
-      "topic_id": "8cd928c22490",
-      "title": "Controlling the dynamics of an electric-field-driven droplet on a lubricant-infused micropillar surface",
-      "score": 175.8,
-      "days": 1
-    },
-    {
-      "topic_id": "209bce03dd66",
-      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
-      "score": 133.2,
+      "topic_id": "43f71f94fd8b",
+      "title": "Near field enhancement and angular sensitivity of two dimensional material coated SPR biosensors from combined TMM and FDTD simulations",
+      "score": 157.8,
       "days": 2
     },
     {
-      "topic_id": "56990141d109",
-      "title": "Antiferromagnetic dimers in the parent phase of a correlated kagome superconductor",
-      "score": 114.2,
-      "days": 1
-    },
-    {
-      "topic_id": "4c6e5069d546",
-      "title": "Silicon nanoparticles-based surface enhanced fluorescence of a few dye molecules and quantum dots",
-      "score": 96.6,
-      "days": 1
-    },
-    {
-      "topic_id": "4404cafaca58",
-      "title": "A crystal with handedness could enable low-power brain-inspired computing",
-      "score": 68.7,
-      "days": 1
-    },
-    {
-      "topic_id": "60f6a54164ca",
-      "title": "Learning unresolved coastal dynamics in hydrodynamic models",
-      "score": 60.4,
-      "days": 1
-    },
-    {
-      "topic_id": "91bcbcafaf1e",
-      "title": "Interpretable patterning rules by integrating mechanistic modeling and deep learning",
-      "score": 60.4,
-      "days": 1
-    },
-    {
-      "topic_id": "02641726041a",
-      "title": "Observations reveal a well-ordered structure of the downstream magnetic field in quasi-parallel shocks",
-      "score": 60.4,
+      "topic_id": "976d602e8e7a",
+      "title": "Observation of quantum entanglement between free electrons and photons",
+      "score": 60.5,
       "days": 1
     },
     {
@@ -113,9 +77,27 @@
       "days": 1
     },
     {
-      "topic_id": "86328cea52c2",
+      "topic_id": "b918ee41a618",
       "title": "Ultrafast collective dynamics emerges from nanoscale structural heterogeneities in supercritical fluids",
-      "score": 57.1,
+      "score": 36.7,
+      "days": 1
+    },
+    {
+      "topic_id": "56b47e3c8f8a",
+      "title": "New research shows a neutrino laser is impossible",
+      "score": 36.5,
+      "days": 1
+    },
+    {
+      "topic_id": "209bce03dd66",
+      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+      "score": 36.3,
+      "days": 1
+    },
+    {
+      "topic_id": "451931241d49",
+      "title": "Custom protein scaffolds guide crystal growth with atomic precision",
+      "score": 34.2,
       "days": 1
     }
   ],
