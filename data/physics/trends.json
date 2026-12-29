@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:51:30.553096+00:00",
+  "generatedAt": "2026-12-29T04:14:56.197027+00:00",
   "weekStart": "2026-12-23",
   "windowDays": 7,
   "windowStart": "2026-12-23",
@@ -10,9 +10,9 @@
   "categoryDelta": [
     {
       "category": "其他",
-      "thisWeek": 1082.2,
+      "thisWeek": 1144.9,
       "lastWeek": 1807.4,
-      "deltaPct": -40.1
+      "deltaPct": -36.7
     },
     {
       "category": "科研进展",
@@ -22,9 +22,9 @@
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 327.3,
+      "thisWeek": 328.6,
       "lastWeek": 1045.8,
-      "deltaPct": -68.7
+      "deltaPct": -68.6
     },
     {
       "category": "高能与粒子物理",
@@ -39,9 +39,9 @@
       "deltaPct": -69.4
     },
     {
-      "category": "原子分子与光物理",
+      "category": "统计物理与软物质",
       "thisWeek": 0,
-      "lastWeek": 37.4,
+      "lastWeek": 104.8,
       "deltaPct": -100.0
     },
     {
@@ -51,9 +51,9 @@
       "deltaPct": -100.0
     },
     {
-      "category": "统计物理与软物质",
+      "category": "原子分子与光物理",
       "thisWeek": 0,
-      "lastWeek": 104.8,
+      "lastWeek": 37.4,
       "deltaPct": -100.0
     }
   ],
@@ -63,6 +63,12 @@
       "title": "Controlling the dynamics of an electric-field-driven droplet on a lubricant-infused micropillar surface",
       "score": 175.8,
       "days": 1
+    },
+    {
+      "topic_id": "209bce03dd66",
+      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+      "score": 133.2,
+      "days": 2
     },
     {
       "topic_id": "56990141d109",
@@ -75,12 +81,6 @@
       "title": "Silicon nanoparticles-based surface enhanced fluorescence of a few dye molecules and quantum dots",
       "score": 96.6,
       "days": 1
-    },
-    {
-      "topic_id": "acb81b211d62",
-      "title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
-      "score": 71.1,
-      "days": 2
     },
     {
       "topic_id": "4404cafaca58",
@@ -107,15 +107,15 @@
       "days": 1
     },
     {
-      "topic_id": "ee29bca93d44",
-      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
-      "score": 59.3,
-      "days": 1
-    },
-    {
       "topic_id": "5601ba2f2e1a",
       "title": "OpenAI称证明千禧年难题BSD猜想，突破口竟在六十多年前的实验？",
       "score": 57.5,
+      "days": 1
+    },
+    {
+      "topic_id": "86328cea52c2",
+      "title": "Ultrafast collective dynamics emerges from nanoscale structural heterogeneities in supercritical fluids",
+      "score": 57.1,
       "days": 1
     }
   ],

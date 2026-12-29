@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:51:30.553096+00:00",
+  "generatedAt": "2026-12-29T04:14:56.197027+00:00",
   "count": 189,
   "dailies": {
     "2026-03-26": {
@@ -73420,7 +73420,7 @@
         "zh_full": "海目星于12月25日发布Micro LED晶圆无接触EL巨量检测设备，据称是国内首台按无接触电致发光（NC-EL）技术路线打造、可直接交付产线的晶圆级巨量检测装备。该设备采用无接触电致发光检测方式，外部检测电极不与芯片接触，也不向LED注入载流子，而是在垂直于多量子阱层的方向建立电场，隔空激发芯片发光。海目星表示，这种检测方式可避免传统接触式检测可能带来的损伤或污染问题，适用于Micro LED晶圆级巨量检测场景。该设备发布正值2026年末，Micro LED设备领域近期持续有新动态，此次新品发布进一步丰富了该领域的检测设备产品线。",
         "reason": "国内首台NC-EL巨量检测设备，技术路线新颖",
         "density": "高",
-        "score": 59.7,
+        "score": 59.5,
         "role": "行业媒体",
         "published_at": "2026-12-28",
         "topic_id": null,
@@ -73435,7 +73435,7 @@
           "zh_full": "12月27日，据韩媒ETNews报道，三星显示在近期实施的人事与组织调整中，将电致发光量子点（EL-QD）开发组织由首席技术官（CTO）直属划归显示研究所，并入该研究所下辖的工艺研究团队。据悉，EL-QD与喷墨打印OLED等大尺寸显示先行技术此前均由CTO直属组织开发。曾统筹EL-QD开发的前CTO退任后，该直属组织的大部分人员转入显示研究所。业界认为，核心人员更替与组织重整意在理顺大尺寸显示研发体系。从原理上看，EL-QD的红、绿、蓝发光材料可电致发光，与喷墨打印OLED同属大尺寸显示技术方向，此次组织调整将相关研发力量集中到显示研究所，可能有助于整合大尺寸显示技术研发资源。",
           "reason": "三星显示组织调整，影响大尺寸显示研发布局",
           "density": "中",
-          "score": 59.7,
+          "score": 59.5,
           "role": "行业媒体",
           "published_at": "2026-12-28",
           "topic_id": null,
@@ -73449,11 +73449,11 @@
           "zh_full": "量子计算机和传感器依赖于一个基本属性——量子相干性，即系统同时存在于多个不同经典状态的叠加态的能力。验证设备是否真正产生并维持这种相干性，对于确认其运行至关重要，但在实践中，这一过程可能极其耗费资源。研究人员提出了一种检测量子相干性的新方法。",
           "reason": "量子技术检测方法创新",
           "density": "高",
-          "score": 56.5,
+          "score": 53.0,
           "role": "科研",
           "published_at": "2026-12-28T15:40:01+00:00",
-          "topic_id": "5c4346bc32b6",
-          "topic_title": "Researchers propose a new method for detecting quantum coherence"
+          "topic_id": "e1a9afdf5e84",
+          "topic_title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials"
         },
         {
           "title": "Quantum science and technology: highlights of 2026",
@@ -73463,7 +73463,7 @@
           "zh_full": "量子科学与技术：2026年亮点。Margaret Harris 回顾了量子领域今年最有趣的一些发展。文章来自 Physics World。",
           "reason": "量子领域年度回顾，值得关注",
           "density": "中",
-          "score": 51.2,
+          "score": 51.0,
           "role": "媒体",
           "published_at": "2026-12-28T10:00:17+00:00",
           "topic_id": null,
@@ -73477,7 +73477,7 @@
           "zh_full": null,
           "reason": null,
           "density": null,
-          "score": 46.7,
+          "score": 46.5,
           "role": "科研",
           "published_at": "2026-12-28T11:40:01+00:00",
           "topic_id": null,
@@ -73485,6 +73485,20 @@
         }
       ],
       "flash": [
+        {
+          "title": "Seeing sound: Demystifying the design of acoustic cameras",
+          "url": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras/",
+          "source": "EDN 电子工程专辑",
+          "summary": "Acoustic cameras transform pressure waves in the air into real-time visual maps with microphones and advanced digital signal processing. The post Seeing sound: Demystifying the design of acoustic cameras appeared first on EDN .",
+          "zh_full": null,
+          "reason": null,
+          "density": null,
+          "score": 33.7,
+          "role": "媒体",
+          "published_at": "2026-12-28T07:39:25+00:00",
+          "topic_id": "9fbdb948dad2",
+          "topic_title": "AI-designed metasurface could make cameras far more light-efficient"
+        },
         {
           "title": "3万副全彩AR眼镜，微宇视界与形意智能达成合作",
           "url": "https://www.ledinside.cn/news/20261228-63396.html",
@@ -73594,20 +73608,6 @@
           "score": 35.8,
           "role": "行业媒体",
           "published_at": "2026-12-28",
-          "topic_id": null,
-          "topic_title": null
-        },
-        {
-          "title": "Seeing sound: Demystifying the design of acoustic cameras",
-          "url": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras/",
-          "source": "EDN 电子工程专辑",
-          "summary": "Acoustic cameras transform pressure waves in the air into real-time visual maps with microphones and advanced digital signal processing. The post Seeing sound: Demystifying the design of acoustic cameras appeared first on EDN .",
-          "zh_full": null,
-          "reason": null,
-          "density": null,
-          "score": 28.0,
-          "role": "媒体",
-          "published_at": "2026-12-28T07:39:25+00:00",
           "topic_id": null,
           "topic_title": null
         },
@@ -73824,95 +73824,6 @@
       ],
       "sections": [
         {
-          "category": "光通信",
-          "articles": [
-            {
-              "title": "总投7.1亿元，空芯光纤预制棒、磷化铟两项目传进展",
-              "url": "https://www.ledinside.cn/news/20261228-63395.html",
-              "source": "LEDinside 中文",
-              "summary": "裕荣光电投资5亿元的空芯光纤预制棒项目在海门开工，建成后预计年产300吨、年销售收入3亿元；大自然投资2.1亿元的磷化铟及锑化镓衬底片项目在上海取得备案。两项目合计总投资7.1亿元，均属光通信上游材料环节。",
-              "zh_full": "近日，光通信上游材料环节接连传来项目动态。裕荣光电投资5亿元的空芯光纤预制棒项目在江苏南通海门开工。此外，户外用品企业大自然投资2.1亿元的磷化铟及锑化镓衬底片项目则在上海取得备案。12月25日，海门发布消息，裕荣光电投资建设的年产300吨空芯光纤预制棒新建项目在海门正式开工。项目总投资5亿元、占地28亩，建成后预计年产空芯光纤预制棒300吨、年销售收入3亿元。裕荣光电主营光通信相关材料，此次项目向空芯光纤上游延伸。大自然投资的磷化铟及锑化镓衬底片项目总投资2.1亿元，已在上海取得备案。磷化铟和锑化镓是光通信、红外探测等领域的重要半导体材料。两个项目合计总投资7.1亿元，均位于光通信上游材料环节，显示该领域投资热度持续。",
-              "reason": "光通信上游材料投资动态，数据清晰",
-              "density": "中",
-              "score": 59.7,
-              "role": "行业媒体",
-              "published_at": "2026-12-28",
-              "topic_id": null,
-              "topic_title": null
-            },
-            {
-              "title": "总投资50亿元，星钥光子全国首条8英寸硅光芯片产线通线",
-              "url": "https://www.ledinside.cn/news/20261228-63391.html",
-              "source": "LEDinside 中文",
-              "summary": "星钥光子投资50亿元建设的全国首条8英寸硅光芯片产线实现通线。",
-              "zh_full": "星钥光子全国首条8英寸硅光芯片产线正式通线，项目总投资50亿元。",
-              "reason": "国内首条8英寸硅光产线通线",
-              "density": "中",
-              "score": 59.7,
-              "role": "行业媒体",
-              "published_at": "2026-12-28",
-              "topic_id": null,
-              "topic_title": null
-            },
-            {
-              "title": "Photonics Hot List: December 4, 2026",
-              "url": "https://www.laserfocusworld.com/resources/video/55422793/photonics-hot-list-december-4-2026",
-              "source": "Laser Focus World",
-              "summary": "《Laser Focus World》发布了2026年12月4日的光子学热点列表。本期重点介绍了一个能计数9000多个单个光子的检测系统，以及超快光声技术在诊断不透明材料方面的应用。此外，还涵盖了最新的光子学商业动态。",
-              "zh_full": "《Laser Focus World》于2026年12月4日发布了光子学热点列表。本期内容包括：一个检测系统能够从零计数到9000多个单个光子；最新的光子学商业动态；以及超快光声技术如何实现不透明材料的光学诊断。",
-              "reason": "光子学热点与商业动态",
-              "density": "中",
-              "score": 63.5,
-              "role": "媒体",
-              "published_at": null,
-              "topic_id": "b78741174372",
-              "topic_title": "Photonics Hot List: December 18, 2026"
-            },
-            {
-              "title": "Photonics Hot List: November 20, 2026",
-              "url": "https://www.laserfocusworld.com/resources/video/55420627/photonics-hot-list-november-20-2026",
-              "source": "Laser Focus World",
-              "summary": "本期光子学热点列表（2026年11月20日）汇总了三项行业动态：一套光纤激光装置在简化太阳能电池板回收方面展现前景；两家光学公司宣布收购及股权融资；一种“光束合束器”光子集成电路在天文干涉测量中证明其强大能力。",
-              "zh_full": "本期光子学热点列表（2026年11月20日）涵盖三项行业动态：首先，一套光纤激光装置在简化太阳能电池板回收流程方面展现出应用前景；其次，两家光学公司分别宣布了收购及股权融资消息；最后，一种被称为“光束合束器”的光子集成电路在天文干涉测量领域证明了其强大的能力。",
-              "reason": "汇总光纤激光回收、融资及天文干涉进展",
-              "density": "中",
-              "score": 63.5,
-              "role": "媒体",
-              "published_at": null,
-              "topic_id": "b78741174372",
-              "topic_title": "Photonics Hot List: December 18, 2026"
-            },
-            {
-              "title": "Photonics Hot List: December 18, 2026",
-              "url": "https://www.laserfocusworld.com/resources/video/55426197/photonics-hot-list-december-18-2026",
-              "source": "Laser Focus World",
-              "summary": "本期光子学热点列表涵盖光伏器件提升水下数据传输、商业新闻汇总及手性在光源生成中的潜力。",
-              "zh_full": "本期光子学热点列表包含：一种光伏器件提升水下数据传输、本周商业新闻汇总，以及手性在光源生成方面展现潜力。",
-              "reason": "光子学热点列表",
-              "density": "低",
-              "score": 57.1,
-              "role": "媒体",
-              "published_at": null,
-              "topic_id": "b78741174372",
-              "topic_title": "Photonics Hot List: December 18, 2026"
-            },
-            {
-              "title": "华工科技：2026年上半年，光互联业务营收38.03亿元",
-              "url": "https://www.c114.com.cn/news/123/a1316431.html",
-              "source": "C114中国通信网_通信财经",
-              "summary": "华工科技2026年上半年营收78.22亿元，光互联业务营收38.03亿元。AI高速光模块快速放量，实现1.6T至3.2T技术跨越及硅光芯片规模化应用。",
-              "zh_full": "华工科技2026年上半年营收78.22亿元，其中光互联业务达38.03亿元。AI高速光模块快速放量，实现1.6T至3.2T技术跨越及硅光芯片规模化应用。",
-              "reason": "光互联业务放量与技术跨越",
-              "density": "高",
-              "score": 56.8,
-              "role": "行业媒体",
-              "published_at": null,
-              "topic_id": "9f8710ab3d29",
-              "topic_title": "华工科技：2026年上半年，光互联业务营收38.03亿元"
-            }
-          ]
-        },
-        {
           "category": "显示与面板",
           "articles": [
             {
@@ -73923,7 +73834,7 @@
               "zh_full": "海目星于12月25日发布Micro LED晶圆无接触EL巨量检测设备，据称是国内首台按无接触电致发光（NC-EL）技术路线打造、可直接交付产线的晶圆级巨量检测装备。该设备采用无接触电致发光检测方式，外部检测电极不与芯片接触，也不向LED注入载流子，而是在垂直于多量子阱层的方向建立电场，隔空激发芯片发光。海目星表示，这种检测方式可避免传统接触式检测可能带来的损伤或污染问题，适用于Micro LED晶圆级巨量检测场景。该设备发布正值2026年末，Micro LED设备领域近期持续有新动态，此次新品发布进一步丰富了该领域的检测设备产品线。",
               "reason": "国内首台NC-EL巨量检测设备，技术路线新颖",
               "density": "高",
-              "score": 59.7,
+              "score": 59.5,
               "role": "行业媒体",
               "published_at": "2026-12-28",
               "topic_id": null,
@@ -73937,35 +73848,7 @@
               "zh_full": "12月27日，据韩媒ETNews报道，三星显示在近期实施的人事与组织调整中，将电致发光量子点（EL-QD）开发组织由首席技术官（CTO）直属划归显示研究所，并入该研究所下辖的工艺研究团队。据悉，EL-QD与喷墨打印OLED等大尺寸显示先行技术此前均由CTO直属组织开发。曾统筹EL-QD开发的前CTO退任后，该直属组织的大部分人员转入显示研究所。业界认为，核心人员更替与组织重整意在理顺大尺寸显示研发体系。从原理上看，EL-QD的红、绿、蓝发光材料可电致发光，与喷墨打印OLED同属大尺寸显示技术方向，此次组织调整将相关研发力量集中到显示研究所，可能有助于整合大尺寸显示技术研发资源。",
               "reason": "三星显示组织调整，影响大尺寸显示研发布局",
               "density": "中",
-              "score": 59.7,
-              "role": "行业媒体",
-              "published_at": "2026-12-28",
-              "topic_id": null,
-              "topic_title": null
-            },
-            {
-              "title": "3万副全彩AR眼镜，微宇视界与形意智能达成合作",
-              "url": "https://www.ledinside.cn/news/20261228-63396.html",
-              "source": "LEDinside 中文",
-              "summary": "微宇视界与形意智能达成战略合作，围绕全彩AR智能眼镜开展联合开发与量产推进，计划2027年度合作不少于3万副，由形意智能向微宇视界采购二维阵列光波导光学模组。该光波导属于几何光波导路线，通过内部微阵列扩展出瞳，将微显示画面传导至人眼。",
-              "zh_full": "12月25日，深圳市微宇视界光电科技有限公司与深圳市形意智能科技有限公司宣布达成战略合作，围绕全彩AR智能眼镜开展联合开发与量产推进。据披露，双方设定意向目标，计划于2027年度合作不少于3万副全彩AR智能眼镜，由形意智能向微宇视界采购配套的二维阵列光波导光学模组。此次合作涉及的二维阵列光波导属于几何光波导路线，通过在镜片内部排布微小的分光与反射阵列，在水平和垂直方向扩展出瞳，将微显示画面传导至人眼。该合作标志着全彩AR眼镜在量产推进方面取得新进展，双方计划通过联合开发与批量采购推动产品落地。",
-              "reason": "全彩AR眼镜3万副量产合作，具产业意义",
-              "density": "高",
-              "score": 59.7,
-              "role": "行业媒体",
-              "published_at": "2026-12-28",
-              "topic_id": null,
-              "topic_title": null
-            },
-            {
-              "title": "京东方华灿技改拟获环评批复，聚焦6英寸Micro LED",
-              "url": "https://www.ledinside.cn/news/20261228-63393.html",
-              "source": "LEDinside 中文",
-              "summary": "珠海市生态环境局拟批准京东方华灿Micro LED晶圆制造和封装测试基地技改项目环评。项目位于珠海金湾区，建设单位为京东方华灿光电（广东）有限公司。核心改造内容之一是将原已批未建的3.53万片组（105,900片）4英寸Micro LED晶圆，",
-              "zh_full": "12月21日，珠海市生态环境局发布公示，拟对《京东方华灿Micro LED晶圆制造和封装测试基地技术改造项目生态环境影响报告书》作出批准决定。公示信息显示，此次技改项目建设单位为京东方华灿光电（广东）有限公司，位于广东珠海金湾区三灶镇鹤湖路987号。核心改造内容分为两项：一方面，将原已批未建的3.53万片组（105,900片）4英寸Micro LED晶圆，",
-              "reason": "Micro LED晶圆制造技改环评进展",
-              "density": "中",
-              "score": 59.7,
+              "score": 59.5,
               "role": "行业媒体",
               "published_at": "2026-12-28",
               "topic_id": null,
@@ -73988,53 +73871,6 @@
           ]
         },
         {
-          "category": "光电芯片与半导体",
-          "articles": [
-            {
-              "title": "海极半导体宣布TGV玻璃基批量交付",
-              "url": "https://www.ledinside.cn/news/20261228-63394.html",
-              "source": "LEDinside 中文",
-              "summary": "海极半导体宣布TGV玻璃基批量交付，依托自主4.5代全工艺平台，12月完成首批规模化交付，客户订单落地，用于Micro LED显示及先进封装。公司本月刚完成数千万元A轮融资，用于产线扩容，一期产线面积超2.3万平方米，规划2027年一二期全部投产。",
-              "zh_full": "12月25日，浙江海极半导体技术有限公司宣布，依托自主搭建的4.5代TGV玻璃基全工艺平台，公司客户采购订单已正式落地。海极半导体已于今年12月完成首批产品规模化交付，推动玻璃基产品由研发样品迈向批量商业供货，为Micro LED显示及先进封装领域提供国产化基板方案。此外，就在本月初，海极半导体刚刚宣布完成数千万元A轮融资，所募资金主要用于现有TGV全工艺产线的产能扩容。据悉，海极半导体的一期产线租赁面积超过2.3万平方米，规划于2027年一二期全部投产。",
-              "reason": "TGV玻璃基国产化批量供货进展",
-              "density": "高",
-              "score": 59.7,
-              "role": "行业媒体",
-              "published_at": "2026-12-28",
-              "topic_id": null,
-              "topic_title": null
-            },
-            {
-              "title": "乾照光电拟6500万元出售半导体公司17.7%股权",
-              "url": "https://www.ledinside.cn/news/20261228-63392.html",
-              "source": "LEDinside 中文",
-              "summary": "乾照光电计划以6500万元出售一家半导体公司17.7%的股权。",
-              "zh_full": "乾照光电拟以6500万元价格出售其所持一家半导体公司17.7%的股权。",
-              "reason": "涉及股权交易金额与比例",
-              "density": "低",
-              "score": 53.7,
-              "role": "行业媒体",
-              "published_at": "2026-12-28",
-              "topic_id": null,
-              "topic_title": null
-            },
-            {
-              "title": "英特尔代工获微软下一代AI芯片订单，将采用18A工艺",
-              "url": "https://www.c114.com.cn/news/211/a1298974.html",
-              "source": "C114中国通信网_IT资讯",
-              "summary": "据报道，英特尔已获得微软的一笔重要订单。微软或将采用英特尔代工的18A或18A-P工艺为其制造下一代AI处理器。这是英特尔代工在18A节点上首次确认的重大外部客户订单。",
-              "zh_full": null,
-              "reason": null,
-              "density": null,
-              "score": 46.0,
-              "role": "行业媒体",
-              "published_at": null,
-              "topic_id": null,
-              "topic_title": null
-            }
-          ]
-        },
-        {
           "category": "光学元件与成像",
           "articles": [
             {
@@ -74045,7 +73881,7 @@
               "zh_full": null,
               "reason": null,
               "density": null,
-              "score": 46.7,
+              "score": 46.5,
               "role": "科研",
               "published_at": "2026-12-28T11:40:01+00:00",
               "topic_id": null,
@@ -74134,11 +73970,11 @@
               "zh_full": "量子计算机和传感器依赖于一个基本属性——量子相干性，即系统同时存在于多个不同经典状态的叠加态的能力。验证设备是否真正产生并维持这种相干性，对于确认其运行至关重要，但在实践中，这一过程可能极其耗费资源。研究人员提出了一种检测量子相干性的新方法。",
               "reason": "量子技术检测方法创新",
               "density": "高",
-              "score": 56.5,
+              "score": 53.0,
               "role": "科研",
               "published_at": "2026-12-28T15:40:01+00:00",
-              "topic_id": "5c4346bc32b6",
-              "topic_title": "Researchers propose a new method for detecting quantum coherence"
+              "topic_id": "e1a9afdf5e84",
+              "topic_title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials"
             },
             {
               "title": "Quantum science and technology: highlights of 2026",
@@ -74148,7 +73984,7 @@
               "zh_full": "量子科学与技术：2026年亮点。Margaret Harris 回顾了量子领域今年最有趣的一些发展。文章来自 Physics World。",
               "reason": "量子领域年度回顾，值得关注",
               "density": "中",
-              "score": 51.2,
+              "score": 51.0,
               "role": "媒体",
               "published_at": "2026-12-28T10:00:17+00:00",
               "topic_id": null,
@@ -74230,34 +74066,6 @@
           "category": "其他",
           "articles": [
             {
-              "title": "深天马：LCD在手机领域仍有市场",
-              "url": "https://www.ledinside.cn/news/20261228-63398.html",
-              "source": "LEDinside 中文",
-              "summary": "",
-              "zh_full": null,
-              "reason": null,
-              "density": null,
-              "score": 35.8,
-              "role": "行业媒体",
-              "published_at": "2026-12-28",
-              "topic_id": null,
-              "topic_title": null
-            },
-            {
-              "title": "夏普彩色滤光片工厂完成出售",
-              "url": "https://www.ledinside.cn/news/20261228-63397.html",
-              "source": "LEDinside 中文",
-              "summary": "",
-              "zh_full": null,
-              "reason": null,
-              "density": null,
-              "score": 35.8,
-              "role": "行业媒体",
-              "published_at": "2026-12-28",
-              "topic_id": null,
-              "topic_title": null
-            },
-            {
               "title": "Seeing sound: Demystifying the design of acoustic cameras",
               "url": "https://www.edn.com/seeing-sound-demystifying-the-design-of-acoustic-cameras/",
               "source": "EDN 电子工程专辑",
@@ -74265,11 +74073,11 @@
               "zh_full": null,
               "reason": null,
               "density": null,
-              "score": 28.0,
+              "score": 33.7,
               "role": "媒体",
               "published_at": "2026-12-28T07:39:25+00:00",
-              "topic_id": null,
-              "topic_title": null
+              "topic_id": "9fbdb948dad2",
+              "topic_title": "AI-designed metasurface could make cameras far more light-efficient"
             },
             {
               "title": "华为全联接大会2026 | 鲲鹏 为更先进的数智世界而计算",
@@ -74382,6 +74190,86 @@
               "published_at": null,
               "topic_id": "1db746bf4cb9",
               "topic_title": "河北通信管理局党组传达学习中央经济工作会议精神"
+            }
+          ]
+        },
+        {
+          "category": "光通信",
+          "articles": [
+            {
+              "title": "Photonics Hot List: December 4, 2026",
+              "url": "https://www.laserfocusworld.com/resources/video/55422793/photonics-hot-list-december-4-2026",
+              "source": "Laser Focus World",
+              "summary": "《Laser Focus World》发布了2026年12月4日的光子学热点列表。本期重点介绍了一个能计数9000多个单个光子的检测系统，以及超快光声技术在诊断不透明材料方面的应用。此外，还涵盖了最新的光子学商业动态。",
+              "zh_full": "《Laser Focus World》于2026年12月4日发布了光子学热点列表。本期内容包括：一个检测系统能够从零计数到9000多个单个光子；最新的光子学商业动态；以及超快光声技术如何实现不透明材料的光学诊断。",
+              "reason": "光子学热点与商业动态",
+              "density": "中",
+              "score": 63.5,
+              "role": "媒体",
+              "published_at": null,
+              "topic_id": "b78741174372",
+              "topic_title": "Photonics Hot List: December 18, 2026"
+            },
+            {
+              "title": "Photonics Hot List: November 20, 2026",
+              "url": "https://www.laserfocusworld.com/resources/video/55420627/photonics-hot-list-november-20-2026",
+              "source": "Laser Focus World",
+              "summary": "本期光子学热点列表（2026年11月20日）汇总了三项行业动态：一套光纤激光装置在简化太阳能电池板回收方面展现前景；两家光学公司宣布收购及股权融资；一种“光束合束器”光子集成电路在天文干涉测量中证明其强大能力。",
+              "zh_full": "本期光子学热点列表（2026年11月20日）涵盖三项行业动态：首先，一套光纤激光装置在简化太阳能电池板回收流程方面展现出应用前景；其次，两家光学公司分别宣布了收购及股权融资消息；最后，一种被称为“光束合束器”的光子集成电路在天文干涉测量领域证明了其强大的能力。",
+              "reason": "汇总光纤激光回收、融资及天文干涉进展",
+              "density": "中",
+              "score": 63.5,
+              "role": "媒体",
+              "published_at": null,
+              "topic_id": "b78741174372",
+              "topic_title": "Photonics Hot List: December 18, 2026"
+            },
+            {
+              "title": "Photonics Hot List: December 18, 2026",
+              "url": "https://www.laserfocusworld.com/resources/video/55426197/photonics-hot-list-december-18-2026",
+              "source": "Laser Focus World",
+              "summary": "本期光子学热点列表涵盖光伏器件提升水下数据传输、商业新闻汇总及手性在光源生成中的潜力。",
+              "zh_full": "本期光子学热点列表包含：一种光伏器件提升水下数据传输、本周商业新闻汇总，以及手性在光源生成方面展现潜力。",
+              "reason": "光子学热点列表",
+              "density": "低",
+              "score": 57.1,
+              "role": "媒体",
+              "published_at": null,
+              "topic_id": "b78741174372",
+              "topic_title": "Photonics Hot List: December 18, 2026"
+            },
+            {
+              "title": "华工科技：2026年上半年，光互联业务营收38.03亿元",
+              "url": "https://www.c114.com.cn/news/123/a1316431.html",
+              "source": "C114中国通信网_通信财经",
+              "summary": "华工科技2026年上半年营收78.22亿元，光互联业务营收38.03亿元。AI高速光模块快速放量，实现1.6T至3.2T技术跨越及硅光芯片规模化应用。",
+              "zh_full": "华工科技2026年上半年营收78.22亿元，其中光互联业务达38.03亿元。AI高速光模块快速放量，实现1.6T至3.2T技术跨越及硅光芯片规模化应用。",
+              "reason": "光互联业务放量与技术跨越",
+              "density": "高",
+              "score": 56.8,
+              "role": "行业媒体",
+              "published_at": null,
+              "topic_id": "9f8710ab3d29",
+              "topic_title": "华工科技：2026年上半年，光互联业务营收38.03亿元"
+            }
+          ]
+        },
+        {
+          "category": "光电芯片与半导体",
+          "articles": [
+            {
+              "title": "英特尔代工获微软下一代AI芯片订单，将采用18A工艺",
+              "url": "https://www.c114.com.cn/news/211/a1298974.html",
+              "source": "C114中国通信网_IT资讯",
+              "summary": "据报道，英特尔已获得微软的一笔重要订单。微软或将采用英特尔代工的18A或18A-P工艺为其制造下一代AI处理器。这是英特尔代工在18A节点上首次确认的重大外部客户订单。",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 46.0,
+              "role": "行业媒体",
+              "published_at": null,
+              "topic_id": null,
+              "topic_title": null
             }
           ]
         },
@@ -74721,44 +74609,173 @@
       ],
       "topic_ids": [
         "26825e9d5656",
-        "5c4346bc32b6"
+        "5c4346bc32b6",
+        "e1a9afdf5e84"
       ],
       "tocCount": 29,
       "readMinutes": 2,
-      "amended": 62
+      "amended": 131
     },
     "2026-12-29": {
       "date": "2026-12-29",
       "weekday": "周二",
       "label": "2026年12月29日",
       "headline": {
-        "title": "Button Optics moves structured light from lab out into the real world",
-        "url": "https://www.laserfocusworld.com/optics/article/55421749/button-optics-moves-structured-light-from-lab-out-into-the-real-world",
-        "source": "Laser Focus World",
-        "summary": "Button Optics推出全数字结构化光工具包，点击按钮即可按需生成多种光学拓扑结构，包括打结的光、自由空间与光纤模式、特殊偏振控制的矢量光以及虚拟光学元件和通道，且可混合使用，将结构化光从实验室推向实际应用。",
-        "zh_full": "Button Optics公司推出全数字结构化光工具包，用户只需点击按钮即可按需生成结构化光。该工具包能够创建多种光学拓扑结构，包括将光打成结、产生自由空间模式与光纤模式、实现具有特殊偏振控制的矢量光，以及创建虚拟光学元件和通道。此外，这些功能可以混合使用。该技术将结构化光从实验室环境带向实际应用场景。",
-        "reason": "结构化光技术从实验室走向实用化",
-        "density": "中",
-        "score": 55.7,
-        "role": "媒体",
-        "published_at": null,
-        "topic_id": "738e5ce2c3ee",
-        "topic_title": "Button Optics moves structured light from lab out into the real world"
+        "title": "亨通光电调减定增募资至60.52亿元，聚焦光通信与海缆",
+        "url": "https://www.ledinside.cn/news/20261229-63409.html",
+        "source": "LEDinside 中文",
+        "summary": "",
+        "zh_full": null,
+        "reason": null,
+        "density": null,
+        "score": 69.8,
+        "role": "行业媒体",
+        "published_at": "2026-12-29",
+        "topic_id": "783b066b9179",
+        "topic_title": "亨通光电上半年净利润31.2亿元 同比增长93.38%"
       },
       "picks": [
         {
-          "title": "工业和信息化部召开新一代通信网建设推进会",
-          "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_d0d8728ee2f14cc6bf0cebdcc30eb1a7.html",
+          "title": "拟2027上半年推原型机，三星显示发力RGB OLEDoS",
+          "url": "https://www.ledinside.cn/news/20261229-63408.html",
+          "source": "LEDinside 中文",
+          "summary": "",
+          "zh_full": null,
+          "reason": null,
+          "density": null,
+          "score": 60.2,
+          "role": "行业媒体",
+          "published_at": "2026-12-29",
+          "topic_id": null,
+          "topic_title": null
+        },
+        {
+          "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+          "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+          "source": "Phys.org 物理新闻",
+          "summary": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of inf",
+          "zh_full": null,
+          "reason": null,
+          "density": null,
+          "score": 56.5,
+          "role": "科研",
+          "published_at": "2026-12-28T21:00:01+00:00",
+          "topic_id": "eb6bcaeed96b",
+          "topic_title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time"
+        },
+        {
+          "title": "Space-made infrared fiber must prove its performance",
+          "url": "https://www.laserfocusworld.com/optics/article/55420116/space-made-infrared-fiber-must-prove-its-performance",
+          "source": "Laser Focus World",
+          "summary": "太空制造的红外光纤若要实现商业化，必须证明其具备可衡量的性能、一致的质量及可靠的生产能力。客户需要看到关于光损耗、缺陷、机械可靠性及可用长度的具体证据，且这些证据需经过严格的地面对比验证。",
+          "zh_full": "太空制造的红外光纤的商业潜力取决于可衡量的性能、一致的质量以及可靠的生产能力。客户需要关于光损耗、缺陷、机械可靠性以及可用长度的证据，并且这些证据需要得到严格的地面对比测试的支持。",
+          "reason": "太空制造光纤商业化关键挑战",
+          "density": "中",
+          "score": 55.7,
+          "role": "媒体",
+          "published_at": null,
+          "topic_id": "eb6bcaeed96b",
+          "topic_title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time"
+        },
+        {
+          "title": "工业和信息化部召开信息通信行业电信网络诈骗前端治理工作会议",
+          "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_4571eb83d43448d689e5205f19483c23.html",
           "source": "工信部要闻",
-          "summary": "工信部在成都召开新一代通信网建设推进会，部署《新一代通信网建设实施方案》重点工作，强调加快建设全球领先信息基础设施，推进卫星互联网与地面网络融合，体系化推进6G研发与标准制定。",
-          "zh_full": "2026年12月8日，工业和信息化部在四川省成都市召开新一代通信网建设推进会。会议深入学习贯彻习近平总书记关于网络强国的重要思想，交流新一代通信网建设经验举措与进展成效，部署落实《新一代通信网建设实施方案》重点工作。工业和信息化部党组成员、副部长余晓晖出席会议并讲话。会议指出，加快建设新一代通信网是把握重大战略机遇、推动信息通信技术赋能经济社会数智化发展的重要抓手，要抢抓信息基础设施演进升级和智能经济发展机遇，扎实推进《实施方案》落地见效，发挥网络建设对产业创新的牵引作用，全面提升赋能经济社会数智化发展的广度深度，持续改善网络覆盖和服务质量。会议强调，要强化对新一代通信网的国家战略性公共基础设施属性的认识，加强规划建设，体系化推动各项重点任务落实落细；要加快建设全球领先的信息基础设施体系，部署建设超高速骨干网络，推进卫星互联网与地面网络等深度融合，构建海陆空协同的国际通信网络，体系化推进6G技术研发、标准制定、产业发展和应用培育，完善新一代通信网技术产业。",
-          "reason": "官方部署新一代通信网建设，涉及6G与卫星互联网等关键方向。",
-          "density": "高",
+          "summary": "",
+          "zh_full": null,
+          "reason": null,
+          "density": null,
           "score": 55.3,
           "role": "媒体",
           "published_at": null,
-          "topic_id": "4fbb6e253355",
+          "topic_id": "96fa5e624ca2",
           "topic_title": "工业和信息化部召开信息通信行业电信网络诈骗前端治理工作会议"
+        }
+      ],
+      "flash": [
+        {
+          "title": "光屿智联完成天使轮融资，发力MicroLED显示",
+          "url": "https://www.ledinside.cn/news/20261229-63403.html",
+          "source": "LEDinside 中文",
+          "summary": "",
+          "zh_full": null,
+          "reason": null,
+          "density": null,
+          "score": 60.2,
+          "role": "行业媒体",
+          "published_at": "2026-12-29",
+          "topic_id": null,
+          "topic_title": null
+        },
+        {
+          "title": "工业和信息化部召开新一代通信网建设推进会",
+          "url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_d0d8728ee2f14cc6bf0cebdcc30eb1a7.html",
+          "source": "工信部要闻",
+          "summary": "",
+          "zh_full": null,
+          "reason": null,
+          "density": null,
+          "score": 55.3,
+          "role": "媒体",
+          "published_at": null,
+          "topic_id": "96fa5e624ca2",
+          "topic_title": "工业和信息化部召开信息通信行业电信网络诈骗前端治理工作会议"
+        },
+        {
+          "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
+          "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+          "source": "Phys.org 物理新闻",
+          "summary": "香港城市大学团队发现，在莫尔量子材料中，弱磁场可引发与常规理论预测相反的磁响应。集体电子重排导致轨道磁化率符号反转，推翻了长期理论假设，为量子材料磁性研究提供新框架。",
+          "zh_full": "香港城市大学物理系李霄教授团队在《自然·物理学》发表研究，发现对原子级薄的莫尔量子材料施加弱磁场时，可触发与常规简化理论预测完全相反的磁响应。研究揭示集体电子重排可在特定条件下反转轨道磁化率的符号。这一发现推翻了科学界长期存在的理论假设，为解释量子材料中的磁性行为建立了重要框架。",
+          "reason": "推翻长期理论假设，揭示量子材料磁性新机制",
+          "density": "高",
+          "score": 53.1,
+          "role": "科研",
+          "published_at": "2026-12-28T19:10:01+00:00",
+          "topic_id": "e1a9afdf5e84",
+          "topic_title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials"
+        },
+        {
+          "title": "Deployable quantum computing: A gate-based photonic path beyond cryogenics",
+          "url": "https://www.laserfocusworld.com/quantum/article/55423343/deployable-quantum-computing-a-gate-based-photonic-path-beyond-cryogenics",
+          "source": "Laser Focus World",
+          "summary": "A four-qubit prototype shows how deterministic operations within a single photon, room-temperature hardware, and an edge-first strategy can reshape the route to industrial quantum computing.",
+          "zh_full": null,
+          "reason": null,
+          "density": null,
+          "score": 52.3,
+          "role": "媒体",
+          "published_at": null,
+          "topic_id": "cd5df30747ce",
+          "topic_title": "Deployable quantum computing: A gate-based photonic path beyond cryogenics"
+        },
+        {
+          "title": "PODCAST: Meet Sam Burchfield, LaCroix Precision Optics",
+          "url": "https://www.laserfocusworld.com/optics/podcast/55422112/lacroix-precision-optics-podcast-meet-sam-burchfield-lacroix-precision-optics",
+          "source": "Laser Focus World",
+          "summary": "This episode of Following the Photons: A Photonics Podcast features Sam Burchfield, customer service and marketing manager at LaCroix Precision Optics.",
+          "zh_full": null,
+          "reason": null,
+          "density": null,
+          "score": 52.3,
+          "role": "媒体",
+          "published_at": null,
+          "topic_id": "1ff5709dc7d7",
+          "topic_title": "PODCAST: Meet Sam Burchfield, LaCroix Precision Optics"
+        },
+        {
+          "title": "Button Optics moves structured light from lab out into the real world",
+          "url": "https://www.laserfocusworld.com/optics/article/55421749/button-optics-moves-structured-light-from-lab-out-into-the-real-world",
+          "source": "Laser Focus World",
+          "summary": "Button Optics推出全数字结构化光工具包，点击按钮即可按需生成多种光学拓扑结构，包括打结的光、自由空间与光纤模式、特殊偏振控制的矢量光以及虚拟光学元件和通道，且可混合使用，将结构化光从实验室推向实际应用。",
+          "zh_full": "Button Optics公司推出全数字结构化光工具包，用户只需点击按钮即可按需生成结构化光。该工具包能够创建多种光学拓扑结构，包括将光打成结、产生自由空间模式与光纤模式、实现具有特殊偏振控制的矢量光，以及创建虚拟光学元件和通道。此外，这些功能可以混合使用。该技术将结构化光从实验室环境带向实际应用场景。",
+          "reason": "结构化光技术从实验室走向实用化",
+          "density": "中",
+          "score": 52.3,
+          "role": "媒体",
+          "published_at": null,
+          "topic_id": "1ff5709dc7d7",
+          "topic_title": "PODCAST: Meet Sam Burchfield, LaCroix Precision Optics"
         },
         {
           "title": "Reliable space laser communications depend on more than optical power",
@@ -74801,9 +74818,7 @@
           "published_at": null,
           "topic_id": null,
           "topic_title": null
-        }
-      ],
-      "flash": [
+        },
         {
           "title": "中国电信六大新举措持续推进提速降费",
           "url": "http://www.c114.net/news/117/a997412.html",
@@ -74875,48 +74890,6 @@
           "topic_title": null
         },
         {
-          "title": "光互联测试产品需求激增，联讯仪器上半年净利润同比增长903%",
-          "url": "https://www.c114.com.cn/news/123/a1316416.html",
-          "source": "C114中国通信网_通信财经",
-          "summary": "联讯仪器2026年上半年净利润5.67亿元，同比增903%。受益于AI算力与光模块扩产，高速通信及CPO测试设备放量，毛利率升至70.79%，研发投入同比增长83.34%。",
-          "zh_full": "联讯仪器2026年上半年净利润达5.67亿元，同比增长903%。业绩大幅增长主要受益于AI算力需求提升与光模块扩产，带动高速通信及CPO测试设备放量。公司毛利率升至70.79%，研发投入同比增长83.34%。光互联测试产品需求激增是本轮增长的核心驱动因素。",
-          "reason": "光互联测试需求激增，业绩爆发",
-          "density": "高",
-          "score": 50.5,
-          "role": "行业媒体",
-          "published_at": null,
-          "topic_id": null,
-          "topic_title": null
-        },
-        {
-          "title": "铭普光磁上半年光通信业务同比增长5%",
-          "url": "https://www.c114.com.cn/news/123/a1316190.html",
-          "source": "C114中国通信网_通信财经",
-          "summary": "铭普光磁2026年上半年营收10.63亿元，同比增长31.88%；净利润-1539万元，去年同期-7304万元。扣非后净利润-2353万元，去年同期-7779万元。光通信业务同比增长5%。",
-          "zh_full": "铭普光磁日前发布了2026年半年度报告。报告显示，上半年营收10.63亿元，同比增长31.88%；净利润-1539万元，去年同期-7304万元。扣非后净利润-2353万元，去年同期-7779万元。光通信业务同比增长5%。",
-          "reason": "光通信业务增长，亏损收窄",
-          "density": "中",
-          "score": 50.5,
-          "role": "行业媒体",
-          "published_at": null,
-          "topic_id": null,
-          "topic_title": null
-        },
-        {
-          "title": "东山精密上半年光模块业务收入53.51亿元，占营收比19.25%",
-          "url": "https://www.c114.com.cn/news/123/a1316159.html",
-          "source": "C114中国通信网_通信财经",
-          "summary": "东山精密2026年上半年光模块业务收入53.51亿元，占营收比19.25%。公司依托索尔思实现EML光芯片IDM量产，并推进1.6T/3.2T光模块及硅光技术布局。",
-          "zh_full": "东山精密2026年上半年光模块业务收入53.51亿元，占营收比19.25%。公司依托索尔思实现EML光芯片IDM量产，并推进1.6T/3.2T光模块及硅光技术布局。",
-          "reason": "光模块业绩与技术布局",
-          "density": "高",
-          "score": 50.5,
-          "role": "行业媒体",
-          "published_at": null,
-          "topic_id": null,
-          "topic_title": null
-        },
-        {
           "title": "全国首个！内蒙古移动携手华为完成露天矿山场景5G-A千兆上行验证",
           "url": "https://www.c114.com.cn/news/126/a1318097.html",
           "source": "C114中国通信网_设备商",
@@ -74964,20 +74937,6 @@
               "topic_title": "前三季度营收超78亿！激光巨头净利激增214%"
             },
             {
-              "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
-              "url": "https://www.laserfocusworld.com/lasers-sources/article/55423809/beacon-photonics-emerges-from-stealth-with-foundry-made-chipscale-lasers",
-              "source": "Laser Focus World",
-              "summary": "Beacon Photonics 走出隐身模式，推出代工制造的芯片级激光器，面向 AI、量子与国防应用，CEO 介绍了其精密激光器规模化路径。",
-              "zh_full": "Beacon Photonics 结束隐身模式公开亮相，公司联合创始人兼首席执行官 Gordon Keeler 介绍了这家初创企业，并分享了他们如何扩展精密激光器规模以及瞄准人工智能、量子与国防应用的相关细节。该公司采用代工制造的芯片级激光器。",
-              "reason": "新型芯片级激光器初创公司公开亮相",
-              "density": "中",
-              "score": 57.2,
-              "role": "媒体",
-              "published_at": null,
-              "topic_id": "c3e0fac5a239",
-              "topic_title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers"
-            },
-            {
               "title": "Reliable space laser communications depend on more than optical power",
               "url": "https://www.laserfocusworld.com/optics/article/55419835/optoman-inc-reliable-space-laser-communications-depend-on-more-than-optical-power",
               "source": "Laser Focus World",
@@ -75020,6 +74979,20 @@
               "topic_title": null
             },
             {
+              "title": "Beacon Photonics emerges from stealth with foundry-made chipscale lasers",
+              "url": "https://www.laserfocusworld.com/lasers-sources/article/55423809/beacon-photonics-emerges-from-stealth-with-foundry-made-chipscale-lasers",
+              "source": "Laser Focus World",
+              "summary": "Beacon Photonics 走出隐身模式，推出代工制造的芯片级激光器，面向 AI、量子与国防应用，CEO 介绍了其精密激光器规模化路径。",
+              "zh_full": "Beacon Photonics 结束隐身模式公开亮相，公司联合创始人兼首席执行官 Gordon Keeler 介绍了这家初创企业，并分享了他们如何扩展精密激光器规模以及瞄准人工智能、量子与国防应用的相关细节。该公司采用代工制造的芯片级激光器。",
+              "reason": "新型芯片级激光器初创公司公开亮相",
+              "density": "中",
+              "score": 46.0,
+              "role": "媒体",
+              "published_at": null,
+              "topic_id": null,
+              "topic_title": null
+            },
+            {
               "title": "PODCAST | Light News: Laser Focus World magazine edition",
               "url": "https://www.laserfocusworld.com/resources/podcast/55421747/podcast-light-news-laser-focus-world-magazine-edition",
               "source": "Laser Focus World",
@@ -75039,46 +75012,18 @@
           "category": "光通信",
           "articles": [
             {
-              "title": "Photonics Hot List: December 4, 2026",
-              "url": "https://www.laserfocusworld.com/resources/video/55422793/photonics-hot-list-december-4-2026",
-              "source": "Laser Focus World",
-              "summary": "《Laser Focus World》发布了2026年12月4日的光子学热点列表。本期重点介绍了一个能计数9000多个单个光子的检测系统，以及超快光声技术在诊断不透明材料方面的应用。此外，还涵盖了最新的光子学商业动态。",
-              "zh_full": "《Laser Focus World》于2026年12月4日发布了光子学热点列表。本期内容包括：一个检测系统能够从零计数到9000多个单个光子；最新的光子学商业动态；以及超快光声技术如何实现不透明材料的光学诊断。",
-              "reason": "光子学热点与商业动态",
-              "density": "中",
-              "score": 63.5,
-              "role": "媒体",
-              "published_at": null,
-              "topic_id": "b78741174372",
-              "topic_title": "Photonics Hot List: December 18, 2026"
-            },
-            {
-              "title": "Photonics Hot List: November 20, 2026",
-              "url": "https://www.laserfocusworld.com/resources/video/55420627/photonics-hot-list-november-20-2026",
-              "source": "Laser Focus World",
-              "summary": "本期光子学热点列表（2026年11月20日）汇总了三项行业动态：一套光纤激光装置在简化太阳能电池板回收方面展现前景；两家光学公司宣布收购及股权融资；一种“光束合束器”光子集成电路在天文干涉测量中证明其强大能力。",
-              "zh_full": "本期光子学热点列表（2026年11月20日）涵盖三项行业动态：首先，一套光纤激光装置在简化太阳能电池板回收流程方面展现出应用前景；其次，两家光学公司分别宣布了收购及股权融资消息；最后，一种被称为“光束合束器”的光子集成电路在天文干涉测量领域证明了其强大的能力。",
-              "reason": "汇总光纤激光回收、融资及天文干涉进展",
-              "density": "中",
-              "score": 63.5,
-              "role": "媒体",
-              "published_at": null,
-              "topic_id": "b78741174372",
-              "topic_title": "Photonics Hot List: December 18, 2026"
-            },
-            {
-              "title": "Photonics Hot List: December 18, 2026",
-              "url": "https://www.laserfocusworld.com/resources/video/55426197/photonics-hot-list-december-18-2026",
-              "source": "Laser Focus World",
-              "summary": "本期光子学热点列表涵盖光伏器件提升水下数据传输、商业新闻汇总及手性在光源生成中的潜力。",
-              "zh_full": "本期光子学热点列表包含：一种光伏器件提升水下数据传输、本周商业新闻汇总，以及手性在光源生成方面展现潜力。",
-              "reason": "光子学热点列表",
-              "density": "低",
-              "score": 57.1,
-              "role": "媒体",
-              "published_at": null,
-              "topic_id": "b78741174372",
-              "topic_title": "Photonics Hot List: December 18, 2026"
+              "title": "亨通光电调减定增募资至60.52亿元，聚焦光通信与海缆",
+              "url": "https://www.ledinside.cn/news/20261229-63409.html",
+              "source": "LEDinside 中文",
+              "summary": "",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 69.8,
+              "role": "行业媒体",
+              "published_at": "2026-12-29",
+              "topic_id": "783b066b9179",
+              "topic_title": "亨通光电上半年净利润31.2亿元 同比增长93.38%"
             },
             {
               "title": "华工科技：2026年上半年，光互联业务营收38.03亿元",
@@ -75093,6 +75038,48 @@
               "published_at": null,
               "topic_id": "9f8710ab3d29",
               "topic_title": "华工科技：2026年上半年，光互联业务营收38.03亿元"
+            },
+            {
+              "title": "Space-made infrared fiber must prove its performance",
+              "url": "https://www.laserfocusworld.com/optics/article/55420116/space-made-infrared-fiber-must-prove-its-performance",
+              "source": "Laser Focus World",
+              "summary": "太空制造的红外光纤若要实现商业化，必须证明其具备可衡量的性能、一致的质量及可靠的生产能力。客户需要看到关于光损耗、缺陷、机械可靠性及可用长度的具体证据，且这些证据需经过严格的地面对比验证。",
+              "zh_full": "太空制造的红外光纤的商业潜力取决于可衡量的性能、一致的质量以及可靠的生产能力。客户需要关于光损耗、缺陷、机械可靠性以及可用长度的证据，并且这些证据需要得到严格的地面对比测试的支持。",
+              "reason": "太空制造光纤商业化关键挑战",
+              "density": "中",
+              "score": 55.7,
+              "role": "媒体",
+              "published_at": null,
+              "topic_id": "eb6bcaeed96b",
+              "topic_title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time"
+            },
+            {
+              "title": "Photonics Hot List: December 4, 2026",
+              "url": "https://www.laserfocusworld.com/resources/video/55422793/photonics-hot-list-december-4-2026",
+              "source": "Laser Focus World",
+              "summary": "《Laser Focus World》发布了2026年12月4日的光子学热点列表。本期重点介绍了一个能计数9000多个单个光子的检测系统，以及超快光声技术在诊断不透明材料方面的应用。此外，还涵盖了最新的光子学商业动态。",
+              "zh_full": "《Laser Focus World》于2026年12月4日发布了光子学热点列表。本期内容包括：一个检测系统能够从零计数到9000多个单个光子；最新的光子学商业动态；以及超快光声技术如何实现不透明材料的光学诊断。",
+              "reason": "光子学热点与商业动态",
+              "density": "中",
+              "score": 53.8,
+              "role": "媒体",
+              "published_at": null,
+              "topic_id": "841fd9322dc5",
+              "topic_title": "Photonics Hot List: December 18, 2026"
+            },
+            {
+              "title": "Photonics Hot List: November 20, 2026",
+              "url": "https://www.laserfocusworld.com/resources/video/55420627/photonics-hot-list-november-20-2026",
+              "source": "Laser Focus World",
+              "summary": "本期光子学热点列表（2026年11月20日）汇总了三项行业动态：一套光纤激光装置在简化太阳能电池板回收方面展现前景；两家光学公司宣布收购及股权融资；一种“光束合束器”光子集成电路在天文干涉测量中证明其强大能力。",
+              "zh_full": "本期光子学热点列表（2026年11月20日）涵盖三项行业动态：首先，一套光纤激光装置在简化太阳能电池板回收流程方面展现出应用前景；其次，两家光学公司分别宣布了收购及股权融资消息；最后，一种被称为“光束合束器”的光子集成电路在天文干涉测量领域证明了其强大的能力。",
+              "reason": "汇总光纤激光回收、融资及天文干涉进展",
+              "density": "中",
+              "score": 53.8,
+              "role": "媒体",
+              "published_at": null,
+              "topic_id": "841fd9322dc5",
+              "topic_title": "Photonics Hot List: December 18, 2026"
             },
             {
               "title": "光互联测试产品需求激增，联讯仪器上半年净利润同比增长903%",
@@ -75137,6 +75124,20 @@
               "topic_title": null
             },
             {
+              "title": "Photonics Hot List: December 18, 2026",
+              "url": "https://www.laserfocusworld.com/resources/video/55426197/photonics-hot-list-december-18-2026",
+              "source": "Laser Focus World",
+              "summary": "本期光子学热点列表涵盖光伏器件提升水下数据传输、商业新闻汇总及手性在光源生成中的潜力。",
+              "zh_full": "本期光子学热点列表包含：一种光伏器件提升水下数据传输、本周商业新闻汇总，以及手性在光源生成方面展现潜力。",
+              "reason": "光子学热点列表",
+              "density": "低",
+              "score": 57.1,
+              "role": "媒体",
+              "published_at": null,
+              "topic_id": "b78741174372",
+              "topic_title": "Photonics Hot List: December 18, 2026"
+            },
+            {
               "title": "零碳算力：AI时代数据中心行业的绿色转型与系统性能源革命",
               "url": "https://www.c114.com.cn/news/212/a1298294.html",
               "source": "C114中国通信网_IT资讯",
@@ -75155,6 +75156,34 @@
         {
           "category": "显示与面板",
           "articles": [
+            {
+              "title": "拟2027上半年推原型机，三星显示发力RGB OLEDoS",
+              "url": "https://www.ledinside.cn/news/20261229-63408.html",
+              "source": "LEDinside 中文",
+              "summary": "",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 60.2,
+              "role": "行业媒体",
+              "published_at": "2026-12-29",
+              "topic_id": null,
+              "topic_title": null
+            },
+            {
+              "title": "光屿智联完成天使轮融资，发力MicroLED显示",
+              "url": "https://www.ledinside.cn/news/20261229-63403.html",
+              "source": "LEDinside 中文",
+              "summary": "",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 60.2,
+              "role": "行业媒体",
+              "published_at": "2026-12-29",
+              "topic_id": null,
+              "topic_title": null
+            },
             {
               "title": "关键节点！维信诺合肥8.6代AMOLED产线转入设备调试阶段",
               "url": "https://www.c114.com.cn/news/211/a1307762.html",
@@ -75194,6 +75223,34 @@
           "category": "光学元件与成像",
           "articles": [
             {
+              "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+              "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+              "source": "Phys.org 物理新闻",
+              "summary": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of inf",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 56.5,
+              "role": "科研",
+              "published_at": "2026-12-28T21:00:01+00:00",
+              "topic_id": "eb6bcaeed96b",
+              "topic_title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time"
+            },
+            {
+              "title": "PODCAST: Meet Sam Burchfield, LaCroix Precision Optics",
+              "url": "https://www.laserfocusworld.com/optics/podcast/55422112/lacroix-precision-optics-podcast-meet-sam-burchfield-lacroix-precision-optics",
+              "source": "Laser Focus World",
+              "summary": "This episode of Following the Photons: A Photonics Podcast features Sam Burchfield, customer service and marketing manager at LaCroix Precision Optics.",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 52.3,
+              "role": "媒体",
+              "published_at": null,
+              "topic_id": "1ff5709dc7d7",
+              "topic_title": "PODCAST: Meet Sam Burchfield, LaCroix Precision Optics"
+            },
+            {
               "title": "Button Optics moves structured light from lab out into the real world",
               "url": "https://www.laserfocusworld.com/optics/article/55421749/button-optics-moves-structured-light-from-lab-out-into-the-real-world",
               "source": "Laser Focus World",
@@ -75201,11 +75258,11 @@
               "zh_full": "Button Optics公司推出全数字结构化光工具包，用户只需点击按钮即可按需生成结构化光。该工具包能够创建多种光学拓扑结构，包括将光打成结、产生自由空间模式与光纤模式、实现具有特殊偏振控制的矢量光，以及创建虚拟光学元件和通道。此外，这些功能可以混合使用。该技术将结构化光从实验室环境带向实际应用场景。",
               "reason": "结构化光技术从实验室走向实用化",
               "density": "中",
-              "score": 55.7,
+              "score": 52.3,
               "role": "媒体",
               "published_at": null,
-              "topic_id": "738e5ce2c3ee",
-              "topic_title": "Button Optics moves structured light from lab out into the real world"
+              "topic_id": "1ff5709dc7d7",
+              "topic_title": "PODCAST: Meet Sam Burchfield, LaCroix Precision Optics"
             },
             {
               "title": "Linking imaging data of lab-grown 3D tissues with their mechanical properties",
@@ -75215,7 +75272,7 @@
               "zh_full": null,
               "reason": null,
               "density": null,
-              "score": 46.9,
+              "score": 46.7,
               "role": "科研",
               "published_at": "2026-12-28T17:00:05+00:00",
               "topic_id": null,
@@ -75240,20 +75297,6 @@
               "url": "https://www.laserfocusworld.com/optics/article/55419928/ophir-an-mks-brand-optical-system-requirements-for-ai-enabled-defense-imaging",
               "source": "Laser Focus World",
               "summary": "Effective autonomous detection and tracking requires a stable, high-performance imaging platform that features image quality, focus stability, zoom performance, and environmental robustness.",
-              "zh_full": null,
-              "reason": null,
-              "density": null,
-              "score": 46.0,
-              "role": "媒体",
-              "published_at": null,
-              "topic_id": null,
-              "topic_title": null
-            },
-            {
-              "title": "PODCAST: Meet Sam Burchfield, LaCroix Precision Optics",
-              "url": "https://www.laserfocusworld.com/optics/podcast/55422112/lacroix-precision-optics-podcast-meet-sam-burchfield-lacroix-precision-optics",
-              "source": "Laser Focus World",
-              "summary": "This episode of Following the Photons: A Photonics Podcast features Sam Burchfield, customer service and marketing manager at LaCroix Precision Optics.",
               "zh_full": null,
               "reason": null,
               "density": null,
@@ -75328,11 +75371,11 @@
               "zh_full": "香港城市大学物理系李霄教授团队在《自然·物理学》发表研究，发现对原子级薄的莫尔量子材料施加弱磁场时，可触发与常规简化理论预测完全相反的磁响应。研究揭示集体电子重排可在特定条件下反转轨道磁化率的符号。这一发现推翻了科学界长期存在的理论假设，为解释量子材料中的磁性行为建立了重要框架。",
               "reason": "推翻长期理论假设，揭示量子材料磁性新机制",
               "density": "高",
-              "score": 46.9,
+              "score": 53.1,
               "role": "科研",
               "published_at": "2026-12-28T19:10:01+00:00",
-              "topic_id": null,
-              "topic_title": null
+              "topic_id": "e1a9afdf5e84",
+              "topic_title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials"
             },
             {
               "title": "Deployable quantum computing: A gate-based photonic path beyond cryogenics",
@@ -75342,9 +75385,23 @@
               "zh_full": null,
               "reason": null,
               "density": null,
-              "score": 46.0,
+              "score": 52.3,
               "role": "媒体",
               "published_at": null,
+              "topic_id": "cd5df30747ce",
+              "topic_title": "Deployable quantum computing: A gate-based photonic path beyond cryogenics"
+            },
+            {
+              "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+              "url": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
+              "source": "Phys.org 物理新闻",
+              "summary": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei Institutes of Physic",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 46.9,
+              "role": "科研",
+              "published_at": "2026-12-28T23:40:01+00:00",
               "topic_id": null,
               "topic_title": null
             },
@@ -75410,18 +75467,74 @@
           "category": "产业与资本",
           "articles": [
             {
-              "title": "英伟达第二财季营收962.21亿美元 同比增长106%",
-              "url": "https://www.c114.com.cn/news/123/a1316425.html",
+              "title": "亨通光电上半年净利润31.2亿元 同比增长93.38%",
+              "url": "https://www.c114.com.cn/news/123/a1316458.html",
               "source": "C114中国通信网_通信财经",
-              "summary": "英伟达2027财年第二季度营收962.21亿美元，同比增长106%；净利润596.88亿美元，同比增长126%；毛利率75.0%（GAAP与非GAAP口径一致）。",
-              "zh_full": "英伟达发布2027财年第二季度财报。本季度营收为962.21亿美元，同比增长106%；净利润达到596.88亿美元，同比增长126%；毛利率为75.0%（GAAP与非GAAP口径一致）。上述数据来自英伟达官方财报，由C114中国通信网报道。",
-              "reason": "英伟达季度财报核心数据，增长显著",
+              "summary": "亨通光电披露2026年半年度报告：营业收入420.26亿元，同比增长31.13%；归母净利润31.20亿元，同比增长93.38%；扣非净利润31.51亿元，同比增长100.62%。",
+              "zh_full": "亨通光电披露2026年半年度报告。报告期内，公司实现营业收入420.26亿元，同比增长31.13%；实现归属于上市公司股东的净利润31.20亿元，同比增长93.38%；实现扣除非经常性损益的净利润31.51亿元，同比增长100.62%。",
+              "reason": "净利润同比翻倍增长",
+              "density": "中",
+              "score": 48.1,
+              "role": "行业媒体",
+              "published_at": null,
+              "topic_id": "783b066b9179",
+              "topic_title": "亨通光电上半年净利润31.2亿元 同比增长93.38%"
+            },
+            {
+              "title": "中际旭创上半年营收417.78亿元，同比增长182.49%",
+              "url": "https://www.c114.com.cn/news/123/a1316157.html",
+              "source": "C114中国通信网_通信财经",
+              "summary": "中际旭创2026年上半年营收417.78亿元，同比增长182.49%，受益于AI驱动的高速光模块（800G/1.6T）放量及海外收入占比近95%。",
+              "zh_full": "中际旭创2026年上半年营收417.78亿元，同比增长182.49%，受益于AI驱动的高速光模块（800G/1.6T）放量及海外收入占比近95%。",
+              "reason": "营收与增长数据明确",
               "density": "高",
               "score": 48.1,
               "role": "行业媒体",
               "published_at": null,
-              "topic_id": "d50be14fe7d9",
-              "topic_title": "行业资讯 | Yole预测：2031年全球硅光模块市场将达2100亿美元"
+              "topic_id": "59f99d59ac7e",
+              "topic_title": "中际旭创上半年营收417.78亿元，同比增长182.49%"
+            },
+            {
+              "title": "削债逾40亿欧元，全球车灯巨头马瑞利重组获批",
+              "url": "https://www.ledinside.cn/news/20261229-63407.html",
+              "source": "LEDinside 中文",
+              "summary": "",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 48.1,
+              "role": "行业媒体",
+              "published_at": "2026-12-29",
+              "topic_id": null,
+              "topic_title": null
+            },
+            {
+              "title": "大华股份与诺瓦星云签署2027年战略合作协议",
+              "url": "https://www.ledinside.cn/news/20261229-63406.html",
+              "source": "LEDinside 中文",
+              "summary": "",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 48.1,
+              "role": "行业媒体",
+              "published_at": "2026-12-29",
+              "topic_id": null,
+              "topic_title": null
+            },
+            {
+              "title": "京东方参与战略配售，九目化学开启申购",
+              "url": "https://www.ledinside.cn/news/20261229-63402.html",
+              "source": "LEDinside 中文",
+              "summary": "",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 48.1,
+              "role": "行业媒体",
+              "published_at": "2026-12-29",
+              "topic_id": null,
+              "topic_title": null
             },
             {
               "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
@@ -75466,6 +75579,20 @@
               "topic_title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%"
             },
             {
+              "title": "英伟达第二财季营收962.21亿美元 同比增长106%",
+              "url": "https://www.c114.com.cn/news/123/a1316425.html",
+              "source": "C114中国通信网_通信财经",
+              "summary": "英伟达2027财年第二季度营收962.21亿美元，同比增长106%；净利润596.88亿美元，同比增长126%；毛利率75.0%（GAAP与非GAAP口径一致）。",
+              "zh_full": "英伟达发布2027财年第二季度财报。本季度营收为962.21亿美元，同比增长106%；净利润达到596.88亿美元，同比增长126%；毛利率为75.0%（GAAP与非GAAP口径一致）。上述数据来自英伟达官方财报，由C114中国通信网报道。",
+              "reason": "英伟达季度财报核心数据，增长显著",
+              "density": "高",
+              "score": 48.1,
+              "role": "行业媒体",
+              "published_at": null,
+              "topic_id": "d50be14fe7d9",
+              "topic_title": "行业资讯 | Yole预测：2031年全球硅光模块市场将达2100亿美元"
+            },
+            {
               "title": "长光华芯上半年营收3.91亿元 同比增长82.67%",
               "url": "https://www.c114.com.cn/news/123/a1316669.html",
               "source": "C114中国通信网_通信财经",
@@ -75486,20 +75613,6 @@
               "summary": "广和通报告期内营收37.78亿元，同比增长1.92%；归母净利润6182.43万元，同比下降71.63%。摘要未提供变动原因或业务细节。",
               "zh_full": "据C114中国通信网报道，广和通报告期内实现营业收入37.78亿元，同比增长1.92%；实现归母净利润6182.43万元，同比下降71.63%。摘要未说明报告期具体时段、业务构成或业绩变动原因。",
               "reason": "业绩数据明确",
-              "density": "中",
-              "score": 45.5,
-              "role": "行业媒体",
-              "published_at": null,
-              "topic_id": "b0bbcd7062bb",
-              "topic_title": "广和通上半年营收37.78亿元增长1.92% 净利润同比下降71.63%"
-            },
-            {
-              "title": "亨通光电上半年净利润31.2亿元 同比增长93.38%",
-              "url": "https://www.c114.com.cn/news/123/a1316458.html",
-              "source": "C114中国通信网_通信财经",
-              "summary": "亨通光电披露2026年半年度报告：营业收入420.26亿元，同比增长31.13%；归母净利润31.20亿元，同比增长93.38%；扣非净利润31.51亿元，同比增长100.62%。",
-              "zh_full": "亨通光电披露2026年半年度报告。报告期内，公司实现营业收入420.26亿元，同比增长31.13%；实现归属于上市公司股东的净利润31.20亿元，同比增长93.38%；实现扣除非经常性损益的净利润31.51亿元，同比增长100.62%。",
-              "reason": "净利润同比翻倍增长",
               "density": "中",
               "score": 45.5,
               "role": "行业媒体",
@@ -75555,17 +75668,31 @@
               "topic_title": "AI feature detection designed for routine microscopic inspection"
             },
             {
-              "title": "工业和信息化部召开新一代通信网建设推进会",
-              "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_d0d8728ee2f14cc6bf0cebdcc30eb1a7.html",
+              "title": "工业和信息化部召开信息通信行业电信网络诈骗前端治理工作会议",
+              "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_4571eb83d43448d689e5205f19483c23.html",
               "source": "工信部要闻",
-              "summary": "工信部在成都召开新一代通信网建设推进会，部署《新一代通信网建设实施方案》重点工作，强调加快建设全球领先信息基础设施，推进卫星互联网与地面网络融合，体系化推进6G研发与标准制定。",
-              "zh_full": "2026年12月8日，工业和信息化部在四川省成都市召开新一代通信网建设推进会。会议深入学习贯彻习近平总书记关于网络强国的重要思想，交流新一代通信网建设经验举措与进展成效，部署落实《新一代通信网建设实施方案》重点工作。工业和信息化部党组成员、副部长余晓晖出席会议并讲话。会议指出，加快建设新一代通信网是把握重大战略机遇、推动信息通信技术赋能经济社会数智化发展的重要抓手，要抢抓信息基础设施演进升级和智能经济发展机遇，扎实推进《实施方案》落地见效，发挥网络建设对产业创新的牵引作用，全面提升赋能经济社会数智化发展的广度深度，持续改善网络覆盖和服务质量。会议强调，要强化对新一代通信网的国家战略性公共基础设施属性的认识，加强规划建设，体系化推动各项重点任务落实落细；要加快建设全球领先的信息基础设施体系，部署建设超高速骨干网络，推进卫星互联网与地面网络等深度融合，构建海陆空协同的国际通信网络，体系化推进6G技术研发、标准制定、产业发展和应用培育，完善新一代通信网技术产业。",
-              "reason": "官方部署新一代通信网建设，涉及6G与卫星互联网等关键方向。",
-              "density": "高",
+              "summary": "",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
               "score": 55.3,
               "role": "媒体",
               "published_at": null,
-              "topic_id": "4fbb6e253355",
+              "topic_id": "96fa5e624ca2",
+              "topic_title": "工业和信息化部召开信息通信行业电信网络诈骗前端治理工作会议"
+            },
+            {
+              "title": "工业和信息化部召开新一代通信网建设推进会",
+              "url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_d0d8728ee2f14cc6bf0cebdcc30eb1a7.html",
+              "source": "工信部要闻",
+              "summary": "",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 55.3,
+              "role": "媒体",
+              "published_at": null,
+              "topic_id": "96fa5e624ca2",
               "topic_title": "工业和信息化部召开信息通信行业电信网络诈骗前端治理工作会议"
             },
             {
@@ -75623,26 +75750,40 @@
               "published_at": null,
               "topic_id": null,
               "topic_title": null
-            },
-            {
-              "title": "超260个云项目背后：华为助力运营商建好云、用好云、管好云",
-              "url": "http://www.c114.net/news/126/a997279.html",
-              "source": "C114中国通信网_要闻精选",
-              "summary": "华为IT产品线过去一年持续助力全球运营商数字化转型，已与运营商合作展开超过260个云项目，帮助运营商建好云、用好云、管好云。",
-              "zh_full": "华为IT产品线在过去一年中持续在全球运营商数字化转型中发挥重要战略伙伴的作用。作为产业界云化领域的创新中坚力量之一，以及对IT和通信皆有深刻洞察的解决方案提供者，华为在市场上的表现“超乎想象”。据披露，华为已经与运营商合作展开了超过260个有关云的项目。这些项目覆盖了运营商云基础设施的建设、云服务的运营以及云资源的管理等多个方面。华为通过提供全面的云解决方案，帮助运营商建好云、用好云、管好云，从而推动运营商的数字化转型进程。这一数字（超过260个云项目）体现了华为在运营商云市场中的广泛参与和深入合作，也反映了全球运营商对云化转型的迫切需求。",
-              "reason": "华为运营商云项目数量披露，体现其云业务市场进展",
-              "density": "高",
-              "score": 50.5,
-              "role": "行业媒体",
-              "published_at": null,
-              "topic_id": null,
-              "topic_title": null
             }
           ]
         },
         {
           "category": "其他",
           "articles": [
+            {
+              "title": "中际旭创、新易盛合计出资1.32亿元，入股同一家供应商",
+              "url": "https://www.ledinside.cn/news/20261229-63404.html",
+              "source": "LEDinside 中文",
+              "summary": "",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 41.9,
+              "role": "行业媒体",
+              "published_at": "2026-12-29",
+              "topic_id": "59f99d59ac7e",
+              "topic_title": "中际旭创上半年营收417.78亿元，同比增长182.49%"
+            },
+            {
+              "title": "飞乐音响子公司获778.81万元政府补助",
+              "url": "https://www.ledinside.cn/news/20261229-63405.html",
+              "source": "LEDinside 中文",
+              "summary": "",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 36.1,
+              "role": "行业媒体",
+              "published_at": "2026-12-29",
+              "topic_id": null,
+              "topic_title": null
+            },
             {
               "title": "华为全联接大会2026 | 鲲鹏 为更先进的数智世界而计算",
               "url": "https://www.c114.com.cn/news/126/a1317961.html",
@@ -75658,20 +75799,6 @@
               "topic_title": "华为全联接大会2026丨鲲鹏携手伙伴深化硬件开放与生态繁荣，共启算力产业新征程"
             },
             {
-              "title": "Photonic integration: Advanced packaging enables next-gen applications",
-              "url": "https://www.laserfocusworld.com/optics/article/55423429/nhanced-semiconductors-a-qci-company-photonic-integration-advanced-packaging-enables-next-gen-applications",
-              "source": "Laser Focus World",
-              "summary": "Photonic interposers, photonic wire bonding, and new electro-optic materials are turning advanced packaging into the engine of next-generation copackaged optics, AI infrastructure, and quantum photonics.",
-              "zh_full": null,
-              "reason": null,
-              "density": null,
-              "score": 33.4,
-              "role": "媒体",
-              "published_at": null,
-              "topic_id": "b08aedfe1715",
-              "topic_title": "Photonic integration: Advanced packaging enables next-gen applications"
-            },
-            {
               "title": "全国工业和信息化人才工作会议在京召开",
               "url": "http://www.miit.gov.cn/xwfb/bldhd/art/2026/art_4a42f60902af42b9ba278234217424a4.html",
               "source": "工信部要闻",
@@ -75682,7 +75809,7 @@
               "score": 33.2,
               "role": "媒体",
               "published_at": null,
-              "topic_id": "4fbb6e253355",
+              "topic_id": "96fa5e624ca2",
               "topic_title": "工业和信息化部召开信息通信行业电信网络诈骗前端治理工作会议"
             },
             {
@@ -75696,8 +75823,64 @@
               "score": 33.2,
               "role": "媒体",
               "published_at": null,
-              "topic_id": "4fbb6e253355",
+              "topic_id": "96fa5e624ca2",
               "topic_title": "工业和信息化部召开信息通信行业电信网络诈骗前端治理工作会议"
+            },
+            {
+              "title": "欧盟否认重新评估对美国科技巨头调查，但未来走向不明",
+              "url": "https://www.c114.com.cn/news/213/a1281998.html",
+              "source": "C114中国通信网_IT资讯",
+              "summary": "援引《金融时报》报道，欧盟正重新评估对苹果、Meta 和谷歌等科技巨头的调查，对此欧盟委员会发言人否认了这一说法，并表示目前尚未确定后续行动。",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 31.4,
+              "role": "行业媒体",
+              "published_at": null,
+              "topic_id": "ff9baccacead",
+              "topic_title": "欧盟否认重新评估对美国科技巨头调查，但未来走向不明"
+            },
+            {
+              "title": "欧盟将重新评估针对苹果、Meta和谷歌等科技巨头的调查",
+              "url": "https://www.c114.com.cn/news/213/a1281972.html",
+              "source": "C114中国通信网_IT资讯",
+              "summary": "《金融时报》今日报道称，欧盟委员会正在重新评估其针对苹果、Meta 和 Alphabet 旗下谷歌在内的多家科技巨头的调查。苹果、Meta、谷歌和欧盟委员会均未立即回应置评请求。",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 31.4,
+              "role": "行业媒体",
+              "published_at": null,
+              "topic_id": "ff9baccacead",
+              "topic_title": "欧盟否认重新评估对美国科技巨头调查，但未来走向不明"
+            },
+            {
+              "title": "苹果税惹麻烦：苹果在英国面临15亿英镑集体诉讼",
+              "url": "https://www.c114.com.cn/news/213/a1281942.html",
+              "source": "C114中国通信网_IT资讯",
+              "summary": "据媒体报道，苹果将于周一在伦敦出庭，为一项集体诉讼进行辩护。",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 31.4,
+              "role": "行业媒体",
+              "published_at": null,
+              "topic_id": "3db37b135ae4",
+              "topic_title": "苹果税惹麻烦：苹果在英国面临15亿英镑集体诉讼"
+            },
+            {
+              "title": "Photonic integration: Advanced packaging enables next-gen applications",
+              "url": "https://www.laserfocusworld.com/optics/article/55423429/nhanced-semiconductors-a-qci-company-photonic-integration-advanced-packaging-enables-next-gen-applications",
+              "source": "Laser Focus World",
+              "summary": "Photonic interposers, photonic wire bonding, and new electro-optic materials are turning advanced packaging into the engine of next-generation copackaged optics, AI infrastructure, and quantum photonics.",
+              "zh_full": null,
+              "reason": null,
+              "density": null,
+              "score": 33.4,
+              "role": "媒体",
+              "published_at": null,
+              "topic_id": "b08aedfe1715",
+              "topic_title": "Photonic integration: Advanced packaging enables next-gen applications"
             },
             {
               "title": "PODCAST: Meet Chris Walker, CEO of Optalysys",
@@ -75740,20 +75923,6 @@
               "published_at": null,
               "topic_id": "70272a4437ab",
               "topic_title": "PODCAST: Meet Chris Walker, CEO of Optalysys"
-            },
-            {
-              "title": "欧盟否认重新评估对美国科技巨头调查，但未来走向不明",
-              "url": "https://www.c114.com.cn/news/213/a1281998.html",
-              "source": "C114中国通信网_IT资讯",
-              "summary": "援引《金融时报》报道，欧盟正重新评估对苹果、Meta 和谷歌等科技巨头的调查，对此欧盟委员会发言人否认了这一说法，并表示目前尚未确定后续行动。",
-              "zh_full": null,
-              "reason": null,
-              "density": null,
-              "score": 31.4,
-              "role": "行业媒体",
-              "published_at": null,
-              "topic_id": "ff9baccacead",
-              "topic_title": "欧盟否认重新评估对美国科技巨头调查，但未来走向不明"
             }
           ]
         }
@@ -75761,10 +75930,14 @@
       "topic_ids": [
         "3370dd4f3ba6",
         "4fbb6e253355",
-        "738e5ce2c3ee"
+        "738e5ce2c3ee",
+        "783b066b9179",
+        "96fa5e624ca2",
+        "eb6bcaeed96b"
       ],
-      "tocCount": 15,
-      "readMinutes": 1
+      "tocCount": 21,
+      "readMinutes": 1,
+      "amended": 16
     }
   }
 }

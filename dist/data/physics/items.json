@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:51:30.553096+00:00",
-  "count": 82,
+  "generatedAt": "2026-12-29T04:14:56.197027+00:00",
+  "count": 84,
   "items": [
     {
       "id": "a9efc0d20d35",
@@ -13,7 +13,7 @@
       "source_type": "rss",
       "category": "凝聚态物理",
       "published_at": "2026-12-28T19:00:04+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting magnet cooled without liquid helium. The researchers confined the ion in a Penning trap, cooled it using lasers and collected the photons it emitted. This fluorescence makes it possible to measure the ion's motional frequencies and use them to track variations in the magnetic field.",
       "keywords": [
         "calcium",
@@ -25,17 +25,17 @@
         "superconducting"
       ],
       "biz": null,
-      "score": 59.3,
+      "score": 60.6,
       "convergence": 0.167,
-      "topic_id": "ee29bca93d44",
+      "topic_id": "209bce03dd66",
       "topic_title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
       "zh_full": "西班牙格拉纳达大学（UGR）离子阱与激光实验室的研究人员利用单个钙离子作为传感器，表征了一台7特斯拉无液氦超导磁体的磁场特性。研究人员将钙离子束缚在彭宁阱中，使用激光冷却离子，并收集离子发射的光子。通过分析这些荧光信号，可以测量离子的运动频率，并利用这些频率来追踪磁场的变化。这项研究展示了利用单个离子作为高精度磁力计的可能性，为无液氦超导磁体的性能评估和磁场稳定性监测提供了新的技术途径。该工作对于需要精确磁场控制的物理实验和仪器开发具有重要意义，尤其是在液氦资源日益紧张的背景下，无液氦超导磁体的应用前景广阔。",
       "llm_summary": "格拉纳达大学的研究人员使用单个钙离子作为传感器，通过测量离子在彭宁阱中的运动频率，成功表征了一台7特斯拉无液氦超导磁体的磁场稳定性。该方法利用激光冷却和荧光检测技术，为无液氦超导磁体的精密磁场监测提供了新方案。",
       "llm_reason": "展示单离子磁力计在无液氦超导磁体表征中的应用，技术新颖。",
       "density": "高",
+      "llm_score": 62.0,
       "llm_score_a": 62.0,
       "llm_score_b": 62.0,
-      "llm_score": 62.0,
       "links": {
         "original": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html"
       },
@@ -53,7 +53,7 @@
       "source_type": "rss",
       "category": "凝聚态物理",
       "published_at": "2026-12-23T20:20:05+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Graphene, a material composed of a single layer of carbon atoms arranged in a hexagonal honeycomb lattice, is used for various applications due to its numerous advantageous properties. When multiple graphene layers are stacked on top of each other, the way in which they are aligned can produce markedly different electronic properties.",
       "keywords": [
         "graphene",
@@ -66,23 +66,82 @@
         "unusual"
       ],
       "biz": null,
-      "score": 56.0,
+      "score": 57.3,
       "convergence": 0.167,
-      "topic_id": "acb81b211d62",
-      "topic_title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
+      "topic_id": "209bce03dd66",
+      "topic_title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
       "zh_full": "石墨烯是由单层碳原子按六边形蜂窝状晶格排列组成的材料，因其众多优异特性而被用于各种应用。当多层石墨烯堆叠在一起时，它们的对齐方式会产生截然不同的电子特性。该研究指出，堆叠石墨烯在其表面表现出异常磁性和超导态。",
       "llm_summary": "石墨烯因优异特性应用广泛。多层石墨烯堆叠时，对齐方式不同会导致电子特性显著差异。研究发现堆叠石墨烯表面存在异常磁性和超导态。",
       "llm_reason": "堆叠石墨烯表面新物态",
       "density": "高",
+      "llm_score": 56.5,
       "llm_score_a": 58.0,
       "llm_score_b": 55.0,
-      "llm_score": 56.5,
       "links": {
         "original": "https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html"
       },
       "tier": "media",
       "selected": false,
       "role": "科研"
+    },
+    {
+      "id": "411e649f6b24",
+      "title": "OpenAI称证明千禧年难题BSD猜想，突破口竟在六十多年前的实验？",
+      "url": "http://www.zhishifenzi.com/depth/depth/10844.html",
+      "channel": "physics",
+      "source": "知识分子",
+      "source_base": "知识分子",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-27T12:49:13+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
+      "summary": "最近，另一道悬赏100万美元的千禧年难题有了新进展。OpenAI宣称给出了BSD猜想的证明。值得注意的是，这一证明的思路，可以追溯到六十多年前催生该猜想的一系列数值实验。",
+      "keywords": [
+        "openai"
+      ],
+      "biz": null,
+      "score": 56.7,
+      "convergence": 0.167,
+      "topic_id": "5601ba2f2e1a",
+      "topic_title": "OpenAI称证明千禧年难题BSD猜想，突破口竟在六十多年前的实验？",
+      "links": {
+        "original": "http://www.zhishifenzi.com/depth/depth/10844.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
+      "id": "9a857e5d6ca1",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "channel": "physics",
+      "source": "MIT News 物理",
+      "source_base": "MIT News 物理",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-22T20:15:00+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
+      "summary": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+      "keywords": [
+        "academy",
+        "community",
+        "elected",
+        "inventors",
+        "members",
+        "national"
+      ],
+      "biz": null,
+      "score": 53.6,
+      "convergence": 0.167,
+      "topic_id": "70d02a86be0f",
+      "topic_title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "links": {
+        "original": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "官方"
     },
     {
       "id": "bbdf6ecd03f0",
@@ -94,7 +153,7 @@
       "source_type": "rss",
       "category": "高能与粒子物理",
       "published_at": "2026-12-24T15:40:01+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment.",
       "keywords": [
         "antihelium",
@@ -109,7 +168,7 @@
         "suggests"
       ],
       "biz": null,
-      "score": 48.7,
+      "score": 48.5,
       "convergence": 0.0,
       "zh_full": "一项发表在《物理评论快报》（Physical Review Letters）上的最新研究提出了一类模型，认为暗物质湮灭会产生携带重子数的粒子。该研究为AMS-02实验暂时探测到的异常反物质原子核提供了一种潜在的解释。重子数可能是解开宇宙反氦之谜的关键缺失环节。",
       "llm_summary": "一项《物理评论快报》研究提出，暗物质湮灭可能产生携带重子数的粒子，这为AMS-02实验探测到的异常反物质原子核提供了潜在解释，重子数或是宇宙反氦之谜的关键。",
@@ -132,11 +191,11 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-21T12:56:43+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "12月17日，2024年诺贝尔化学奖得主大卫·贝克（David Baker）公布其实验室利用AI智能体自查论文的阶段性结果：近年来发表的200多篇论文中，已发现4篇论文报告的结果可能存在问题。",
       "keywords": [],
       "biz": null,
-      "score": 46.6,
+      "score": 46.4,
       "convergence": 0.0,
       "zh_full": "12月17日，2024年诺贝尔化学奖得主大卫·贝克（David Baker）公布其实验室利用AI智能体自查论文的阶段性结果。该实验室近年来发表的200多篇论文中，已发现4篇论文报告的结果可能存在问题。这一事件被描述为学术界进入AI工业化打假时代的标志，一人即可倒查百万篇论文。",
       "llm_summary": "2024年诺贝尔化学奖得主大卫·贝克于12月17日公布其实验室利用AI智能体自查论文的阶段性结果。在近年来发表的200多篇论文中，已发现4篇论文报告的结果可能存在问题。该事件被视为学术界进入AI工业化打假时代的标志，显示一人即可倒查百万篇论文。",
@@ -159,14 +218,14 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-21T12:56:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "诺贝尔得主大卫·贝克（David Baker），开始用AI智能体自查实验室论文了。",
       "keywords": [
         "baker",
         "david"
       ],
       "biz": null,
-      "score": 46.6,
+      "score": 46.4,
       "convergence": 0.0,
       "zh_full": "诺贝尔奖得主大卫·贝克（David Baker）开始使用AI智能体自查其实验室的论文。12月17日，贝克在其担任所长的华盛顿大学医学院蛋白质设计研究所官网披露，目前已分析实验室近年来发表的200多篇论文，发现4篇论文报告的结果可能存在问题。贝克此举缘起于Blacklight Science的AI筛查论文行动。12月10日，这家科研诚信调查公司公布了一份涉及500篇学术论文的名单，指出其中部分本应来自实际测量的实验数据，可以通过计算机随机数生成器复现。Blacklight Science是一家只有一个人的公司，其创始人德里克·考夫曼（Derik Kauffman）借助AI工具，已对超过100万篇生物医学论文进行了筛查。",
       "llm_summary": "诺贝尔奖得主大卫·贝克使用AI智能体自查实验室论文，发现4篇论文结果可能存在问题。此举受Blacklight Science的AI筛查行动启发，该公司已筛查超100万篇生物医学论文，发现部分实验数据可通过随机数生成器复现。",
@@ -189,7 +248,7 @@
       "source_type": "rss",
       "category": "量子信息与计算",
       "published_at": "2026-12-09T11:30:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
       "keywords": [
         "computer",
@@ -199,7 +258,7 @@
         "site"
       ],
       "biz": null,
-      "score": 44.9,
+      "score": 44.7,
       "convergence": 0.167,
       "topic_id": "babc8450753e",
       "topic_title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
@@ -227,13 +286,13 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T06:14:28+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "12月14日，美国物理学会旗下杂志《Physics》发布2026年度亮点（Highlights of the Year）清单。清华大学丁世谦团队和中国科学技术大学（下称“中国科大”）、合肥国家实验室陈宇翱、张志强、潘建伟等人的两项核光钟研究，与欧洲团队的成果一同入选开篇“核钟开始计时”专题。",
       "keywords": [
         "physics"
       ],
       "biz": null,
-      "score": 44.4,
+      "score": 44.2,
       "convergence": 0.0,
       "zh_full": "12月14日，美国物理学会旗下杂志《Physics》发布2026年度亮点（Highlights of the Year）清单。清华大学丁世谦团队和中国科学技术大学（下称“中国科大”）、合肥国家实验室陈宇翱、张志强、潘建伟等人的两项核光钟研究，与欧洲团队的成果一同入选开篇“核钟开始计时”专题。",
       "llm_summary": "12月14日，美国物理学会旗下杂志《Physics》发布2026年度亮点清单。清华大学丁世谦团队和中国科学技术大学、合肥国家实验室陈宇翱、张志强、潘建伟等人的两项核光钟研究，与欧洲团队的成果一同入选开篇“核钟开始计时”专题。",
@@ -256,11 +315,11 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-18T06:13:50+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "近期，Anthropic与OpenAI相继宣布在数论领域取得重大进展，涉及abc猜想、Vojta猜想等多个著名数学难题。",
       "keywords": [],
       "biz": null,
-      "score": 44.4,
+      "score": 44.2,
       "convergence": 0.0,
       "zh_full": "近期，Anthropic与OpenAI相继宣布在数论领域取得重大进展，涉及abc猜想、Vojta猜想等多个著名数学难题。Anthropic的数学家莱文特·阿尔珀格公布了41份只有命题、没有证明的文件，OpenAI则发布了相关研究论文。一些数论学家期待AI推进数论领域的理论研究，另一些数学家则对研究成果的发布方式以及AI公司内部研究者享有的特殊资源提出质疑。12月8日，在数学社区MathOverflow上，博伊西州立大学数学教授扎克·泰特勒用两个简短的否定，回答了加拿大女王大学数学教授大卫·怀特提出的问题：以这种方式宣布数学成果是否合适？其他数学家是否应该认真对待这样的“成果”？几个小时前，来自Anthropic的数学家阿尔珀格在社交平台X上宣布了这一消息。",
       "llm_summary": "近期，Anthropic与OpenAI相继宣布在数论领域取得重大进展，涉及abc猜想、Vojta猜想等多个著名数学难题。Anthropic的数学家莱文特·阿尔珀格公布了41份只有命题、没有证明的文件，OpenAI则发布了相关研究论文。一些数论学家期待AI推进数论领域的理论研究，另一些数学家则对研究成果的发布方式以及AI公司内部研究者享有的特殊资源提出质疑。12月8日，在数学社区MathOverflow上，博伊西州立大学数学教授扎克·泰特勒用两个简短的否定，回答了加拿大女王大学数学教授大卫·怀特提出的问题：以这种方式宣布数学成果是否合适？其他数学家是否应该认真对待这样的“成果”？",
@@ -283,7 +342,7 @@
       "source_type": "rss",
       "category": "凝聚态物理",
       "published_at": "2026-12-16T16:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "A compound made from hydrogen, lanthanum and scandium conducts electricity perfectly at temperatures close to the freezing temperature of water",
       "keywords": [
         "discovered",
@@ -293,7 +352,7 @@
         "works"
       ],
       "biz": null,
-      "score": 43.4,
+      "score": 43.2,
       "convergence": 0.0,
       "zh_full": "据New Scientist报道，科学家发现了一种在迄今最高温度下工作的超导体。该化合物由氢、镧和钪组成，在接近水的冰点温度下即可实现完美导电。这一发现意味着超导现象可以在相对较高的温度区间实现，为超导材料的研究与应用提供了新的方向。",
       "llm_summary": "New Scientist报道，由氢、镧和钪组成的化合物在接近水的冰点温度下实现完美导电，是迄今在最高温度下工作的超导体。该发现为超导材料研究提供了新方向。",
@@ -319,7 +378,7 @@
       "source_type": "rss",
       "category": "高能与粒子物理",
       "published_at": "2026-09-02T14:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Due to physical and fundamental limitations, an earlier proposal for producing laserlike beams of neutrinos cannot be achieved, scientists report.",
       "keywords": [
         "impossible",
@@ -356,7 +415,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-11T18:55:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve understanding of how stars form elements.",
       "keywords": [
         "earth",
@@ -364,7 +423,7 @@
         "view"
       ],
       "biz": null,
-      "score": 40.1,
+      "score": 39.9,
       "convergence": 0.0,
       "zh_full": "在麻省理工学院新闻发布的报道中，研究人员在获得美国国家科学基金会支持的情况下，正在将聚变实验进行适应性改造，以研究恒星内部的核反应过程。这一工作的核心目标在于提升科学界对于恒星如何形成化学元素的理解。通过调整现有的聚变实验装置与方法，研究团队试图在地球实验室环境中模拟或重现恒星内部的物理条件，从而直接观测和分析恒星元素合成相关的反应机制。这项研究将聚变物理实验技术与天体物理问题相结合，旨在通过地面实验手段获取关于恒星演化及元素起源的关键数据，为理解宇宙中化学元素的形成过程提供新的实验依据。",
       "llm_summary": "麻省理工学院的研究人员在国家科学基金会的资助下，正在改造聚变实验设施，用于研究恒星内部的核反应。该项目的目的是通过地面实验手段，改善和深化科学界对于恒星如何形成化学元素的理解。通过将聚变实验技术应用于天体物理问题，研究人员希望在实验室条件下模拟恒星环境，从而获取关于恒星元素合成过程的关键信息。",
@@ -390,7 +449,7 @@
       "source_type": "rss",
       "category": "等离子体",
       "published_at": "2026-12-11T15:32:05+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Energy Singularity says it has achieved a record-breaking plasma reaction that lasted for over 3 hours",
       "keywords": [
         "china",
@@ -401,7 +460,7 @@
         "smashes"
       ],
       "biz": null,
-      "score": 40.0,
+      "score": 39.8,
       "convergence": 0.0,
       "zh_full": "据New Scientist报道，中国的聚变反应堆打破了持续时间功率记录。Energy Singularity表示，其实现了持续时间超过3小时的等离子体反应，打破了此前的最长纪录。",
       "llm_summary": "中国的聚变反应堆打破了持续时间功率记录。Energy Singularity称其实现了持续时间超过3小时的等离子体反应，打破了此前的最长纪录。",
@@ -424,7 +483,7 @@
       "source_type": "rss",
       "category": "高能与粒子物理",
       "published_at": "2026-12-11T07:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Dark matter is one of the universe’s most puzzling and enduring mysteries, and in 2026 researchers at the LUX-ZEPLIN detector may have finally found a particle of it",
       "keywords": [
         "dark",
@@ -433,7 +492,7 @@
         "matter"
       ],
       "biz": null,
-      "score": 39.8,
+      "score": 39.6,
       "convergence": 0.0,
       "zh_full": "暗物质是宇宙中最令人困惑且持久的谜题之一。据New Scientist报道，2026年，LUX-ZEPLIN探测器的研究人员可能终于发现了一个暗物质粒子。",
       "llm_summary": "暗物质是宇宙中最令人困惑且持久的谜题之一。据New Scientist报道，2026年，LUX-ZEPLIN探测器的研究人员可能终于发现了一个暗物质粒子。",
@@ -459,7 +518,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-10T21:55:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "MIT faculty members in Physics and Nuclear Science and Engineering are among 67 scientists and engineers recognized as exceptional researchers for 2026.",
       "keywords": [
         "awards",
@@ -474,7 +533,7 @@
         "sophia"
       ],
       "biz": null,
-      "score": 39.5,
+      "score": 39.3,
       "convergence": 0.0,
       "zh_full": "麻省理工学院（MIT）物理学及核科学与工程系的两位教员Sophia Henneberg和Shu-Heng Shao获得了美国能源部（Department of Energy）的早期职业奖（Early Career Awards）。该奖项旨在表彰杰出的研究人员，共有67名科学家和工程师在2026年获得了这一荣誉。这两位MIT教员因其在各自领域的卓越研究表现而被选中，体现了他们在物理学和核科学与工程领域的学术贡献。",
       "llm_summary": "MIT物理学及核科学与工程系的Sophia Henneberg和Shu-Heng Shao获得美国能源部早期职业奖，该奖项表彰2026年67名杰出科学家和工程师。",
@@ -497,7 +556,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-09T17:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "The approach, called QPA, reduces quantum errors and could advance the development of practical quantum computers.",
       "keywords": [
         "fragile",
@@ -508,7 +567,7 @@
         "states"
       ],
       "biz": null,
-      "score": 38.7,
+      "score": 38.5,
       "convergence": 0.0,
       "zh_full": "MIT News物理栏目介绍了一种名为QPA的新协议，该协议能够“纯化”量子比特，以保护其脆弱的量子态。这种方法可以减少量子错误，从而推动实用量子计算机的发展。QPA协议通过降低量子错误率，为构建更稳定的量子计算系统提供了新的技术路径。",
       "llm_summary": "MIT提出名为QPA的新协议，可纯化量子比特并减少量子错误，有助于推动实用量子计算机的发展。",
@@ -531,7 +590,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-08T21:50:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
       "keywords": [
         "annual",
@@ -545,7 +604,7 @@
         "postdoctoral"
       ],
       "biz": null,
-      "score": 38.2,
+      "score": 38.0,
       "convergence": 0.0,
       "zh_full": "麻省理工学院理论物理中心（莱因韦伯研究所）举办了首届莱因韦伯物理学博士后研究员年度聚会，邀请了来自全美九个莱因韦伯研究所和论坛的研究员参加。此次聚会旨在为这些博士后研究员提供一个交流平台，共同讨论物理学的未来发展方向。与会者将有机会分享各自的研究进展，探讨跨机构合作的可能性，并展望物理学领域的前沿问题。这一活动标志着莱因韦伯研究所网络在促进青年物理学家学术交流和合作方面迈出了重要一步，有助于加强各机构之间的联系，推动物理学研究的协同创新。",
       "llm_summary": "MIT理论物理中心举办了首届莱因韦伯物理学博士后研究员年度聚会，邀请了全美九个莱因韦伯研究所和论坛的研究员，共同讨论物理学未来发展方向，旨在促进跨机构学术交流与合作。",
@@ -568,7 +627,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-11-10T22:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Faculty members serve in core computing and shared roles, bringing a wide range of experiences and areas of expertise to the MIT community.",
       "keywords": [
         "college",
@@ -604,7 +663,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-08-31T19:30:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "The Institute welcomes its first cohort of QMIT Fellows this fall to advance interdisciplinary quantum research.",
       "keywords": [
         "fellowship",
@@ -643,7 +702,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-28T15:40:01+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Quantum computers and sensors rely on a fundamental property known as quantum coherence, which is the ability of a system to exist in a superposition of several distinct classical states simultaneously. Verifying that a device actually generates and maintains this coherence is essential to validating its operation, but in practice, the process can be extremely resource-intensive.",
       "keywords": [
         "coherence",
@@ -653,7 +712,7 @@
         "researchers"
       ],
       "biz": null,
-      "score": 36.6,
+      "score": 36.5,
       "convergence": 0.333,
       "topic_id": "56b47e3c8f8a",
       "topic_title": "New research shows a neutrino laser is impossible",
@@ -669,39 +728,6 @@
       "role": "科研"
     },
     {
-      "id": "02da634241d1",
-      "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
-      "url": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
-      "channel": "physics",
-      "source": "MIT News 物理",
-      "source_base": "MIT News 物理",
-      "source_type": "rss",
-      "category": "科研进展",
-      "published_at": "2026-12-06T05:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
-      "summary": "The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion on Mars.",
-      "keywords": [
-        "carmen",
-        "electrified",
-        "gases",
-        "guerra-garcia",
-        "physics"
-      ],
-      "biz": null,
-      "score": 36.4,
-      "convergence": 0.0,
-      "zh_full": "Carmen Guerra-Garcia 副教授正在探索电离气体（电化气体）的物理特性。她的研究可能推动飞机防雷保护、陆地燃料燃烧以及火星大气转化等领域的进展。",
-      "llm_summary": "MIT 副教授 Carmen Guerra-Garcia 研究电离气体的物理特性，其成果可能应用于飞机防雷、陆地燃料燃烧和火星大气转化。",
-      "llm_reason": "多领域应用前景的物理研究",
-      "density": "中",
-      "links": {
-        "original": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206"
-      },
-      "tier": "official",
-      "selected": false,
-      "role": "官方"
-    },
-    {
       "id": "77519fff51f4",
       "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
       "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
@@ -711,7 +737,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-28T19:10:01+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Applying a weak magnetic field to an atomically thin layer of moiré quantum material can trigger a magnetic response in exactly the opposite direction from what conventional simplified theories predict. A new study led by Professor Li Xiao from the Department of Physics at City University of Hong Kong (CityUHK) and his research team reveals that collective electron rearrangement can reverse the sign of orbital magnetic susceptibility under specific conditions. The findings overturn a long-standing theoretical assumption in the scientific community and establish a vital framework for interpreting future nanoscale magnetic imaging experiments.",
       "keywords": [
         "collective",
@@ -724,10 +750,10 @@
         "reverse"
       ],
       "biz": null,
-      "score": 35.6,
+      "score": 36.3,
       "convergence": 0.167,
-      "topic_id": "acb81b211d62",
-      "topic_title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
+      "topic_id": "209bce03dd66",
+      "topic_title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
       "zh_full": "物理学家揭示了量子材料中集体电子相互作用如何逆转磁响应。对原子级薄的莫尔量子材料施加弱磁场，可以触发与常规简化理论预测方向完全相反的磁响应。香港城市大学物理系李霄教授及其研究团队领导的一项新研究揭示，在特定条件下，集体电子重排可以逆转轨道磁化率的符号。这一发现推翻了科学界长期以来的一个理论假设，并为解释相关现象建立了重要框架。",
       "llm_summary": "香港城市大学李霄教授团队发现，对原子级薄的莫尔量子材料施加弱磁场，可触发与常规理论预测方向相反的磁响应。集体电子重排可逆转轨道磁化率符号，推翻长期理论假设，建立重要解释框架。",
       "llm_reason": "推翻长期理论假设的量子材料发现",
@@ -749,7 +775,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-28T15:00:01+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Researchers from Tokyo Metropolitan University and their collaborators have created a computational approach applying a new theoretical framework to predict the direction of spins in magnetic materials. Using \"spin space groups,\" the team proposed a two-step method to efficiently predict spins for electrons on complex crystalline lattices. Across a wide range of materials, their method predicted the magnetic structure found experimentally around 80% of the time. Their work, published in Physical Review X, promises big leaps forward in the search for new materials for antiferromagnetic spintronics.",
       "keywords": [
         "magnetic",
@@ -758,10 +784,10 @@
         "spintronics"
       ],
       "biz": null,
-      "score": 35.5,
+      "score": 36.3,
       "convergence": 0.167,
-      "topic_id": "acb81b211d62",
-      "topic_title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
+      "topic_id": "209bce03dd66",
+      "topic_title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
       "zh_full": "东京都立大学的研究人员及其合作者开发了一种计算方法，应用新的理论框架来预测磁性材料中自旋的方向。团队利用“自旋空间群”，提出了一种两步法，能够高效预测复杂晶格上电子的自旋。在广泛材料范围内，他们的方法约80%的情况下预测出了实验发现的磁结构。该研究发表在《物理评论X》上，有望在寻找反铁磁自旋电子学新材料方面取得重大进展。",
       "llm_summary": "东京都立大学团队开发了基于“自旋空间群”的两步计算法，可预测磁性材料中电子自旋方向，在多种材料中约80%的预测与实验磁结构一致，成果发表于《物理评论X》，有望推动反铁磁自旋电子学新材料研发。",
       "llm_reason": "提出新理论框架，预测准确率约80%，对材料设计有直接价值",
@@ -774,6 +800,39 @@
       "role": "科研"
     },
     {
+      "id": "02da634241d1",
+      "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
+      "url": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
+      "channel": "physics",
+      "source": "MIT News 物理",
+      "source_base": "MIT News 物理",
+      "source_type": "rss",
+      "category": "科研进展",
+      "published_at": "2026-12-06T05:00:00+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
+      "summary": "The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion on Mars.",
+      "keywords": [
+        "carmen",
+        "electrified",
+        "gases",
+        "guerra-garcia",
+        "physics"
+      ],
+      "biz": null,
+      "score": 36.2,
+      "convergence": 0.0,
+      "zh_full": "Carmen Guerra-Garcia 副教授正在探索电离气体（电化气体）的物理特性。她的研究可能推动飞机防雷保护、陆地燃料燃烧以及火星大气转化等领域的进展。",
+      "llm_summary": "MIT 副教授 Carmen Guerra-Garcia 研究电离气体的物理特性，其成果可能应用于飞机防雷、陆地燃料燃烧和火星大气转化。",
+      "llm_reason": "多领域应用前景的物理研究",
+      "density": "中",
+      "links": {
+        "original": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206"
+      },
+      "tier": "official",
+      "selected": false,
+      "role": "官方"
+    },
+    {
       "id": "cbdfca3abd65",
       "title": "A love letter to learning",
       "url": "https://news.mit.edu/2026/love-letter-learning-scarlet-gitelson-1209",
@@ -783,14 +842,14 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-09T21:35:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "First-year MIT student Scarlet Gitelson says the Institute’s free and open course materials played a big role in bringing her to campus.",
       "keywords": [
         "letter",
         "love"
       ],
       "biz": null,
-      "score": 35.0,
+      "score": 34.7,
       "convergence": 0.0,
       "zh_full": "MIT News物理栏目报道了一位名为Scarlet Gitelson的MIT一年级学生。她表示，MIT提供的免费且开放的课程材料在她决定来到校园就读的过程中发挥了重要作用。这封“学习的情书”反映了MIT开放教育资源对学生选择的积极影响。",
       "llm_summary": "MIT一年级学生Scarlet Gitelson表示，MIT的免费开放课程材料是她选择该校的重要因素，体现了开放教育资源对学生的吸引力。",
@@ -804,44 +863,6 @@
       "role": "官方"
     },
     {
-      "id": "c25a7056c61b",
-      "title": "Custom protein scaffolds guide crystal growth with atomic precision",
-      "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
-      "channel": "physics",
-      "source": "Phys.org 物理新闻",
-      "source_base": "Phys.org 物理新闻",
-      "source_type": "rss",
-      "category": "其他",
-      "published_at": "2026-12-24T19:00:05+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
-      "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with atomic-level precision.",
-      "keywords": [
-        "atomic",
-        "crystal",
-        "custom",
-        "growth",
-        "guide",
-        "precision",
-        "protein",
-        "scaffolds"
-      ],
-      "biz": null,
-      "score": 34.0,
-      "convergence": 0.167,
-      "topic_id": "ee29bca93d44",
-      "topic_title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
-      "zh_full": "华盛顿大学医学院蛋白质设计研究所的研究人员向编程无机材料组装迈出了重要一步：他们创造了能够引导矿物生长的蛋白质，并且这种引导具有原子级精度。",
-      "llm_summary": "华盛顿大学医学院蛋白质设计研究所开发出可引导矿物生长的蛋白质，且引导精度达到原子级，为无机材料组装提供了新途径。",
-      "llm_reason": "原子级精度引导晶体生长，是蛋白质设计领域重要进展",
-      "density": "中",
-      "links": {
-        "original": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "科研"
-    },
-    {
       "id": "ad6a7074a3df",
       "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
       "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
@@ -851,7 +872,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-12-07T10:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
       "keywords": [
         "approaching",
@@ -863,7 +884,7 @@
         "state"
       ],
       "biz": null,
-      "score": 33.5,
+      "score": 33.3,
       "convergence": 0.0,
       "zh_full": "（无摘要，仅标题）",
       "llm_summary": "（无摘要，仅标题）",
@@ -876,41 +897,6 @@
       "role": "官方"
     },
     {
-      "id": "c0bad4dd42d5",
-      "title": "A crystal with handedness could enable low-power brain-inspired computing",
-      "url": "https://phys.org/news/2026-12-crystal-handedness-enable-power-brain.html",
-      "channel": "physics",
-      "source": "Phys.org 物理新闻",
-      "source_base": "Phys.org 物理新闻",
-      "source_type": "rss",
-      "category": "其他",
-      "published_at": "2026-12-23T15:40:05+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
-      "summary": "Conventional computers constantly move information between memory and processing units, consuming time and energy. The brain works differently: It learns by strengthening or weakening synapses, the connections between nerve cells. Brain-inspired, or neuromorphic, electronics aim to mimic this ability by bringing memory and processing closer together.",
-      "keywords": [
-        "brain-inspired",
-        "computing",
-        "crystal",
-        "handedness",
-        "low-power"
-      ],
-      "biz": null,
-      "score": 33.5,
-      "convergence": 0.167,
-      "topic_id": "ee29bca93d44",
-      "topic_title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
-      "zh_full": "传统计算机不断在存储器和处理单元之间传输信息，消耗时间和能量。大脑的工作方式不同：它通过增强或减弱突触（神经细胞之间的连接）来学习。受大脑启发的电子学（即神经形态电子学）旨在通过将存储和处理更紧密地结合在一起来模仿这种能力。一种具有手性的晶体可能实现低功耗的类脑计算。",
-      "llm_summary": "传统计算机在存储与处理间频繁传输信息，耗时耗能；大脑通过突触可塑性学习。神经形态电子学试图将存储与处理结合以模拟这一过程，而一种具有手性的晶体可能为此提供低功耗方案。",
-      "llm_reason": "手性晶体为低功耗神经形态计算提供新思路",
-      "density": "中",
-      "links": {
-        "original": "https://phys.org/news/2026-12-crystal-handedness-enable-power-brain.html"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "科研"
-    },
-    {
       "id": "718f9a71ce94",
       "title": "又一道千禧年难题，OpenAI宣布证明BSD猜想",
       "url": "http://www.zhishifenzi.com/news/multiple/10834.html",
@@ -920,13 +906,13 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-21T12:58:13+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "今年12月19日，OpenAI在GitHub上公布了四篇共计2569页的数学研究手稿。",
       "keywords": [
         "openai"
       ],
       "biz": null,
-      "score": 31.8,
+      "score": 31.6,
       "convergence": 0.167,
       "topic_id": "5601ba2f2e1a",
       "topic_title": "OpenAI称证明千禧年难题BSD猜想，突破口竟在六十多年前的实验？",
@@ -951,7 +937,7 @@
       "source_type": "rss",
       "category": "凝聚态物理",
       "published_at": "2026-11-20T21:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "MIT researchers combined superconducting and magnetic layers in a tiny device offering persistent memory and signal control for more energy-efficient computing.",
       "keywords": [
         "computers",
@@ -985,7 +971,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-11-19T15:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "When engulfed by a star, the small but massive object should devour the star from within, leading to a detectable explosion, a new study proposes.",
       "keywords": [
         "black",
@@ -1022,7 +1008,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-11-10T16:10:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "An MIT faculty member for nearly half a century, Goldstone was a “theoretical physicist of rare talent and impact” who made fundamental contributions to multiple disciplines.",
       "keywords": [
         "dies",
@@ -1059,7 +1045,7 @@
       "source_type": "rss",
       "category": "高能与粒子物理",
       "published_at": "2026-11-05T16:20:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "A new method picks up where Einstein left off, to predict how particles move through fluid under extreme conditions.",
       "keywords": [
         "fluid",
@@ -1092,7 +1078,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-11-02T19:55:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "From a nuclear revival to qubits, the MIT Energy Initiative’s annual research conference tracked deployment of today’s technologies to discovery of tomorrow’s breakthroughs.",
       "keywords": [
         "moment",
@@ -1123,7 +1109,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-10-26T04:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "The new simulation tracks dark matter, galaxies, stars, and cosmic structures over the universe’s first 2 billion years, in greater detail and volume than ever before.",
       "keywords": [
         "ages",
@@ -1157,7 +1143,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-10-05T15:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "The discovery reveals a new way that stars and planetary companions can interact.",
       "keywords": [
         "astronomers",
@@ -1196,7 +1182,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-09-17T04:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "The autonomous system could speed up testing of high-tech materials for applications such as solar cells, sensors, video displays, and quantum technologies.",
       "keywords": [
         "demand",
@@ -1230,7 +1216,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-08-31T19:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "New research offers support for the possibility that complex biological molecules could exist in the highly acidic environment of Venus’s cloud layer.",
       "keywords": [
         "conditions",
@@ -1255,6 +1241,70 @@
       "role": "官方"
     },
     {
+      "id": "4e34c768764f",
+      "title": "Ordered gold nanoparticles spread optical enhancement beyond isolated hot spots",
+      "url": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html",
+      "channel": "physics",
+      "source": "Phys.org 物理新闻",
+      "source_base": "Phys.org 物理新闻",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-28T23:40:01+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
+      "summary": "A new study has achieved large-area and spatially uniform surface plasmon field enhancement by assembling ultrasmall gold nanoparticles into ordered monolayer superlattices. Led by Professor Yang Liangbao from the Hefei Institutes of Physical Science of the Chinese Academy of Sciences, the study was published in Nano Letters on Dec. 21.",
+      "keywords": [
+        "enhancement",
+        "gold",
+        "isolated",
+        "nanoparticles",
+        "optical",
+        "ordered",
+        "spots",
+        "spread"
+      ],
+      "biz": null,
+      "score": 30.8,
+      "convergence": 0.0,
+      "links": {
+        "original": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "0a0a61d6fffa",
+      "title": "Microscope tip focuses infrared light to excite carbon monoxide one vibrational step at a time",
+      "url": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html",
+      "channel": "physics",
+      "source": "Phys.org 物理新闻",
+      "source_base": "Phys.org 物理新闻",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-28T21:00:01+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
+      "summary": "Selective excitation of molecular vibrations offers a promising route toward controlling chemical reactions. The vibrational energy of a molecule is quantized, forming a ladder of discrete energy levels. Through successive absorption of infrared (IR) photons, molecules can be excited stepwise into higher vibrational states. This process, known as vibrational ladder climbing (VLC), concentrates energy in a specific vibrational mode, providing a means of controlling molecular quantum states and chemical reaction dynamics.",
+      "keywords": [
+        "carbon",
+        "excite",
+        "focuses",
+        "infrared",
+        "microscope",
+        "monoxide",
+        "step",
+        "vibrational"
+      ],
+      "biz": null,
+      "score": 30.8,
+      "convergence": 0.0,
+      "links": {
+        "original": "https://phys.org/news/2026-12-microscope-focuses-infrared-carbon-monoxide.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "科研"
+    },
+    {
       "id": "a0a7371d80d6",
       "title": "Researchers uncover host–guest structures in the amorphous regions of a polymer",
       "url": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html",
@@ -1264,7 +1314,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-28T20:00:01+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Understanding how molecules enter and occupy spaces within disordered materials is important for investigating their internal structures. Researchers at Keio University and Kanazawa University have found that when solvent molecules enter the amorphous regions of a polymer, a distinctive X-ray diffraction signal known as the first sharp diffraction peak (FSDP) becomes weaker. The findings support the proposal of a new structure, termed a host-guest coamorphous structure, elucidating how molecules are accommodated within disordered materials.",
       "keywords": [
         "amorphous",
@@ -1276,7 +1326,7 @@
         "uncover"
       ],
       "biz": null,
-      "score": 30.9,
+      "score": 30.8,
       "convergence": 0.0,
       "zh_full": "理解分子如何进入并占据无序材料内部的空间，对于研究这些材料的内部结构至关重要。日本庆应义塾大学和金泽大学的研究人员发现，当溶剂分子进入聚合物的非晶区（amorphous regions）时，一种被称为第一尖锐衍射峰（FSDP）的特征X射线衍射信号会减弱。这一发现支持了一种新结构的提出，即“主客体共非晶结构”（host-guest coamorphous structure），从而阐明了分子在无序材料中是如何被容纳的。该研究通过X射线衍射实验观察到FSDP强度的变化，并结合结构分析揭示了溶剂分子与聚合物非晶区之间的相互作用模式。这一发现为理解聚合物中分子吸附、扩散和容纳机制提供了新的微观图像，对材料科学、药物递送和分离技术等领域具有潜在应用价值。研究团队指出，这种主客体结构模型可能适用于更广泛的无序材料体系，为设计具有特定吸附或释放功能的新型材料提供了理论指导。",
       "llm_summary": "庆应义塾大学和金泽大学的研究发现，溶剂分子进入聚合物非晶区时，第一尖锐衍射峰（FSDP）信号会减弱，支持了“主客体共非晶结构”的提出，阐明了分子在无序材料中的容纳机制，对材料科学和药物递送等有潜在应用价值。",
@@ -1299,7 +1349,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-28T17:00:05+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Researchers at Kyushu University, Japan, have found that studies on lab-grown three-dimensional biological tissues frequently leave large amounts of imaging data unanalyzed, rarely linking structural data measurable from images to mechanical properties. A systematic review of 60 studies on scaffold-free 3D biological constructs found that almost half did not quantitatively analyze all the imaging data they collected, and only 37% quantitatively connected image-derived features with mechanical measurements.",
       "keywords": [
         "data",
@@ -1310,7 +1360,7 @@
         "tissues"
       ],
       "biz": null,
-      "score": 30.8,
+      "score": 30.7,
       "convergence": 0.0,
       "zh_full": "日本九州大学的研究人员发现，对实验室培养的三维生物组织的研究中，大量成像数据经常未被分析，且从图像中可测量的结构数据很少与机械性能相关联。研究团队对60项关于无支架三维生物构建体（scaffold-free 3D biological constructs）的研究进行了系统综述，发现近一半的研究没有对其收集的所有成像数据进行定量分析，只有37%的研究定量地将图像衍生的特征与机械测量结果联系起来。这一发现揭示了当前三维组织工程研究中的一个显著空白：尽管成像技术能够提供丰富的结构信息，但这些信息往往未被充分利用来预测或解释组织的机械行为。研究团队指出，将结构数据与机械性能进行系统关联，对于理解组织发育、疾病机制以及工程化组织的功能至关重要。该综述强调了建立标准化分析流程和跨学科合作的重要性，以更充分地挖掘成像数据的价值，推动三维生物组织研究的深入发展。",
       "llm_summary": "九州大学对60项无支架三维生物构建体研究的系统综述发现，近一半研究未定量分析全部成像数据，仅37%将图像特征与机械测量关联，揭示了三维组织工程中结构-性能关联研究的显著空白。",
@@ -1333,7 +1383,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-28T11:40:01+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Methods for precisely controlling the quantum states of light could open new possibilities for the development of highly sensitive measurement tools and quantum information processing systems. These states include so-called Fock states, which involve a definite number of photons (i.e., light particles).",
       "keywords": [
         "giant",
@@ -1344,7 +1394,7 @@
         "states"
       ],
       "biz": null,
-      "score": 30.7,
+      "score": 30.6,
       "convergence": 0.0,
       "zh_full": "一种受透镜启发的新方法有望制备包含超过10,000个光子的巨大量子态。该方法旨在精确控制光的量子态，包括具有确定光子数的福克态。精确控制光的量子态对于开发高灵敏度测量工具和量子信息处理系统至关重要。福克态是量子光学中的基本量子态，其光子数确定。传统方法难以制备光子数如此之高的福克态，而新方法借鉴了透镜聚焦光线的原理，可能为制备大规模量子态提供新途径。这一进展为量子技术应用，如量子计算和量子计量学，开辟了新的可能性。研究团队通过类似透镜的机制，实现了对多光子量子态的高效制备与操控。该成果有望推动量子信息处理系统的发展，并提升测量工具的灵敏度。",
       "llm_summary": "受透镜启发的新方法可制备包含超过10,000个光子的巨大量子态，如福克态。精确控制光的量子态对高灵敏度测量和量子信息处理至关重要，该进展为量子技术应用开辟了新途径。",
@@ -1367,11 +1417,11 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-27T10:54:48+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "12月20日，智识学研社、《知识分子》《赛先生》在北京举办科学四十人圆桌——“AI时代的物理学”，邀请五位活跃在理论物理、实验物理、计算物理和人工智能交叉研究一线的学者，共同探讨AI给物理学带来的冲击。",
       "keywords": [],
       "biz": null,
-      "score": 30.3,
+      "score": 30.2,
       "convergence": 0.0,
       "zh_full": "12月20日，智识学研社、《知识分子》《赛先生》在北京举办科学四十人圆桌——“AI时代的物理学”。活动邀请五位活跃在理论物理、实验物理、计算物理和人工智能交叉研究一线的学者，共同探讨AI给物理学带来的冲击。讨论聚焦于AI如何改变物理学研究范式，以及物理学在AI时代面临的新机遇与挑战。与会学者围绕AI在物理各分支领域的应用前景、潜在风险及伦理问题进行了深入交流。此次圆桌旨在促进物理学与人工智能的交叉融合，为未来科研方向提供参考。",
       "llm_summary": "12月20日，科学四十人圆桌“AI时代的物理学”在北京举办，五位来自理论、实验、计算物理及AI交叉领域的学者探讨AI对物理学的冲击与机遇。",
@@ -1394,11 +1444,11 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-27T10:54:05+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "过去几年，恐怕很少有哪个行业像大模型行业这样渴求芯片。",
       "keywords": [],
       "biz": null,
-      "score": 30.3,
+      "score": 30.2,
       "convergence": 0.0,
       "zh_full": "过去几年，大模型行业对芯片的需求极为迫切。中美两国的头部大模型公司已开始尝试让AI参与芯片设计。这一趋势反映了大模型产业对算力基础设施的依赖，以及通过AI优化芯片设计流程以提升效率的探索。AI设计芯片可能有助于缓解芯片供应压力，并降低设计成本。该动向表明，大模型公司正从单纯使用芯片向参与芯片设计环节延伸，以增强自身技术自主性和竞争力。",
       "llm_summary": "中美头部大模型公司开始让AI设计芯片，以应对芯片需求激增。此举旨在优化设计流程、降低成本，并增强技术自主性。",
@@ -1421,11 +1471,11 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-27T10:48:13+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "评得准，是建设的东风，让优秀者脱颖而出；评得偏，便成伤人的利刃，制造不公，甚至令优秀平台毁于一旦！",
       "keywords": [],
       "biz": null,
-      "score": 30.3,
+      "score": 30.2,
       "convergence": 0.0,
       "zh_full": "本文围绕科技创新平台评估制度展开反思，指出评估机制若设计得当，能成为推动优秀平台发展的东风；若设计偏颇，则可能制造不公，甚至导致优秀平台受损。文章从制度层面分析当前评估体系存在的问题，并提出系统重构的方向。核心观点是：制度奖励什么，学术界就会长出什么——评估标准会深刻影响科研行为与平台发展方向。文章强调，评估的公正性与科学性直接关系到科技创新平台的生存与成长，需要从评价指标、评审流程、结果应用等多方面进行系统性的制度反思与优化。",
       "llm_summary": "文章反思科技创新平台评估制度：评估得当可促进优秀平台发展，评估偏颇则制造不公、损害平台。提出需从制度层面系统重构评估体系，使评估标准真正引导学术与科研良性发展。",
@@ -1448,7 +1498,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-26T15:00:01+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.",
       "keywords": [
         "challenge",
@@ -1460,7 +1510,7 @@
         "womb"
       ],
       "biz": null,
-      "score": 30.0,
+      "score": 29.9,
       "convergence": 0.0,
       "zh_full": "计算机模拟研究挑战了“子宫完全黑暗”的传统观点。此前人们认为，光要到达子宫需要穿过皮肤、脂肪和肌肉等层组织，因此到达子宫的光线极少甚至没有。但新的计算机模拟结果表明，子宫可能并非如我们曾假设的那样完全黑暗。该研究通过模拟光在组织中的传播路径，重新评估了到达子宫的光照水平，提示胎儿发育环境可能比以往认为的更具光敏感性。这一发现对理解胎儿视觉发育及宫内环境具有潜在意义。",
       "llm_summary": "计算机模拟研究质疑“子宫完全黑暗”的传统假设。光需穿过皮肤、脂肪和肌肉才能到达子宫，但模拟显示子宫可能并非完全黑暗，这对理解胎儿发育环境有潜在意义。",
@@ -1483,7 +1533,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-25T12:00:01+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E, different categories of smells rely on different properties for detection—and some rely on a distinct combination of properties.",
       "keywords": [
         "depends",
@@ -1494,7 +1544,7 @@
         "which"
       ],
       "biz": null,
-      "score": 29.6,
+      "score": 29.4,
       "convergence": 0.0,
       "zh_full": "气味在脑中被感知的过程是：空气中的分子激活鼻子中的受体，大脑解读由此产生的信号模式。但科学家长期争论哪些分子特性会转化为气味信号。根据发表在《Physical Review E》上的一项新研究，不同类别的气味依赖不同的分子特性来被检测——有些气味则依赖多种特性的独特组合。该研究通过系统分析，揭示了气味检测的分子基础并非单一机制，而是因气味类别而异，这为理解嗅觉编码提供了新的视角。",
       "llm_summary": "新研究发表于《Physical Review E》，发现不同类别的气味依赖不同的分子特性被检测，有些依赖多种特性的组合。这挑战了单一嗅觉机制的假设，为理解气味识别提供了新视角。",
@@ -1502,6 +1552,42 @@
       "density": "高",
       "links": {
         "original": "https://phys.org/news/2026-12-molecular-properties.html"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "科研"
+    },
+    {
+      "id": "c25a7056c61b",
+      "title": "Custom protein scaffolds guide crystal growth with atomic precision",
+      "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html",
+      "channel": "physics",
+      "source": "Phys.org 物理新闻",
+      "source_base": "Phys.org 物理新闻",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-24T19:00:05+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
+      "summary": "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with atomic-level precision.",
+      "keywords": [
+        "atomic",
+        "crystal",
+        "custom",
+        "growth",
+        "guide",
+        "precision",
+        "protein",
+        "scaffolds"
+      ],
+      "biz": null,
+      "score": 29.1,
+      "convergence": 0.0,
+      "zh_full": "华盛顿大学医学院蛋白质设计研究所的研究人员向编程无机材料组装迈出了重要一步：他们创造了能够引导矿物生长的蛋白质，并且这种引导具有原子级精度。",
+      "llm_summary": "华盛顿大学医学院蛋白质设计研究所开发出可引导矿物生长的蛋白质，且引导精度达到原子级，为无机材料组装提供了新途径。",
+      "llm_reason": "原子级精度引导晶体生长，是蛋白质设计领域重要进展",
+      "density": "中",
+      "links": {
+        "original": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html"
       },
       "tier": "media",
       "selected": false,
@@ -1517,7 +1603,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-24T17:20:01+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing. The team kept the laser focused on the same spot. Yet a slight change in wavelength switched the pattern of electrons arriving at a detector from an oval ring to two distinct lobes. Switching back to the original wavelength restored the ring. The study is published in Nature Communications.",
       "keywords": [
         "beam",
@@ -1530,7 +1616,7 @@
         "redirects"
       ],
       "biz": null,
-      "score": 29.2,
+      "score": 29.1,
       "convergence": 0.0,
       "zh_full": "日本静冈大学柳濑弘文（Hirofumi Yanagisawa）领导的研究团队发现，通过改变激光颜色（波长）即可控制电子从单个分子中逃逸的方向，而无需移动激光束。团队成员还包括近畿大学的北野西冈裕隆（Hirotaka Kitoh-Nishioka）和理化学研究所量子计算中心的尼尔·兰伯特（Neill Lambert）。实验中，激光始终聚焦在同一位置，但仅略微改变波长，探测器上接收到的电子图案就从椭圆形环变为两个清晰分离的瓣状结构；将波长调回原值后，环状图案又恢复如初。该研究发表于《自然·通讯》（Nature Communications）。这一发现表明，光子的能量（颜色）本身可作为控制分子尺度电子发射方向的有效参数，为未来在单分子水平上实现电子束方向调控提供了新思路，可能对分子电子学、量子信息处理及超快电子衍射等领域的精密操控技术产生重要影响。",
       "llm_summary": "日本研究团队发现，仅改变激光波长（颜色）而不移动光束位置，就能控制电子从单个分子逃逸的方向：波长微调使探测器上的电子图案在椭圆环与两个瓣状结构之间可逆切换。该发现发表于《自然·通讯》，为单分子尺度电子方向调控提供了新方法。",
@@ -1553,7 +1639,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-24T16:20:06+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "An international research team has observed a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time. Using ultrahigh magnetic fields of up to 120 teslas (T) at the Institute for Solid State Physics (ISSP) of the University of Tokyo, the researchers identified this exotic quantum state, providing new insights into the quantum behavior of geometrically frustrated magnets.",
       "keywords": [
         "fields",
@@ -1567,7 +1653,7 @@
         "ultrastrong"
       ],
       "biz": null,
-      "score": 29.2,
+      "score": 29.1,
       "convergence": 0.0,
       "zh_full": "一个国际研究团队首次在笼目（kagome）量子磁体中观测到5/9分数磁化平台。实验在东京大学固体物理研究所（ISSP）进行，使用了高达120特斯拉（T）的超强磁场。这一分数磁化平台是量子磁体中一种奇异的宏观量子态，其出现与几何阻挫导致的强量子涨落密切相关。该观测为理解几何阻挫量子磁体的量子行为提供了新的实验证据和见解。笼目晶格由顶点共享的三角形构成，其几何阻挫特性使得体系难以形成简单有序态，从而可能孕育出各种新奇量子相。此次在120 T超强磁场下观测到的5/9平台，是理论预测的多种分数平台之一，其首次实验确认对凝聚态物理中强关联电子系统的研究具有重要意义。",
       "llm_summary": "国际团队在东京大学固体物理研究所利用高达120特斯拉的超强磁场，首次在笼目量子磁体中观测到5/9分数磁化平台。这一发现为理解几何阻挫量子磁体的新奇量子行为提供了直接实验证据。",
@@ -1590,7 +1676,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-24T15:40:06+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Researchers have developed a mathematical model to assess the effectiveness of flying-focus laser pulses in Compton radiation sources. The new model will help create compact, high-power X-ray and gamma-ray sources for medicine, nondestructive materials testing and fundamental research—for example, in designing megascience-class facilities, where it is necessary to calculate in advance how to achieve the required beam brightness while accounting for unavoidable laser alignment errors.",
       "keywords": [
         "calculate",
@@ -1603,7 +1689,7 @@
         "yield"
       ],
       "biz": null,
-      "score": 29.2,
+      "score": 29.1,
       "convergence": 0.0,
       "zh_full": "研究人员开发了一个数学模型，用于评估飞行焦点（flying-focus）激光脉冲在康普顿辐射源中的有效性。该模型有助于创建用于医学、无损材料检测和基础研究的紧凑型高功率X射线和伽马射线源。例如，在规划超大型科学设施时，需要预先计算如何在考虑不可避免的激光对准误差的情况下，实现所需的束流亮度。飞行焦点技术通过动态改变激光脉冲的聚焦位置，使焦点沿传播方向移动，从而可能优化电子与激光的相互作用长度和辐射特性。新模型为这类辐射源的设计和性能预测提供了理论工具，有助于在实验前评估不同参数条件下的输出，减少试错成本。",
       "llm_summary": "研究人员开发了评估飞行焦点激光脉冲在康普顿辐射源中有效性的数学模型。该模型可帮助设计紧凑型高功率X射线和伽马射线源，用于医学、无损检测和基础研究，并能在考虑激光对准误差的情况下预先计算所需束流亮度。",
@@ -1626,7 +1712,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-24T15:00:02+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Swimmers propel themselves through water by generating pressure differences between the palm-facing and back-facing surfaces of their hands and forearms. However, directly measuring the pressure distributions across these surfaces during swimming is a challenge. One way to estimate these pressure distributions is by using computational fluid dynamics (CFD), which uses numerical models to simulate water flow and pressure. Nevertheless, the accuracy with which CFD simulations reproduce actual pressure changes during swimming movements has not been sufficiently validated.",
       "keywords": [
         "flow",
@@ -1639,7 +1725,7 @@
         "swimming"
       ],
       "biz": null,
-      "score": 29.2,
+      "score": 29.1,
       "convergence": 0.0,
       "zh_full": "游泳者通过手掌与前臂的掌侧和背侧表面之间产生压力差来在水中推进。然而，在游泳过程中直接测量这些表面的压力分布是一项挑战。估算这些压力分布的一种方法是使用计算流体动力学（CFD），该方法利用数值模型模拟水流和压力。尽管如此，CFD模拟再现游泳运动中实际压力变化的准确性尚未得到充分验证。这项研究建立了一个机器人游泳模型，用于评估流体流动模拟的优势与局限。该模型允许研究人员在受控条件下测量游泳动作中的压力分布，并将其与CFD预测结果进行对比。通过这种对比，研究揭示了CFD在捕捉游泳运动复杂流体动力学方面的能力与不足。这一发现对于改进游泳技术分析、运动员表现评估以及水下机器人设计具有重要意义，因为准确的流体动力学模拟对于优化推进效率至关重要。",
       "llm_summary": "研究利用机器人游泳模型评估计算流体动力学（CFD）模拟游泳时压力分布的准确性。游泳推进依赖手掌与前臂表面压力差，直接测量困难，CFD是常用估算方法，但其准确性此前未获充分验证。该模型通过对比实测与模拟结果，揭示了CFD的优势与局限，对游泳技术分析和水下机器人设计有重要意义。",
@@ -1662,7 +1748,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-24T12:40:01+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "A new study has improved the energy resolution of a gallium oxide (Ga2O3)-based alpha-particle detector from 4.3% to 3.05%, further enhancing its spectroscopic performance.",
       "keywords": [
         "detector",
@@ -1672,7 +1758,7 @@
         "resolution"
       ],
       "biz": null,
-      "score": 29.2,
+      "score": 29.0,
       "convergence": 0.0,
       "zh_full": "一项新研究提高了基于氧化镓（Ga2O3）的α粒子探测器的能量分辨率，从4.3%提升至3.05%，进一步增强了其光谱性能。这一改进意味着探测器能够更精确地区分不同能量的α粒子，从而在辐射监测、核材料分析以及基础物理研究中提供更准确的数据。氧化镓作为一种宽禁带半导体材料，具有高击穿电场和良好的辐射耐受性，是制造高性能辐射探测器的候选材料。此次能量分辨率的提升，通过优化探测器结构或工作条件实现，展示了氧化镓探测器在光谱应用中的潜力，为未来开发更高效的辐射探测设备提供了新思路。",
       "llm_summary": "新研究将氧化镓（Ga2O3）基α粒子探测器的能量分辨率从4.3%提高到3.05%，显著增强了其光谱性能。氧化镓是宽禁带半导体，适合制造辐射探测器。这一改进使探测器能更精确区分不同能量α粒子，对辐射监测、核材料分析和基础物理研究有重要意义，展示了氧化镓探测器的应用潜力。",
@@ -1695,7 +1781,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-23T21:40:03+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale.",
       "keywords": [
         "actually",
@@ -1704,7 +1790,7 @@
         "physicists"
       ],
       "biz": null,
-      "score": 28.9,
+      "score": 28.8,
       "convergence": 0.0,
       "zh_full": "想象一下，将手电筒照进一个漆黑的房间，让你能够“看见”一个仍然处于黑暗中、完全不在光束范围内的物体。这基本上就是麻省理工学院（MIT）的物理学家们在量子尺度上实现的事情。他们开发了一种技术，利用光来“观察”一个原子，而实际上并没有照亮它。这一突破性成果意味着，在量子领域，可以通过间接方式探测到未被光直接照射的原子状态，从而避免了对被测系统的干扰。这种非侵入式观测方法对于量子计算、量子通信以及基础量子力学研究具有深远影响，因为它允许科学家在保持量子系统完整性的同时获取信息，为更精确的量子操控和测量提供了新的可能性。",
       "llm_summary": "MIT物理学家在量子尺度上实现了一种类似“在黑暗房间中看见未照亮物体”的技术：利用光“观察”一个原子，而实际上并未照亮该原子。这种非侵入式观测方法避免了对量子系统的干扰，对量子计算、量子通信和基础量子力学研究有深远影响，为精确量子操控提供了新途径。",
@@ -1727,7 +1813,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-23T19:40:08+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Next-generation computers could use the magnetic properties of electrons to store and process information with less power. Known as spintronics, this approach leverages electron spin, the physical property that makes electrons behave like tiny magnets. To read information stored in spin states, however, devices must convert spin currents into electrical signals efficiently enough to detect even weak spin currents.",
       "keywords": [
         "convert",
@@ -1739,7 +1825,7 @@
         "tuning"
       ],
       "biz": null,
-      "score": 28.9,
+      "score": 28.8,
       "convergence": 0.0,
       "zh_full": "下一代计算机可能利用电子的磁性来存储和处理信息，从而降低功耗。这种被称为自旋电子学的方法利用了电子自旋，即让电子表现得像微小磁体的物理特性。然而，为了读取存储在自旋态中的信息，器件必须将自旋电流高效地转换为电信号，以便即使是很弱的自旋电流也能被检测到。一项新研究通过调节锡薄膜的厚度，帮助实现了这一转换。研究团队探索了如何优化锡薄膜的厚度，以更有效地将电子自旋转化为电信号。这一进展对于开发低功耗的自旋电子器件具有重要意义，有望推动未来计算技术的发展。通过精确控制薄膜厚度，研究人员能够提高自旋电流到电信号的转换效率，从而为检测微弱自旋电流提供了可能。这项工作为自旋电子学在实际器件中的应用提供了新的思路，有助于实现更高效、更节能的信息处理方式。",
       "llm_summary": "自旋电子学利用电子自旋来存储和处理信息，但需要将自旋电流高效转换为电信号。新研究通过调节锡薄膜厚度，提高了自旋电流到电信号的转换效率，使微弱自旋电流也能被检测，为低功耗自旋电子器件提供了基础。",
@@ -1762,7 +1848,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-23T19:00:01+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface coupling more than 100 individually addressable cesium atoms to an optical nanofiber. Their approach allows selected atoms to be excited with a focused laser and their emitted photons to couple into and travel along the nanofiber, providing a foundation for scalable quantum networks and distributed quantum computing.",
       "keywords": [
         "accessible",
@@ -1779,7 +1865,7 @@
         "while"
       ],
       "biz": null,
-      "score": 28.9,
+      "score": 28.7,
       "convergence": 0.0,
       "zh_full": "将量子设备连接成更大的网络，需要将可单独控制的原子与光纤中的光子连接起来的接口。在最近的一项研究中，日本的研究人员开发了一种量子接口，将超过100个可单独寻址的铯原子耦合到一根光学纳米光纤上。他们的方法允许用聚焦激光激发选定的原子，并使其发射的光子耦合进入纳米光纤并沿其传播。这一成果为可扩展的量子网络和分布式量子计算提供了基础。该接口的关键在于能够同时控制大量原子，同时保持每个原子的可寻址性，这对于构建复杂的量子系统至关重要。通过将原子与光纤耦合，研究人员实现了原子与光子之间的有效信息交换，这是量子网络中的基本操作。这项研究展示了在纳米尺度上集成大量量子比特的可行性，为未来量子通信和计算技术的发展铺平了道路。",
       "llm_summary": "日本研究人员开发了一种量子接口，将超过100个可单独寻址的铯原子耦合到光学纳米光纤上。通过聚焦激光激发选定原子，其发射的光子沿光纤传播，为可扩展量子网络和分布式量子计算提供了基础。",
@@ -1802,7 +1888,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-23T17:40:01+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "We have a conditional proof of the Yang–Mills mass gap, one of the seven Clay Millennium Prize Problems. Our study, \"Spectral Convergence and Continuum Gap Persistence in Yang-Mills Theory,\" is posted on arXiv as a preprint, and every numbered result is machine-verified by Lean [Release v1.0.0—Complete Lean 4 Proof Archive].",
       "keywords": [
         "conditional",
@@ -1814,7 +1900,7 @@
         "yang"
       ],
       "biz": null,
-      "score": 28.8,
+      "score": 28.7,
       "convergence": 0.0,
       "zh_full": "我们有一个关于杨-米尔斯质量间隙的条件性证明，这是七个克莱数学千年奖问题之一。我们的研究《杨-米尔斯理论中的谱收敛与连续谱间隙保持》已作为预印本发布在arXiv上，并且每个编号的结果都经过Lean机器验证[版本v1.0.0——完整的Lean 4证明档案]。这项工作利用人工智能和精益（Lean）方法，为杨-米尔斯质量间隙问题提供了条件性证明。该证明依赖于某些假设，但所有编号的结论都经过了机器验证，确保了数学推导的严谨性。杨-米尔斯质量间隙问题是理论物理和数学中的重要难题，其解决将对理解基本粒子物理产生深远影响。通过结合AI辅助推理和形式化验证，研究团队展示了现代计算工具在解决复杂数学问题中的潜力。这一成果为数学界提供了新的研究路径，并可能推动其他千年问题的解决。",
       "llm_summary": "研究团队发布了杨-米尔斯质量间隙问题的条件性证明，这是克莱数学千年奖问题之一。论文作为预印本在arXiv上发布，所有编号结果均经Lean机器验证，展示了AI和形式化验证在解决重大数学难题中的应用。",
@@ -1837,7 +1923,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-23T17:20:03+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "A newly developed platinum-cobalt dual-atom electrode enables efficient and stable hydrogen production at high current densities with ultralow platinum loading.",
       "keywords": [
         "current",
@@ -1849,7 +1935,7 @@
         "stable"
       ],
       "biz": null,
-      "score": 28.8,
+      "score": 28.7,
       "convergence": 0.0,
       "zh_full": "研究人员开发出一种新型铂-钴双原子电极，该电极能够在极高电流密度下实现高效且稳定的氢气生产，同时铂的负载量极低。这一成果对于降低电解水制氢成本、推动绿色氢能规模化应用具有重要意义。传统电解水制氢技术中，铂基催化剂虽然活性优异，但铂的稀缺性和高成本严重限制了其大规模应用。双原子催化剂通过将铂与钴原子分散在载体上，最大化原子利用率，从而在保持高活性的同时大幅减少贵金属用量。该电极在测试中表现出优异的稳定性，能够在高电流密度下持续运行而不发生明显性能衰减。这一进展为开发低成本、高性能的电解水催化剂提供了新思路，有望加速氢能经济的实现。",
       "llm_summary": "研究人员开发出铂-钴双原子电极，以极低铂负载实现高电流密度下高效稳定的氢气生产，为降低电解水制氢成本、推动绿色氢能规模化应用提供了新方案。",
@@ -1872,7 +1958,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-23T16:40:02+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Physicists have invented a minute quantum device that can reveal the invisible by unveiling phase information in light that the eye cannot distinguish, for example, in transparent cells. The new system is microscopic enough to be integrated onto a chip, unlike current systems that, although they can detect phase information, need bulky optical components with mechanical operation. The system is documented in Optica.",
       "keywords": [
         "hidden",
@@ -1884,7 +1970,7 @@
         "visible"
       ],
       "biz": null,
-      "score": 28.8,
+      "score": 28.7,
       "convergence": 0.0,
       "zh_full": "物理学家发明了一种微型量子装置，能够通过揭示光中肉眼无法分辨的相位信息，将不可见的事物显现出来，例如透明细胞。该系统的尺寸微小到可以集成到芯片上，而现有的相位检测系统虽然也能探测相位信息，但需要笨重的光学组件和机械操作。这一突破使得原本需要大型光学平台的相位成像技术有望实现微型化和芯片化，为生物医学成像、材料检测等领域提供了新的工具。相关研究发表在《Optica》期刊上。",
       "llm_summary": "物理学家发明了一种可集成到芯片上的微型量子装置，能通过揭示光中的相位信息，使透明细胞等原本不可见的物体显现，有望替代笨重的传统相位检测系统。",
@@ -1892,43 +1978,6 @@
       "density": "高",
       "links": {
         "original": "https://phys.org/news/2026-12-tiny-quantum-device-hidden-shifts.html"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "科研"
-    },
-    {
-      "id": "3f3fee009d40",
-      "title": "Detector that misses almost half its photons is all it takes to prove quantum spookiness",
-      "url": "https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html",
-      "channel": "physics",
-      "source": "Phys.org 物理新闻",
-      "source_base": "Phys.org 物理新闻",
-      "source_type": "rss",
-      "category": "其他",
-      "published_at": "2026-12-23T16:00:06+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
-      "summary": "Griffith University physicists have run the simplest possible cheat-proof test of quantum steering, the spooky action at a distance that challenged Einstein's 1935 view on quantum mechanics, closing a loophole that has stood since the test was first proposed in 2012.",
-      "keywords": [
-        "almost",
-        "detector",
-        "half",
-        "misses",
-        "photons",
-        "prove",
-        "quantum",
-        "spookiness",
-        "takes"
-      ],
-      "biz": null,
-      "score": 28.8,
-      "convergence": 0.0,
-      "zh_full": "格里菲斯大学的物理学家进行了有史以来最简单的防作弊量子导引测试。量子导引是爱因斯坦在1935年质疑量子力学时提到的\"幽灵般的超距作用\"。该测试关闭了自2012年该测试首次提出以来一直存在的漏洞。这一成果为量子力学基础理论的验证提供了更简洁、更可靠的方法，有助于加深对量子非局域性的理解，并可能对量子通信等量子技术领域产生影响。",
-      "llm_summary": "格里菲斯大学物理学家完成了最简单的防作弊量子导引测试，关闭了自2012年测试首次提出以来存在的漏洞，为验证量子力学基础理论提供了更简洁可靠的方法。",
-      "llm_reason": "关闭量子导引测试长期存在的漏洞，基础物理重要进展",
-      "density": "高",
-      "links": {
-        "original": "https://phys.org/news/2026-12-detector-photons-quantum-spookiness.html"
       },
       "tier": "media",
       "selected": false,
@@ -1944,7 +1993,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-23T15:18:59+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta Magazine",
       "keywords": [
         "changed",
@@ -1952,7 +2001,7 @@
         "mathematics"
       ],
       "biz": null,
-      "score": 28.8,
+      "score": 28.7,
       "convergence": 0.0,
       "zh_full": "今年回顾数学领域重大突破的视频不得不加快节奏，以跟上人工智能驱动的证明成果的涌现。这些成果标志着数学研究方式的深刻变革，AI不仅辅助人类数学家，更在多个领域独立或协作地完成了此前被认为难以企及的证明。Quanta Magazine的年度回顾特别强调了这一趋势，指出AI驱动的证明已成为数学发展的新常态，改变了数学家对证明本质和可能性的认知。文章回顾了今年多个里程碑式的进展，包括AI在数论、组合数学和几何学等领域取得的突破，这些成果不仅验证了长期悬而未决的猜想，还开辟了全新的研究方向。这一变革也引发了关于数学证明可靠性和可验证性的讨论，因为AI生成的证明往往过于冗长复杂，人类难以直接审查。尽管如此，数学界普遍认为，AI的参与将加速数学知识的积累，并可能带来更多意想不到的发现。",
       "llm_summary": "今年数学领域迎来重大变革，AI驱动的证明成果大量涌现，改变了数学研究的方式。这些成果验证了长期悬而未决的猜想，并开辟了新方向，同时也引发了关于证明可靠性和可验证性的讨论。",
@@ -1975,7 +2024,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-09-25T04:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "As she became integral to an international particle physics experiment, PhD student Faith Reyes found confidence in herself as a scientist.",
       "keywords": [
         "fundamental",
@@ -2008,7 +2057,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-09-22T04:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Established after World War II, the School of the Humanities, Arts, and Social Sciences is an integral part of the MIT experience. Three faculty reflect on the school’s ongoing impact.",
       "keywords": [
         "podcast",
@@ -2039,7 +2088,7 @@
       "source_type": "rss",
       "category": "科研进展",
       "published_at": "2026-09-16T18:30:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Inaugural artist Amy Karle will join astrophysicists at MIT’s Kavli Institute to explore questions about the universe and translate them into an immersive multimedia experience.",
       "keywords": [
         "artist",
@@ -2073,7 +2122,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-21T16:25:56+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
       "keywords": [
         "computer",
@@ -2085,7 +2134,7 @@
         "scientists"
       ],
       "biz": null,
-      "score": 28.0,
+      "score": 27.9,
       "convergence": 0.0,
       "zh_full": "一项与著名的“P versus NP”问题密切相关的研究结果，推翻了计算机科学界关于计算问题难度的核心假设。该结果让计算机科学家感到震惊，因为它动摇了长期以来被广泛接受的理论基础。具体而言，这一反例表明，某些被认为具有特定计算复杂度的假设并不成立，从而改变了研究者对计算问题本质的理解。这一发现可能对算法设计、密码学以及优化问题等领域产生深远影响，因为许多实际应用都依赖于对计算难度的准确判断。研究者们正在重新评估现有理论框架，以应对这一挑战。",
       "llm_summary": "一项与P versus NP问题相关的研究结果推翻了计算机科学界关于计算问题难度的核心假设，动摇了长期被接受的理论基础，可能对算法设计、密码学等领域产生深远影响。",
@@ -2108,11 +2157,11 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-21T13:03:21+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "在抗癌药物中，很多有效成分都是在植物中提取。喜树中发现喜树碱，长春花中提取出长春碱，红豆杉中提取出紫杉醇……",
       "keywords": [],
       "biz": null,
-      "score": 28.0,
+      "score": 27.8,
       "convergence": 0.0,
       "zh_full": "在抗癌药物中，许多有效成分来源于植物。例如，喜树中发现喜树碱，长春花中提取出长春碱，红豆杉中提取出紫杉醇。这些天然产物在癌症治疗中发挥重要作用，但植物来源的产量有限，且提取过程复杂。文章探讨了通过生物技术手段生产这些抗癌药物的可能性，包括利用微生物发酵或细胞培养等方法来提高产量和降低成本。这一方向有望解决天然药物来源不足的问题，为抗癌药物的可持续生产提供新途径。",
       "llm_summary": "抗癌药物中的有效成分多来源于植物，如喜树碱、长春碱和紫杉醇。文章探讨了通过生物技术手段生产这些药物的可能性，以解决天然来源产量有限的问题。",
@@ -2135,11 +2184,11 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-21T13:02:21+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "不论是中国还是外国，之前出版的巴斯德传记都难免将其塑造成为高大全的科学巨人，而商周先生的《巴斯德传》则根本不同，作者并不讳言巴斯德在科研过程中的一些失误以及世人在其身后对他的争议和质疑。",
       "keywords": [],
       "biz": null,
-      "score": 28.0,
+      "score": 27.8,
       "convergence": 0.0,
       "zh_full": "不论是中国还是外国，之前出版的巴斯德传记都难免将其塑造成为高大全的科学巨人，而商周先生的《巴斯德传》则根本不同，作者并不讳言巴斯德在科研过程中的一些失误以及世人在其身后对他的争议和质疑。",
       "llm_summary": "商周先生的《巴斯德传》不同于以往传记，不回避巴斯德科研中的失误及身后争议与质疑，呈现更立体的科学家形象。",
@@ -2162,11 +2211,11 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-21T13:01:29+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "今天欧洲的大多数犬种是在19世纪培育成形的。古DNA研究发现，早在约一千年前，其中一些犬种的祖先就已分化成不同的犬群。",
       "keywords": [],
       "biz": null,
-      "score": 28.0,
+      "score": 27.8,
       "convergence": 0.0,
       "zh_full": "今天欧洲的大多数犬种是在19世纪培育成形的。古DNA研究发现，早在约一千年前，其中一些犬种的祖先就已分化成不同的犬群。",
       "llm_summary": "古DNA研究显示，欧洲多数犬种虽在19世纪成形，但约一千年前部分犬种祖先已分化，犬种血统比想象更古老。",
@@ -2189,11 +2238,11 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-21T12:57:21+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "2026年12月17日，美国人工智能公司Anthropic公布了一项颇有意思的研究。该公司的科学家们在两个月时间里，动用了数千个Claude智能体（agents），对公开的基因组和蛋白质结构等数据进行分析，提出了数以万计的生物学猜想。",
       "keywords": [],
       "biz": null,
-      "score": 28.0,
+      "score": 27.8,
       "convergence": 0.0,
       "zh_full": "2026年12月17日，美国人工智能公司Anthropic公布了一项颇有意思的研究。该公司的科学家们在两个月时间里，动用了数千个Claude智能体（agents），对公开的基因组和蛋白质结构等数据进行分析，提出了数以万计的生物学猜想。",
       "llm_summary": "Anthropic在2026年12月17日公布研究，科学家用数千个Claude智能体，在两个月内分析公开基因组和蛋白质结构数据，提出数万条生物学猜想。",
@@ -2216,11 +2265,11 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-27T10:52:11+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "“一个细胞怎么知道自己是谁？”",
       "keywords": [],
       "biz": null,
-      "score": 27.3,
+      "score": 27.2,
       "convergence": 0.0,
       "zh_full": "（无摘要，仅标题）本文探讨一位生物学者与AI的对话，核心问题是“一个细胞怎么知道自己是谁？”。文章围绕生命体自我认知的本质展开，讨论细胞如何通过内在机制识别自身身份，以及AI技术如何为理解这一生物学基本问题提供新视角。",
       "llm_summary": "（无摘要，仅标题）文章讨论生物学者与AI的对话，聚焦细胞自我识别问题，探讨生命自觉与AI的关联。",
@@ -2243,13 +2292,13 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-27T10:51:28+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "我现在觉得我们赶上了有人类以来的最重要的转折点！",
       "keywords": [
         "openai"
       ],
       "biz": null,
-      "score": 27.3,
+      "score": 27.2,
       "convergence": 0.0,
       "zh_full": "（无摘要，仅标题）麻省理工学者张伟发表感言，称“今朝有酒，敬未来的数学”，并提及OpenAI宣布证明BSD猜想。作者认为当前时代是“有人类以来的最重要的转折点”，表达了对数学未来发展的乐观态度。",
       "llm_summary": "（无摘要，仅标题）张伟就OpenAI证明BSD猜想发表感言，称当前为人类最重要转折点，敬未来数学。",
@@ -2272,11 +2321,11 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-27T10:49:56+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "今年10月，在《知识分子》《赛先生》举办的一场关于AI与数学的论坛中，一位数学家用“兵荒马乱”来形容当时的数学界。 两个月过去了，数学家们还没有从这场前所未有的冲击中缓过神来，物理学家们似乎也开始感受到了。",
       "keywords": [],
       "biz": null,
-      "score": 27.3,
+      "score": 27.2,
       "convergence": 0.0,
       "zh_full": "（无摘要，仅标题）文章讨论AI时代物理学的处境，提出“礼崩乐坏，还是文艺复兴？”之问。背景是今年10月一场AI与数学论坛中，一位数学家以“兵荒马乱”形容数学界现状；两个月后，物理学家也开始感受到类似冲击。",
       "llm_summary": "（无摘要，仅标题）AI冲击数学界后，物理学界也感受到变革压力，文章探讨是危机还是复兴。",
@@ -2299,7 +2348,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-18T14:37:27+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
       "keywords": [
         "does",
@@ -2307,7 +2356,7 @@
         "rhyme"
       ],
       "biz": null,
-      "score": 26.8,
+      "score": 26.7,
       "convergence": 0.0,
       "zh_full": "物理学中看似不同的领域，其方程常常呈现出惊人的相似性。例如，描述热扩散的方程与描述量子粒子行为的方程在数学形式上几乎相同。这种相似性背后有着多重原因：有时是纯粹的巧合，有时反映了自然界更深层的统一真理，有时则源于人类认知和理论构建的偏好。文章探讨了这些相似性如何出现，以及它们对物理学理解的影响。",
       "llm_summary": "物理学不同领域的方程常表现出相似性，这背后既有巧合，也有自然界深层统一性的体现，还受到人类构建理论方式的影响。",
@@ -2330,7 +2379,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-18T10:30:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "For decades researchers suspected that charged liquids could give rise to a new type of electromagnetic force, and now they have finally detected it",
       "keywords": [
         "directly",
@@ -2339,7 +2388,7 @@
         "measured"
       ],
       "biz": null,
-      "score": 26.7,
+      "score": 26.6,
       "convergence": 0.0,
       "zh_full": "研究人员首次直接测量到一种新型电磁力。数十年来，科学家一直怀疑带电液体中可能存在一种新的电磁力类型，如今终于通过实验检测到它。这一发现证实了长期以来的理论推测，为电磁学领域增添了新的实验证据。",
       "llm_summary": "科学家首次直接探测到带电液体中一种长期被怀疑存在的新型电磁力，为这一理论预测提供了实验验证。",
@@ -2362,11 +2411,11 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-18T06:13:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "11月11日，《自然》发表的一项研究发现，小鼠胚胎在发育至二细胞阶段时，细胞核会暂时变软，从而有利于胚胎启动自身的基因表达。如果人为阻碍这一软化过程，胚胎的发育也会受到影响。这一发现为理解早期胚胎发育提供了一个新的物理学视角。",
       "keywords": [],
       "biz": null,
-      "score": 26.7,
+      "score": 26.5,
       "convergence": 0.0,
       "zh_full": "11月11日，《自然》发表的一项研究发现，小鼠胚胎在发育至二细胞阶段时，细胞核会暂时变软，从而有利于胚胎启动自身的基因表达。如果人为阻碍这一软化过程，胚胎的发育也会受到影响。这一发现为理解早期胚胎发育提供了一个新的物理学视角。",
       "llm_summary": "小鼠胚胎二细胞阶段细胞核暂时变软，有助于启动基因表达；阻碍软化会损害胚胎发育，为早期胚胎发育提供物理学新视角。",
@@ -2389,11 +2438,11 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-18T06:12:29+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "1922年12月10日，爱因斯坦获得了延迟一年颁发的1921年度诺贝尔物理学奖。获奖理由并非令他享誉世界的相对论，而是光电效应定律（注意：不是理论）的发现。诺贝尔奖评审档案显示，诺贝尔奖委员会为爱因斯坦争论了三年，不仅涉及相对论的实验证据，还涉及评审者的学术偏见、科学院内部的利益关系，以及当时欧洲盛行的极端民族主义和反犹主义。",
       "keywords": [],
       "biz": null,
-      "score": 26.7,
+      "score": 26.5,
       "convergence": 0.0,
       "zh_full": "1922年12月10日，爱因斯坦获得了延迟一年颁发的1921年度诺贝尔物理学奖。获奖理由并非令他享誉世界的相对论，而是光电效应定律（注意：不是理论）的发现。诺贝尔奖评审档案显示，诺贝尔奖委员会为爱因斯坦争论了三年，不仅涉及相对论的实验证据，还涉及评审者的学术偏见、科学院内部的利益关系，以及当时欧洲盛行的极端民族主义和反犹主义。",
       "llm_summary": "爱因斯坦因光电效应定律的发现获得1921年度诺贝尔物理学奖，而非相对论。诺贝尔奖委员会曾为此争论三年，涉及实验证据、学术偏见、科学院内部利益关系及当时欧洲的极端民族主义和反犹主义。",
@@ -2401,40 +2450,6 @@
       "density": "中",
       "links": {
         "original": "http://www.zhishifenzi.com/depth/depth/10827.html"
-      },
-      "tier": "media",
-      "selected": false,
-      "role": "媒体"
-    },
-    {
-      "id": "190683e31b1c",
-      "title": "Could a black hole keep time for the entire universe?",
-      "url": "https://www.newscientist.com/video/2605073-could-a-black-hole-keep-time-for-the-entire-universe/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
-      "channel": "physics",
-      "source": "New Scientist 物理",
-      "source_base": "New Scientist 物理",
-      "source_type": "rss",
-      "category": "其他",
-      "published_at": "2026-12-16T18:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
-      "summary": "What if clocks do more than measure time? What if they actually help create it? And could a black hole be the ultimate clock for the entire universe?",
-      "keywords": [
-        "black",
-        "black hole",
-        "entire",
-        "hole",
-        "keep",
-        "universe"
-      ],
-      "biz": null,
-      "score": 26.1,
-      "convergence": 0.0,
-      "zh_full": "如果时钟不仅仅是测量时间，而是真的在帮助创造时间呢？这是新科学家杂志提出的大胆设想。文章探讨了黑洞是否可能成为整个宇宙的终极时钟。这一想法源于对时间本质的深层思考：我们通常认为时间是一种独立存在的背景，时钟只是被动地记录它的流逝。但一些物理学家提出，时间可能并非预先存在，而是由某些物理过程——比如量子测量或引力效应——在局部涌现出来的。如果真是这样，那么一个足够强大且稳定的物理系统，比如一个超大质量黑洞，或许就能为整个宇宙提供一种统一的计时基准。黑洞具有极其规律的引力振荡和事件视界特性，理论上可能成为宇宙尺度上的天然时钟。文章并未给出最终结论，而是将这一假说作为开放问题提出，邀请读者思考时间、引力与量子力学之间尚未解决的深层联系。这一讨论不仅关乎计时，更触及物理学最根本的宇宙观问题。",
-      "llm_summary": "文章提出一个大胆假说：黑洞或许能充当整个宇宙的终极时钟。这一想法基于对时间本质的深层思考——时间可能不是预先存在的背景，而是由物理过程局部涌现的。如果成立，超大质量黑洞的规律性特征或可为宇宙提供统一计时基准。文章将其作为开放问题讨论，未下结论。",
-      "llm_reason": "挑战时间本质的深刻物理思辨",
-      "density": "中",
-      "links": {
-        "original": "https://www.newscientist.com/video/2605073-could-a-black-hole-keep-time-for-the-entire-universe/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"
       },
       "tier": "media",
       "selected": false,
@@ -2450,7 +2465,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-16T14:55:43+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on Quanta Magazine",
       "keywords": [
         "asteroids",
@@ -2461,7 +2476,7 @@
         "they"
       ],
       "biz": null,
-      "score": 26.0,
+      "score": 25.9,
       "convergence": 0.0,
       "zh_full": "新发现的“超快自转小行星”正在挑战科学家对小行星内部结构的既有假设。这些小行星的自转速度极快，根据传统力学模型，它们产生的离心力应当足以使自身解体。然而，它们却依然保持完整，并未碎裂。这一矛盾表明，我们对小行星物质组成的理解可能存在重大缺陷。通常认为小行星是松散碎石堆，内部缺乏足够强度，但超快自转体的存在暗示它们可能拥有某种未被识别的内部黏合力或结构强度。这一发现来自Quanta Magazine的报道，文中指出这些天体正在迫使研究人员重新审视小行星的物理性质。如果小行星确实比我们想象的更坚固，那么关于它们如何形成、如何演化，以及如何应对撞击的模型都需要修正。这一研究对行星科学、小行星采矿以及行星防御策略都有潜在影响。",
       "llm_summary": "新发现的超快自转小行星转速极快，按传统力学模型本应因离心力而解体，但它们却保持完整。这一矛盾挑战了科学家对小行星内部结构的既有假设，暗示小行星可能拥有未被识别的内部强度。该发现可能迫使行星科学界修正小行星形成与演化模型。",
@@ -2475,6 +2490,40 @@
       "role": "科研"
     },
     {
+      "id": "190683e31b1c",
+      "title": "Could a black hole keep time for the entire universe?",
+      "url": "https://www.newscientist.com/video/2605073-could-a-black-hole-keep-time-for-the-entire-universe/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
+      "channel": "physics",
+      "source": "New Scientist 物理",
+      "source_base": "New Scientist 物理",
+      "source_type": "rss",
+      "category": "其他",
+      "published_at": "2026-12-16T18:00:00+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
+      "summary": "What if clocks do more than measure time? What if they actually help create it? And could a black hole be the ultimate clock for the entire universe?",
+      "keywords": [
+        "black",
+        "black hole",
+        "entire",
+        "hole",
+        "keep",
+        "universe"
+      ],
+      "biz": null,
+      "score": 25.9,
+      "convergence": 0.0,
+      "zh_full": "如果时钟不仅仅是测量时间，而是真的在帮助创造时间呢？这是新科学家杂志提出的大胆设想。文章探讨了黑洞是否可能成为整个宇宙的终极时钟。这一想法源于对时间本质的深层思考：我们通常认为时间是一种独立存在的背景，时钟只是被动地记录它的流逝。但一些物理学家提出，时间可能并非预先存在，而是由某些物理过程——比如量子测量或引力效应——在局部涌现出来的。如果真是这样，那么一个足够强大且稳定的物理系统，比如一个超大质量黑洞，或许就能为整个宇宙提供一种统一的计时基准。黑洞具有极其规律的引力振荡和事件视界特性，理论上可能成为宇宙尺度上的天然时钟。文章并未给出最终结论，而是将这一假说作为开放问题提出，邀请读者思考时间、引力与量子力学之间尚未解决的深层联系。这一讨论不仅关乎计时，更触及物理学最根本的宇宙观问题。",
+      "llm_summary": "文章提出一个大胆假说：黑洞或许能充当整个宇宙的终极时钟。这一想法基于对时间本质的深层思考——时间可能不是预先存在的背景，而是由物理过程局部涌现的。如果成立，超大质量黑洞的规律性特征或可为宇宙提供统一计时基准。文章将其作为开放问题讨论，未下结论。",
+      "llm_reason": "挑战时间本质的深刻物理思辨",
+      "density": "中",
+      "links": {
+        "original": "https://www.newscientist.com/video/2605073-could-a-black-hole-keep-time-for-the-entire-universe/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"
+      },
+      "tier": "media",
+      "selected": false,
+      "role": "媒体"
+    },
+    {
       "id": "e407e281e896",
       "title": "Invisibility fields could make objects disappear without a cloak",
       "url": "https://www.newscientist.com/article/2603048-invisibility-fields-could-make-objects-disappear-without-a-cloak/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
@@ -2484,7 +2533,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-15T16:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Carefully engineered electromagnetic fields can manipulate light in such a way as to make objects completely vanish",
       "keywords": [
         "cloak",
@@ -2494,7 +2543,7 @@
         "objects"
       ],
       "biz": null,
-      "score": 25.6,
+      "score": 25.5,
       "convergence": 0.0,
       "zh_full": "精心设计的电磁场能够以特定方式操控光线，从而使物体完全消失——但这一过程不需要任何隐形斗篷。这是新科学家杂志报道的一项新研究思路。传统隐形技术通常依赖特殊材料制成的斗篷来引导光线绕过物体，而这一新方案则通过主动构建电磁场，在物体周围形成一种“隐形场”，使光波在穿过该区域时发生干涉相消，从而让物体对观察者完全不可见。文章指出，这种场可以被精确调控，以匹配不同物体的形状和光学特性。该技术仍处于理论探索阶段，尚未有实验验证的报道。如果可行，它将为隐身技术提供一种全新的、无需实体包裹的途径，可能应用于军事、通信或光学设备等领域。不过，文章也提醒，实现这一方案需要极其复杂的电磁场控制，工程挑战巨大。",
       "llm_summary": "新研究提出一种无需隐形斗篷的隐身方案：通过精心设计的电磁场操控光线，使物体完全消失。该方法利用主动构建的电磁场使光波干涉相消，而非依赖特殊材料包裹。目前仍处于理论探索阶段，工程实现挑战巨大。",
@@ -2517,7 +2566,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-14T14:50:19+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert Would Like a Word With Mathematicians first appeared on Quanta Magazine",
       "keywords": [
         "expert",
@@ -2527,7 +2576,7 @@
         "word"
       ],
       "biz": null,
-      "score": 25.2,
+      "score": 25.1,
       "convergence": 0.0,
       "zh_full": "结构生物学家Mohammed AlQuraishi经历了结构生物学领域的人工智能革命。他在接受Quanta Magazine采访时，分享了他对可解释性、前沿领域以及在这个新世界中从事科学研究的看法。AlQuraishi讨论了AI在蛋白质结构预测中的影响，以及数学家与生物学家之间合作的重要性。他强调了理解AI模型内部工作原理的必要性，并探讨了AI如何改变科学发现的方式。这篇访谈反映了AI在生物学中日益增长的作用，以及跨学科合作在推动科学前沿方面的价值。",
       "llm_summary": "结构生物学家Mohammed AlQuraishi分享了他对AI在蛋白质结构预测中影响的看法，讨论了可解释性、前沿研究以及跨学科合作的重要性。",
@@ -2550,11 +2599,11 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-18T06:11:38+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "这是数学的第5次危机，也许是最后一次危机。",
       "keywords": [],
       "biz": null,
-      "score": 24.0,
+      "score": 23.9,
       "convergence": 0.0,
       "zh_full": "这是数学的第5次危机，也许是最后一次危机。",
       "llm_summary": "数学正面临第5次危机，可能是最后一次危机。",
@@ -2577,11 +2626,11 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-18T06:09:16+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "你有没有在城市灯火最璀璨的夏夜抬起头看过天空？那一片微红里，星星好像都消失了。其实，在我们的鱼类祖先刚刚登上陆地时，许多星辰就已经在那里了。而今天城市里的灯光，却亮得几乎把头顶上的星河淹没了。",
       "keywords": [],
       "biz": null,
-      "score": 24.0,
+      "score": 23.9,
       "convergence": 0.0,
       "zh_full": "你有没有在城市灯火最璀璨的夏夜抬起头看过天空？那一片微红里，星星好像都消失了。其实，在我们的鱼类祖先刚刚登上陆地时，许多星辰就已经在那里了。而今天城市里的灯光，却亮得几乎把头顶上的星河淹没了。",
       "llm_summary": "城市灯光过亮，几乎淹没了头顶的星河。许多星辰在鱼类祖先登陆时已存在，但如今城市灯火让星星难以看见。",
@@ -2604,7 +2653,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-10T11:20:46+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "The scrambling of information in a chaotic quantum system could be used for timekeeping – and the more chaotic the system, the more precise the stopwatch",
       "keywords": [
         "chaos",
@@ -2613,7 +2662,7 @@
         "stopwatch"
       ],
       "biz": null,
-      "score": 23.5,
+      "score": 23.4,
       "convergence": 0.0,
       "zh_full": "一项新研究提出，混沌量子系统中的信息扰乱特性可用于计时，且系统越混沌，计时器越精确。这种量子秒表的概念利用了量子混沌系统中信息快速扩散和纠缠的特性。传统计时器依赖周期性运动，而新方法则利用混沌系统中信息扰乱的速率作为时间度量。研究表明，混沌程度越高，时间测量的精度越高。这一发现为量子计量学提供了新思路，可能推动更精确的时间测量技术的发展。",
       "llm_summary": "新研究提出利用混沌量子系统中的信息扰乱进行计时，系统越混沌，计时精度越高，为量子计量学提供新思路。",
@@ -2636,7 +2685,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-07T15:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "The bizarre properties of quantum physics seem radically different from the classical world, but if you translate them into the same mathematical language, they are actually surprisingly alike",
       "keywords": [
         "classical",
@@ -2645,7 +2694,7 @@
         "quantum"
       ],
       "biz": null,
-      "score": 22.4,
+      "score": 22.3,
       "convergence": 0.0,
       "zh_full": "一项新研究指出，量子物理的奇异特性与经典世界看似截然不同，但如果将它们翻译成相同的数学语言，两者实际上惊人地相似。研究人员通过统一的数学框架比较量子与经典物理，发现许多被认为量子独有的现象在经典系统中也有对应。这一发现挑战了量子与经典物理之间存在根本差异的传统观点，暗示两者可能比人们想象的更接近。该研究为理解量子力学与经典力学之间的关系提供了新视角，可能有助于简化量子理论的教学和理解。",
       "llm_summary": "新研究通过统一数学语言比较量子与经典物理，发现两者惊人相似，挑战了传统上认为它们根本不同的观点。",
@@ -2668,7 +2717,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-04T18:31:09+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "Where does consciousness come from? Nobel prizewinning physicist Roger Penrose believes the answer lies not simply in quantum mechanics, but in the place where it goes wrong. “Whatever understanding is, is something which must be beyond computable physics,” he says. His controversial Orch OR theory, developed with anaesthesiologist Stuart Hameroff, suggests that gravity causes quantum states to collapse inside tiny structures in brain cells, known as microtubules, and that this gives rise to consciousness. In this longer interview with New Scientist consultant Michael Brooks, recorded in 2022, Penrose explains Orch OR and discusses some of his other bold ideas, such as conformal cyclic cosmology, which suggests the big bang wasn’t the beginning of the universe, but just one in an endless cycle of expansions, or “aeons”. Read more Roger Penrose: “Consciousness must be beyond computable physics”",
       "keywords": [
         "consciousness",
@@ -2678,7 +2727,7 @@
         "think"
       ],
       "biz": null,
-      "score": 21.3,
+      "score": 21.1,
       "convergence": 0.0,
       "links": {
         "original": "https://www.newscientist.com/video/2602761-quantum-consciousness-is-not-what-you-think-roger-penrose/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"
@@ -2697,7 +2746,7 @@
       "source_type": "rss",
       "category": "其他",
       "published_at": "2026-12-01T19:00:00+00:00",
-      "discovered_at": "2026-12-28T20:51:30.553096+00:00",
+      "discovered_at": "2026-12-29T04:14:56.197027+00:00",
       "summary": "From Aristotle to Isaac Newton, physicists and philosophers have argued over the nature of reality’s smallest components for millennia. Columnist Paul Halpern explores the Great Atom Debate – and why it is still raging",
       "keywords": [
         "ancient",
@@ -2709,7 +2758,7 @@
         "since"
       ],
       "biz": null,
-      "score": 20.1,
+      "score": 19.9,
       "convergence": 0.0,
       "links": {
         "original": "https://www.newscientist.com/article/2601885-the-great-atom-debate-has-been-raging-since-ancient-greece/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS"

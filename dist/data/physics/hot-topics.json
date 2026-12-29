@@ -1,8 +1,102 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:51:30.553096+00:00",
-  "count": 1,
+  "generatedAt": "2026-12-29T04:14:56.197027+00:00",
+  "count": 2,
   "items": [
+    {
+      "terms": [
+        "calcium",
+        "collective",
+        "graphene",
+        "hosts",
+        "interactions",
+        "liquid-helium-free",
+        "magnet",
+        "magnetic",
+        "measured",
+        "photons",
+        "physicists",
+        "predict",
+        "quantum",
+        "responses",
+        "reveal",
+        "reverse",
+        "scientists",
+        "spintronics",
+        "stability",
+        "stacked",
+        "states",
+        "superconducting",
+        "surfaces",
+        "unusual"
+      ],
+      "source_count": 1,
+      "signal_count": 3,
+      "sources": [
+        "Phys.org 物理新闻"
+      ],
+      "score": 34.5,
+      "latest_at": "2026-12-29T04:14:56.197027+00:00",
+      "representative": {
+        "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+        "url": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
+        "source": "Phys.org 物理新闻",
+        "published_at": "2026-12-28T19:00:04+00:00",
+        "score": 60.6,
+        "summary": "The Ion Traps and Lasers Laboratory at the University of Granada (UGR) has used a single calcium ion as a sensor to characterize the magnetic field of a 7-tesla superconducting magnet cooled without liquid helium. The researchers confined t",
+        "zh_full": "西班牙格拉纳达大学（UGR）离子阱与激光实验室的研究人员利用单个钙离子作为传感器，表征了一台7特斯拉无液氦超导磁体的磁场特性。研究人员将钙离子束缚在彭宁阱中，使用激光冷却离子，并收集离子发射的光子。通过分析这些荧光信号，可以测量离子的运动频率，并利用这些频率来追踪磁场的变化。这项研究展示了利用单个离子作为高精度磁力计的可能性，为无液氦超导磁体的性能评估和磁场稳定性监测提供了新的技术途径。该工作对于需要精确磁场控制的物理实验和仪器开发具有重要意义，尤其是在液氦资源日益紧张的背景下，无液氦超导磁体的应用前景广阔。",
+        "llm_summary": "格拉纳达大学的研究人员使用单个钙离子作为传感器，通过测量离子在彭宁阱中的运动频率，成功表征了一台7特斯拉无液氦超导磁体的磁场稳定性。该方法利用激光冷却和荧光检测技术，为无液氦超导磁体的精密磁场监测提供了新方案。",
+        "llm_reason": "展示单离子磁力计在无液氦超导磁体表征中的应用，技术新颖。",
+        "density": "高",
+        "llm_score": 62.0
+      },
+      "folded_count": 0,
+      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+      "id": "209bce03dd66",
+      "links": [
+        {
+          "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+          "url": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
+          "source": "Phys.org 物理新闻",
+          "score": 60.6,
+          "published_at": "2026-12-28T19:00:04+00:00"
+        },
+        {
+          "title": "Stacked graphene hosts unusual magnetic and superconducting states at its surfaces",
+          "url": "https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html",
+          "source": "Phys.org 物理新闻",
+          "score": 57.3,
+          "published_at": "2026-12-23T20:20:05+00:00"
+        },
+        {
+          "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
+          "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
+          "source": "Phys.org 物理新闻",
+          "score": 36.3,
+          "published_at": "2026-12-28T19:10:01+00:00"
+        },
+        {
+          "title": "Scientists predict magnetic structure of materials for spintronics",
+          "url": "https://phys.org/news/2026-12-scientists-magnetic-materials-spintronics.html",
+          "source": "Phys.org 物理新闻",
+          "score": 36.3,
+          "published_at": "2026-12-28T15:00:01+00:00"
+        }
+      ],
+      "top_terms": [
+        "magnetic",
+        "superconducting",
+        "physicists",
+        "reveal",
+        "collective"
+      ],
+      "rank": 1,
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "heat": 34.5,
+      "status": "关注中"
+    },
     {
       "terms": [
         "coherence",
@@ -22,7 +116,7 @@
         "Phys.org 物理新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-28T20:51:30.553096+00:00",
+      "latest_at": "2026-12-29T04:14:56.197027+00:00",
       "representative": {
         "title": "New research shows a neutrino laser is impossible",
         "url": "https://news.mit.edu/2026/new-research-shows-neutrino-laser-impossible-0902",
@@ -50,22 +144,20 @@
           "title": "Researchers propose a new method for detecting quantum coherence",
           "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.6,
+          "score": 36.5,
           "published_at": "2026-12-28T15:40:01+00:00"
         }
       ],
       "top_terms": [
-        "research",
-        "neutrino",
-        "laser",
-        "impossible",
-        "researchers"
+        "researchers",
+        "propose",
+        "detecting",
+        "quantum",
+        "coherence"
       ],
-      "digest": "研究人员证明，先前提出的产生中微子激光束的方案因物理和基本限制而无法实现。该结论基于对量子相干性检测方法的研究，表明现有技术无法克服中微子相互作用的固有障碍。",
-      "digestTitle": "中微子激光方案被证不可行",
-      "rank": 1,
-      "trend": "new",
-      "trendPct": null,
+      "rank": 2,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
