@@ -1,67 +1,67 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T02:43:02.884992+00:00",
-  "weekStart": "2026-12-24",
+  "generatedAt": "2026-12-30T17:42:52.557226+00:00",
+  "weekStart": "2026-12-25",
   "windowDays": 7,
-  "windowStart": "2026-12-24",
-  "windowEnd": "2026-12-30",
-  "prevStart": "2026-12-17",
-  "prevEnd": "2026-12-23",
+  "windowStart": "2026-12-25",
+  "windowEnd": "2026-12-31",
+  "prevStart": "2026-12-18",
+  "prevEnd": "2026-12-24",
   "categoryDelta": [
     {
-      "category": "深空探测",
-      "thisWeek": 1082.5,
-      "lastWeek": 1986.2,
-      "deltaPct": -45.5
+      "category": "其他",
+      "thisWeek": 963.1,
+      "lastWeek": 1478.4,
+      "deltaPct": -34.9
     },
     {
-      "category": "其他",
-      "thisWeek": 945.9,
-      "lastWeek": 1708.9,
-      "deltaPct": -44.6
+      "category": "深空探测",
+      "thisWeek": 918.3,
+      "lastWeek": 2236.4,
+      "deltaPct": -58.9
     },
     {
       "category": "科研进展",
-      "thisWeek": 671.4,
-      "lastWeek": 1717.8,
-      "deltaPct": -60.9
+      "thisWeek": 714.7,
+      "lastWeek": 1521.5,
+      "deltaPct": -53.0
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 483.7,
-      "lastWeek": 1136.9,
-      "deltaPct": -57.5
+      "thisWeek": 528.6,
+      "lastWeek": 805.8,
+      "deltaPct": -34.4
     },
     {
       "category": "星系与宇宙学",
-      "thisWeek": 282.1,
-      "lastWeek": 397.6,
-      "deltaPct": -29.0
+      "thisWeek": 271.5,
+      "lastWeek": 459.6,
+      "deltaPct": -40.9
     },
     {
       "category": "太阳与空间物理",
       "thisWeek": 173.2,
-      "lastWeek": 516.9,
-      "deltaPct": -66.5
-    },
-    {
-      "category": "系外行星",
-      "thisWeek": 0,
-      "lastWeek": 133.5,
-      "deltaPct": -100.0
+      "lastWeek": 398.1,
+      "deltaPct": -56.5
     },
     {
       "category": "引力波",
       "thisWeek": 0,
       "lastWeek": 182.2,
       "deltaPct": -100.0
+    },
+    {
+      "category": "系外行星",
+      "thisWeek": 0,
+      "lastWeek": 133.5,
+      "deltaPct": -100.0
     }
   ],
   "newTopics": [
     {
-      "topic_id": "707fc4015e9b",
-      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
-      "score": 185.4,
+      "topic_id": "49c5bcd55a80",
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "score": 203.8,
       "days": 1
     },
     {
@@ -71,15 +71,9 @@
       "days": 1
     },
     {
-      "topic_id": "ee48ee2ec93a",
-      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-      "score": 120.5,
-      "days": 1
-    },
-    {
-      "topic_id": "87b36420c81e",
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "score": 104.9,
+      "topic_id": "c6bb89de5a0b",
+      "title": "How life could survive Mars' harsh conditions",
+      "score": 122.0,
       "days": 1
     },
     {
@@ -113,9 +107,15 @@
       "days": 1
     },
     {
-      "topic_id": "e3da86f53f62",
-      "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
-      "score": 63.7,
+      "topic_id": "0cf8226e6d5f",
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "score": 61.7,
+      "days": 1
+    },
+    {
+      "topic_id": "6ee64b75f151",
+      "title": "Gemini South spots a nearby supernova in NGC 1433",
+      "score": 60.9,
       "days": 1
     }
   ],

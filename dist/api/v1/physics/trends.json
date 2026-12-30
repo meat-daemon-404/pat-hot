@@ -1,59 +1,53 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T02:43:02.884992+00:00",
-  "weekStart": "2026-12-24",
+  "generatedAt": "2026-12-30T17:42:52.557226+00:00",
+  "weekStart": "2026-12-25",
   "windowDays": 7,
-  "windowStart": "2026-12-24",
-  "windowEnd": "2026-12-30",
-  "prevStart": "2026-12-17",
-  "prevEnd": "2026-12-23",
+  "windowStart": "2026-12-25",
+  "windowEnd": "2026-12-31",
+  "prevStart": "2026-12-18",
+  "prevEnd": "2026-12-24",
   "categoryDelta": [
     {
       "category": "其他",
-      "thisWeek": 961.6,
-      "lastWeek": 1861.0,
-      "deltaPct": -48.3
+      "thisWeek": 775.8,
+      "lastWeek": 1743.2,
+      "deltaPct": -55.5
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 182.6,
-      "lastWeek": 1056.1,
-      "deltaPct": -82.7
+      "thisWeek": 131.9,
+      "lastWeek": 581.5,
+      "deltaPct": -77.3
     },
     {
       "category": "科研进展",
-      "thisWeek": 57.5,
-      "lastWeek": 2951.3,
-      "deltaPct": -98.1
-    },
-    {
-      "category": "高能与粒子物理",
-      "thisWeek": 51.2,
-      "lastWeek": 180.8,
-      "deltaPct": -71.7
-    },
-    {
-      "category": "等离子体",
-      "thisWeek": 0,
-      "lastWeek": 216.2,
-      "deltaPct": -100.0
-    },
-    {
-      "category": "量子信息与计算",
-      "thisWeek": 0,
-      "lastWeek": 470.1,
-      "deltaPct": -100.0
-    },
-    {
-      "category": "原子分子与光物理",
-      "thisWeek": 0,
-      "lastWeek": 37.4,
-      "deltaPct": -100.0
+      "thisWeek": 103.9,
+      "lastWeek": 2515.2,
+      "deltaPct": -95.9
     },
     {
       "category": "统计物理与软物质",
       "thisWeek": 0,
       "lastWeek": 104.8,
+      "deltaPct": -100.0
+    },
+    {
+      "category": "量子信息与计算",
+      "thisWeek": 0,
+      "lastWeek": 340.8,
+      "deltaPct": -100.0
+    },
+    {
+      "category": "等离子体",
+      "thisWeek": 0,
+      "lastWeek": 155.8,
+      "deltaPct": -100.0
+    },
+    {
+      "category": "高能与粒子物理",
+      "thisWeek": 0,
+      "lastWeek": 165.2,
       "deltaPct": -100.0
     }
   ],
@@ -61,7 +55,7 @@
     {
       "topic_id": "43f71f94fd8b",
       "title": "Near field enhancement and angular sensitivity of two dimensional material coated SPR biosensors from combined TMM and FDTD simulations",
-      "score": 157.3,
+      "score": 157.1,
       "days": 2
     },
     {
@@ -83,14 +77,14 @@
       "days": 1
     },
     {
-      "topic_id": "b918ee41a618",
-      "title": "Ultrafast collective dynamics emerges from nanoscale structural heterogeneities in supercritical fluids",
-      "score": 36.5,
+      "topic_id": "209bce03dd66",
+      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+      "score": 36.3,
       "days": 1
     },
     {
-      "topic_id": "209bce03dd66",
-      "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
+      "topic_id": "b918ee41a618",
+      "title": "Ultrafast collective dynamics emerges from nanoscale structural heterogeneities in supercritical fluids",
       "score": 36.3,
       "days": 1
     },

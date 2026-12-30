@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T02:43:02.884992+00:00",
-  "count": 107,
+  "generatedAt": "2026-12-30T17:42:52.557226+00:00",
+  "count": 108,
   "dailies": {
     "2026-07-21": {
       "date": "2026-07-21",
@@ -27779,18 +27779,48 @@
         "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
         "url": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
         "source": "Phys.org 物理新闻",
-        "summary": "香港大学研究团队开发了偏振全息成像显微镜（PHIM），这是一个四维成像平台，用于重新定义纳米塑料的生态风险评估。该成果发表在《Advanced Science》上，为纳米塑料的监测和风险理解提供了新工具。",
-        "zh_full": "香港大学（HKU）工程学院电气与电子工程系林教授领导的研究团队开发了偏振全息成像显微镜（PHIM），这是一个四维（4D）成像平台，重新定义了纳米塑料生态风险评估的方式。该研究成果发表在《Advanced Science》上。PHIM平台能够对纳米塑料进行四维成像，为评估其生态风险提供了新的技术手段。这一进展有望改善对纳米塑料在环境中行为和影响的监测与理解，从而为相关环境政策和风险管理提供更科学的依据。",
+        "summary": "香港大学研究团队开发了偏振全息成像显微镜（PHIM），这是一个四维成像平台，用于改变纳米塑料的生态风险评估方式。该成果发表在《Advanced Science》上，为纳米塑料的监测和风险理解提供了新工具。",
+        "zh_full": "香港大学（HKU）工程学院电气与电子工程系林教授领导的研究团队开发了偏振全息成像显微镜（PHIM），这是一个四维（4D）成像平台，改变了纳米塑料生态风险评估的方式。该研究成果发表在《Advanced Science》上。PHIM平台能够对纳米塑料进行四维成像，为评估其生态风险提供了新的技术手段。这一进展有望改善对纳米塑料在环境中行为和影响的监测与理解，从而为相关环境政策和风险管理提供更科学的依据。",
         "reason": "新型成像技术用于纳米塑料风险评估",
         "density": "中",
-        "score": 36.5,
+        "score": 36.3,
         "role": "科研",
         "published_at": "2026-12-29T17:00:03+00:00",
         "topic_id": "b918ee41a618",
         "topic_title": "Ultrafast collective dynamics emerges from nanoscale structural heterogeneities in supercritical fluids"
       },
-      "picks": [],
-      "flash": [],
+      "picks": [
+        {
+          "title": "A new family of exotic particles made entirely of charm quarks",
+          "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+          "source": "Phys.org 物理新闻",
+          "summary": "CMS合作组发现了由两个粲夸克和两个粲反夸克组成的奇异粒子家族的有力证据。这些四夸克态完全由粲夸克构成，为强相互作用如何束缚夸克提供了新见解，有助于理解量子色动力学中的非微扰效应。",
+          "zh_full": "CMS合作组发现了由两个粲夸克和两个粲反夸克组成的奇异粒子家族的有力证据。这些粒子完全由粲夸克构成，属于四夸克态。研究结果提供了这些态的更清晰图像，并为强相互作用如何将夸克束缚成复合粒子提供了新见解。该发现基于大型强子对撞机（LHC）的数据分析，通过寻找粲夸克偶素（charmonium）的衰变模式来识别这些奇异粒子。这一发现有助于理解量子色动力学（QCD）中的非微扰效应，并可能揭示奇异强子谱的更多细节。",
+          "reason": "粲夸克奇异粒子家族的新证据，对强相互作用研究有重要意义",
+          "density": "高",
+          "score": 30.9,
+          "role": "科研",
+          "published_at": "2026-12-30T15:10:01+00:00",
+          "topic_id": null,
+          "topic_title": null
+        }
+      ],
+      "flash": [
+        {
+          "title": "The anatomy of a simple splash of liquid",
+          "url": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
+          "source": "Phys.org 物理新闻",
+          "summary": "该条目仅提供标题，描述了一个简单的液体飞溅的解剖学观察。当物体落入水中时，在慢动作下观察其响应，视频展示了一滴水落在光滑水面上。",
+          "zh_full": "（无摘要，仅标题）",
+          "reason": null,
+          "density": "低",
+          "score": 27.7,
+          "role": "科研",
+          "published_at": "2026-12-30T12:40:06+00:00",
+          "topic_id": null,
+          "topic_title": null
+        }
+      ],
       "sections": [
         {
           "category": "其他",
@@ -27803,7 +27833,7 @@
               "zh_full": "德国雷根斯堡大学的一个研究团队发现，光可以用来选择性地开启和关闭一种原本非磁性材料中的磁性。由鲁珀特·胡贝尔教授领导的物理学家们成功地在不到一万亿分之一秒（即亚皮秒时间尺度）内控制电子自旋的排列方向。这一发现基于光脉冲与物质相互作用的超快动力学过程：当光脉冲照射到该材料时，电子自旋会迅速重新排列，从而产生磁性；当光脉冲结束后，自旋又恢复到原来的无序状态，磁性随之消失。整个过程不依赖任何外加磁场，完全由光场驱动。这一机制为超快磁存储和磁开关技术提供了新的物理基础，有望在未来实现比现有磁记录速度快数个量级的数据写入速度。研究团队强调，这一效应在非磁性材料中的实现尤其引人注目，因为它表明磁性并非只能通过磁性材料或磁场来操控，光本身就可以作为控制磁性的直接工具。该工作发表在《物理评论快报》或相关物理学期刊上（原文未明确期刊名，仅提及Phys.org报道）。",
               "reason": "超快光控磁性，无需磁场，突破性物理发现",
               "density": "高",
-              "score": 43.0,
+              "score": 42.8,
               "role": "科研",
               "published_at": "2026-12-29T16:00:10+00:00",
               "topic_id": "43f71f94fd8b",
@@ -27813,15 +27843,43 @@
               "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
               "url": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
               "source": "Phys.org 物理新闻",
-              "summary": "香港大学研究团队开发了偏振全息成像显微镜（PHIM），这是一个四维成像平台，用于重新定义纳米塑料的生态风险评估。该成果发表在《Advanced Science》上，为纳米塑料的监测和风险理解提供了新工具。",
-              "zh_full": "香港大学（HKU）工程学院电气与电子工程系林教授领导的研究团队开发了偏振全息成像显微镜（PHIM），这是一个四维（4D）成像平台，重新定义了纳米塑料生态风险评估的方式。该研究成果发表在《Advanced Science》上。PHIM平台能够对纳米塑料进行四维成像，为评估其生态风险提供了新的技术手段。这一进展有望改善对纳米塑料在环境中行为和影响的监测与理解，从而为相关环境政策和风险管理提供更科学的依据。",
+              "summary": "香港大学研究团队开发了偏振全息成像显微镜（PHIM），这是一个四维成像平台，用于改变纳米塑料的生态风险评估方式。该成果发表在《Advanced Science》上，为纳米塑料的监测和风险理解提供了新工具。",
+              "zh_full": "香港大学（HKU）工程学院电气与电子工程系林教授领导的研究团队开发了偏振全息成像显微镜（PHIM），这是一个四维（4D）成像平台，改变了纳米塑料生态风险评估的方式。该研究成果发表在《Advanced Science》上。PHIM平台能够对纳米塑料进行四维成像，为评估其生态风险提供了新的技术手段。这一进展有望改善对纳米塑料在环境中行为和影响的监测与理解，从而为相关环境政策和风险管理提供更科学的依据。",
               "reason": "新型成像技术用于纳米塑料风险评估",
               "density": "中",
-              "score": 36.5,
+              "score": 36.3,
               "role": "科研",
               "published_at": "2026-12-29T17:00:03+00:00",
               "topic_id": "b918ee41a618",
               "topic_title": "Ultrafast collective dynamics emerges from nanoscale structural heterogeneities in supercritical fluids"
+            },
+            {
+              "title": "A new family of exotic particles made entirely of charm quarks",
+              "url": "https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html",
+              "source": "Phys.org 物理新闻",
+              "summary": "CMS合作组发现了由两个粲夸克和两个粲反夸克组成的奇异粒子家族的有力证据。这些四夸克态完全由粲夸克构成，为强相互作用如何束缚夸克提供了新见解，有助于理解量子色动力学中的非微扰效应。",
+              "zh_full": "CMS合作组发现了由两个粲夸克和两个粲反夸克组成的奇异粒子家族的有力证据。这些粒子完全由粲夸克构成，属于四夸克态。研究结果提供了这些态的更清晰图像，并为强相互作用如何将夸克束缚成复合粒子提供了新见解。该发现基于大型强子对撞机（LHC）的数据分析，通过寻找粲夸克偶素（charmonium）的衰变模式来识别这些奇异粒子。这一发现有助于理解量子色动力学（QCD）中的非微扰效应，并可能揭示奇异强子谱的更多细节。",
+              "reason": "粲夸克奇异粒子家族的新证据，对强相互作用研究有重要意义",
+              "density": "高",
+              "score": 30.9,
+              "role": "科研",
+              "published_at": "2026-12-30T15:10:01+00:00",
+              "topic_id": null,
+              "topic_title": null
+            },
+            {
+              "title": "The anatomy of a simple splash of liquid",
+              "url": "https://phys.org/news/2026-12-anatomy-simple-splash-liquid.html",
+              "source": "Phys.org 物理新闻",
+              "summary": "该条目仅提供标题，描述了一个简单的液体飞溅的解剖学观察。当物体落入水中时，在慢动作下观察其响应，视频展示了一滴水落在光滑水面上。",
+              "zh_full": "（无摘要，仅标题）",
+              "reason": null,
+              "density": "低",
+              "score": 27.7,
+              "role": "科研",
+              "published_at": "2026-12-30T12:40:06+00:00",
+              "topic_id": null,
+              "topic_title": null
             }
           ]
         }
@@ -27830,9 +27888,54 @@
         "43f71f94fd8b",
         "b918ee41a618"
       ],
-      "tocCount": 1,
+      "tocCount": 3,
       "readMinutes": 1,
       "amended": 0
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "weekday": "周四",
+      "label": "2026年12月31日",
+      "headline": {
+        "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+        "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+        "source": "Phys.org 物理新闻",
+        "summary": "暗物质是解释宇宙额外引力的主要理论，但至今没有实验真正发现暗物质粒子。",
+        "zh_full": "暗物质一直是对宇宙中超出可观测普通物质所能解释的额外引力的主要解释。到目前为止，还没有实验真正发现暗物质粒子。",
+        "reason": "暗物质研究现状简述",
+        "density": "低",
+        "score": 46.4,
+        "role": "科研",
+        "published_at": "2026-12-30T17:00:01+00:00",
+        "topic_id": null,
+        "topic_title": null
+      },
+      "picks": [],
+      "flash": [],
+      "sections": [
+        {
+          "category": "科研进展",
+          "articles": [
+            {
+              "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+              "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+              "source": "Phys.org 物理新闻",
+              "summary": "暗物质是解释宇宙额外引力的主要理论，但至今没有实验真正发现暗物质粒子。",
+              "zh_full": "暗物质一直是对宇宙中超出可观测普通物质所能解释的额外引力的主要解释。到目前为止，还没有实验真正发现暗物质粒子。",
+              "reason": "暗物质研究现状简述",
+              "density": "低",
+              "score": 46.4,
+              "role": "科研",
+              "published_at": "2026-12-30T17:00:01+00:00",
+              "topic_id": null,
+              "topic_title": null
+            }
+          ]
+        }
+      ],
+      "topic_ids": [],
+      "tocCount": 1,
+      "readMinutes": 1
     }
   }
 }
