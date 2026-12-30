@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:01:02.061528+00:00",
+  "generatedAt": "2026-12-30T02:43:02.884992+00:00",
   "weekStart": "2026-12-24",
   "windowDays": 7,
   "windowStart": "2026-12-24",
@@ -10,13 +10,13 @@
   "categoryDelta": [
     {
       "category": "其他",
-      "thisWeek": 962.8,
+      "thisWeek": 961.6,
       "lastWeek": 1861.0,
       "deltaPct": -48.3
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 183.0,
+      "thisWeek": 182.6,
       "lastWeek": 1056.1,
       "deltaPct": -82.7
     },
@@ -33,18 +33,6 @@
       "deltaPct": -71.7
     },
     {
-      "category": "原子分子与光物理",
-      "thisWeek": 0,
-      "lastWeek": 37.4,
-      "deltaPct": -100.0
-    },
-    {
-      "category": "统计物理与软物质",
-      "thisWeek": 0,
-      "lastWeek": 104.8,
-      "deltaPct": -100.0
-    },
-    {
       "category": "等离子体",
       "thisWeek": 0,
       "lastWeek": 216.2,
@@ -55,19 +43,31 @@
       "thisWeek": 0,
       "lastWeek": 470.1,
       "deltaPct": -100.0
+    },
+    {
+      "category": "原子分子与光物理",
+      "thisWeek": 0,
+      "lastWeek": 37.4,
+      "deltaPct": -100.0
+    },
+    {
+      "category": "统计物理与软物质",
+      "thisWeek": 0,
+      "lastWeek": 104.8,
+      "deltaPct": -100.0
     }
   ],
   "newTopics": [
     {
       "topic_id": "43f71f94fd8b",
       "title": "Near field enhancement and angular sensitivity of two dimensional material coated SPR biosensors from combined TMM and FDTD simulations",
-      "score": 157.8,
+      "score": 157.3,
       "days": 2
     },
     {
       "topic_id": "976d602e8e7a",
       "title": "Observation of quantum entanglement between free electrons and photons",
-      "score": 60.5,
+      "score": 60.3,
       "days": 1
     },
     {
@@ -77,14 +77,14 @@
       "days": 1
     },
     {
-      "topic_id": "b918ee41a618",
-      "title": "Ultrafast collective dynamics emerges from nanoscale structural heterogeneities in supercritical fluids",
-      "score": 36.7,
+      "topic_id": "56b47e3c8f8a",
+      "title": "New research shows a neutrino laser is impossible",
+      "score": 36.5,
       "days": 1
     },
     {
-      "topic_id": "56b47e3c8f8a",
-      "title": "New research shows a neutrino laser is impossible",
+      "topic_id": "b918ee41a618",
+      "title": "Ultrafast collective dynamics emerges from nanoscale structural heterogeneities in supercritical fluids",
       "score": 36.5,
       "days": 1
     },

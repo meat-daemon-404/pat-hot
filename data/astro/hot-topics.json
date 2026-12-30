@@ -1,20 +1,25 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T18:01:02.061528+00:00",
+  "generatedAt": "2026-12-30T02:43:02.884992+00:00",
   "count": 10,
   "items": [
     {
       "terms": [
         "another",
+        "apod",
+        "arcs",
         "banner",
         "calendar",
         "china",
         "cluster",
+        "corona",
         "cruise",
         "december",
         "delayed",
         "full",
+        "halo",
         "jupiter",
+        "manitoba",
         "mars",
         "mingles",
         "mission",
@@ -31,82 +36,83 @@
         "uncrewed",
         "when"
       ],
-      "source_count": 2,
-      "signal_count": 4,
+      "source_count": 3,
+      "signal_count": 5,
       "sources": [
         "Astronomy Magazine",
+        "NASA 快讯",
         "Phys.org 太空新闻"
       ],
-      "score": 45.5,
-      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "score": 56.5,
+      "latest_at": "2026-12-30T02:43:02.884992+00:00",
       "representative": {
-        "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-        "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
-        "source": "Astronomy Magazine",
-        "published_at": "2026-12-29T13:58:57+00:00",
-        "score": 65.6,
-        "summary": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Ear",
-        "zh_full": "满月现象发生在地球恰好位于太阳和月球之间时，这种排列使得月球面向地球的整个半球被阳光照亮。由于月球绕地球运行，阳光照射到月球表面并反射回来的角度不断变化，从而形成了不同的月相。本文提供了2026年全年满月及月相的时间表，帮助天文爱好者规划观测。",
-        "llm_summary": "满月是地球位于太阳和月球之间时，月球正面完全被照亮的现象。本文列出2026年全年满月及月相时间，方便读者安排观测。",
-        "llm_reason": "提供2026年满月日历，实用观测参考。",
+        "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+        "source": "NASA 快讯",
+        "published_at": "2026-12-28T05:05:00+00:00",
+        "score": 69.2,
+        "summary": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating",
+        "zh_full": "APOD 2026年12月28日：曼尼托巴上空的月晕、月华与月弧。这张天文每日一图展示了在加拿大曼尼托巴省拍摄到的月球周围复杂的大气光学现象。画面中，月球被一圈明亮的月晕（由高空冰晶折射月光形成）包围，同时伴有彩色的月华（由低空云层中的水滴衍射月光形成）以及多个弧状光带。这些现象同时出现，表明大气层中不同高度存在冰晶和水滴，它们共同作用，将月光分解、折射和衍射成多种几何形状的光学图案。该图由专业天文学家撰写简短说明，旨在向公众展示宇宙之美及地球大气光学现象的复杂性。",
+        "llm_summary": "这张APOD图片展示了加拿大曼尼托巴上空出现的月晕、月华和月弧。月晕由高空冰晶折射月光形成，月华由低空水滴衍射形成，多种现象同时出现说明大气不同高度存在冰晶和水滴。",
+        "llm_reason": "展示罕见的大气光学现象组合",
         "density": "中",
-        "llm_score": 16.0
+        "llm_score": 17.5
       },
-      "folded_count": 1,
-      "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
-      "id": "9bdf16a04cdf",
+      "folded_count": 2,
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "id": "20ce0cd471f9",
       "links": [
         {
           "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
           "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
           "source": "Astronomy Magazine",
-          "score": 65.6,
+          "score": 70.1,
           "published_at": "2026-12-29T13:58:57+00:00"
         },
         {
           "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
           "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
           "source": "Phys.org 太空新闻",
-          "score": 65.1,
+          "score": 69.7,
           "published_at": "2026-12-28T20:40:01+00:00"
         },
         {
           "title": "The Sky Today on Monday, December 28: The Moon mingles with Mars and Jupiter",
           "url": "https://www.astronomy.com/observing/the-sky-today-monday-december-28-2026/",
           "source": "Astronomy Magazine",
-          "score": 64.7,
+          "score": 69.3,
           "published_at": "2026-12-28T09:00:00+00:00"
+        },
+        {
+          "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+          "source": "NASA 快讯",
+          "score": 69.2,
+          "published_at": "2026-12-28T05:05:00+00:00"
         },
         {
           "title": "China's delayed uncrewed moon mission scheduled for 2027",
           "url": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html",
           "source": "Phys.org 太空新闻",
-          "score": 62.2,
+          "score": 66.8,
           "published_at": "2026-12-24T15:02:33+00:00"
-        },
-        {
-          "title": "The Sky Today on Tuesday, December 29: Cruise to open cluster NGC 1662",
-          "url": "https://www.astronomy.com/observing/the-sky-today-tuesday-december-29-2026/",
-          "source": "Astronomy Magazine",
-          "score": 39.2,
-          "published_at": "2026-12-29T09:00:00+00:00"
         }
       ],
       "top_terms": [
         "moon",
+        "december",
         "sky",
         "today",
-        "december",
         "full"
       ],
-      "digest": "2027年将迎来一系列天文现象，包括多次满月、行星与月亮的会合，以及中国计划发射的无人月球任务。满月发生在地球位于太阳和月球之间时，月球面向地球的一面完全被阳光照亮。2027年12月28日，月亮将与火星和木星在狮子座附近会合，而12月29日，猎户座升起后，月球将靠近疏散星团NGC 1662。此外，中国载人航天工程办公室宣布，原定于2026年发射的无人月球任务已推迟至2027年，该任务旨在为后续载人登月铺路。",
-      "digestTitle": "2027年天文事件概览：满月、行星合月与中国探月任务",
+      "digest": "2026年12月28日，月球与火星和木星在狮子座南部会合，同时加拿大曼尼托巴省观测到月晕、月华和月弧现象。中国载人航天工程办公室称，原定于2026年发射的无人月球任务已推迟至2027年，旨在为载人登月做准备。此外，2027年月球和太阳将再次带来一系列壮观的天文事件，包括多次满月。这些事件源于地球位于太阳和月球之间，使月球正面完全被阳光照亮。",
+      "digestTitle": "2026-2027年月球与太阳天文事件概览",
       "rank": 1,
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "heat": 45.5,
-      "status": "关注中"
+      "heat": 56.5,
+      "status": "发酵中"
     },
     {
       "terms": [
@@ -127,13 +133,13 @@
         "Phys.org 太空新闻"
       ],
       "score": 42.0,
-      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "latest_at": "2026-12-30T02:43:02.884992+00:00",
       "representative": {
         "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
         "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
         "source": "NASA 快讯",
         "published_at": "2026-12-29T05:05:00+00:00",
-        "score": 60.8,
+        "score": 60.6,
         "summary": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascina",
         "zh_full": "（无摘要，仅标题）今日天文图片（APOD）展示了天王星的光环和卫星。该图片由专业天文学家撰写简短说明，每日呈现宇宙中不同的图像或照片。",
         "llm_summary": "今日天文图片展示了天王星的光环和卫星，由专业天文学家提供说明。",
@@ -148,14 +154,14 @@
           "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
           "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
           "source": "NASA 快讯",
-          "score": 60.8,
+          "score": 60.6,
           "published_at": "2026-12-29T05:05:00+00:00"
         },
         {
           "title": "Alien rings could be brighter than their own planets",
           "url": "https://phys.org/news/2026-12-alien-brighter-planets.html",
           "source": "Phys.org 太空新闻",
-          "score": 36.6,
+          "score": 36.5,
           "published_at": "2026-12-29T13:00:06+00:00"
         }
       ],
@@ -166,11 +172,11 @@
         "than",
         "own"
       ],
-      "digest": "NASA发布天王星环与卫星的最新图像，显示其环系结构比以往更清晰。该图像由哈勃望远镜拍摄，揭示了天王星环的亮度与卫星位置。此前研究曾提出外星环可能比行星本身更亮，但本次观测未证实这一说法。",
+      "digest": "NASA发布天王星环与卫星的新图像，显示其环系和卫星的细节。该图像由哈勃望远镜拍摄，为研究天王星环结构提供了新视角。此前已有研究提出，系外行星的环可能比行星本身更亮，但这一说法尚未得到证实。",
       "digestTitle": "天王星环与卫星新图像发布",
       "rank": 2,
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 42.0,
       "status": "关注中"
@@ -201,7 +207,7 @@
         "Phys.org 太空新闻"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "latest_at": "2026-12-30T02:43:02.884992+00:00",
       "representative": {
         "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
         "url": "https://news.mit.edu/2026/polar-weather-jupiter-saturn-hints-planets-interior-details-0119",
@@ -221,7 +227,7 @@
           "title": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
           "url": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
           "source": "Phys.org 太空新闻",
-          "score": 61.1,
+          "score": 60.8,
           "published_at": "2026-12-29T15:00:06+00:00"
         },
         {
@@ -239,7 +245,7 @@
         "earth",
         "upper"
       ],
-      "digest": "日本东京科学大学的研究团队利用常规卫星导航数据分析了地球高层大气的变化，发现这种方法能有效监测太空天气。该团队分析了全球导航卫星系统（GNSS）的测量数据，表明这一途径有望改进对地球上层大气动态的观测。这项研究为太空天气监测提供了新的技术手段，但尚未涉及对其他行星的类似应用。",
+      "digest": "日本东京科学大学的研究团队利用常规卫星导航数据分析了地球高层大气的变化，发现这种方法能有效监测太空天气。该团队通过分析GNSS测量数据，展示了太阳辐射对地球上层大气和卫星运动的影响，为改进太空天气监测提供了新途径。",
       "digestTitle": "卫星导航数据可用于监测高层大气变化",
       "rank": 3,
       "trend": "flat",
@@ -275,13 +281,13 @@
         "Universe Today"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "latest_at": "2026-12-30T02:43:02.884992+00:00",
       "representative": {
         "title": "NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts",
         "url": "https://www.universetoday.com/articles/nasas-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts",
         "source": "Universe Today",
         "published_at": "2026-12-29T13:39:01+00:00",
-        "score": 61.0,
+        "score": 60.8,
         "summary": "We’re beginning to ramp up the human exploration component of our move out into the wider solar system. But there are plenty of unmapped hazards that stand in the way of crewed missions on both the Moon and Mars. To map those out, and prote",
         "zh_full": "随着人类探索活动向更广阔的太阳系扩展，月球和火星上仍有许多未测绘的危险区域，可能威胁载人任务安全。为绘制这些区域的地图并保护宇航员，NASA计划先派遣机器人侦察。NASA喷气推进实验室（JPL）系统安全工程师Shaun Ryan在一次演示中概述了两个任务概念——用于月球的Moonfall和用于火星的Skyfall。这两个概念旨在让机器人先行侦察，为未来宇航员探路。",
         "llm_summary": "NASA计划通过机器人侦察任务为未来月球和火星载人任务探路。JPL工程师Shaun Ryan提出了两个任务概念：用于月球的Moonfall和用于火星的Skyfall，旨在绘制未测绘的危险区域，保护宇航员安全。",
@@ -297,14 +303,14 @@
           "title": "NASA’s New Fleet of Rocket Drones and Mars Helicopters Will Scout Ahead for Future Astronauts",
           "url": "https://www.universetoday.com/articles/nasas-new-fleet-of-rocket-drones-and-mars-helicopters-will-scout-ahead-for-future-astronauts",
           "source": "Universe Today",
-          "score": 61.0,
+          "score": 60.8,
           "published_at": "2026-12-29T13:39:01+00:00"
         },
         {
           "title": "MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole",
           "url": "https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html",
           "source": "Phys.org 太空新闻",
-          "score": 57.2,
+          "score": 57.0,
           "published_at": "2026-12-23T20:20:08+00:00"
         }
       ],
@@ -315,11 +321,11 @@
         "moonfall",
         "take"
       ],
-      "digest": "NASA喷气推进实验室正在推进一项2028年发射的月球南极无人机任务，旨在用多架飞行器为未来宇航员勘测地形与潜在危险。该任务借鉴了火星直升机“机智号”的飞行经验，但尚未公布具体着陆点或载荷细节。",
+      "digest": "NASA喷气推进实验室正推进一项2028年发射的月球南极无人机任务，旨在用多架飞行器为未来宇航员勘测地形与潜在危险。该任务借鉴了火星直升机“机智号”的飞行经验，但月球缺乏大气，需依靠推进器产生升力。目前任务已进入设计阶段，具体探测目标与载荷细节尚未完全公布。",
       "digestTitle": "NASA月球无人机任务2028年探月南极",
       "rank": 4,
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -343,13 +349,13 @@
         "Universe Today"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "latest_at": "2026-12-30T02:43:02.884992+00:00",
       "representative": {
         "title": "Light from a lonely planet hints at a trio of exomoons",
         "url": "https://www.nature.com/articles/d41586-026-04075-y",
         "source": "Nature 天文和天体物理",
         "published_at": "2026-12-16T00:00:00+00:00",
-        "score": 52.0,
+        "score": 51.8,
         "summary": "",
         "zh_full": "（无摘要，仅标题）来自一颗孤独行星的光暗示存在三个系外卫星。",
         "refs": {
@@ -369,14 +375,14 @@
           "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
           "url": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
           "source": "Universe Today",
-          "score": 60.7,
+          "score": 60.5,
           "published_at": "2026-12-29T01:59:00+00:00"
         },
         {
           "title": "Light from a lonely planet hints at a trio of exomoons",
           "url": "https://www.nature.com/articles/d41586-026-04075-y",
           "source": "Nature 天文和天体物理",
-          "score": 52.0,
+          "score": 51.8,
           "published_at": "2026-12-16T00:00:00+00:00"
         }
       ],
@@ -387,83 +393,11 @@
         "orion",
         "nebula"
       ],
-      "digest": "天文学家在猎户座大星云中一颗热木星周围发现三颗可能的系外卫星候选体，这一发现基于对该行星系统光变曲线的分析。\n\n该热木星位于猎户座大星云内，是一颗气态巨行星。研究人员通过分析其光变曲线中周期性的亮度变化，识别出三个独立的信号，每个信号都符合系外卫星绕行星运行的预期特征。\n\n这一发现若得到确认，将首次为系外卫星的存在提供直接证据，并有助于理解行星系统在星云环境中的形成与演化过程。研究团队称，后续观测将用于验证这些候选体是否确为真实存在的系外卫星。",
-      "digestTitle": "猎户座大星云系外行星周围发现三颗系外卫星候选体",
+      "digest": "天文学家在猎户座星云的一颗热木星周围发现了三个可能的系外卫星候选体，这一发现基于对该行星系统光变曲线的分析。研究人员称，这些信号可能来自围绕该行星运行的卫星，但尚未得到独立观测的确认。此前该区域已发现多颗新生恒星和褐矮星，此次发现为系外卫星研究提供了新的样本，但需要后续观测来验证这些候选体的真实性。",
+      "digestTitle": "猎户座热木星周围发现系外卫星候选体",
       "rank": 5,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "early",
-        "exoplanet",
-        "magnetic",
-        "mirrors",
-        "planet",
-        "solar",
-        "star",
-        "tucanae",
-        "young"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "Nature 天文和天体物理",
-        "Universe Today"
-      ],
-      "score": 21.0,
-      "latest_at": "2026-12-29T18:01:02.061528+00:00",
-      "representative": {
-        "title": "Magnetic star–planet interaction in the young exoplanet system DS Tucanae Ab",
-        "url": "https://www.nature.com/articles/s41550-026-03038-7",
-        "source": "Nature 天文和天体物理",
-        "published_at": "2026-12-24T00:00:00+00:00",
-        "score": 57.3,
-        "summary": "",
-        "zh_full": "（无摘要，仅标题）《自然·天文》刊出论文“Magnetic star–planet interaction in the young exoplanet system DS Tucanae Ab”（年轻系外行星系统 DS Tucanae Ab 中的恒星—行星磁相互作用）。标题表明研究聚焦年轻行星系统 DS Tucanae Ab，探讨恒星与行星之间的磁相互作用。",
-        "refs": {
-          "doi": "10.1038/s41550-026-03038-7",
-          "via": "self_meta",
-          "confidence": "verified"
-        },
-        "llm_summary": "《自然·天文》论文标题指出，研究年轻系外行星系统 DS Tucanae Ab 中的恒星—行星磁相互作用。",
-        "llm_reason": "仅标题，无实质内容",
-        "density": "低"
-      },
-      "folded_count": 1,
-      "title": "Magnetic star–planet interaction in the young exoplanet system DS Tucanae Ab",
-      "id": "a63c543e5f06",
-      "links": [
-        {
-          "title": "Young Star System PDS 70 Mirrors Our Early Solar System",
-          "url": "https://www.universetoday.com/articles/young-star-system-pds-70-mirrors-our-early-solar-system",
-          "source": "Universe Today",
-          "score": 60.0,
-          "published_at": "2026-12-27T22:49:33+00:00"
-        },
-        {
-          "title": "Magnetic star–planet interaction in the young exoplanet system DS Tucanae Ab",
-          "url": "https://www.nature.com/articles/s41550-026-03038-7",
-          "source": "Nature 天文和天体物理",
-          "score": 57.3,
-          "published_at": "2026-12-24T00:00:00+00:00"
-        }
-      ],
-      "top_terms": [
-        "young",
-        "star",
-        "pds",
-        "mirrors",
-        "our"
-      ],
-      "digest": "年轻恒星系统PDS 70的观测显示，其行星形成过程与太阳系早期相似，行星在气体和尘埃盘中形成并迁移。天文学家称，这一发现支持了行星形成于原行星盘、随后向内迁移的理论，为理解太阳系行星排列提供新线索。",
-      "digestTitle": "年轻行星系统揭示行星形成早期阶段",
-      "rank": 6,
-      "trend": "new",
-      "trendPct": null,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -483,13 +417,13 @@
         "Nature 天文和天体物理"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "latest_at": "2026-12-30T02:43:02.884992+00:00",
       "representative": {
         "title": "The birth and rebirth of planetary systems",
         "url": "https://www.nature.com/articles/s41550-026-03058-3",
         "source": "Nature 天文和天体物理",
         "published_at": "2026-12-14T00:00:00+00:00",
-        "score": 50.7,
+        "score": 50.4,
         "summary": "",
         "zh_full": "（无摘要，仅标题）《自然》杂志刊出关于行星系统诞生与再生的研究文章，探讨行星系统形成与演化的过程。",
         "refs": {
@@ -508,14 +442,14 @@
           "title": "The birth and rebirth of planetary systems",
           "url": "https://www.nature.com/articles/s41550-026-03058-3",
           "source": "Nature 天文和天体物理",
-          "score": 50.7,
+          "score": 50.4,
           "published_at": "2026-12-14T00:00:00+00:00"
         },
         {
           "title": "Dec. 28, 1882: The birth of Arthur Eddington",
           "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-28-1882-the-birth-of-arthur-eddington/",
           "source": "Astronomy Magazine",
-          "score": 36.2,
+          "score": 36.1,
           "published_at": "2026-12-28T14:00:00+00:00"
         }
       ],
@@ -526,11 +460,11 @@
         "dec",
         "arthur"
       ],
-      "digest": "阿瑟·爱丁顿于1882年12月28日出生于英国，后成为天体物理学家，他通过观测1919年日食证实了广义相对论预言的光线弯曲，并率先提出恒星内部核聚变是恒星能源来源。他的工作奠定了现代恒星结构与演化理论的基础，影响了行星系统形成与再生的研究。",
+      "digest": "阿瑟·爱丁顿于1882年12月28日生于英格兰，后成为天文学家，在恒星内部结构与相对论验证方面做出开创性工作。他通过日全食观测证实了光线在引力场中的弯曲，为广义相对论提供了关键证据，并奠定了恒星能量来源与演化理论的基础。",
       "digestTitle": "爱丁顿诞辰与恒星物理奠基",
-      "rank": 7,
-      "trend": "new",
-      "trendPct": null,
+      "rank": 6,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -561,13 +495,13 @@
         "NASA 快讯"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "latest_at": "2026-12-30T02:43:02.884992+00:00",
       "representative": {
         "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
         "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
         "source": "NASA 快讯",
         "published_at": "2026-12-28T20:58:44+00:00",
-        "score": 60.6,
+        "score": 60.3,
         "summary": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that",
         "zh_full": "NASA 将带着《阿耳忒弥斯协定》的进展进入 2027 年。目前，全球 40% 的国家已通过该协定与 NASA 合作，共同推进透明、和平、负责任且安全的太空探索。随着这一增长，1967 年《外层空间条约》的缔约国中，约有三分之二也已签署《阿耳忒弥斯协定》。此外，20 个国家在近期加入了该协定，这一数字创下了单年新增签署国数量的纪录。这些进展表明，国际社会在月球及更远深空探索方面的合作正在持续扩大。",
         "llm_summary": "NASA 宣布，到 2027 年，全球 40% 的国家将通过《阿耳忒弥斯协定》与其合作，共同推进和平、透明、负责任的太空探索。目前，约三分之二的《外层空间条约》缔约国也已签署该协定，且近期有 20 个国家加入，创下单年新增签署国数量的纪录。这体现了国际月球探索合作的显著扩展。",
@@ -583,7 +517,7 @@
           "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
           "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
           "source": "NASA 快讯",
-          "score": 60.6,
+          "score": 60.3,
           "published_at": "2026-12-28T20:58:44+00:00"
         },
         {
@@ -601,11 +535,11 @@
         "partners",
         "momentum"
       ],
-      "digest": "美国国家航空航天局（NASA）称，截至2027年，全球约40%的国家已通过《阿尔忒弥斯协定》与其合作，推动透明、和平、负责任的太空探索。\n\n该协定伙伴国数量增长至约全球国家总数的三分之二，NASA表示这一进展将支持其月球探测计划。\n\n此外，在阿尔忒弥斯二号载人绕月任务中，麻省理工学院林肯实验室开发的激光通信终端将首次在载人任务中演示从月球附近向地球发送高清视频和数据。",
+      "digest": "美国国家航空航天局（NASA）称，截至2027年，全球约40%的国家已通过《阿尔忒弥斯协定》与其合作，共同推进透明、和平、负责任且安全的太空探索。\n\n该协定伙伴规模扩大后，约三分之二的国家将参与相关月球探测任务。此外，麻省理工学院林肯实验室开发的激光通信终端已随阿尔忒弥斯二号任务发射升空，将首次在载人任务中演示从月球附近向地球传输高清视频和数据。",
       "digestTitle": "阿尔忒弥斯协定伙伴增至全球四成国家",
-      "rank": 8,
-      "trend": "down",
-      "trendPct": -40.5,
+      "rank": 7,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -630,13 +564,13 @@
         "NASA 快讯"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "latest_at": "2026-12-30T02:43:02.884992+00:00",
       "representative": {
         "title": "Webb Telescope Brings Hidden Stars to Light",
         "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
         "source": "NASA 快讯",
         "published_at": "2026-12-28T15:13:01+00:00",
-        "score": 60.4,
+        "score": 60.2,
         "summary": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashe",
         "zh_full": "NASA詹姆斯·韦伯太空望远镜于12月18日拍摄的NGC 602星团图像，展示了小麦哲伦星系中一个活跃的恒星形成区。该区域大约800万年前开始恒星形成过程，当时两团氢气体壳层相互碰撞。第一批恒星在400万至500万年前开始发光。韦伯望远镜的红外探测能力使其能够穿透尘埃，揭示此前被遮蔽的恒星。这张图像为研究低金属丰度环境下的恒星形成提供了重要数据，有助于理解早期宇宙中恒星诞生的条件。",
         "llm_summary": "韦伯望远镜拍摄的NGC 602星团图像显示，该区域约800万年前因两团氢气体碰撞开始恒星形成，首批恒星在400-500万年前发光。红外观测揭示了被尘埃遮蔽的恒星。",
@@ -652,14 +586,14 @@
           "title": "Webb Telescope Brings Hidden Stars to Light",
           "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
           "source": "NASA 快讯",
-          "score": 60.4,
+          "score": 60.2,
           "published_at": "2026-12-28T15:13:01+00:00"
         },
         {
           "title": "Evidence stacks up: Webb details some of first stars to form",
           "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form",
           "source": "ESA 空间科学",
-          "score": 53.7,
+          "score": 53.5,
           "published_at": "2026-12-18T13:00:00+00:00"
         }
       ],
@@ -670,9 +604,9 @@
         "brings",
         "hidden"
       ],
-      "digest": "詹姆斯·韦伯空间望远镜在NGC 602星团中发现了可能由早期宇宙原始气体云形成的恒星，为理解宇宙大爆炸后首批恒星的诞生提供了新线索。该星团位于小麦哲伦星系，约800万年前开始恒星形成过程。天文学家此前理论认为，大爆炸后数亿年间，氢和氦组成的原始气体云长期未受扰动，直到后来才坍缩形成恒星。韦伯望远镜的观测数据支持这一理论，但具体恒星形成机制仍需进一步研究。",
+      "digest": "詹姆斯·韦伯空间望远镜在NGC 602星团中发现了早期恒星形成的直接证据，该星团位于小麦哲伦星系，其恒星形成始于约800万年前两团氢气体碰撞。天文学家长期推测大爆炸后数亿年间存在由氢和氦组成的原始气体云，这些云后来坍缩形成恒星。韦伯望远镜的观测为这一理论提供了支持，但具体细节仍在研究中。",
       "digestTitle": "韦伯望远镜揭示早期恒星形成证据",
-      "rank": 9,
+      "rank": 8,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -700,13 +634,13 @@
         "New Scientist 太空"
       ],
       "score": 21.0,
-      "latest_at": "2026-12-29T18:01:02.061528+00:00",
+      "latest_at": "2026-12-30T02:43:02.884992+00:00",
       "representative": {
         "title": "Gemini South spots a nearby supernova in NGC 1433",
         "url": "https://www.astronomy.com/science/gemini-south-spots-a-nearby-supernova-in-ngc-1433/",
         "source": "Astronomy Magazine",
         "published_at": "2026-12-29T15:50:03+00:00",
-        "score": 61.1,
+        "score": 60.9,
         "summary": "First spotted by the Asteroid Terrestrial-impact Last Alert System (ATLAS) Nov. 2, the bright blue light just to the lower right of this galaxy’s center isn’t a foreground star, but a “new” one: a supernova that recently appeared in NGC 143",
         "zh_full": "小行星撞击最后警报系统（ATLAS）于11月2日首次发现这颗明亮的蓝色天体，它位于NGC 1433星系中心右下方，并非前景恒星，而是一颗新出现的超新星。该星系距离地球约5000万光年，尽管距离遥远，但它仍是距离我们最近的超新星之一。双子座南望远镜（Gemini South）随后对该超新星进行了观测，获取了其光谱和位置信息。这一发现为研究近邻星系中的恒星爆炸事件提供了宝贵机会，有助于天文学家更深入地了解超新星的物理机制和演化过程。NGC 1433是一个棒旋星系，其中心区域存在活跃的恒星形成活动，这颗超新星的发现也为研究该星系的恒星种群提供了新的视角。",
         "llm_summary": "ATLAS于11月2日在NGC 1433星系中发现一颗新超新星，距离地球约5000万光年，是距离最近的超新星之一。双子座南望远镜随后进行了观测，为研究恒星爆炸提供了宝贵数据。",
@@ -722,14 +656,14 @@
           "title": "Gemini South spots a nearby supernova in NGC 1433",
           "url": "https://www.astronomy.com/science/gemini-south-spots-a-nearby-supernova-in-ngc-1433/",
           "source": "Astronomy Magazine",
-          "score": 61.1,
+          "score": 60.9,
           "published_at": "2026-12-29T15:50:03+00:00"
         },
         {
           "title": "Negligence or cover-up? Solving the mystery of Europe’s missing supernova",
           "url": "https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 太空",
-          "score": 49.0,
+          "score": 48.7,
           "published_at": "2026-12-11T10:30:00+00:00"
         }
       ],
@@ -740,7 +674,74 @@
         "spots",
         "nearby"
       ],
-      "digest": "ATLAS 于11月2日在星系 NGC 1433 中心附近发现一颗新超新星，其明亮蓝光并非前景恒星，而是该星系内新爆发的恒星。与此同时，研究人员提出，1054年超新星在欧洲记录缺失可能源于当时的天文学家疏忽或故意隐瞒，而非观测条件限制。",
+      "digest": "ATLAS于11月2日在NGC 1433星系中心右下方发现一颗新超新星，Gemini South确认其蓝色亮光并非前景恒星。同时，研究人员提出1054年超新星在欧洲记录缺失的可能原因，称当时欧洲天文学家或因疏忽或掩盖而未记录该事件。",
+      "digestTitle": "NGC 1433 发现新超新星，1054年超新星记录之谜待解",
+      "rank": 9,
+      "trend": "flat",
+      "trendPct": 0.0,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "download",
+        "free",
+        "guide",
+        "night",
+        "star",
+        "stargazing",
+        "wheel",
+        "your"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "Astronomy Magazine",
+        "New Scientist 太空"
+      ],
+      "score": 21.0,
+      "latest_at": "2026-12-30T02:43:02.884992+00:00",
+      "representative": {
+        "title": "Download your free guide to the night sky in 2027",
+        "url": "https://www.astronomy.com/observing/sky-guide-2027/",
+        "source": "Astronomy Magazine",
+        "published_at": "2026-12-29T15:31:52+00:00",
+        "score": 36.5,
+        "summary": "Are you ready to make the most of your 2027 night skies? Our comprehensive annual guide, curated by Astronomy‘s observing experts, lists everything you need to know to catch eclipses, meteor showers, planetary conjunctions, comets, and more",
+        "zh_full": "《天文学杂志》发布2027年夜空免费指南，由该杂志的观测专家团队整理。指南涵盖全年可见的日食、流星雨、行星合、彗星等天象信息，帮助读者规划2027年的天文观测。读者可滚动至页面底部下载该指南。",
+        "llm_summary": "《天文学杂志》发布2027年夜空免费指南，由观测专家整理，涵盖日食、流星雨、行星合、彗星等全年天象信息，供读者下载使用。",
+        "llm_reason": "实用观测指南，信息明确",
+        "density": "中"
+      },
+      "folded_count": 1,
+      "title": "Download your free guide to the night sky in 2027",
+      "id": "c96516113e10",
+      "links": [
+        {
+          "title": "Download your free guide to the night sky in 2027",
+          "url": "https://www.astronomy.com/observing/sky-guide-2027/",
+          "source": "Astronomy Magazine",
+          "score": 36.5,
+          "published_at": "2026-12-29T15:31:52+00:00"
+        },
+        {
+          "title": "How to make a star wheel and your guide to stargazing in 2027",
+          "url": "https://www.newscientist.com/article/2595511-how-to-make-star-wheel-your-guide-stargazing-2027/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist 太空",
+          "score": 31.3,
+          "published_at": "2026-12-16T17:33:25+00:00"
+        }
+      ],
+      "top_terms": [
+        "your",
+        "guide",
+        "download",
+        "free",
+        "night"
+      ],
+      "digest": "《天文学》杂志和《新科学家》发布2027年天文观测指南，列出全年日食、流星雨、行星合月及彗星等天象。指南由两家媒体的观测专家编制，涵盖日全食等关键事件，并附有星轮制作教程以帮助观测者识别星座。",
+      "digestTitle": "2027年天文观测指南发布",
       "rank": 10,
       "trend": "new",
       "trendPct": null,
