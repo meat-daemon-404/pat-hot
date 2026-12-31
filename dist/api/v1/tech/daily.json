@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-31T02:42:07.689191+00:00",
-  "total": 342,
-  "last24h": 149,
+  "generatedAt": "2026-12-31T17:55:53.812645+00:00",
+  "total": 344,
+  "last24h": 150,
   "last7d": 179,
   "topicCount": 10,
   "byCategory": [
     {
       "category": "激光",
-      "total": 37,
-      "last24h": 5,
-      "last7d": 7
+      "total": 38,
+      "last24h": 6,
+      "last7d": 6
     },
     {
       "category": "光通信",
-      "total": 25,
-      "last24h": 12,
-      "last7d": 15
+      "total": 27,
+      "last24h": 13,
+      "last7d": 17
     },
     {
       "category": "显示与面板",
-      "total": 27,
-      "last24h": 2,
-      "last7d": 13
+      "total": 24,
+      "last24h": 1,
+      "last7d": 9
     },
     {
       "category": "光电芯片与半导体",
-      "total": 10,
+      "total": 12,
       "last24h": 1,
-      "last7d": 1
+      "last7d": 3
     },
     {
       "category": "光学元件与成像",
-      "total": 51,
-      "last24h": 5,
-      "last7d": 8
+      "total": 52,
+      "last24h": 4,
+      "last7d": 7
     },
     {
       "category": "光传感与激光雷达",
@@ -51,32 +51,28 @@
       "category": "科研进展",
       "total": 32,
       "last24h": 5,
-      "last7d": 10
+      "last7d": 9
     },
     {
       "category": "产业与资本",
-      "total": 47,
-      "last24h": 36,
-      "last7d": 37
+      "total": 48,
+      "last24h": 37,
+      "last7d": 39
     },
     {
       "category": "通信与算力",
-      "total": 39,
-      "last24h": 37,
-      "last7d": 37
+      "total": 40,
+      "last24h": 38,
+      "last7d": 38
     },
     {
       "category": "其他",
-      "total": 67,
-      "last24h": 44,
+      "total": 64,
+      "last24h": 43,
       "last7d": 48
     }
   ],
   "byDay": [
-    {
-      "date": "2026-12-18",
-      "count": 4
-    },
     {
       "date": "2026-12-19",
       "count": 0
@@ -99,7 +95,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 5
+      "count": 4
     },
     {
       "date": "2026-12-25",
@@ -107,129 +103,133 @@
     },
     {
       "date": "2026-12-26",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-12-27",
-      "count": 3
-    },
-    {
-      "date": "2026-12-28",
       "count": 4
     },
     {
-      "date": "2026-12-29",
-      "count": 9
+      "date": "2026-12-28",
+      "count": 3
     },
     {
-      "date": "2026-12-30",
+      "date": "2026-12-29",
       "count": 10
     },
     {
+      "date": "2026-12-30",
+      "count": 2
+    },
+    {
       "date": "2026-12-31",
+      "count": 11
+    },
+    {
+      "date": "2027-01-01",
       "count": 149
     }
   ],
   "bySource": [
     {
-      "source": "LEDinside 中文",
-      "count": 25,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
-    },
-    {
       "source": "Laser Focus World",
       "count": 25,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
+    },
+    {
+      "source": "LEDinside 中文",
+      "count": 25,
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "OFweek 光电频道",
       "count": 25,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "Physics World（关键词过滤）",
       "count": 25,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "OFweek 激光频道",
       "count": 25,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "工信部要闻",
       "count": 25,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
-      "source": "C114中国通信网_通信财经",
+      "source": "C114中国通信网_要闻精选",
       "count": 20,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "C114中国通信网_监管",
       "count": 20,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
+    },
+    {
+      "source": "C114中国通信网_通信财经",
+      "count": 20,
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "C114中国通信网_IT资讯",
       "count": 20,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "C114中国通信网_设备商",
       "count": 19,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
-    },
-    {
-      "source": "C114中国通信网_要闻精选",
-      "count": 19,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "CIOE 中国光博会",
       "count": 16,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "YouTube·Thorlabs",
       "count": 13,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "YouTube·Edmund Optics",
       "count": 11,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
-    },
-    {
-      "source": "Phys.org 物理新闻",
-      "count": 10,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "LEDinside 英文",
       "count": 10,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
+    },
+    {
+      "source": "YouTube·Photonics Media",
+      "count": 10,
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
+    },
+    {
+      "source": "Phys.org 物理新闻",
+      "count": 10,
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "YouTube·SPIETV",
       "count": 10,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
-    },
-    {
-      "source": "YouTube·Photonics Media",
-      "count": 9,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "Nature Photonics",
       "count": 8,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     },
     {
       "source": "COEMA 中国光电子行业协会",
       "count": 7,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00"
+      "latestAt": "2026-12-31T17:55:53.812645+00:00"
     }
   ]
 }

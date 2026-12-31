@@ -1,59 +1,59 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T02:42:07.689191+00:00",
-  "weekStart": "2026-12-25",
+  "generatedAt": "2026-12-31T17:55:53.812645+00:00",
+  "weekStart": "2026-12-26",
   "windowDays": 7,
-  "windowStart": "2026-12-25",
-  "windowEnd": "2026-12-31",
-  "prevStart": "2026-12-18",
-  "prevEnd": "2026-12-24",
+  "windowStart": "2026-12-26",
+  "windowEnd": "2027-01-01",
+  "prevStart": "2026-12-19",
+  "prevEnd": "2026-12-25",
   "categoryDelta": [
     {
-      "category": "其他",
-      "thisWeek": 1023.9,
-      "lastWeek": 1478.4,
-      "deltaPct": -30.7
+      "category": "深空探测",
+      "thisWeek": 1032.1,
+      "lastWeek": 1950.2,
+      "deltaPct": -47.1
     },
     {
-      "category": "深空探测",
-      "thisWeek": 968.4,
-      "lastWeek": 2236.4,
-      "deltaPct": -56.7
+      "category": "其他",
+      "thisWeek": 1016.7,
+      "lastWeek": 1281.1,
+      "deltaPct": -20.6
     },
     {
       "category": "科研进展",
-      "thisWeek": 829.0,
-      "lastWeek": 1521.5,
-      "deltaPct": -45.5
+      "thisWeek": 834.2,
+      "lastWeek": 1425.6,
+      "deltaPct": -41.5
     },
     {
       "category": "恒星与星际介质",
-      "thisWeek": 527.6,
-      "lastWeek": 805.8,
-      "deltaPct": -34.5
-    },
-    {
-      "category": "星系与宇宙学",
-      "thisWeek": 271.2,
-      "lastWeek": 459.6,
-      "deltaPct": -41.0
+      "thisWeek": 578.9,
+      "lastWeek": 695.0,
+      "deltaPct": -16.7
     },
     {
       "category": "太阳与空间物理",
       "thisWeek": 173.2,
-      "lastWeek": 398.1,
-      "deltaPct": -56.5
+      "lastWeek": 325.3,
+      "deltaPct": -46.8
+    },
+    {
+      "category": "星系与宇宙学",
+      "thisWeek": 163.0,
+      "lastWeek": 567.8,
+      "deltaPct": -71.3
     },
     {
       "category": "系外行星",
       "thisWeek": 0,
-      "lastWeek": 133.5,
+      "lastWeek": 60.8,
       "deltaPct": -100.0
     },
     {
       "category": "引力波",
       "thisWeek": 0,
-      "lastWeek": 182.2,
+      "lastWeek": 122.3,
       "deltaPct": -100.0
     }
   ],
@@ -77,9 +77,15 @@
       "days": 1
     },
     {
-      "topic_id": "d6aef86d0a44",
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "score": 114.7,
+      "topic_id": "788aae80953c",
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "score": 115.0,
+      "days": 1
+    },
+    {
+      "topic_id": "1a676472b6aa",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "score": 106.2,
       "days": 2
     },
     {
@@ -92,12 +98,6 @@
       "topic_id": "d5a03b81f1ca",
       "title": "Newly discovered Earth-sized planet may lack an atmosphere",
       "score": 73.1,
-      "days": 1
-    },
-    {
-      "topic_id": "3a2bdae4e7c2",
-      "title": "The Sky Today on Thursday, December 24: Ganymede and Io race across Jupiter",
-      "score": 72.4,
       "days": 1
     },
     {

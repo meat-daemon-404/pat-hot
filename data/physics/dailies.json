@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T02:42:07.689191+00:00",
+  "generatedAt": "2026-12-31T17:55:53.812645+00:00",
   "count": 108,
   "dailies": {
     "2026-07-21": {
@@ -27897,22 +27897,56 @@
       "weekday": "周四",
       "label": "2026年12月31日",
       "headline": {
-        "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
-        "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+        "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+        "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
         "source": "Phys.org 物理新闻",
-        "summary": "暗物质是解释宇宙额外引力的主要理论，但至今没有实验真正发现暗物质粒子。",
-        "zh_full": "暗物质一直是对宇宙中超出可观测普通物质所能解释的额外引力的主要解释。到目前为止，还没有实验真正发现暗物质粒子。",
-        "reason": "暗物质研究现状简述",
-        "density": "低",
-        "score": 46.1,
+        "summary": "中微子不带电、与其他物质相互作用极弱；太阳聚变产生大量中微子，但探测其相互作用需要高度灵敏的仪器。一项实验首次发现了太阳中微子在氩上被吸收的证据。",
+        "zh_full": "中微子是不带电荷的基本粒子，与其他物质的相互作用非常微弱。虽然太阳内部的聚变反应会产生大量中微子，但探测它们与其他物质的相互作用十分困难，需要高度灵敏的仪器。一项实验首次发现了太阳中微子在氩上被吸收的证据。",
+        "reason": "太阳中微子探测的新实验证据",
+        "density": "中",
+        "score": 61.1,
         "role": "科研",
-        "published_at": "2026-12-30T17:00:01+00:00",
-        "topic_id": null,
-        "topic_title": null
+        "published_at": "2026-12-31T14:40:01+00:00",
+        "topic_id": "689f36af0305",
+        "topic_title": "New research shows a neutrino laser is impossible"
       },
-      "picks": [],
+      "picks": [
+        {
+          "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+          "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html",
+          "source": "Phys.org 物理新闻",
+          "summary": "暗物质是解释宇宙额外引力的主要理论，但至今没有实验真正发现暗物质粒子。",
+          "zh_full": "暗物质一直是对宇宙中超出可观测普通物质所能解释的额外引力的主要解释。到目前为止，还没有实验真正发现暗物质粒子。",
+          "reason": "暗物质研究现状简述",
+          "density": "低",
+          "score": 45.7,
+          "role": "科研",
+          "published_at": "2026-12-30T17:00:01+00:00",
+          "topic_id": null,
+          "topic_title": null
+        }
+      ],
       "flash": [],
       "sections": [
+        {
+          "category": "高能与粒子物理",
+          "articles": [
+            {
+              "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+              "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
+              "source": "Phys.org 物理新闻",
+              "summary": "中微子不带电、与其他物质相互作用极弱；太阳聚变产生大量中微子，但探测其相互作用需要高度灵敏的仪器。一项实验首次发现了太阳中微子在氩上被吸收的证据。",
+              "zh_full": "中微子是不带电荷的基本粒子，与其他物质的相互作用非常微弱。虽然太阳内部的聚变反应会产生大量中微子，但探测它们与其他物质的相互作用十分困难，需要高度灵敏的仪器。一项实验首次发现了太阳中微子在氩上被吸收的证据。",
+              "reason": "太阳中微子探测的新实验证据",
+              "density": "中",
+              "score": 61.1,
+              "role": "科研",
+              "published_at": "2026-12-31T14:40:01+00:00",
+              "topic_id": "689f36af0305",
+              "topic_title": "New research shows a neutrino laser is impossible"
+            }
+          ]
+        },
         {
           "category": "科研进展",
           "articles": [
@@ -27924,7 +27958,7 @@
               "zh_full": "暗物质一直是对宇宙中超出可观测普通物质所能解释的额外引力的主要解释。到目前为止，还没有实验真正发现暗物质粒子。",
               "reason": "暗物质研究现状简述",
               "density": "低",
-              "score": 46.1,
+              "score": 45.7,
               "role": "科研",
               "published_at": "2026-12-30T17:00:01+00:00",
               "topic_id": null,
@@ -27933,8 +27967,10 @@
           ]
         }
       ],
-      "topic_ids": [],
-      "tocCount": 1,
+      "topic_ids": [
+        "689f36af0305"
+      ],
+      "tocCount": 2,
       "readMinutes": 1,
       "amended": 0
     }

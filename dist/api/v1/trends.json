@@ -1,60 +1,66 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T02:42:07.689191+00:00",
-  "weekStart": "2026-12-25",
+  "generatedAt": "2026-12-31T17:55:53.812645+00:00",
+  "weekStart": "2026-12-26",
   "windowDays": 7,
-  "windowStart": "2026-12-25",
-  "windowEnd": "2026-12-31",
-  "prevStart": "2026-12-18",
-  "prevEnd": "2026-12-24",
+  "windowStart": "2026-12-26",
+  "windowEnd": "2027-01-01",
+  "prevStart": "2026-12-19",
+  "prevEnd": "2026-12-25",
   "categoryDelta": [
     {
       "category": "产业与资本",
-      "thisWeek": 2911.6,
-      "lastWeek": 2859.7,
-      "deltaPct": 1.8
+      "thisWeek": 2962.6,
+      "lastWeek": 2861.0,
+      "deltaPct": 3.6
     },
     {
       "category": "光通信",
-      "thisWeek": 2876.4,
-      "lastWeek": 2451.1,
-      "deltaPct": 17.4
+      "thisWeek": 2786.9,
+      "lastWeek": 2510.7,
+      "deltaPct": 11.0
     },
     {
       "category": "其他",
-      "thisWeek": 2309.6,
-      "lastWeek": 2174.0,
-      "deltaPct": 6.2
+      "thisWeek": 2337.6,
+      "lastWeek": 2114.9,
+      "deltaPct": 10.5
     },
     {
       "category": "通信与算力",
-      "thisWeek": 2201.2,
-      "lastWeek": 1245.2,
-      "deltaPct": 76.8
+      "thisWeek": 2145.0,
+      "lastWeek": 1295.2,
+      "deltaPct": 65.6
     },
     {
       "category": "激光",
-      "thisWeek": 1939.0,
-      "lastWeek": 2209.7,
-      "deltaPct": -12.3
+      "thisWeek": 1923.6,
+      "lastWeek": 2249.5,
+      "deltaPct": -14.5
     },
     {
       "category": "科研进展",
-      "thisWeek": 1695.7,
-      "lastWeek": 2481.7,
-      "deltaPct": -31.7
+      "thisWeek": 1664.9,
+      "lastWeek": 2367.3,
+      "deltaPct": -29.7
     },
     {
       "category": "光学元件与成像",
-      "thisWeek": 1661.6,
-      "lastWeek": 1793.5,
-      "deltaPct": -7.4
+      "thisWeek": 1611.0,
+      "lastWeek": 1747.4,
+      "deltaPct": -7.8
     },
     {
       "category": "显示与面板",
-      "thisWeek": 1506.1,
-      "lastWeek": 1819.4,
-      "deltaPct": -17.2
+      "thisWeek": 1258.6,
+      "lastWeek": 1691.6,
+      "deltaPct": -25.6
+    },
+    {
+      "category": "光电芯片与半导体",
+      "thisWeek": 441.6,
+      "lastWeek": 487.2,
+      "deltaPct": -9.4
     },
     {
       "category": "光伏与新能源",
@@ -67,26 +73,26 @@
       "thisWeek": 322.0,
       "lastWeek": 387.1,
       "deltaPct": -16.8
-    },
-    {
-      "category": "光电芯片与半导体",
-      "thisWeek": 322.0,
-      "lastWeek": 487.2,
-      "deltaPct": -33.9
     }
   ],
   "newTopics": [
-    {
-      "topic_id": "1db746bf4cb9",
-      "title": "河北通信管理局党组传达学习中央经济工作会议精神",
-      "score": 452.0,
-      "days": 4
-    },
     {
       "topic_id": "6f7a1893d901",
       "title": "广西通信管理局召开电信企业工作座谈会",
       "score": 313.8,
       "days": 3
+    },
+    {
+      "topic_id": "2ef37b69db42",
+      "title": "中航光电第三季度净利润8.16亿元 同比增长172.13%",
+      "score": 280.2,
+      "days": 2
+    },
+    {
+      "topic_id": "c79f366165d6",
+      "title": "Photonics Hot List: December 18, 2026",
+      "score": 247.7,
+      "days": 2
     },
     {
       "topic_id": "ab0a19c45224",
@@ -107,34 +113,28 @@
       "days": 2
     },
     {
+      "topic_id": "3aa88a0a5932",
+      "title": "天音控股前三季度营收同比增长29.5% 净利润同比增长151.13%",
+      "score": 182.0,
+      "days": 2
+    },
+    {
       "topic_id": "783b066b9179",
       "title": "亨通光电上半年净利润31.2亿元 同比增长93.38%",
       "score": 165.4,
       "days": 2
     },
     {
-      "topic_id": "2ef37b69db42",
-      "title": "中航光电第三季度净利润8.16亿元 同比增长172.13%",
-      "score": 140.1,
-      "days": 1
-    },
-    {
-      "topic_id": "a86eea2ee027",
-      "title": "长飞光纤子公司3.51亿元参与设立私募基金，聚焦AI与光电子产业链整合",
-      "score": 129.4,
+      "topic_id": "a50fdb7ac196",
+      "title": "华为2026年收入预计超1万亿元，将聚焦算力基础设施机会实现有质量增长",
+      "score": 156.4,
       "days": 2
     },
     {
-      "topic_id": "a50fdb7ac196",
-      "title": "华为2026年收入预计超1万亿元，将聚焦算力基础设施机会实现有质量增长",
-      "score": 108.3,
-      "days": 1
-    },
-    {
-      "topic_id": "841fd9322dc5",
-      "title": "Photonics Hot List: December 18, 2026",
-      "score": 107.6,
-      "days": 1
+      "topic_id": "38a143817f13",
+      "title": "前11个月我国电信业务收入累计完成1.57万亿元，同比下降2.8%",
+      "score": 147.4,
+      "days": 2
     }
   ],
   "sustainedTopics": [
@@ -142,19 +142,7 @@
       "topic_id": "5bc32d86db90",
       "title": "大招齐发，英特尔直击网络转型",
       "days": 14,
-      "score": 1363.0
-    },
-    {
-      "topic_id": "9f8710ab3d29",
-      "title": "华工科技：2026年上半年，光互联业务营收38.03亿元",
-      "days": 14,
-      "score": 1318.6
-    },
-    {
-      "topic_id": "8579455b5d54",
-      "title": "华为全联接大会2026全光峰会举办，F5G-A全光网加速AI普惠千行万业",
-      "days": 14,
-      "score": 1092.0
+      "score": 1351.6
     },
     {
       "topic_id": "ff9baccacead",
@@ -163,22 +151,34 @@
       "score": 816.4
     },
     {
+      "topic_id": "9f8710ab3d29",
+      "title": "华工科技：2026年上半年，光互联业务营收38.03亿元",
+      "days": 13,
+      "score": 1216.3
+    },
+    {
+      "topic_id": "8579455b5d54",
+      "title": "华为全联接大会2026全光峰会举办，F5G-A全光网加速AI普惠千行万业",
+      "days": 13,
+      "score": 1001.0
+    },
+    {
       "topic_id": "b60b7f7c9968",
       "title": "华为全联接大会2026丨鲲鹏携手伙伴深化硬件开放与生态繁荣，共启算力产业新征程",
-      "days": 14,
-      "score": 522.9
+      "days": 13,
+      "score": 488.8
     },
     {
       "topic_id": "da7b21634030",
       "title": "光迅科技2026年上半年净利润5.82亿元，同比增长56.34%",
-      "days": 13,
-      "score": 1821.3
+      "days": 12,
+      "score": 1681.2
     },
     {
       "topic_id": "b0bbcd7062bb",
       "title": "广和通上半年营收37.78亿元增长1.92% 净利润同比下降71.63%",
-      "days": 13,
-      "score": 1137.5
+      "days": 12,
+      "score": 1046.5
     },
     {
       "topic_id": "c20a3b3e4e88",
@@ -193,10 +193,10 @@
       "score": 400.8
     },
     {
-      "topic_id": "3db37b135ae4",
-      "title": "苹果税惹麻烦：苹果在英国面临15亿英镑集体诉讼",
-      "days": 9,
-      "score": 533.8
+      "topic_id": "26825e9d5656",
+      "title": "AI feature detection designed for routine microscopic inspection",
+      "days": 10,
+      "score": 557.0
     }
   ]
 }

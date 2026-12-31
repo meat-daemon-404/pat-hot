@@ -1,16 +1,51 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T02:42:07.689191+00:00",
+  "generatedAt": "2026-12-31T17:55:53.812645+00:00",
   "count": 10,
   "items": [
     {
-      "id": "49c5bcd55a80",
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "id": "06260d7edda6",
+      "title": "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
+      "status": "关注中",
+      "heat": 42.0,
+      "sourceCount": 2,
+      "signalCount": 2,
+      "latestAt": "2026-12-31T17:55:53.812645+00:00",
+      "sources": [
+        "Phys.org 太空新闻",
+        "Universe Today"
+      ],
+      "links": [
+        {
+          "title": "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
+          "url": "https://www.universetoday.com/articles/nasa-wants-to-swap-out-astronauts-cellular-batteries-to-survive-mars",
+          "source": "Universe Today",
+          "score": 60.4,
+          "published_at": "2026-12-30T13:32:35+00:00"
+        },
+        {
+          "title": "How life could survive Mars' harsh conditions",
+          "url": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html",
+          "source": "Phys.org 太空新闻",
+          "score": 60.3,
+          "published_at": "2026-12-30T12:00:08+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": "美国国家航空航天局（NASA）正考虑通过替换宇航员细胞内的“电池”（线粒体）来帮助人体抵御火星任务中的辐射损伤。报道称，离开地球磁层保护后，宇航员会持续受到太阳风暴和银河宇宙射线的照射，这些辐射可破坏人体组织，其损伤方式与线粒体受损相似。\n\n这一设想目前仍处于研究阶段，报道未给出具体方案或验证结果。\n\n相关背景是，近期火星任务已探测到有机化合物，使火星过去或现在存在生命的可能性受到关注，但其生物来源尚未得到确认。",
+      "digestTitle": "NASA拟研究替换宇航员细胞“电池”以应对火星辐射",
+      "llmScore": 48.5
+    },
+    {
+      "id": "1a676472b6aa",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
       "status": "发酵中",
-      "heat": 42.3,
+      "heat": 38.8,
       "sourceCount": 3,
-      "signalCount": 5,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00",
+      "signalCount": 4,
+      "latestAt": "2026-12-31T17:55:53.812645+00:00",
       "sources": [
         "Astronomy Magazine",
         "NASA 快讯",
@@ -18,91 +53,124 @@
       ],
       "links": [
         {
+          "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+          "source": "NASA 快讯",
+          "score": 69.0,
+          "published_at": "2026-12-31T17:00:05+00:00"
+        },
+        {
           "title": "2026 Full Moon calendar: When to see the Full Moon and phases",
           "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
           "source": "Astronomy Magazine",
-          "score": 70.2,
+          "score": 68.2,
           "published_at": "2026-12-30T14:13:30+00:00"
         },
         {
           "title": "The Sky Today on Wednesday, December 30: View the Last Quarter Moon",
           "url": "https://www.astronomy.com/observing/the-sky-today-wednesday-december-30-2026/",
           "source": "Astronomy Magazine",
-          "score": 70.0,
+          "score": 68.1,
           "published_at": "2026-12-30T09:00:00+00:00"
-        },
-        {
-          "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-          "source": "NASA 快讯",
-          "score": 69.9,
-          "published_at": "2026-12-30T05:05:00+00:00"
-        },
-        {
-          "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-          "source": "NASA 快讯",
-          "score": 69.2,
-          "published_at": "2026-12-29T05:05:00+00:00"
         },
         {
           "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
           "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
           "source": "Phys.org 太空新闻",
-          "score": 69.0,
+          "score": 60.4,
           "published_at": "2026-12-28T20:40:01+00:00"
+        },
+        {
+          "title": "The Sky Today on Thursday, December 31: Find distant Uranus",
+          "url": "https://www.astronomy.com/observing/the-sky-today-thursday-december-31-2026/",
+          "source": "Astronomy Magazine",
+          "score": 41.3,
+          "published_at": "2026-12-31T09:00:00+00:00"
         }
       ],
-      "trend": "down",
-      "trendPct": -29.5,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
-      "digest": "2026年12月30日，地球位于太阳与月球之间，形成下弦月，月球位于室女座，于美国东部时间下午1:59出现。这一时刻标志着月球轨道运行至四分之一相位，其可见面的一半被阳光照亮。此前，12月29日天文学图片展示了天王星的光环与卫星，而12月30日的图片则呈现了双子座流星雨。全年月相日历显示，满月现象源于地球精确处于太阳与月球之间，使月球面向地球的一侧完全被阳光照射。这些事件共同构成了2026年天象观测的组成部分，为2027年更多太空奇观奠定了基础。",
-      "digestTitle": "2026年12月30日下弦月与全年月相概览",
-      "llmScore": 10.0
+      "digest": "NASA发布2027年1月观星提示，列出当月可观测的天象：超级月亮、象限仪座流星雨，以及恩克彗星。NASA称，可在蛾眉月附近找到金星，并观测当年最近满月上的两座环形山。\n\nPhys.org报道称，2027年月亮与太阳将再次带来一系列太空天象。\n\nAstronomy Magazine的满月日历解释，满月发生在太阳、地球、月球依次排列时，月球朝向地球的一面被阳光照亮。",
+      "digestTitle": null,
+      "llmScore": 15.0
     },
     {
-      "id": "c6bb89de5a0b",
-      "title": "How life could survive Mars' harsh conditions",
+      "id": "b68644ec9335",
+      "title": "Dark matter: More than meets the eye",
       "status": "关注中",
-      "heat": 42.0,
+      "heat": 21.0,
       "sourceCount": 2,
-      "signalCount": 2,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00",
+      "signalCount": 1,
+      "latestAt": "2026-12-31T17:55:53.812645+00:00",
       "sources": [
-        "Phys.org 太空新闻",
-        "Universe Today"
+        "Astronomy Magazine",
+        "Phys.org 太空新闻"
       ],
       "links": [
         {
-          "title": "How life could survive Mars' harsh conditions",
-          "url": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html",
-          "source": "Phys.org 太空新闻",
-          "score": 60.8,
-          "published_at": "2026-12-30T12:00:08+00:00"
+          "title": "Dark matter: More than meets the eye",
+          "url": "https://www.astronomy.com/science/dark-matter-more-than-meets-the-eye/",
+          "source": "Astronomy Magazine",
+          "score": 36.6,
+          "published_at": "2026-12-31T14:00:00+00:00"
         },
         {
-          "title": "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
-          "url": "https://www.universetoday.com/articles/nasa-wants-to-swap-out-astronauts-cellular-batteries-to-survive-mars",
-          "source": "Universe Today",
-          "score": 60.8,
-          "published_at": "2026-12-30T13:32:35+00:00"
+          "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
+          "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
+          "source": "Phys.org 太空新闻",
+          "score": 33.9,
+          "published_at": "2026-12-24T15:40:01+00:00"
         }
       ],
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
-      "digest": "火星任务探测到有机化合物，引发对火星过去或现在存在生命的猜测，但其生物起源尚未确认。一项发表在《PNAS Nexus》的观点文章探讨了生命在火星恶劣条件下存活的五种适应机制。同时，NASA考虑更换宇航员的细胞电池以应对火星旅行中的辐射伤害，因为在地球磁层外，宇航员持续暴露于太阳风暴和银河宇宙射线，可能损伤组织。",
-      "digestTitle": "火星生命可能性与宇航员健康风险研究进展",
-      "llmScore": 46.0
+      "digest": "一项发表于《物理评论快报》的研究提出一类暗物质模型：暗物质湮灭产生携带重子数的粒子，可能解释 AMS-02 实验暂定探测到的异常反物质原子核。\n\n报道称，这一模型为宇宙反氦之谜提供了潜在解释；AMS-02 的探测结果目前仍属暂定，模型能否成立尚待验证。",
+      "digestTitle": "暗物质研究提出重子数模型解释宇宙反氦信号"
+    },
+    {
+      "id": "0784035f668d",
+      "title": "The birth and rebirth of planetary systems",
+      "status": "关注中",
+      "heat": 21.0,
+      "sourceCount": 2,
+      "signalCount": 1,
+      "latestAt": "2026-12-31T17:55:53.812645+00:00",
+      "sources": [
+        "Astronomy Magazine",
+        "Nature 天文和天体物理"
+      ],
+      "links": [
+        {
+          "title": "The birth and rebirth of planetary systems",
+          "url": "https://www.nature.com/articles/s41550-026-03058-3",
+          "source": "Nature 天文和天体物理",
+          "score": 44.4,
+          "published_at": "2026-12-14T00:00:00+00:00"
+        },
+        {
+          "title": "Dec. 31, 1864: The birth of Robert Aitken",
+          "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-31-1864-the-birth-of-robert-aitken/",
+          "source": "Astronomy Magazine",
+          "score": 36.6,
+          "published_at": "2026-12-31T14:00:00+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": "1864年12月31日，罗伯特·艾特肯出生于加利福尼亚。他幼年体弱，严重耳部感染最终导致进行性耳聋，健康问题使他的教育推迟到九岁才开始。\n\n艾特肯后来成为天文学家，以双星研究著称，并担任天文台台长。报道未给出其具体任职机构与研究成果的细节。",
+      "digestTitle": "罗伯特·艾特肯出生：天文台台长与双星研究先驱"
     },
     {
       "id": "8cb1d1d3401c",
       "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
       "status": "关注中",
-      "heat": 21.0,
+      "heat": 0.0,
       "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00",
+      "signalCount": 0,
+      "latestAt": "2026-12-31T17:55:53.812645+00:00",
       "sources": [
         "MIT News 太空探索",
         "Phys.org 太空新闻"
@@ -112,31 +180,31 @@
           "title": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
           "url": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
           "source": "Phys.org 太空新闻",
-          "score": 60.2,
+          "score": 59.8,
           "published_at": "2026-12-29T15:00:06+00:00"
         },
         {
           "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
           "url": "https://news.mit.edu/2026/polar-weather-jupiter-saturn-hints-planets-interior-details-0119",
           "source": "MIT News 太空探索",
-          "score": 41.2,
+          "score": 37.1,
           "published_at": "2026-01-19T20:00:00+00:00"
         }
       ],
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "down",
+      "trendPct": -100.0,
       "badges": [],
-      "digest": "日本东京科学大学的研究团队利用常规卫星导航数据，分析了地球高层大气的变化及其对卫星运动的影响，为改进空间天气监测提供了新方法。该团队称，通过分析全球导航卫星系统（GNSS）的测量数据，他们能够更准确地追踪高层大气的动态变化，从而提升对空间天气事件的预测能力。这项研究有望帮助卫星运营商更好地应对太阳辐射对卫星轨道的影响，减少潜在风险。",
-      "digestTitle": "地球高层大气与卫星运动研究取得进展"
+      "digest": "东京科学大学的研究团队利用常规卫星导航（GNSS）测量数据，分析地球高层大气的变化，称这一方法有望改进空间天气监测。\n\n另一项研究则关注木星和土星的极区天气，试图解释两颗行星极区涡旋形态的显著差异，并认为这可能与行星内部结构有关。",
+      "digestTitle": null
     },
     {
       "id": "aac8be73ccbe",
       "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
       "status": "关注中",
-      "heat": 21.0,
+      "heat": 0.0,
       "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00",
+      "signalCount": 0,
+      "latestAt": "2026-12-31T17:55:53.812645+00:00",
       "sources": [
         "Nature 天文和天体物理",
         "Phys.org 太空新闻"
@@ -146,96 +214,22 @@
           "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
           "url": "https://www.nature.com/articles/d41586-026-03857-8",
           "source": "Nature 天文和天体物理",
-          "score": 51.1,
+          "score": 45.6,
           "published_at": "2026-12-16T00:00:00+00:00"
         },
         {
           "title": "Alien rings could be brighter than their own planets",
           "url": "https://phys.org/news/2026-12-alien-brighter-planets.html",
           "source": "Phys.org 太空新闻",
-          "score": 36.1,
+          "score": 35.8,
           "published_at": "2026-12-29T13:00:06+00:00"
         }
       ],
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "down",
+      "trendPct": -100.0,
       "badges": [],
-      "digest": "研究人员利用地球作为参照，模拟了从系外行星视角观测到的地球凌日光谱，发现其具有独特的生物特征信号，可用于指导未来寻找宜居系外行星。该研究基于对地球大气成分和反射光的分析，提出通过观测系外行星凌日时的大气光谱，可识别类似地球的宜居环境。相关成果为NASA计划中的宜居世界观测台（HWO）等未来任务提供了科学依据，但尚未实际应用于系外行星探测。",
-      "digestTitle": "地球凌日光谱或成寻找宜居系外行星新工具",
-      "refs": {
-        "doi": "10.1038/d41586-026-03857-8",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
-    },
-    {
-      "id": "c96516113e10",
-      "title": "Download your free guide to the night sky in 2027",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00",
-      "sources": [
-        "Astronomy Magazine",
-        "New Scientist 太空"
-      ],
-      "links": [
-        {
-          "title": "Download your free guide to the night sky in 2027",
-          "url": "https://www.astronomy.com/observing/sky-guide-2027/",
-          "source": "Astronomy Magazine",
-          "score": 36.1,
-          "published_at": "2026-12-29T15:31:52+00:00"
-        },
-        {
-          "title": "How to make a star wheel and your guide to stargazing in 2027",
-          "url": "https://www.newscientist.com/article/2595511-how-to-make-star-wheel-your-guide-stargazing-2027/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist 太空",
-          "score": 30.9,
-          "published_at": "2026-12-16T17:33:25+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": "2027年将迎来日全食、流星雨、行星合月及彗星等多类天象，天文杂志与科学媒体分别发布年度观测指南，帮助爱好者规划观星。指南涵盖全年天象时间表及自制星轮方法，供读者按需使用。",
-      "digestTitle": "2027年天文观测指南发布"
-    },
-    {
-      "id": "d86559b711bf",
-      "title": "Dec. 29, 1888: The Andromeda Galaxy is photographed",
-      "status": "关注中",
-      "heat": 21.0,
-      "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00",
-      "sources": [
-        "Astronomy Magazine",
-        "New Scientist 太空"
-      ],
-      "links": [
-        {
-          "title": "Dec. 29, 1888: The Andromeda Galaxy is photographed",
-          "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-29-1888-the-andromeda-galaxy-is-photographed/",
-          "source": "Astronomy Magazine",
-          "score": 60.1,
-          "published_at": "2026-12-29T14:00:00+00:00"
-        },
-        {
-          "title": "The Milky Way might not collide with the Andromeda galaxy, after all",
-          "url": "https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-          "source": "New Scientist 太空",
-          "score": 47.6,
-          "published_at": "2026-12-10T18:00:00+00:00"
-        }
-      ],
-      "trend": "flat",
-      "trendPct": 0.0,
-      "badges": [],
-      "digest": "仙女座星系在1888年由威尔士业余天文学家艾萨克·罗伯茨首次拍摄成像，这是人类对该星系的早期观测记录。近期研究则对银河系与仙女座星系未来约100亿年后可能发生的碰撞提出质疑，称这一预测现在变得不那么确定，但未给出最终结论。",
-      "digestTitle": "仙女座星系碰撞前景生变",
-      "llmScore": 20.0
+      "digest": "研究人员提出，可以从“外星人视角”观测地球，把地球当作一颗系外行星来研究，以帮助寻找其他宜居行星。相关报道还提到，外星环可能比其行星本身更亮。\n\nNASA的宜居世界天文台（HWO）距离发射还有十多年，但其拟议任务目标，尤其是寻找系外行星生物标志物，正为研究人员提供大量科学问题。",
+      "digestTitle": "研究提出以“外星人视角”观测地球以寻找宜居行星"
     },
     {
       "id": "fead87da538d",
@@ -244,7 +238,7 @@
       "heat": 0.0,
       "sourceCount": 3,
       "signalCount": 0,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00",
+      "latestAt": "2026-12-31T17:55:53.812645+00:00",
       "sources": [
         "ESA 空间科学",
         "Nature 天文和天体物理",
@@ -255,29 +249,29 @@
           "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
           "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
           "source": "Phys.org 太空新闻",
-          "score": 62.3,
+          "score": 61.9,
           "published_at": "2026-12-25T14:30:01+00:00"
         },
         {
           "title": "Nearly pristine gas in a galaxy one billion years after the Big Bang",
           "url": "https://www.nature.com/articles/s41586-026-11349-y",
           "source": "Nature 天文和天体物理",
-          "score": 55.9,
+          "score": 50.0,
           "published_at": "2026-12-16T00:00:00+00:00"
         },
         {
           "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
           "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
           "source": "ESA 空间科学",
-          "score": 46.8,
+          "score": 46.4,
           "published_at": "2026-12-02T09:00:00+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "digest": "天文学家确认了两个在宇宙不到10亿年时形成的极端明亮、被尘埃遮蔽的星系。这一发现由巴黎萨克雷大学空间天体物理研究所的Shuowen Jin领导的研究团队完成，为理解早期宇宙中星系快速演化提供了直接观测证据。这两个星系的高光度表明它们当时正经历强烈的恒星形成活动，其尘埃遮蔽特性也提示早期星系可能比此前模型预测的更普遍地存在重元素富集现象。",
-      "digestTitle": "早期宇宙中两个明亮星系确认存在"
+      "digest": "巴黎萨克雷大学空间天体物理研究所的金硕文（Shuowen Jin）领导的一项研究确认，宇宙年龄不足10亿年时存在两个异常明亮、被尘埃遮蔽的星系。\n\n报道称，这两个星系处于强烈的恒星形成阶段。该研究为理解早期宇宙中尘埃遮蔽星系的形成提供了新证据。",
+      "digestTitle": "早期宇宙确认两个强恒星形成星系"
     },
     {
       "id": "bf322f1078a1",
@@ -286,7 +280,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00",
+      "latestAt": "2026-12-31T17:55:53.812645+00:00",
       "sources": [
         "MIT News 太空探索",
         "Phys.org 太空新闻"
@@ -296,57 +290,22 @@
           "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
           "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
           "source": "Phys.org 太空新闻",
-          "score": 34.1,
+          "score": 33.9,
           "published_at": "2026-12-24T15:47:12+00:00"
         },
         {
           "title": "Newly discovered Earth-sized planet may lack an atmosphere",
           "url": "https://news.mit.edu/2024/newly-discovered-earth-sized-planet-may-lack-atmosphere-0515",
           "source": "MIT News 太空探索",
-          "score": 24.7,
+          "score": 22.2,
           "published_at": "2024-05-15T09:00:00+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "digest": "哈勃太空望远镜观测到一颗系外行星的大气正被其宿主恒星的磁场剥离，这是首次直接观测到恒星磁场对行星大气的虹吸作用。该行星是一颗近距离绕行的年轻气态巨行星，其大气在恒星强烈辐射和恒星风的作用下持续逃逸，而磁场加速了这一过程。这一发现为理解行星大气演化提供了新视角，但尚未确认该效应是否普遍存在于其他系外行星系统。",
-      "digestTitle": "哈勃发现恒星磁场吸走系外行星大气"
-    },
-    {
-      "id": "345f61c77d5c",
-      "title": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
-      "status": "关注中",
-      "heat": 0.0,
-      "sourceCount": 2,
-      "signalCount": 0,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00",
-      "sources": [
-        "Phys.org 太空新闻",
-        "Universe Today"
-      ],
-      "links": [
-        {
-          "title": "A Dark Matter-Dominated Galaxy Could Explain Why Those Around It Have Little To None",
-          "url": "https://www.universetoday.com/articles/a-dark-matter-dominated-galaxy-could-explain-why-those-around-it-have-little-to-none",
-          "source": "Universe Today",
-          "score": 56.5,
-          "published_at": "2026-12-24T01:28:18+00:00"
-        },
-        {
-          "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
-          "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
-          "source": "Phys.org 太空新闻",
-          "score": 34.1,
-          "published_at": "2026-12-24T15:40:01+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": "天文学家利用W. M. Keck天文台发现了一个以暗物质为主的星系，它位于一条此前被发现暗物质匮乏的星系链的末端。这一发现为理解这些异常星系如何形成提供了新线索。研究人员称，该暗物质主导星系的存在可能表明，邻近星系的暗物质缺失与某种相互作用有关，但具体机制尚待进一步观测确认。",
-      "digestTitle": "暗物质主导星系或解释邻近星系暗物质缺失之谜",
-      "llmScore": 42.0
+      "digest": "哈勃太空望远镜观测到一颗系外行星的大气正被其宿主恒星的磁场剥离。这颗行星位于近轨道，受到恒星强风和强辐射的持续作用，大气物质因此逃逸。\n\n另一项研究则发现了一颗围绕冷而大的木星型恒星运行的类地行星，它可能没有大气层。研究人员称，这或许能让人们直接观测其表面成分和历史。",
+      "digestTitle": "哈勃观测到恒星磁场剥离系外行星大气"
     },
     {
       "id": "722addde5b07",
@@ -355,7 +314,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2026-12-31T02:42:07.689191+00:00",
+      "latestAt": "2026-12-31T17:55:53.812645+00:00",
       "sources": [
         "Nature 天文和天体物理",
         "Universe Today"
@@ -365,27 +324,64 @@
           "title": "Exomoons Found Around a Hot Jupiter in the Orion Nebula",
           "url": "https://www.universetoday.com/articles/exomoons-found-around-a-hot-jupiter-in-the-orion-nebula",
           "source": "Universe Today",
-          "score": 59.8,
+          "score": 59.4,
           "published_at": "2026-12-29T01:59:00+00:00"
         },
         {
           "title": "Light from a lonely planet hints at a trio of exomoons",
           "url": "https://www.nature.com/articles/d41586-026-04075-y",
           "source": "Nature 天文和天体物理",
-          "score": 51.1,
+          "score": 45.6,
           "published_at": "2026-12-16T00:00:00+00:00"
         }
       ],
-      "trend": "down",
-      "trendPct": -100.0,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
-      "digest": "天文学家在猎户座星云中一颗热木星周围发现了三个可能的系外卫星候选体。这一发现基于对该行星系统光变曲线的分析，研究者称这些信号与系外卫星的存在一致，但尚未得到直接成像或独立观测的证实。该热木星位于猎户座星云内，其宿主恒星年龄较轻，周围环境复杂，因此这些候选体仍需后续观测确认，以排除其他天体或尘埃盘造成的干扰。",
-      "digestTitle": "猎户座热木星周围发现系外卫星候选体",
-      "refs": {
-        "doi": "10.1038/d41586-026-04075-y",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digest": "天文学家在猎户座星云的一颗热木星周围发现了疑似系外卫星的迹象，可能有三颗。\n\n据《自然·天文和天体物理》报道，这颗行星发出的光显示出三颗系外卫星的线索；《Universe Today》则称，在猎户座星云中发现了围绕热木星的系外卫星。\n\n猎户座星云此前已被发现包含新生恒星、褐矮星等天体，其中一些可能隐藏着行星系统。",
+      "digestTitle": "猎户座热木星周围发现疑似系外卫星"
+    },
+    {
+      "id": "3ccba96fd4a1",
+      "title": "Magnetic star–planet interaction in the young exoplanet system DS Tucanae Ab",
+      "status": "关注中",
+      "heat": 0.0,
+      "sourceCount": 2,
+      "signalCount": 0,
+      "latestAt": "2026-12-31T17:55:53.812645+00:00",
+      "sources": [
+        "Nature 天文和天体物理",
+        "Universe Today"
+      ],
+      "links": [
+        {
+          "title": "NASA Selects The Hybrid Observatory for Earthlike Exoplanets For Phase II Development",
+          "url": "https://www.universetoday.com/articles/nasa-selects-the-hybrid-observatory-for-earthlike-exoplanets-for-phase-ii-development",
+          "source": "Universe Today",
+          "score": 60.8,
+          "published_at": "2026-12-28T23:28:33+00:00"
+        },
+        {
+          "title": "Magnetic star–planet interaction in the young exoplanet system DS Tucanae Ab",
+          "url": "https://www.nature.com/articles/s41550-026-03038-7",
+          "source": "Nature 天文和天体物理",
+          "score": 51.8,
+          "published_at": "2026-12-24T00:00:00+00:00"
+        },
+        {
+          "title": "Spectral observations of Earth as a habitable exoplanet analogue",
+          "url": "https://www.nature.com/articles/s41586-026-11395-6",
+          "source": "Nature 天文和天体物理",
+          "score": 47.0,
+          "published_at": "2026-12-16T00:00:00+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": "美国国家航空航天局（NASA）将“类地系外行星混合天文台”（HOEE）选入 NIAC 2026 第二阶段研发。HOEE 是一种星遮罩，设计用于与地面望远镜配合，以寻找类地系外行星。\n\n报道未说明该项目的具体技术方案、预算或时间表，也未给出已取得的效果。",
+      "digestTitle": "NASA 选中 HOEE 星遮罩进入 NIAC 第二阶段",
+      "llmScore": 48.5
     }
   ]
 }
