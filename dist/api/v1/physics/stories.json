@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T17:42:52.557226+00:00",
+  "generatedAt": "2026-12-31T02:42:07.689191+00:00",
   "count": 8,
   "items": [
     {
@@ -9,8 +9,8 @@
       "status": "发酵中",
       "heat": 21.2,
       "sourceCount": 3,
-      "signalCount": 3,
-      "latestAt": "2026-12-30T17:42:52.557226+00:00",
+      "signalCount": 2,
+      "latestAt": "2026-12-31T02:42:07.689191+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Nature 量子物理",
@@ -21,49 +21,44 @@
           "title": "Layered superconductor withstands extreme magnetic fields",
           "url": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
           "source": "Phys.org 物理新闻",
-          "score": 71.2,
+          "score": 70.9,
           "published_at": "2026-12-29T11:40:01+00:00"
         },
         {
           "title": "Near field enhancement and angular sensitivity of two dimensional material coated SPR biosensors from combined TMM and FDTD simulations",
           "url": "https://www.nature.com/articles/s41598-026-83664-3",
           "source": "Nature Physics 学科聚合",
-          "score": 66.8,
+          "score": 66.6,
           "published_at": "2026-12-23T00:00:00+00:00"
         },
         {
           "title": "Laser intracavity absorption magnetometry for optical quantum sensing",
           "url": "https://www.nature.com/articles/s41467-026-80051-4",
           "source": "Nature 量子物理",
-          "score": 62.8,
+          "score": 62.6,
           "published_at": "2026-12-17T00:00:00+00:00"
         },
         {
           "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
           "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
           "source": "Phys.org 物理新闻",
-          "score": 42.8,
+          "score": 42.6,
           "published_at": "2026-12-29T16:00:10+00:00"
         },
         {
           "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
           "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
           "source": "Phys.org 物理新闻",
-          "score": 42.4,
+          "score": 42.3,
           "published_at": "2026-12-28T19:10:01+00:00"
         }
       ],
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
-      "digest": "德国雷根斯堡大学Rupert Huber团队发现，光脉冲可在非磁性材料中选择性开启或关闭磁性，无需外加磁场。该效应源于集体电子相互作用，而非传统简化理论预测。中国学者李肖团队在莫尔量子材料中观察到弱磁场可引发与常规预测相反的磁响应，证实了电子集体行为的主导作用。",
-      "digestTitle": "光脉冲调控量子材料磁性反转",
-      "llmScore": 38.0,
-      "refs": {
-        "doi": "10.1038/s41598-026-83664-3",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digest": "德国雷根斯堡大学Rupert Huber团队发现，光脉冲可在非磁性材料中选择性开启或关闭磁性，无需外加磁场。该效应源于电子自旋排列的光致反转，为量子传感和磁存储提供新途径。此前，李肖教授团队在莫尔量子材料中观察到弱磁场可引发与常规理论相反的磁响应，表明电子集体相互作用主导了该反常行为。",
+      "digestTitle": "光脉冲可逆调控材料磁性",
+      "llmScore": 38.0
     },
     {
       "id": "b918ee41a618",
@@ -72,7 +67,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2026-12-30T17:42:52.557226+00:00",
+      "latestAt": "2026-12-31T02:42:07.689191+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Phys.org 物理新闻"
@@ -82,37 +77,32 @@
           "title": "Ultrafast collective dynamics emerges from nanoscale structural heterogeneities in supercritical fluids",
           "url": "https://www.nature.com/articles/s41467-026-80309-x",
           "source": "Nature Physics 学科聚合",
-          "score": 56.0,
+          "score": 50.2,
           "published_at": "2026-12-23T00:00:00+00:00"
         },
         {
           "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
           "url": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
           "source": "Phys.org 物理新闻",
-          "score": 36.3,
+          "score": 36.1,
           "published_at": "2026-12-29T17:00:03+00:00"
         }
       ],
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
-      "digest": "香港大学电气与电子工程系林教授团队开发出偏振全息成像显微术（PHIM），一种四维成像技术，用于评估纳米塑料的生态风险。该技术通过捕捉偏振信息，可实时追踪纳米塑料在环境中的动态变化，为生态风险评估提供新工具。",
-      "digestTitle": "港大团队开发四维偏振全息显微术",
-      "llmScore": 34.0,
-      "refs": {
-        "doi": "10.1038/s41467-026-80309-x",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digest": "研究人员在超临界流体中观察到由纳米尺度结构异质性驱动的超快集体动力学现象，该发现发表于《自然·物理学》。研究团队通过实验和模拟揭示了超临界流体中局部密度波动如何引发集体运动，为理解此类复杂流体的行为提供了新视角。",
+      "digestTitle": "超临界流体纳米结构异质性研究取得进展",
+      "llmScore": 34.0
     },
     {
       "id": "976d602e8e7a",
       "title": "Observation of quantum entanglement between free electrons and photons",
       "status": "关注中",
-      "heat": 21.0,
+      "heat": 0.0,
       "sourceCount": 2,
-      "signalCount": 1,
-      "latestAt": "2026-12-30T17:42:52.557226+00:00",
+      "signalCount": 0,
+      "latestAt": "2026-12-31T02:42:07.689191+00:00",
       "sources": [
         "Nature 量子物理",
         "Phys.org 物理新闻"
@@ -122,27 +112,22 @@
           "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
           "url": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
           "source": "Phys.org 物理新闻",
-          "score": 59.9,
+          "score": 59.6,
           "published_at": "2026-12-28T19:00:04+00:00"
         },
         {
           "title": "Observation of quantum entanglement between free electrons and photons",
           "url": "https://www.nature.com/articles/s41567-026-03508-9",
           "source": "Nature 量子物理",
-          "score": 46.7,
+          "score": 41.8,
           "published_at": "2026-12-09T00:00:00+00:00"
         }
       ],
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "down",
+      "trendPct": -100.0,
       "badges": [],
-      "digest": "西班牙格拉纳达大学离子阱与激光实验室利用单个钙离子作为传感器，表征了一台7特斯拉无液氦超导磁体的磁场。研究人员将钙离子束缚在离子阱中，通过测量其内部能级对磁场的敏感响应，实现了对磁体磁场分布的精确探测。该结果展示了单离子传感技术在强磁场计量中的潜力，为无液氦超导磁体的性能评估提供了新方法。",
-      "digestTitle": "单钙离子传感器表征无液氦超导磁体",
-      "refs": {
-        "doi": "10.1038/s41567-026-03508-9",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digest": "西班牙格拉纳达大学离子阱与激光实验室利用单个钙离子作为传感器，表征了一台7特斯拉无液氦超导磁体的磁场。研究人员将钙离子束缚在离子阱中，通过测量其内部能级对磁场的敏感响应，实现了对磁体磁场分布的精确测量。该技术为无液氦超导磁体在量子技术中的应用提供了新的表征手段。",
+      "digestTitle": "单钙离子传感器表征无液氦超导磁体磁场"
     },
     {
       "id": "56b47e3c8f8a",
@@ -151,7 +136,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2026-12-30T17:42:52.557226+00:00",
+      "latestAt": "2026-12-31T02:42:07.689191+00:00",
       "sources": [
         "MIT News 物理",
         "Phys.org 物理新闻"
@@ -168,14 +153,14 @@
           "title": "Researchers propose a new method for detecting quantum coherence",
           "url": "https://phys.org/news/2026-12-method-quantum-coherence.html",
           "source": "Phys.org 物理新闻",
-          "score": 35.9,
+          "score": 35.7,
           "published_at": "2026-12-28T15:40:01+00:00"
         }
       ],
-      "trend": "down",
-      "trendPct": -100.0,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
-      "digest": "研究人员证明，早先提出的产生中微子激光束的方案因物理和基本限制无法实现。该结论基于对中微子相干性产生机制的深入分析，表明现有理论框架下无法克服这些障碍。此前该方案曾被提出作为探测量子相干性的新方法，但新研究指出其根本前提不成立。",
+      "digest": "研究人员证明，先前提出的产生中微子激光束的方案因物理和基本限制而无法实现。该结论基于对中微子相干性的分析，表明现有理论框架下无法产生激光状中微子束。",
       "digestTitle": "中微子激光方案被证不可行"
     },
     {
@@ -185,7 +170,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2026-12-30T17:42:52.557226+00:00",
+      "latestAt": "2026-12-31T02:42:07.689191+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Nature 量子物理"
@@ -195,28 +180,23 @@
           "title": "Controlling the dynamics of an electric-field-driven droplet on a lubricant-infused micropillar surface",
           "url": "https://www.nature.com/articles/s42005-026-02991-z",
           "source": "Nature Physics 学科聚合",
-          "score": 56.0,
+          "score": 50.2,
           "published_at": "2026-12-23T00:00:00+00:00"
         },
         {
           "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
           "url": "https://www.nature.com/articles/s41567-026-03481-3",
           "source": "Nature 量子物理",
-          "score": 42.7,
+          "score": 38.2,
           "published_at": "2026-12-03T00:00:00+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "digest": "研究人员在润滑剂注入的微柱表面上，通过电场控制液滴的动力学行为，实现了对液滴运动方向和速度的精确调控。该研究展示了电场作为一种有效的外部控制手段，能够改变液滴在微结构表面的润湿和运动特性，为微流控和表面工程提供了新的调控策略。",
+      "digest": "研究人员在润滑剂注入的微柱表面上实现了对电场驱动液滴动力学的精确控制，发现通过调节电场强度和微柱几何结构可以显著改变液滴的移动速度和方向。该研究揭示了液滴在微结构表面上的运动机制，为微流控和表面工程提供了新的调控手段。",
       "digestTitle": "电场驱动液滴动力学控制研究取得进展",
-      "llmScore": 55.0,
-      "refs": {
-        "doi": "10.1038/s42005-026-02991-z",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "llmScore": 55.0
     },
     {
       "id": "a0967800b654",
@@ -225,7 +205,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2026-12-30T17:42:52.557226+00:00",
+      "latestAt": "2026-12-31T02:42:07.689191+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Nature 量子物理"
@@ -235,35 +215,30 @@
           "title": "Learning unresolved coastal dynamics in hydrodynamic models",
           "url": "https://www.nature.com/articles/s41467-026-79977-6",
           "source": "Nature Physics 学科聚合",
-          "score": 57.5,
+          "score": 51.6,
           "published_at": "2026-12-23T00:00:00+00:00"
         },
         {
           "title": "Learning parallel decoding for real-time quantum error correction",
           "url": "https://www.nature.com/articles/s42256-026-01337-2",
           "source": "Nature 量子物理",
-          "score": 56.2,
+          "score": 50.3,
           "published_at": "2026-12-21T00:00:00+00:00"
         },
         {
           "title": "Discovering quantum phenomena with interpretable machine learning",
           "url": "https://www.nature.com/articles/s42005-026-02977-x",
           "source": "Nature 量子物理",
-          "score": 48.8,
+          "score": 48.6,
           "published_at": "2026-12-10T00:00:00+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "digest": "机器学习模型在量子物理和海岸动力学研究中取得新突破：Nature 报道的团队利用可解释机器学习发现了新的量子现象，并实现了实时量子纠错的并行解码；Nature Physics 的模型则解决了水动力模拟中海岸动力学难以学习的问题。这些成果表明，机器学习不仅能加速计算，还能揭示传统方法难以捕捉的物理规律。",
-      "digestTitle": "机器学习揭示量子与海岸动力学新现象",
-      "llmScore": 37.0,
-      "refs": {
-        "doi": "10.1038/s41467-026-79977-6",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "digest": "机器学习方法被用于解决物理学中的复杂问题，包括揭示量子现象和模拟沿海动力学。研究人员利用可解释的机器学习模型发现了新的量子现象，并改进了实时量子纠错的并行解码技术。同时，机器学习也被应用于流体力学模型，以解决沿海动力学中未解决的难题。这些研究展示了机器学习在物理学中的广泛应用，但具体成果仍需进一步验证。",
+      "digestTitle": "机器学习揭示量子与流体物理新现象",
+      "llmScore": 37.0
     },
     {
       "id": "343c1be136d0",
@@ -272,7 +247,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2026-12-30T17:42:52.557226+00:00",
+      "latestAt": "2026-12-31T02:42:07.689191+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Nature 量子物理"
@@ -282,28 +257,23 @@
           "title": "Versatile photonic integration of modulation-free stabilized lasers",
           "url": "https://www.nature.com/articles/s41586-026-11487-3",
           "source": "Nature Physics 学科聚合",
-          "score": 56.0,
+          "score": 55.8,
           "published_at": "2026-12-23T00:00:00+00:00"
         },
         {
           "title": "Long-lived photonic quantum memory at a magic magnetic field",
           "url": "https://www.nature.com/articles/s41467-026-80188-2",
           "source": "Nature 量子物理",
-          "score": 54.7,
+          "score": 54.4,
           "published_at": "2026-12-21T00:00:00+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "digest": "两项独立研究分别实现了无需调制的稳定激光光子集成和强磁场下的长寿命光子量子存储。Nature Physics报道的激光器通过无调制方案实现稳定输出，而Nature报道的量子存储器在魔幻磁场下显著延长了量子态相干时间。两项成果均展示了各自系统在提升性能方面的潜力，但尚未涉及实际应用层面的验证。",
+      "digest": "两项独立研究分别实现了免调制稳定激光器的光子集成和魔磁场下的长寿命光子量子存储。Nature Physics报道的激光器通过集成设计实现稳定输出，无需外部调制；Nature报道的量子存储利用魔磁场将存储时间显著延长。两项成果均处于实验验证阶段，具体性能指标和实际应用效果尚待进一步评估。",
       "digestTitle": "光子集成与量子存储研究取得进展",
-      "llmScore": 56.5,
-      "refs": {
-        "doi": "10.1038/s41586-026-11487-3",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
+      "llmScore": 56.5
     },
     {
       "id": "5f55409acb52",
@@ -312,7 +282,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2026-12-30T17:42:52.557226+00:00",
+      "latestAt": "2026-12-31T02:42:07.689191+00:00",
       "sources": [
         "MIT News 物理",
         "Nature 量子物理"
@@ -322,21 +292,21 @@
           "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
           "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
           "source": "MIT News 物理",
-          "score": 45.6,
+          "score": 40.9,
           "published_at": "2026-12-07T10:00:00+00:00"
         },
         {
           "title": "Conditional squeezing of a mechanical oscillator approaching the quantum regime",
           "url": "https://www.nature.com/articles/s41567-026-03537-4",
           "source": "Nature 量子物理",
-          "score": 45.3,
+          "score": 40.6,
           "published_at": "2026-12-07T00:00:00+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "digest": "MIT领导的团队首次将40公斤的机械振荡器“挤压”至接近量子基态，使其量子不确定性低于标准量子极限。该技术通过测量并反馈控制振荡器的位置与动量，为探索量子尺度下的引力效应提供了新途径。研究发表于《自然》，但尚未证实量子引力效应本身。",
+      "digest": "MIT领导的团队首次将40公斤的机械振荡器“挤压”至接近量子基态，使其量子不确定性降低，为探索引力在量子尺度上的效应提供了新工具。该技术通过测量和反馈控制，使振荡器的位置和动量不确定性低于标准量子极限，但尚未完全达到量子基态。研究人员称，这一进展有助于未来研究量子与引力的交界，但具体应用仍需进一步验证。",
       "digestTitle": "物理学家将最大物体“挤压”至接近量子态"
     }
   ]
