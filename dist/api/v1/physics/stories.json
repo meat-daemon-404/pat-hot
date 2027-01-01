@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T02:45:18.359013+00:00",
+  "generatedAt": "2027-01-01T18:13:47.763024+00:00",
   "count": 8,
   "items": [
     {
@@ -10,7 +10,7 @@
       "heat": 21.0,
       "sourceCount": 2,
       "signalCount": 1,
-      "latestAt": "2027-01-01T02:45:18.359013+00:00",
+      "latestAt": "2027-01-01T18:13:47.763024+00:00",
       "sources": [
         "MIT News 物理",
         "Phys.org 物理新闻"
@@ -20,7 +20,7 @@
           "title": "Experiment finds first evidence of solar neutrino absorption on argon",
           "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html",
           "source": "Phys.org 物理新闻",
-          "score": 60.8,
+          "score": 60.4,
           "published_at": "2026-12-31T14:40:01+00:00"
         },
         {
@@ -34,7 +34,7 @@
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
-      "digest": "一项实验首次发现太阳中微子被氩吸收的证据。中微子不带电、与其他物质相互作用极弱，太阳聚变反应产生大量中微子，但探测其与物质的相互作用一直很困难。\n\n另一项研究则否定了此前提出的中微子激光方案。科学家称，受物理和基本原理限制，产生类激光中微子束的设想无法实现。",
+      "digest": "一项实验首次发现太阳中微子被氩吸收的证据。中微子不带电、与其他物质相互作用极弱，太阳聚变反应产生大量中微子，但探测其与物质的相互作用十分困难。\n\n另一项研究则否定了此前提出的中微子激光方案。科学家称，受物理和基本原理限制，产生类激光中微子束的设想无法实现。",
       "digestTitle": "太阳中微子氩吸收首获证据，中微子激光被证不可行"
     },
     {
@@ -44,7 +44,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2027-01-01T02:45:18.359013+00:00",
+      "latestAt": "2027-01-01T18:13:47.763024+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Phys.org 物理新闻"
@@ -54,22 +54,22 @@
           "title": "Ultrafast collective dynamics emerges from nanoscale structural heterogeneities in supercritical fluids",
           "url": "https://www.nature.com/articles/s41467-026-80309-x",
           "source": "Nature Physics 学科聚合",
-          "score": 55.1,
+          "score": 54.7,
           "published_at": "2026-12-23T00:00:00+00:00"
         },
         {
           "title": "Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics",
           "url": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
           "source": "Phys.org 物理新闻",
-          "score": 35.7,
+          "score": 35.5,
           "published_at": "2026-12-29T17:00:03+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "digest": "香港大学 Edmund Lam 教授团队开发了偏振全息成像显微镜（PHIM），用于纳米塑料的生态风险评估；Nature Physics 报道了超临界流体中纳米尺度结构异质性引发的超快集体动力学。两项研究分别涉及纳米塑料检测与超临界流体物理机制，目前均处于研究阶段，尚未见应用或验证结论。",
-      "digestTitle": "超临界流体纳米结构异质性与纳米塑料偏振全息成像研究进展",
+      "digest": "香港大学 Edmund Lam 教授团队开发出偏振全息成像显微镜（PHIM），报道称其可用于重新界定纳米塑料的生态风险评估。\n\n另一项发表于《自然·物理》的研究关注超临界流体中的超快集体动力学，报道称其源于纳米尺度的结构非均匀性。两项研究分别涉及成像技术与流体物理，报道未给出具体实验数据或验证结果。",
+      "digestTitle": "超临界流体与纳米塑料成像研究进展",
       "refs": {
         "doi": "10.1038/s41467-026-80309-x",
         "via": "self_meta",
@@ -83,7 +83,7 @@
       "heat": 0.0,
       "sourceCount": 3,
       "signalCount": 0,
-      "latestAt": "2027-01-01T02:45:18.359013+00:00",
+      "latestAt": "2027-01-01T18:13:47.763024+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Nature 量子物理",
@@ -94,43 +94,43 @@
           "title": "Layered superconductor withstands extreme magnetic fields",
           "url": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
           "source": "Phys.org 物理新闻",
-          "score": 70.2,
+          "score": 69.8,
           "published_at": "2026-12-29T11:40:01+00:00"
         },
         {
           "title": "Near field enhancement and angular sensitivity of two dimensional material coated SPR biosensors from combined TMM and FDTD simulations",
           "url": "https://www.nature.com/articles/s41598-026-83664-3",
           "source": "Nature Physics 学科聚合",
-          "score": 65.9,
+          "score": 65.5,
           "published_at": "2026-12-23T00:00:00+00:00"
         },
         {
           "title": "Laser intracavity absorption magnetometry for optical quantum sensing",
           "url": "https://www.nature.com/articles/s41467-026-80051-4",
           "source": "Nature 量子物理",
-          "score": 61.9,
+          "score": 61.5,
           "published_at": "2026-12-17T00:00:00+00:00"
         },
         {
           "title": "A pulse of light reverses electron spin alignment without relying on a magnetic field",
           "url": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
           "source": "Phys.org 物理新闻",
-          "score": 42.2,
+          "score": 42.0,
           "published_at": "2026-12-29T16:00:10+00:00"
         },
         {
           "title": "Physicists reveal how collective electron interactions can reverse magnetic responses in quantum materials",
           "url": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html",
           "source": "Phys.org 物理新闻",
-          "score": 41.9,
+          "score": 41.6,
           "published_at": "2026-12-28T19:10:01+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "digest": "德国雷根斯堡大学 Rupert Huber 团队发现，光脉冲可以在原本无磁性的材料中选择性开启和关闭磁性，使电子自旋排列反转，且不依赖磁场。\n\n另一项由 Li Xiao 教授领导的研究显示，对原子级薄的莫尔量子材料施加弱磁场，可触发与常规简化理论预测方向相反的磁性响应。\n\n两项研究均涉及通过外部手段反转量子材料的磁性响应，但报道未说明二者是否相关。",
-      "digestTitle": "光脉冲与弱磁场可反转量子材料磁性响应",
+      "digest": "雷根斯堡大学 Rupert Huber 团队发现，光脉冲可以在原本无磁性的材料中选择性地开启和关闭磁性，使电子自旋排列发生反转，且不依赖磁场。\n\n另一项由 Li Xiao 教授领导的研究显示，对原子级薄的莫尔量子材料施加弱磁场，可触发与常规简化理论预测方向完全相反的磁响应，表明集体电子相互作用能反转量子材料中的磁响应。\n\n两项研究分别指向光控磁性与集体电子效应下的磁性反转，但报道未给出具体材料、实验条件或应用结论。",
+      "digestTitle": "光脉冲与莫尔材料中的反向磁响应",
       "llmScore": 38.0,
       "refs": {
         "doi": "10.1038/s41598-026-83664-3",
@@ -145,7 +145,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2027-01-01T02:45:18.359013+00:00",
+      "latestAt": "2027-01-01T18:13:47.763024+00:00",
       "sources": [
         "Nature 量子物理",
         "Phys.org 物理新闻"
@@ -155,22 +155,22 @@
           "title": "Stability of liquid-helium-free superconducting magnet measured using photons from a single calcium ion",
           "url": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html",
           "source": "Phys.org 物理新闻",
-          "score": 59.0,
+          "score": 58.5,
           "published_at": "2026-12-28T19:00:04+00:00"
         },
         {
           "title": "Observation of quantum entanglement between free electrons and photons",
           "url": "https://www.nature.com/articles/s41567-026-03508-9",
           "source": "Nature 量子物理",
-          "score": 45.8,
+          "score": 45.3,
           "published_at": "2026-12-09T00:00:00+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "digest": "西班牙格拉纳达大学离子阱与激光实验室的研究人员用单个钙离子作为传感器，测量了一台7特斯拉、无需液氦冷却的超导磁体的磁场。\n\n该研究以单个钙离子发出的光子为探测手段，对磁体磁场进行表征。报道称，这一方法可用于测量无液氦超导磁体的磁场稳定性。",
-      "digestTitle": "格拉纳达大学用单钙离子测量无液氦超导磁体磁场",
+      "digest": "西班牙格拉纳达大学离子阱与激光实验室的研究人员用单个钙离子作为传感器，测量了一台7特斯拉、无需液氦冷却的超导磁体的磁场。\n\n该研究将单个钙离子束缚在离子阱中，利用其发出的光子对磁体磁场进行表征。报道称，这一方法可用于测量无液氦超导磁体的磁场稳定性。",
+      "digestTitle": "单钙离子测量无液氦超导磁体磁场",
       "refs": {
         "doi": "10.1038/s41567-026-03508-9",
         "via": "self_meta",
@@ -178,127 +178,120 @@
       }
     },
     {
-      "id": "e26946bbe2b2",
-      "title": "Controlling the dynamics of an electric-field-driven droplet on a lubricant-infused micropillar surface",
+      "id": "7fe0662d2f92",
+      "title": "3D imaging of the biphoton spatiotemporal wave packet",
       "status": "关注中",
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2027-01-01T02:45:18.359013+00:00",
+      "latestAt": "2027-01-01T18:13:47.763024+00:00",
       "sources": [
-        "Nature Physics 学科聚合",
-        "Nature 量子物理"
+        "Nature 量子物理",
+        "Phys.org 物理新闻"
       ],
       "links": [
         {
-          "title": "Controlling the dynamics of an electric-field-driven droplet on a lubricant-infused micropillar surface",
-          "url": "https://www.nature.com/articles/s42005-026-02991-z",
-          "source": "Nature Physics 学科聚合",
-          "score": 55.1,
-          "published_at": "2026-12-23T00:00:00+00:00"
+          "title": "3D imaging of the biphoton spatiotemporal wave packet",
+          "url": "https://www.nature.com/articles/s41467-026-80410-1",
+          "source": "Nature 量子物理",
+          "score": 50.7,
+          "published_at": "2026-12-17T00:00:00+00:00"
         },
         {
-          "title": "Superstrong dynamics and directional emission of a giant atom in a structured bath",
-          "url": "https://www.nature.com/articles/s41567-026-03481-3",
-          "source": "Nature 量子物理",
-          "score": 41.8,
-          "published_at": "2026-12-03T00:00:00+00:00"
+          "title": "Linking imaging data of lab-grown 3D tissues with their mechanical properties",
+          "url": "https://phys.org/news/2026-12-linking-imaging-lab-grown-3d.html",
+          "source": "Phys.org 物理新闻",
+          "score": 35.1,
+          "published_at": "2026-12-28T17:00:05+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "digest": "两项独立研究分别报告了电场驱动液滴在润滑剂注入微柱表面上的动力学控制，以及结构化浴中巨型原子的超强动力学与定向发射。前者由 Nature Physics 学科聚合报道，后者由 Nature 量子物理报道，二者均属基础物理研究，报道未给出具体实验结论或应用效果。\n\n两项研究涉及不同体系：液滴研究关注表面上的运动控制，巨型原子研究关注结构化环境中的动力学与发射方向。报道未说明二者之间的关联，也未提供可验证的性能数据。",
-      "digestTitle": "电场驱动液滴与巨型原子动力学研究进展",
+      "digest": "日本九州大学的研究人员发现，实验室培养的三维生物组织研究中，大量成像数据未被分析，且很少将图像可测的结构数据与力学性质联系起来。\n\n该发现针对的是三维生物组织研究中的数据处理现状：成像数据虽被采集，但结构信息与力学性质之间的关联分析普遍缺失。",
+      "digestTitle": "九州大学研究：实验室三维组织成像数据与力学性质关联不足",
+      "llmScore": 25.0,
       "refs": {
-        "doi": "10.1038/s42005-026-02991-z",
+        "doi": "10.1038/s41467-026-80410-1",
         "via": "self_meta",
         "confidence": "verified"
       }
     },
     {
-      "id": "a0967800b654",
-      "title": "Learning unresolved coastal dynamics in hydrodynamic models",
+      "id": "d5a96967024d",
+      "title": "Long-range van der Waals phonon polaritons dragging by topological photons",
       "status": "关注中",
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2027-01-01T02:45:18.359013+00:00",
+      "latestAt": "2027-01-01T18:13:47.763024+00:00",
       "sources": [
         "Nature Physics 学科聚合",
         "Nature 量子物理"
       ],
       "links": [
         {
-          "title": "Learning unresolved coastal dynamics in hydrodynamic models",
-          "url": "https://www.nature.com/articles/s41467-026-79977-6",
+          "title": "Long-range van der Waals phonon polaritons dragging by topological photons",
+          "url": "https://www.nature.com/articles/s41563-026-02855-5",
           "source": "Nature Physics 学科聚合",
-          "score": 56.6,
-          "published_at": "2026-12-23T00:00:00+00:00"
+          "score": 58.7,
+          "published_at": "2026-12-29T00:00:00+00:00"
         },
         {
-          "title": "Learning parallel decoding for real-time quantum error correction",
-          "url": "https://www.nature.com/articles/s42256-026-01337-2",
+          "title": "Room-temperature quantum entanglement in a van der Waals material",
+          "url": "https://www.nature.com/articles/s41563-026-02805-1",
           "source": "Nature 量子物理",
-          "score": 55.3,
-          "published_at": "2026-12-21T00:00:00+00:00"
-        },
+          "score": 42.0,
+          "published_at": "2026-12-04T00:00:00+00:00"
+        }
+      ],
+      "trend": "new",
+      "trendPct": null,
+      "badges": [],
+      "digest": "两项研究分别报告了范德华材料中的新物理现象：一项在室温下实现了量子纠缠，另一项展示了由拓扑光子拖曳的长程范德华声子极化激元。\n\n前者称在范德华材料中观测到室温量子纠缠，后者称拓扑光子可拖曳长程范德华声子极化激元。两项结果均来自《Nature Materials》刊载的研究，具体机制与适用范围以原文为准。",
+      "digestTitle": "范德华材料实现室温量子纠缠与长程声子极化激元",
+      "llmScore": 26.0,
+      "refs": {
+        "doi": "10.1038/s41563-026-02855-5",
+        "via": "self_meta",
+        "confidence": "verified"
+      }
+    },
+    {
+      "id": "797be723d7ea",
+      "title": "Discovering quantum phenomena with interpretable machine learning",
+      "status": "关注中",
+      "heat": 0.0,
+      "sourceCount": 2,
+      "signalCount": 0,
+      "latestAt": "2027-01-01T18:13:47.763024+00:00",
+      "sources": [
+        "Nature 量子物理",
+        "New Scientist 物理"
+      ],
+      "links": [
         {
           "title": "Discovering quantum phenomena with interpretable machine learning",
           "url": "https://www.nature.com/articles/s42005-026-02977-x",
           "source": "Nature 量子物理",
-          "score": 47.9,
+          "score": 46.0,
           "published_at": "2026-12-10T00:00:00+00:00"
-        }
-      ],
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "digest": "多篇论文报道了机器学习在物理研究中的应用。Nature Physics 刊文介绍在水动力模型中学习未解析的海岸动力学；Nature 量子物理刊文介绍学习并行解码以实现实时量子纠错；Communications Physics 刊文介绍用可解释机器学习发现量子现象。\n\n这些报道分别涉及海岸动力学建模、量子纠错解码和量子现象发现三个方向，均以机器学习方法为研究手段。",
-      "digestTitle": "多篇论文报道机器学习用于物理研究",
-      "llmScore": 37.0,
-      "refs": {
-        "doi": "10.1038/s41467-026-79977-6",
-        "via": "self_meta",
-        "confidence": "verified"
-      }
-    },
-    {
-      "id": "343c1be136d0",
-      "title": "Versatile photonic integration of modulation-free stabilized lasers",
-      "status": "关注中",
-      "heat": 0.0,
-      "sourceCount": 2,
-      "signalCount": 0,
-      "latestAt": "2027-01-01T02:45:18.359013+00:00",
-      "sources": [
-        "Nature Physics 学科聚合",
-        "Nature 量子物理"
-      ],
-      "links": [
-        {
-          "title": "Versatile photonic integration of modulation-free stabilized lasers",
-          "url": "https://www.nature.com/articles/s41586-026-11487-3",
-          "source": "Nature Physics 学科聚合",
-          "score": 55.1,
-          "published_at": "2026-12-23T00:00:00+00:00"
         },
         {
-          "title": "Long-lived photonic quantum memory at a magic magnetic field",
-          "url": "https://www.nature.com/articles/s41467-026-80188-2",
-          "source": "Nature 量子物理",
-          "score": 53.8,
-          "published_at": "2026-12-21T00:00:00+00:00"
+          "title": "Quantum and classical physics may not be that different, after all",
+          "url": "https://www.newscientist.com/article/2602523-quantum-and-classical-physics-may-not-be-that-different-after-all/?utm_campaign=RSS|NSNS&utm_content=physics&utm_medium=RSS&utm_source=NSNS",
+          "source": "New Scientist 物理",
+          "score": 26.6,
+          "published_at": "2026-12-07T15:00:00+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "digest": "两项独立的光子学研究取得进展：一项实现了无需调制即可稳频的激光器，并将其集成到光子芯片上；另一项利用“魔幻磁场”延长了光子量子存储的寿命。\n\n在激光器方面，研究团队开发出一种无需调制即可稳频的激光器，并将其集成到光子芯片上，为可扩展的光子集成提供了新途径。\n\n在量子存储方面，研究团队利用“魔幻磁场”延长了光子量子存储的寿命，为长寿命光子量子存储提供了新方案。",
-      "digestTitle": "无调制稳频激光实现光子集成，光子量子存储寿命延长",
-      "llmScore": 56.5,
+      "digest": "一项发表于《Communications Physics》的研究提出，用可解释机器学习从数据中发现量子现象；《New Scientist》报道称，若把量子物理与经典物理的性质翻译成同一种数学语言，两者可能比通常认为的更相似。\n\n报道将这一相似性作为量子与经典物理关系的讨论，但未给出具体实验或可验证的结论。",
+      "digestTitle": "研究用可解释机器学习发现量子现象，并称量子与经典物理或更相似",
       "refs": {
-        "doi": "10.1038/s41586-026-11487-3",
+        "doi": "10.1038/s42005-026-02977-x",
         "via": "self_meta",
         "confidence": "verified"
       }
@@ -310,7 +303,7 @@
       "heat": 0.0,
       "sourceCount": 2,
       "signalCount": 0,
-      "latestAt": "2027-01-01T02:45:18.359013+00:00",
+      "latestAt": "2027-01-01T18:13:47.763024+00:00",
       "sources": [
         "MIT News 物理",
         "Nature 量子物理"
@@ -320,22 +313,22 @@
           "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
           "url": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
           "source": "MIT News 物理",
-          "score": 44.7,
+          "score": 44.3,
           "published_at": "2026-12-07T10:00:00+00:00"
         },
         {
           "title": "Conditional squeezing of a mechanical oscillator approaching the quantum regime",
           "url": "https://www.nature.com/articles/s41567-026-03537-4",
           "source": "Nature 量子物理",
-          "score": 44.4,
+          "score": 44.0,
           "published_at": "2026-12-07T00:00:00+00:00"
         }
       ],
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "digest": "麻省理工学院的研究团队首次对千克级机械振子实现了条件压缩，使其运动状态接近量子区域。\n\n该团队称，这一技术有望帮助科学家探索量子尺度下的引力效应。相关研究发表于《自然》。",
-      "digestTitle": "物理学家首次对千克级物体实现条件压缩"
+      "digest": "麻省理工学院（MIT）的物理学家首次对迄今最大的物体——一个宏观机械振子——实现了“压缩”，使其运动状态逼近量子态。研究团队称，这一技术有望帮助科学家探索引力在量子尺度上的效应。\n\n该成果发表于《自然》杂志，论文题为《Conditional squeezing of a mechanical oscillator approaching the quantum regime》。",
+      "digestTitle": "物理学家首次压缩宏观机械振子，逼近量子态"
     }
   ]
 }

@@ -1,63 +1,69 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T02:45:18.359013+00:00",
-  "weekStart": "2026-12-26",
+  "generatedAt": "2027-01-01T18:13:47.763024+00:00",
+  "weekStart": "2026-12-27",
   "windowDays": 7,
-  "windowStart": "2026-12-26",
-  "windowEnd": "2027-01-01",
-  "prevStart": "2026-12-19",
-  "prevEnd": "2026-12-25",
+  "windowStart": "2026-12-27",
+  "windowEnd": "2027-01-02",
+  "prevStart": "2026-12-20",
+  "prevEnd": "2026-12-26",
   "categoryDelta": [
     {
-      "category": "深空探测",
-      "thisWeek": 1144.2,
-      "lastWeek": 1950.2,
-      "deltaPct": -41.3
+      "category": "其他",
+      "thisWeek": 1257.7,
+      "lastWeek": 1041.0,
+      "deltaPct": 20.8
     },
     {
-      "category": "其他",
-      "thisWeek": 1045.8,
-      "lastWeek": 1281.1,
-      "deltaPct": -18.4
+      "category": "深空探测",
+      "thisWeek": 1090.3,
+      "lastWeek": 1836.1,
+      "deltaPct": -40.6
     },
     {
       "category": "科研进展",
-      "thisWeek": 878.6,
-      "lastWeek": 1425.6,
-      "deltaPct": -38.4
+      "thisWeek": 999.3,
+      "lastWeek": 1121.7,
+      "deltaPct": -10.9
     },
     {
       "category": "恒星与星际介质",
       "thisWeek": 578.7,
-      "lastWeek": 695.0,
-      "deltaPct": -16.7
+      "lastWeek": 575.3,
+      "deltaPct": 0.6
     },
     {
       "category": "太阳与空间物理",
-      "thisWeek": 173.2,
-      "lastWeek": 325.3,
-      "deltaPct": -46.8
+      "thisWeek": 219.4,
+      "lastWeek": 274.6,
+      "deltaPct": -20.1
     },
     {
       "category": "星系与宇宙学",
       "thisWeek": 163.0,
-      "lastWeek": 567.8,
-      "deltaPct": -71.3
-    },
-    {
-      "category": "引力波",
-      "thisWeek": 0,
-      "lastWeek": 122.3,
-      "deltaPct": -100.0
+      "lastWeek": 501.4,
+      "deltaPct": -67.5
     },
     {
       "category": "系外行星",
       "thisWeek": 0,
       "lastWeek": 60.8,
       "deltaPct": -100.0
+    },
+    {
+      "category": "引力波",
+      "thisWeek": 0,
+      "lastWeek": 122.3,
+      "deltaPct": -100.0
     }
   ],
   "newTopics": [
+    {
+      "topic_id": "857dfff968c8",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "score": 277.9,
+      "days": 2
+    },
     {
       "topic_id": "49c5bcd55a80",
       "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
@@ -81,12 +87,6 @@
       "title": "Artemis III SLS Short Stack Rolls Out",
       "score": 114.5,
       "days": 1
-    },
-    {
-      "topic_id": "1a676472b6aa",
-      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
-      "score": 105.7,
-      "days": 2
     },
     {
       "topic_id": "e77a7e089675",
