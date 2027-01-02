@@ -24,7 +24,7 @@ const I18N = {
   zh: { feed:"精选", all:"全部", hot:"热点", daily:"日报", trends:"趋势", more:"更多",
     allPage:"全部动态", hotPage:"热点榜", topics:"主题", data:"数据", agent:"Agent 接入",
     search:"搜索", catAll:"全部", sortScore:"按推荐分", sortTime:"按时间",
-    thresholdNote:"精选门槛：官方信源 ≥ {o} 分 · 媒体信源 ≥ {m} 分（可在 collector/config.json 调整）",
+    thresholdNote:"精选门槛：官方信源 ≥ {o} 分 · 媒体信源 ≥ {m} 分",
     hotNow:"当前热点", fullRank:"完整榜单 →", unreadOnly:"只看未读", sciOnly:"只看科研", today:"今天", daySel:"条精选", noMatch:"没有匹配的条目",
     calPage:"日历", calSub:"按北京日期归档 · 点某天跳回精选时间线", winVs:"近 {n} 天 vs 再前 {n} 天", backLatest:"回到最新",
     heatVal:"热度", sources:"信源", signals:"信号",
@@ -71,7 +71,7 @@ const I18N = {
   en: { feed:"Selected", all:"All", hot:"Hot", daily:"Daily", trends:"Trends", more:"More",
     allPage:"All Items", hotPage:"Hot Ranking", topics:"Topics", data:"Data", agent:"Agent API",
     search:"Search", catAll:"All", sortScore:"By score", sortTime:"By time",
-    thresholdNote:"Selection bar: official sources ≥ {o} · media sources ≥ {m} (tune in collector/config.json)",
+    thresholdNote:"Selection bar: official sources ≥ {o} · media sources ≥ {m}",
     hotNow:"Trending Now", fullRank:"Full ranking →", unreadOnly:"Unread only", sciOnly:"Research only", today:"Today", daySel:"selected", noMatch:"No matching items",
     calPage:"Calendar", calSub:"Archived by Beijing date — tap a day to jump to the timeline", winVs:"Last {n}d vs previous {n}d", backLatest:"Back to latest",
     heatVal:"heat", sources:"sources", signals:"signals",
@@ -487,7 +487,7 @@ function renderCal(){
   // 月历格子：周一开头，七天一行；有精选的日期可点，其余置灰。
   const first=new Date(cur+"-01T00:00:00+08:00");
   const lead=(first.getDay()+6)%7;
-  const dim=new Date(Date.UTC(+cur.slice(0,4), +cur.slice(5,7), 1)).getUTCDate();
+  const dim=new Date(Date.UTC(+cur.slice(0,4), +cur.slice(5,7), 0)).getUTCDate();
   let cells="";
   for(let i=0;i<lead;i++) cells+='<span class="cal-c off"></span>';
   for(let dd=1;dd<=dim;dd++){
@@ -499,39 +499,6 @@ function renderCal(){
   const wk=(LANG==="en"?["Mo","Tu","We","Th","Fr","Sa","Su"]:["一","二","三","四","五","六","日"])
     .map(t=>'<span class="cal-w">'+t+'</span>').join("");
   const grid='<div class="cal-grid">'+wk+cells+'</div>';
-  const nav='<div class="cal-nav"><button class="upill" id="calPrev"'+(mi<=0?" disabled":"")+'>‹</button><span class="cal-m">'+cur+'</span><button class="upill" id="calNext"'+(mi<0||mi>=months.length-1?" disabled":"")+'>›</button></div>';
-  const list='<div class="cal-list">'+days.slice(0,14).map(d=>'<a class="cal-row" href="#/" data-calday="'+d+'"><span>'+fmtDay(d)+'</span><span class="w">'+wdCN(d)+'</span><span class="c">'+byDay[d]+' '+T.daySel+'</span></a>').join("")+'</div>';
-  root.innerHTML='<div class="card ph"><h1>'+T.calPage+'</h1><span class="sub">'+esc(T.calSub)+'</span></div><div class="card" style="padding:14px 16px">'+nav+grid+'</div><div class="card" style="padding:6px 16px 12px"><h3 style="font-size:13px;color:var(--ink3);margin:8px 0 4px">'+T.archive+'</h3>'+list+'</div>';
-  const pv=$("#calPrev"), nx=$("#calNext");
-  if(pv) pv.onclick=()=>{ state.calMonth=months[mi-1]; contentReset("cal"); };
-  if(nx) nx.onclick=()=>{ state.calMonth=months[mi+1]; contentReset("cal"); };
-}
-// ---- 日历页：精选时间线的日期导航（替代旧的内联折叠）----
-// 只列真有精选条目的日期（北京日），点某天跳回精选页并滚到该天分组。
-function calDays(){
-  const groups={}; for(const it of C.items){ if(!it.selected) continue; const d=effDate(it); (groups[d]=groups[d]||[]).push(it); }
-  return groups;
-}
-function renderCal(){
-  const root=$("#view-cal"); const groups=calDays();
-  const days=Object.keys(groups).sort().reverse();
-  const cur=state.calMonth||(days[0]||todayCN()).slice(0,7);
-  state.calMonth=cur;
-  const months=[...new Set(days.map(d=>d.slice(0,7)))].sort().reverse();
-  const mi=months.indexOf(cur);
-  const byDay={}; days.forEach(d=>{ byDay[d]=groups[d].length; });
-  // 月历格子：周一开头，七天一行；有精选的日期可点，其余置灰。
-  const first=new Date(cur+"-01T00:00:00+08:00");
-  const lead=(first.getDay()+6)%7;
-  const dim=new Date(Date.UTC(+cur.slice(0,4), +cur.slice(5,7), 1)).getUTCDate();
-  let cells="";
-  for(let i=0;i<lead;i++) cells+='<span class="cal-c off"></span>';
-  for(let dd=1;dd<=dim;dd++){
-    const key=cur+"-"+String(dd).padStart(2,"0");
-    const n=byDay[key]||0;
-    cells+='<a class="cal-c'+(n?"":" off")+(key===todayCN()?" today":"")+'"'+(n?' href="#/" data-calday="'+key+'"':'')+'><span class="cal-d">'+dd+'</span>'+(n?'<span class="cal-n">'+n+'</span>':"")+'</a>';
-  }
-  const grid='<div class="cal-grid"><span class="cal-w">一</span><span class="cal-w">二</span><span class="cal-w">三</span><span class="cal-w">四</span><span class="cal-w">五</span><span class="cal-w">六</span><span class="cal-w">日</span>'+cells+'</div>';
   const nav='<div class="cal-nav"><button class="upill" id="calPrev"'+(mi<=0?" disabled":"")+'>‹</button><span class="cal-m">'+cur+'</span><button class="upill" id="calNext"'+(mi<0||mi>=months.length-1?" disabled":"")+'>›</button></div>';
   const list='<div class="cal-list">'+days.slice(0,14).map(d=>'<a class="cal-row" href="#/" data-calday="'+d+'"><span>'+fmtDay(d)+'</span><span class="w">'+wdCN(d)+'</span><span class="c">'+byDay[d]+' '+T.daySel+'</span></a>').join("")+'</div>';
   root.innerHTML='<div class="card ph"><h1>'+T.calPage+'</h1><span class="sub">'+esc(T.calSub)+'</span></div><div class="card" style="padding:14px 16px">'+nav+grid+'</div><div class="card" style="padding:6px 16px 12px"><h3 style="font-size:13px;color:var(--ink3);margin:8px 0 4px">'+T.archive+'</h3>'+list+'</div>';
@@ -603,6 +570,25 @@ function movementFlag(t){
   if(t.trend==="down"&&p!==null) out.push('<span class="flag b-down">'+T.mvDown+' '+p+'%</span>');
   return out.join(" ");
 }
+function cleanTopTerms(arr, title){
+  const out=[], spans=[], tl=(title||"").toLowerCase();
+  const isCjk2=s=>s.length===2 && /^[\u4e00-\u9fff]{2}$/.test(s);
+  for(const raw of (arr||[])){
+    const tok=String(raw||"").replace(/^DT:/,"").trim();
+    if(!tok) continue;
+    const low=tok.toLowerCase();
+    if(out.some(x=>low===x.toLowerCase()||low.includes(x.toLowerCase())||x.toLowerCase().includes(low))) continue;
+    if(isCjk2(tok)){
+      const p=tl.indexOf(low);
+      if(p!==-1 && spans.some(([s,e])=>!(p+tok.length<=s||p>=e))) continue;
+      if(out.some(x=>isCjk2(x)&&(tok[0]===x[1]||tok[1]===x[0]))) continue;
+      if(p!==-1) spans.push([p,p+tok.length]);
+    }
+    out.push(tok);
+    if(out.length>=5) break;
+  }
+  return out;
+}
 function renderHot(){
   const root=$("#view-hot"); let ts=(C.topics||[]).slice();
   if(state.hotSort==="sources") ts.sort((a,b)=>b.source_count-a.source_count);
@@ -621,7 +607,7 @@ function renderHot(){
     // 有综述就不再显示单篇摘要。综述标题概括整个事件，替代单篇标题展示。
     const shownTitle=t.digestTitle||t.title;
     const dg=t.digest?'<div class="hdigest"><b>'+esc(T.digestLabel)+'</b>'+esc(t.digest)+'</div>':"";
-    const chips=((t.top_terms||[]).map(x=>'<span class="chip term">'+esc(x)+'</span>').join(""))+((t.sources||[]).map(x=>'<span class="chip">'+esc(x)+'</span>').join(""));
+    const chips=(cleanTopTerms(t.top_terms,shownTitle).map(x=>'<span class="chip term">'+esc(x)+'</span>').join(""))+((t.sources||[]).map(x=>'<span class="chip">'+esc(x)+'</span>').join(""));
     const flinks=(t.links||[]).map(l=>'<a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.title)+'<span class="fs">'+esc(l.source)+'</span></a>').join("");
     const fold=(t.folded_count>0&&flinks)?'<details class="fold"><summary><span>'+T.repMore.replace("{n}",t.folded_count)+'</span><span>›</span></summary><div class="fl">'+flinks+'</div></details>':"";
     const bar='<div class="hbar"><i style="width:'+Math.max(4,Math.round((t.heat||t.score)/maxHeat*100))+'%"></i></div>';

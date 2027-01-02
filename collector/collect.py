@@ -1193,6 +1193,69 @@ def pick_representative(its, source_tier):
     return min(its, key=_key)
 
 
+def _clean_top_terms(ranked, title="", limit=5):
+    """Deduplicate & filter overlapping CJK character bigrams from TF-IDF centroids.
+
+    Overlapping 2-grams like ['全国', '国工', '工业', '业和', '和信'] render as
+    garbled stutter chains when displayed side-by-side. Prefer curated DT:
+    domain terms and ASCII identifiers, drop substring duplicates, and skip any
+    CJK bigram that overlaps an already-selected term inside the title.
+    """
+    selected = []
+    used_spans = []
+    title_l = (title or "").lower()
+
+    def _is_pure_cjk_2gram(s):
+        return len(s) == 2 and all("\u4e00" <= ch <= "\u9fff" for ch in s)
+
+    def _overlaps_title(tok):
+        pos = title_l.find(tok.lower())
+        while pos != -1:
+            end = pos + len(tok)
+            if any(not (end <= s or pos >= e) for s, e in used_spans):
+                return True
+            pos = title_l.find(tok.lower(), pos + 1)
+        return False
+
+    def _mark_span(tok):
+        pos = title_l.find(tok.lower())
+        if pos != -1:
+            used_spans.append((pos, pos + len(tok)))
+
+    dt_terms = [k[3:] for k, _ in ranked if k.startswith("DT:") and k[3:]]
+    other_terms = [k for k, _ in ranked if not k.startswith("DT:") and k]
+    for tok in dt_terms + other_terms:
+        low = tok.lower()
+        if any(low == x.lower() or low in x.lower() or x.lower() in low for x in selected):
+            continue
+        if _is_pure_cjk_2gram(tok):
+            if title_l and _overlaps_title(tok):
+                continue
+            if any(tok[0] == x[-1] or tok[-1] == x[0] for x in selected if _is_pure_cjk_2gram(x)):
+                continue
+        selected.append(tok)
+        if title_l:
+            _mark_span(tok)
+        if len(selected) >= limit:
+            break
+    return selected
+
+
+def _is_stale_undated_item(it, ref_year=None):
+    """Detect archival articles (e.g. 'MWC 2017' or '2017年两会...') scraped without published_at."""
+    p = it.get("published_at")
+    if p and parse_date(p, it.get("source_base") or it.get("source"), it.get("url")):
+        return False
+    ref_year = ref_year or now_utc().year
+    text = f"{it.get('title') or ''} {str(it.get('summary') or '')[:160]}"
+    years = [int(y) for y in re.findall(r"(?<!\d)(20[0-2]\d)(?!\d)", text)]
+    if not years:
+        return False
+    if any(ref_year - 1 <= y <= ref_year + 1 for y in years):
+        return False
+    return any(2000 <= y <= ref_year - 2 for y in years)
+
+
 def finalize_topic(t, items, source_tier=None, cfg=None):
     cfg = cfg or CONFIG
     hc = cfg["heat"]
@@ -1241,7 +1304,7 @@ def finalize_topic(t, items, source_tier=None, cfg=None):
             for kk, w in v.items():
                 centroid[kk] = centroid.get(kk, 0) + w
         ranked = sorted(centroid.items(), key=lambda x: -x[1])
-        t["top_terms"] = [k2 for k2, _ in ranked if not k2.startswith("DT:")][:5] or [k2 for k2, _ in ranked][:5]
+        t["top_terms"] = _clean_top_terms(ranked, title=t.get("title", ""), limit=5)
     except Exception:
         t["top_terms"] = []
 
@@ -1948,7 +2011,12 @@ def build_dailies(items, existing=None):
 
     out = {}
     for d, its in sorted(by_date.items()):
-        ranked = sorted(its, key=lambda i: i["score"], reverse=True)
+        try:
+            ref_year = int(d[:4])
+        except ValueError:
+            ref_year = now_utc().year
+        fresh_its = [i for i in its if not _is_stale_undated_item(i, ref_year)]
+        ranked = sorted(fresh_its or its, key=lambda i: i["score"], reverse=True)
         covered = covered_topic_ids(d)
 
         def fresh(a):
