@@ -123,7 +123,7 @@ jobs:
             echo "ℹ️ 未配置 CLOUDFLARE_API_TOKEN Secret，跳过 pat-hot.pages.dev 发布（GitHub Pages 不受影响）"
             exit 0
           fi
-          npx --yes wrangler@4 pages deploy dist --project-name pat-hot-live --branch master --commit-dirty=true
+          npx --yes wrangler@4 pages deploy dist --project-name pat-hot --branch master --commit-dirty=true
       - name: 线上回读自检（部署后 gate）
         # deploy-pages 成功只代表"部署动作完成"，不代表线上内容正确——
         # 2026-10-12 的坏产物（内联 CSS 被转义 + 旧版单频道）就是部署"成功"上线的。
