@@ -3,6 +3,29 @@ const META = S.meta || {channels:[], default:"tech"};
 const $ = (sel, root=document) => root.querySelector(sel);
 const $$ = (sel, root=document) => [...root.querySelectorAll(sel)];
 const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ICONS = {
+  scope:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v5l-4.5 9A2 2 0 0 0 7.3 20h9.4a2 2 0 0 0 1.8-3L14 8V3"/></svg>',
+  cal:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
+  radar:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8a6 6 0 0 1 0 8.4M7.8 16.2a6 6 0 0 1 0-8.4M19.1 4.9a10 10 0 0 1 0 14.2M4.9 19.1a10 10 0 0 1 0-14.2"/></svg>',
+  bolt:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11l-1 8.5L18.5 10H12l1-8z"/></svg>',
+  bot:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="16" height="12" rx="2"/><path d="M9 11h.01M15 11h.01M9 15h6M12 2v4"/></svg>',
+  copy:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>',
+  check:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>',
+  mcp:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4"/><circle cx="12" cy="12" r="4"/></svg>',
+  md:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 15V9l3 3.5L13 9v6M17 15V9m0 6-2-2m2 2 2-2"/></svg>',
+  term:'<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="m8 10 3 2.5L8 15M13 15h3"/></svg>'
+};
+function ico(name){ return ICONS[name]||""; }
+function copyText(txt, btn){
+  const done=()=>{ if(!btn) return; btn.classList.add("ok"); btn.innerHTML=ico("check")+"<span>"+esc(T.copiedBtn)+"</span>";
+    setTimeout(()=>{ btn.classList.remove("ok"); btn.innerHTML=ico("copy")+"<span>"+esc(btn.dataset.label||T.copyBtn)+"</span>"; },1600); };
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(done).catch(()=>{ fallbackCopy(txt); done(); });
+  } else { fallbackCopy(txt); done(); }
+}
+function fallbackCopy(txt){
+  try{ const ta=document.createElement("textarea"); ta.value=txt; ta.style.cssText="position:fixed;opacity:0;left:-9999px"; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }catch(e){}
+}
 // ---- 主题 ----
 // 首屏前的内联脚本已把 data-theme 落到 <html> 上，这里只接管切换。
 function themeNow(){ return document.documentElement.getAttribute("data-theme")==="dark"?"dark":"light"; }
@@ -47,7 +70,7 @@ const I18N = {
     favPage:"收藏", favSub:"点过的星标都在这里（只存在本浏览器）", noFav:"还没有收藏：点卡片右上角的 ★ 收藏一条", favCount:"{n} 条收藏",
     bakNote:"已读 / 收藏 / 主题 / 语言 / 频道只存在这台浏览器，清缓存就会丢——导出备份换设备也能带走。",
     bakExport:"导出备份", bakImport:"导入备份", bakDone:"已导入 {n} 项设置，页面即将刷新", bakFail:"读写失败，请重试", badFile:"这不是 PAT-HOT 备份文件，未做任何改动",
-    extNote:"原文·需外网", readOrig:"阅读原文 ↗（需外网）", importSM:"📥 导入学术星轨", smBind:"🔗 关联 ScholarMatrix", loadMore:"加载更多", aiGen:"生成中文摘要", aiLoading:"生成中…", aiFail:"生成失败，点击重试",
+    extNote:"原文·需外网", readOrig:"阅读原文 ↗（需外网）", importSM:"📥 导入学术星轨", smBind:"关联 ScholarMatrix", loadMore:"加载更多", aiGen:"生成中文摘要", aiLoading:"生成中…", aiFail:"生成失败，点击重试",
     smDeep:"🔬 在 ScholarMatrix 深读", smTip:"带论文编号跳 ScholarMatrix 建真文献",
     importTip:"存为资讯条目（该事件没有可复核的论文编号）",
     accountPage:"账号", accountSub:"登录后可绑定 ScholarMatrix：按你的研究兴趣重排、一键深读。",
@@ -73,6 +96,11 @@ const I18N = {
     storyMissing:"未找到该事件（可能已移出当前榜单）",
     dModeDaily:"日报", dModeWeekly:"周报", dModeMonthly:"月报",
     wkLabel:"近 7 期周报聚合", moLabel:"{m} 月报聚合", issuesCount:"期数", totalArts:"收录条数", estRead:"约 {m} 分钟", catDist:"版面分类分布", topStories:"本期重点",
+    mcpTitle:"Remote MCP（零配置直连）", mcpSub:"适用于 Claude Desktop / Antigravity / Cursor 的只读 HTTP MCP 端点（POST /api/mcp），无需 API Key。",
+    mcpCopy:"复制 MCP 配置", mdTitle:"Markdown 直读（LLM / CLI 友好）", mdSub:"纯 Markdown 日报与热点榜，可直接喂给大模型或终端阅读。",
+    mdDefaultDaily:"默认（T 光电）最新日报 Markdown", mdDefaultHot:"默认（T 光电）热点榜 Markdown", mdChanDaily:"当前频道日报 Markdown", mdChanHot:"当前频道热点榜 Markdown",
+    copyBtn:"复制", copiedBtn:"已复制", copyUrl:"复制链接", copyCurl:"复制 curl",
+    topicTimeline14:"近 14 天报道时间轴", topicTopEvents:"高热事件 / 重点条目", topicKeySources:"主要信源", topicBrowseAll:"去全部页筛选 →", topicExpand:"展开时间线", topicCollapse:"收起", topicNoEvents:"近 14 天暂无归类事件",
     footer:"PAT-HOT · 物理·天文·光电热点统计（AIHOT 方法论）· 数据来自公开网络，仅供参考，不构成投资建议 · GitHub 开源" },
   en: { feed:"Selected", all:"All", hot:"Hot", daily:"Daily", trends:"Trends", more:"More",
     allPage:"All Items", hotPage:"Hot Ranking", topics:"Topics", data:"Data", agent:"Agent API",
@@ -100,7 +128,7 @@ const I18N = {
     favPage:"Saved", favSub:"Your stars live in this browser only", noFav:"Nothing saved yet — tap ★ on a card to save it", favCount:"{n} saved",
     bakNote:"Read / saved / theme / language / channel live in this browser only — export a backup before clearing data or switching devices.",
     bakExport:"Export backup", bakImport:"Import backup", bakDone:"Restored {n} settings; reloading", bakFail:"Read/write failed, please retry", badFile:"Not a PAT-HOT backup — nothing changed",
-    extNote:"orig.·needs internet", readOrig:"Read original ↗ (needs internet)", importSM:"📥 Import to ScholarMatrix", smBind:"🔗 Link ScholarMatrix", loadMore:"Load more", aiGen:"Generate Chinese summary", aiLoading:"Generating…", aiFail:"Failed, tap to retry",
+    extNote:"orig.·needs internet", readOrig:"Read original ↗ (needs internet)", importSM:"📥 Import to ScholarMatrix", smBind:"Link ScholarMatrix", loadMore:"Load more", aiGen:"Generate Chinese summary", aiLoading:"Generating…", aiFail:"Failed, tap to retry",
     smDeep:"🔬 Open in ScholarMatrix", smTip:"Carries the paper identifier so ScholarMatrix creates a real entry",
     importTip:"Saved as a news item (this event has no verifiable paper identifier)",
     accountPage:"Account", accountSub:"Sign in to link ScholarMatrix: rank by your research interests, one-click deep read.",
@@ -124,6 +152,11 @@ const I18N = {
     storyMissing:"Story not found (it may have aged out of the current ranking)",
     dModeDaily:"Daily", dModeWeekly:"Weekly", dModeMonthly:"Monthly",
     wkLabel:"Last 7 issues rollup", moLabel:"{m} Monthly rollup", issuesCount:"Issues", totalArts:"Items", estRead:"~{m} min read", catDist:"Category breakdown", topStories:"Top stories",
+    mcpTitle:"Remote MCP (Zero-Config)", mcpSub:"Read-only Streamable HTTP MCP endpoint (POST /api/mcp) for Claude Desktop, Antigravity, or Cursor. No API key required.",
+    mcpCopy:"Copy MCP JSON", mdTitle:"Direct Markdown Feeds (LLM / CLI)", mdSub:"Pre-rendered Markdown digests & hot rankings ready for LLM context windows.",
+    mdDefaultDaily:"Default (T Photonics) daily digest Markdown", mdDefaultHot:"Default (T Photonics) hot ranking Markdown", mdChanDaily:"Current channel daily Markdown", mdChanHot:"Current channel hot ranking Markdown",
+    copyBtn:"Copy", copiedBtn:"Copied", copyUrl:"Copy URL", copyCurl:"Copy curl",
+    topicTimeline14:"Recent 14-day timeline", topicTopEvents:"Top events", topicKeySources:"Key sources", topicBrowseAll:"Filter in All →", topicExpand:"Timeline", topicCollapse:"Collapse", topicNoEvents:"No categorized events in window",
     footer:"PAT-HOT · physics / astronomy / photonics hot-topic stats (AIHOT methodology) · public data, for reference only · open source on GitHub" }
 };
 let LANG = "zh";
@@ -145,8 +178,8 @@ function freshNote(){
     const lp=lb.toISOString().slice(0,10);
     const hm=String(lb.getUTCHours()).padStart(2,"0")+":"+String(lb.getUTCMinutes()).padStart(2,"0");
     latTxt=(lp===todayCN()?(LANG==="en"?"today ":"今天 "):fmtDay(lp)+" ")+hm; }
-  if(LANG==="en") return "📡 Data updated "+genTxt+" · Newest article "+latTxt;
-  return "📡 数据 "+genTxt+" 更新 · 最新文章 "+latTxt+" 发布";
+  if(LANG==="en") return "Data updated "+genTxt+" · Newest article "+latTxt;
+  return "数据 "+genTxt+" 更新 · 最新文章 "+latTxt+" 发布";
 }
 function hotPage(){ return chn()+(LANG==="en"?" Hot Ranking":"热点榜"); }
 function hotSub(){ return LANG==="en" ? "Event-level heat: each independent source counts once per 48h" : "事件级热度：48 小时内每独立来源只计一次"; }
@@ -383,7 +416,7 @@ function itemCard(it){
   const src=it.source||"", av=esc((src.trim().charAt(0)||chn()).charAt(0));
   const s=(it.llm_score!=null?it.llm_score:it.score);
   const reason=it.llm_reason?'<div class="ireason"><b>'+T.reason+T.colon+'</b>'+esc(it.llm_reason)+'</div>':"";
-  const ev=it.event?'<div class="iev">⚡ '+esc(it.event)+'</div>':"";
+  const ev=it.event?'<div class="iev">'+ico("bolt")+'<span>'+esc(it.event)+'</span></div>':"";
   const ents=(it.entities&&it.entities.length)?'<div class="ient">'+it.entities.map(e=>'<span class="itag">'+esc(e)+'</span>').join("")+((it.tags||[]).map(t=>'<span class="itag">'+esc(t)+'</span>').join(""))+'</div>':"";
   const sum=cardSummary(it);
   return '<article class="icard'+rd+'"><div class="irow"><span class="ava" style="background:'+avaColor(src)+'">'+av+'</span><span class="isrc">'+esc(src)+'</span><span class="itime">'+esc(pubLabel(it))+'</span><span class="isp">'+scoreEl(s,it.llm_score!=null)+'<button class="fav'+fv+'" data-fav="'+esc(it.url)+'" aria-label="fav">★</button></span></div>'
@@ -471,7 +504,7 @@ function renderFeed(){
   const groups={}; for(const it of items){ const d=effDate(it); (groups[d]=groups[d]||[]).push(it); }
   const days=Object.keys(groups).sort().reverse();
   const win=state.feedDay?days.filter(d=>d<=state.feedDay).slice(0,7):days.slice(0,7);
-  let tl='<div class="urow">'+(state.feedDay?'<button class="upill on" id="backLatest"><span class="dot"></span>'+T.backLatest+'</button>':"")+'<button class="upill'+(state.unreadOnly?" on":"")+'" id="unreadBtn"><span class="dot"></span>'+T.unreadOnly+'</button><button class="upill'+(sciOnly()?" on":"")+'" id="sciBtn"><span class="dot"></span>🔬 '+T.sciOnly+'</button><a class="upill" href="#/cal" id="calBtn">📅 '+T.calPage+'</a></div>';
+  let tl='<div class="urow">'+(state.feedDay?'<button class="upill on" id="backLatest"><span class="dot"></span>'+T.backLatest+'</button>':"")+'<button class="upill'+(state.unreadOnly?" on":"")+'" id="unreadBtn"><span class="dot"></span>'+T.unreadOnly+'</button><button class="upill'+(sciOnly()?" on":"")+'" id="sciBtn"><span class="dot"></span>'+ico("scope")+T.sciOnly+'</button><a class="upill" href="#/cal" id="calBtn">'+ico("cal")+T.calPage+'</a></div>';
   if(!win.length) tl+='<div class="empty">'+T.noMatch+'</div>';
   // 组不再折叠（折叠交互已移到独立日历页 #/cal）：组头只作日期分隔与计数。
   // 计数 = 该天真实精选条数，不再用渲染条数（旧实现 slice(0,20) 后写 its.length，
@@ -479,7 +512,7 @@ function renderFeed(){
   // 组内排序用 rankKey（W2 画像重排）：绑定快照生效后按兴趣重排，未登录恒等原分数序。
   for(const d of win){ const its=groups[d].slice().sort((a,b)=>rankKey(b)-rankKey(a));
     tl+='<div class="day" id="day-'+d+'"><div class="day-h"><h2>'+(isToday(d)?T.today+" ":"")+fmtDay(d)+'</h2><span class="w">'+wdCN(d)+'</span><span class="c">'+its.length+' '+T.daySel+'</span></div><div class="day-b">'+its.map(itemCard).join("")+'</div></div>'; }
-  root.innerHTML=rankPillHtml()+'<div class="card ph"><h1>'+T.feed+'</h1><span class="sub">'+esc(feedSub())+'</span><div class="note">'+esc(freshNote())+'</div><div class="note">'+esc(threshNote())+'</div></div>'+hot+tl;
+  root.innerHTML=rankPillHtml()+'<div class="card ph"><h1>'+T.feed+'</h1><span class="sub">'+esc(feedSub())+'</span><div class="note note-ico">'+ico("radar")+'<span>'+esc(freshNote())+'</span></div><div class="note">'+esc(threshNote())+'</div></div>'+hot+tl;
   const ub=$("#unreadBtn"); if(ub) ub.onclick=()=>{ state.unreadOnly=!state.unreadOnly; contentReset("feed"); };
   const sb=$("#sciBtn"); if(sb) sb.onclick=sciToggle;
   const bl=$("#backLatest"); if(bl) bl.onclick=()=>{ state.feedDay=""; contentReset("feed"); };
@@ -590,7 +623,7 @@ function renderAll(){
     +'<div class="frow"><span class="flbl">'+esc(T.unreadOnly)+'</span><button type="button" class="fchip'+(state.allUnread?" on":"")+'" id="fUnread">'+esc(T.unreadOnly)+'</button><button type="button" class="fchip" id="fReset" style="margin-left:auto">'+esc(T.resetFilter)+'</button></div>'
     +'</div>';
   root.innerHTML='<div class="card ph"><h1>'+esc(title)+'</h1><span class="sub">'+esc(sub)+'</span>'
-    +'<div class="fbar"><button class="upill'+(sciOnly()?" on":"")+'" id="sciBtnAll"><span class="dot"></span>'+T.sciOnly+'</button>'
+    +'<div class="fbar"><button class="upill'+(sciOnly()?" on":"")+'" id="sciBtnAll"><span class="dot"></span>'+ico("scope")+T.sciOnly+'</button>'
     +'<button class="upill'+(state.filterOpen||activeCount?" on":"")+'" id="filterToggle" type="button">'+esc(T.filterBtn)+(activeCount?' ('+activeCount+')':'')+'</button>'
     +'<span class="hsort" style="margin-left:auto"><select id="all-cat" aria-label="cat"><option value="全部">'+T.catAll+'</option></select><select id="all-sort" aria-label="sort"><option value="score">'+T.sortScore+'</option><option value="time">'+T.sortTime+'</option></select></span></div>'
     +fpanel+'<div class="note">'+esc(threshNote())+'</div></div><div id="all-list">'+(its.length?its.slice(0,shown).map(itemCard).join(""):'<div class="empty">'+T.noMatch+'</div>')+'</div>'+(hasMore?'<div id="all-more" class="card" style="text-align:center;padding:14px;cursor:pointer;color:var(--acd);font-weight:600">'+moreLabel(shown,its.length)+'</div>':"");
@@ -791,8 +824,70 @@ function renderDaily(){
 }
 function renderTopics(){
   const root=$("#view-topics"); const rows=(C.daily&&C.daily.byCategory)||[];
-  root.innerHTML='<div class="card ph"><h1>'+T.topics+'</h1><span class="sub">'+esc(chn()+T.topicsSub)+'</span></div><div class="tgrid">'+rows.map(r=>'<div class="tcard" data-cat="'+esc(r.category)+'"><div class="n">'+esc(catName(r.category))+'<span class="bdg b-cat">'+r.total+'</span></div><div class="nums"><span>24h <b>'+r.last24h+'</b></span><span>7d <b>'+r.last7d+'</b></span></div></div>').join("")+'</div>';
-  $$(".tcard", root).forEach(el=>el.onclick=()=>{ state.cat=el.dataset.cat; state.allShown=ALL_PAGE; contentReset("all"); location.hash="#/all"; });
+  const openMap=state.openTopics||(state.openTopics={});
+  const byDayArr=(C.daily&&C.daily.byDay)||[];
+  const endDay=byDayArr.length?byDayArr[byDayArr.length-1].date:todayCN();
+  const days14=[]; for(let k=13;k>=0;k--) days14.push(shiftDay(endDay,-k));
+  const topicByUrl={};
+  (C.topics||[]).forEach(t=>{
+    const ru=(t.representative||{}).url; if(ru) topicByUrl[ru]=t;
+    (t.links||[]).forEach(l=>{ if(l.url&&!topicByUrl[l.url]) topicByUrl[l.url]=t; });
+  });
+  const byCat={};
+  for(const it of (C.items||[])){ (byCat[it.category]=byCat[it.category]||[]).push(it); }
+
+  const cards=rows.map(r=>{
+    const cat=r.category, isOpen=!!openMap[cat], items=byCat[cat]||[];
+    const dayCounts=days14.map(d=>0); const dayIdx={}; days14.forEach((d,i)=>dayIdx[d]=i);
+    const srcCounts={};
+    for(const it of items){
+      const d=effDate(it); if(d in dayIdx) dayCounts[dayIdx[d]]++;
+      if(it.source) srcCounts[it.source]=(srcCounts[it.source]||0)+1;
+    }
+    const maxD=Math.max(1,...dayCounts);
+    const spark='<svg viewBox="0 0 180 22" aria-hidden="true">'
+      +dayCounts.map((c,i)=>{ const h=c>0?Math.max(3,Math.round(c/maxD*18)):2;
+        return '<rect x="'+(i*13)+'" y="'+(20-h)+'" width="9" height="'+h+'" rx="2" fill="var(--ac)" opacity="'+(c>0?"0.85":"0.22")+'"/>'; }).join("")
+      +'</svg>';
+    let detail="";
+    if(isOpen){
+      const tlSvg='<svg viewBox="0 0 560 90" role="img" aria-label="'+esc(T.topicTimeline14)+'">'
+        +'<line x1="12" y1="68" x2="548" y2="68" stroke="var(--line2)" stroke-width="1"/>'
+        +dayCounts.map((c,i)=>{ const x=16+i*38; const h=c>0?Math.max(6,Math.round(c/maxD*46)):2; const y=68-h;
+          return '<rect x="'+x+'" y="'+y+'" width="26" height="'+h+'" rx="3" fill="var(--ac)" opacity="'+(c>0?"0.88":"0.22")+'"><title>'+days14[i]+': '+c+'</title></rect>'
+            +(c>0?'<text x="'+(x+13)+'" y="'+(y-4)+'" text-anchor="middle" font-size="9.5" fill="var(--ink2)" font-family="monospace">'+c+'</text>':"")
+            +(i===0||i===6||i===13?'<text x="'+(x+13)+'" y="83" text-anchor="middle" font-size="9" fill="var(--ink4)" font-family="monospace">'+days14[i].slice(5)+'</text>':""); }).join("")
+        +'</svg>';
+      const topEvs=items.slice().sort((a,b)=>(Number(b.llm_score||b.score)||0)-(Number(a.llm_score||a.score)||0)).slice(0,4);
+      const evHtml=topEvs.length?topEvs.map(it=>{
+        const tp=topicByUrl[it.url];
+        const href=tp?('#/story/'+encodeURIComponent(tp.id)):esc(it.url||"#");
+        const extAttr=tp?'':' target="_blank" rel="noopener" data-read="'+esc(it.url)+'"';
+        const dStr=effDate(it);
+        return '<div class="tcard-ev"><a href="'+href+'"'+extAttr+'>'+esc(it.title)+'</a>'
+          +'<div class="em"><span>'+esc(it.source||"")+'</span><span class="mono">'+esc(dStr)+'</span><span class="mono">'+Math.round(it.llm_score||it.score||0)+'</span></div></div>';
+      }).join(""):'<div class="anote">'+esc(T.topicNoEvents)+'</div>';
+      const topSrcs=Object.entries(srcCounts).sort((a,b)=>b[1]-a[1]).slice(0,6);
+      const srcChips=topSrcs.map(([s,n])=>'<span class="chip term">'+esc(s)+' · '+n+'</span>').join("");
+      detail='<div class="tcard-detail">'
+        +'<div class="xsec" style="font-size:11.5px;font-weight:700;color:var(--ink3);margin-bottom:6px">'+esc(T.topicTimeline14)+' ('+days14[0].slice(5)+' ~ '+days14[13].slice(5)+')</div>'
+        +'<div class="tcard-tl">'+tlSvg+'</div>'
+        +'<div class="xsec" style="font-size:11.5px;font-weight:700;color:var(--ink3);margin:8px 0 4px">'+esc(T.topicTopEvents)+'</div>'+evHtml
+        +(srcChips?'<div class="xsec" style="font-size:11.5px;font-weight:700;color:var(--ink3);margin:10px 0 4px">'+esc(T.topicKeySources)+'</div><div class="chips">'+srcChips+'</div>':"")
+        +'<div class="tcard-acts"><button type="button" class="tjump" data-cat="'+esc(cat)+'">'+esc(T.topicBrowseAll)+'</button></div>'
+        +'</div>';
+    }
+    return '<div class="tcard'+(isOpen?' open':'')+'" data-tcard="'+esc(cat)+'">'
+      +'<div class="tcard-hd" data-toggle-cat="'+esc(cat)+'"><span class="n" style="flex:1">'+esc(catName(cat))+'<span class="bdg b-cat">'+r.total+'</span></span><span class="tchev">'+(isOpen?esc(T.topicCollapse)+' ▴':esc(T.topicExpand)+' ▾')+'</span></div>'
+      +'<div class="tcard-sub"><div class="nums" style="margin-top:0"><span>24h <b>'+r.last24h+'</b></span><span>7d <b>'+r.last7d+'</b></span></div>'
+      +'<button type="button" class="tjump" data-cat="'+esc(cat)+'">'+esc(T.topicBrowseAll)+'</button></div>'
+      +(isOpen?"":'<div class="tcard-spark">'+spark+'</div>')
+      +detail+'</div>';
+  }).join("");
+
+  root.innerHTML='<div class="card ph"><h1>'+T.topics+'</h1><span class="sub">'+esc(chn()+T.topicsSub)+'</span></div><div class="tgrid">'+cards+'</div>';
+  $$("[data-toggle-cat]", root).forEach(hd=>hd.onclick=()=>{ const c=hd.dataset.toggleCat; openMap[c]=!openMap[c]; renderTopics(); });
+  $$("[data-cat]", root).forEach(el=>el.onclick=(e)=>{ e.stopPropagation(); state.cat=el.dataset.cat; state.allShown=ALL_PAGE; contentReset("all"); location.hash="#/all"; });
 }
 function renderTrends(){
   const root=$("#view-trends"); const tr=C.trends||{};
@@ -906,17 +1001,53 @@ function renderFav(){
 function renderAgent(){
   const root=$("#view-agent");
   const base=location.href.split("?")[0].split("#")[0].replace(/index\.html$/,"");
+  const mcpUrl="https://pat-hot.pages.dev/api/mcp";
+  const mcpCfg=JSON.stringify({mcpServers:{"pat-hot":{type:"http",url:mcpUrl}}},null,2);
+  const mcpTools=["pat_latest","pat_hot_topics","pat_daily_digest","pat_search"].map(t=>'<span class="chip term mono">'+esc(t)+'</span>').join("");
+  const mcpCard='<div class="ag-card"><div class="ag-hd"><h3>'+ico("mcp")+'<span>'+esc(T.mcpTitle)+'</span></h3>'
+    +'<button type="button" class="copybtn" data-copy-idx="0" data-label="'+esc(T.mcpCopy)+'">'+ico("copy")+'<span>'+esc(T.mcpCopy)+'</span></button></div>'
+    +'<p class="anote" style="margin-top:0">'+esc(T.mcpSub)+'</p>'
+    +'<div class="chips" style="margin:8px 0">'+mcpTools+'</div>'
+    +'<pre class="mono">'+esc(mcpCfg)+'</pre></div>';
+
+  const mdLinks=[
+    {path:"daily.md",desc:T.mdDefaultDaily},
+    {path:"hot.md",desc:T.mdDefaultHot},
+    {path:"api/v1/"+CHID+"/daily.md",desc:T.mdChanDaily+" ("+chn()+")"},
+    {path:"api/v1/"+CHID+"/hot.md",desc:T.mdChanHot+" ("+chn()+")"}
+  ];
+  const mdCard='<div class="ag-card"><div class="ag-hd"><h3>'+ico("md")+'<span>'+esc(T.mdTitle)+'</span></h3>'
+    +'<button type="button" class="copybtn" data-copy-idx="1" data-label="'+esc(T.copyUrl)+'">'+ico("copy")+'<span>'+esc(T.copyUrl)+'</span></button></div>'
+    +'<p class="anote" style="margin-top:0">'+esc(T.mdSub)+'</p>'
+    +'<div class="md-list">'+mdLinks.map((m,i)=>{ const u=base+m.path;
+      return '<div class="md-row"><div class="md-meta"><div class="md-path mono">'+esc(m.path)+'</div><div class="md-desc">'+esc(m.desc)+'</div></div>'
+        +'<div class="md-acts"><button type="button" class="copybtn" style="margin-left:0" data-copy-idx="'+(3+i)+'" data-label="'+esc(T.copyBtn)+'">'+ico("copy")+'<span>'+esc(T.copyBtn)+'</span></button>'
+        +'<a class="md-open" href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(T.open)+' ↗</a></div></div>'; }).join("")
+    +'</div></div>';
+
   const eps=[["items",T.dlItems],["hot-topics",T.dlHot],["dailies",T.dlDaily],["daily","daily.json"],["stories","stories.json"],["trends","trends.json"],["papers-index",T.dlPapers]];
   const rows=eps.map(([k,d])=>'<tr><td class="mono">api/v1/'+CHID+'/'+k+'.json</td><td>'+d+'</td><td><a href="'+base+'api/v1/'+CHID+'/'+k+'.json" target="_blank" rel="noopener">'+T.open+' ↗</a></td></tr>').join("");
-  const curl=eps.map(([k])=>'curl '+base+'api/v1/'+CHID+'/'+k+'.json').join("\n");
+  const curl=eps.map(([k])=>'curl '+base+'api/v1/'+CHID+'/'+k+'.json').join("\n")
+    +'\ncurl -fsSL '+base+'daily.md\ncurl -fsSL '+base+'api/v1/'+CHID+'/hot.md\n'
+    +'curl -s '+mcpUrl+' -H "Content-Type: application/json" -d \'{"jsonrpc":"2.0","id":1,"method":"tools/list"}\'';
+  const copyPayloads=[mcpCfg, mdLinks.map(m=>base+m.path).join("\n"), curl].concat(mdLinks.map(m=>base+m.path));
+
   const catFeeds=Object.entries(CAT_CLS).map(([cat,slug])=>["feed/"+CHID+"/category/"+slug+".xml",cat]);
   const feedRows=['<tr><td class="mono">feed.xml</td><td>'+(LANG==="en"?"RSS (main feed, T photonics)":"RSS（T 光电主 feed）")+'</td><td><a href="'+base+'feed.xml" target="_blank" rel="noopener">'+T.open+' ↗</a></td></tr>']
     .concat(catFeeds.map(([f,cat])=>'<tr><td class="mono">'+f+'</td><td>'+esc(catName(cat))+'</td><td><a href="'+base+f+'" target="_blank" rel="noopener">'+T.open+' ↗</a></td></tr>')).join("");
   const moreRows='<tr><td class="mono">api/v1/openapi.json</td><td>OpenAPI 3.1</td><td><a href="'+base+'api/v1/openapi.json" target="_blank" rel="noopener">'+T.open+' ↗</a></td></tr><tr><td class="mono">llms.txt</td><td>'+T.llmsEntry+'</td><td><a href="'+base+'llms.txt" target="_blank" rel="noopener">'+T.open+' ↗</a></td></tr>';
+
   root.innerHTML='<div class="card ph"><h1>'+T.agentPage+'</h1><span class="sub">'+T.agentSub+'</span></div>'
-    +'<div class="card" style="padding:16px 18px"><h3 style="font-size:15px;margin-bottom:4px">🤖 '+T.apiTitle+'</h3><p class="anote">'+T.apiDesc+'</p><p class="anote">'+T.base+T.colon+'<span class="mono">'+esc(base)+'</span></p><div class="tw wide"><table style="margin-top:10px"><thead><tr><th>'+T.endpoint+'</th><th>'+T.desc+'</th><th></th></tr></thead><tbody>'+rows+moreRows+'</tbody></table></div></div>'
+    +'<div class="ag-grid">'+mcpCard+mdCard+'</div>'
+    +'<div class="card" style="padding:16px 18px"><h3 style="font-size:15px;margin-bottom:4px;display:flex;align-items:center;gap:6px">'+ico("bot")+'<span>'+T.apiTitle+'</span></h3><p class="anote">'+T.apiDesc+'</p><p class="anote">'+T.base+T.colon+'<span class="mono">'+esc(base)+'</span></p><div class="tw wide"><table style="margin-top:10px"><thead><tr><th>'+T.endpoint+'</th><th>'+T.desc+'</th><th></th></tr></thead><tbody>'+rows+moreRows+'</tbody></table></div></div>'
     +'<div class="card" style="padding:16px 18px;margin-top:14px"><h3 style="font-size:15px;margin-bottom:4px">RSS</h3><div class="tw wide"><table style="margin-top:8px"><tbody>'+feedRows+'</tbody></table></div></div>'
-    +'<div class="card" style="padding:16px 18px;margin-top:14px"><h3 style="font-size:15px;margin-bottom:4px">'+T.curl+'</h3><pre>'+esc(curl)+'</pre><p class="anote">'+T.llmsNote+'</p></div>';
+    +'<div class="ag-card" style="margin-top:14px"><div class="ag-hd"><h3>'+ico("term")+'<span>'+T.curl+'</span></h3>'
+    +'<button type="button" class="copybtn" data-copy-idx="2" data-label="'+esc(T.copyCurl)+'">'+ico("copy")+'<span>'+esc(T.copyCurl)+'</span></button></div>'
+    +'<pre>'+esc(curl)+'</pre><p class="anote">'+T.llmsNote+'</p></div>';
+
+  $$("[data-copy-idx]", root).forEach(btn=>{
+    btn.onclick=()=>{ const idx=Number(btn.dataset.copyIdx); const txt=copyPayloads[idx]; if(txt!=null) copyText(txt, btn); };
+  });
 }
 function renderMore(){
   const root=$("#view-more");

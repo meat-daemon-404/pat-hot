@@ -103,9 +103,15 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      - name: 等待 Pages 产物索引生效
+        # run 53237213511 实测：upload-pages-artifact 完成后 0.3s 立即触发 deploy-pages
+        # 撞上 GitHub 最终一致性延迟（Found 0 artifact(s)），中断后续 Cloudflare Pages 部署。
+        run: sleep 15
       - id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
       - name: 发布 Cloudflare Pages（pat-hot.pages.dev，可选）
+        if: ${{ !cancelled() }}
         # pages.dev 未接 Git 自动发布（见 README「部署到 Cloudflare Pages」节），过去只认
         # 手动 wrangler deploy，于是定时刷新只更新 GitHub Pages，pages.dev 一路落后——
         # 而 SM 侧 PatHotRail 读的正是 pages.dev 的 papers-index，链路时效被这条缺口拖住。
@@ -125,6 +131,7 @@ jobs:
           fi
           npx --yes wrangler@4 pages deploy dist --project-name pat-hot --branch master --commit-dirty=true
       - name: 线上回读自检（部署后 gate）
+        if: ${{ !cancelled() }}
         # deploy-pages 成功只代表"部署动作完成"，不代表线上内容正确——
         # 2026-10-12 的坏产物（内联 CSS 被转义 + 旧版单频道）就是部署"成功"上线的。
         # 这里把发布前 --check 的同源断言用到线上读回的页面上：样式完整、三频道齐全、
