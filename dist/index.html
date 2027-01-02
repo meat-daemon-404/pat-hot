@@ -15,23 +15,24 @@
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23176b75'/%3E%3Ctext x='32' y='45' font-family='system-ui,sans-serif' font-size='38' font-weight='800' fill='%23fff' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
 <style>:root{
---bg:#faf9f6;--sunk:#f3f3ef;--card:#fff;--line:#e9ede9;--line2:#dfe4e1;
---ink:#202a30;--ink2:#303c42;--ink3:#59656b;--ink4:#8a949a;
---ac:#176b75;--acd:#145f68;--acsoft:rgba(23,107,117,.08);
---hot:#b3402a;--hotsoft:rgba(179,64,42,.07);
---r1:#b3402a;--r2:#a3642f;--r3:#96702e;--rr:#6b7684;
---amber:#b8873a;--ok:#2f7d5c;--sh:0 1px 2px rgba(32,42,48,.05);--r:16px;
---topbg:rgba(250,249,246,.93);--tabbg:rgba(255,255,255,.95);--fav:#87939b;
+--bg:#faf9f5;--sunk:#f5f0e8;--card:#ffffff;--line:#e6dfd8;--line2:#dad1c7;
+--ink:#141413;--ink2:#3d3d3a;--ink3:#6c6a64;--ink4:#8e8b82;
+--ac:#176b75;--acd:#11545c;--acsoft:rgba(23,107,117,.08);
+--hot:#cc785c;--hotsoft:rgba(204,120,92,.12);
+--r1:#cc785c;--r2:#a9583e;--r3:#9e7834;--rr:#6c6a64;
+--amber:#d4a017;--ok:#4d9a61;--sh:0 1px 2px rgba(20,20,19,.04),0 4px 14px rgba(20,20,19,.025);--r:14px;
+--serif:Georgia,"Songti SC","STSong","Noto Serif SC","Source Han Serif SC",serif;
+--topbg:rgba(250,249,245,.92);--tabbg:rgba(250,249,245,.95);--fav:#8e8b82;
 color-scheme:light;
 }
 html[data-theme="dark"]{
---bg:#141a1e;--sunk:#1c242a;--card:#20282e;--line:#2b353c;--line2:#3a464e;
---ink:#e7eceb;--ink2:#ccd6d4;--ink3:#a0adb0;--ink4:#78858b;
---ac:#5fbcc4;--acd:#8ed6dc;--acsoft:rgba(95,188,196,.14);
---hot:#e0785c;--hotsoft:rgba(224,120,92,.15);
---r1:#e0785c;--r2:#d9a15f;--r3:#cbb35f;--rr:#8a97a0;
---amber:#d9a94f;--ok:#5cb88a;--sh:0 1px 2px rgba(0,0,0,.4);
---topbg:rgba(20,26,30,.93);--tabbg:rgba(32,40,46,.95);--fav:#78858b;
+--bg:#181715;--sunk:#1f1e1b;--card:#252320;--line:#322f2b;--line2:#423e38;
+--ink:#faf9f5;--ink2:#dfd9ce;--ink3:#a09d96;--ink4:#7d7a73;
+--ac:#5db8a6;--acd:#88d2c4;--acsoft:rgba(93,184,166,.14);
+--hot:#e08a6d;--hotsoft:rgba(224,138,109,.15);
+--r1:#e08a6d;--r2:#e8a55a;--r3:#d6bc6f;--rr:#908c84;
+--amber:#e8a55a;--ok:#5db872;--sh:0 1px 3px rgba(0,0,0,.38),0 6px 18px rgba(0,0,0,.22);
+--topbg:rgba(24,23,21,.92);--tabbg:rgba(31,30,27,.95);--fav:#8a867e;
 color-scheme:dark;
 }
 *{margin:0;padding:0;box-sizing:border-box}
@@ -366,6 +367,45 @@ footer a{color:var(--ac);font-weight:600}
   .tw.wide td.mono{font-size:12.5px}
   .tw.wide td:last-child{padding-top:5px}
 }
+/* ---- P1: Editorial typography (claude/DESIGN.md) + Filter Panel + Story View + Weekly/Monthly ---- */
+.ph h1,.dtitle,.hero .t,.story-title{font-family:var(--serif);letter-spacing:-0.015em}
+.fbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.fpanel{margin-top:10px;padding:12px 14px;background:var(--sunk);border:1px solid var(--line);border-radius:12px}
+.fpanel.hide{display:none}
+.frow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.frow:last-child{margin-bottom:0}
+.flbl{font-size:11.5px;font-weight:700;color:var(--ink3);min-width:60px}
+.fchip{border:1px solid var(--line2);background:var(--card);color:var(--ink2);border-radius:999px;padding:4px 11px;font-size:12px;cursor:pointer;transition:background .15s,border-color .15s}
+.fchip:hover{border-color:var(--ac);color:var(--acd)}
+.fchip.on{background:var(--ac);border-color:var(--ac);color:var(--bg);font-weight:600}
+.fnum{width:68px;border:1px solid var(--line2);background:var(--card);color:var(--ink);border-radius:8px;padding:4px 8px;font-size:12px;font-family:ui-monospace,Menlo,Consolas,monospace}
+.story-back{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--acd);font-weight:600;margin-bottom:8px;cursor:pointer}
+.story-hd{padding:18px 20px;margin-bottom:14px}
+.story-title{font-size:21px;font-weight:700;line-height:1.35;margin:6px 0 8px}
+.story-meta{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12.5px;color:var(--ink3);align-items:center}
+.story-chart{margin-top:12px;padding:12px;background:var(--sunk);border:1px solid var(--line);border-radius:10px}
+.story-chart svg{width:100%;height:auto;display:block}
+.story-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
+.story-tl{padding:6px 18px 14px}
+.story-row{padding:12px 0;border-top:1px solid var(--line)}
+.story-row:first-child{border-top:0}
+.story-row .st{font-size:14.5px;font-weight:650;line-height:1.45}
+.story-row .st a:hover{color:var(--acd);text-decoration:underline}
+.story-row .sm{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--ink4);margin-top:4px;align-items:center}
+.dmode{display:inline-flex;background:var(--sunk);border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;margin-top:10px}
+.dmode button{border:0;background:transparent;color:var(--ink3);font-size:12.5px;font-weight:600;padding:5px 14px;border-radius:999px;cursor:pointer}
+.dmode button.on{background:var(--card);color:var(--ink);box-shadow:var(--sh)}
+.dagg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+.dagg-kpi{background:var(--sunk);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.dagg-kpi b{display:block;font-size:22px;font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--ink)}
+.dagg-kpi span{font-size:12px;color:var(--ink3)}
+.dagg-bar{display:flex;align-items:center;gap:10px;padding:5px 0;font-size:12.5px}
+.dagg-bar .lbl{width:96px;color:var(--ink2);flex:none}
+.dagg-bar .trk{flex:1;height:10px;background:var(--sunk);border-radius:999px;overflow:hidden;border:1px solid var(--line)}
+.dagg-bar .trk i{display:block;height:100%;background:linear-gradient(90deg,var(--ac),var(--hot));border-radius:999px}
+.dagg-bar .num{width:40px;text-align:right;font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--ink3)}
+.hdetail-link{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;color:var(--acd);margin-left:auto}
+@media(max-width:759px){.dagg-grid{grid-template-columns:1fr 1fr}}
 @media(min-width:760px){.dnav{display:flex}.tabbar{display:none}.wrap{padding-bottom:40px}}
 @media(min-width:1120px){
   .dnav{
@@ -419,6 +459,7 @@ footer a{color:var(--ac);font-weight:600}
   <section id="view-feed" class="view"></section>
   <section id="view-all" class="view"></section>
   <section id="view-hot" class="view"></section>
+  <section id="view-story" class="view"></section>
   <section id="view-daily" class="view"></section>
   <section id="view-cal" class="view"></section>
   <section id="view-topics" class="view"></section>
@@ -507,6 +548,12 @@ const I18N = {
     channelAria:"频道", themeTitle:"主题 / Theme", langTitle:"语言 / Language", llmsEntry:"LLM 友好入口",
     aiScore:"AI 双打分均值",
     colon:"：",
+    filterBtn:"筛选", minScore:"最低评分", anyScore:"不限", resetFilter:"重置", catMulti:"分类多选",
+    storyBack:"← 返回热点榜", storyDetail:"事件详情 →", copyLink:"复制链接", copied:"已复制", officialOnly:"仅官方一手",
+    sortLatest:"最新在前", sortEarliest:"最早在前", storyTimeline:"多源报道时间线", storyChartTitle:"信源覆盖与按日密度",
+    storyMissing:"未找到该事件（可能已移出当前榜单）",
+    dModeDaily:"日报", dModeWeekly:"周报", dModeMonthly:"月报",
+    wkLabel:"近 7 期周报聚合", moLabel:"{m} 月报聚合", issuesCount:"期数", totalArts:"收录条数", estRead:"约 {m} 分钟", catDist:"版面分类分布", topStories:"本期重点",
     footer:"PAT-HOT · 物理·天文·光电热点统计（AIHOT 方法论）· 数据来自公开网络，仅供参考，不构成投资建议 · GitHub 开源" },
   en: { feed:"Selected", all:"All", hot:"Hot", daily:"Daily", trends:"Trends", more:"More",
     allPage:"All Items", hotPage:"Hot Ranking", topics:"Topics", data:"Data", agent:"Agent API",
@@ -552,6 +599,12 @@ const I18N = {
     channelAria:"Channel", themeTitle:"Theme / 主题", langTitle:"Language / 语言", llmsEntry:"LLM-friendly entry point",
     aiScore:"AI double-score mean",
     colon:": ",
+    filterBtn:"Filters", minScore:"Min score", anyScore:"Any", resetFilter:"Reset", catMulti:"Categories",
+    storyBack:"← Back to Hot", storyDetail:"Story view →", copyLink:"Copy link", copied:"Copied", officialOnly:"Official only",
+    sortLatest:"Newest first", sortEarliest:"Oldest first", storyTimeline:"Source timeline", storyChartTitle:"Coverage & daily report density",
+    storyMissing:"Story not found (it may have aged out of the current ranking)",
+    dModeDaily:"Daily", dModeWeekly:"Weekly", dModeMonthly:"Monthly",
+    wkLabel:"Last 7 issues rollup", moLabel:"{m} Monthly rollup", issuesCount:"Issues", totalArts:"Items", estRead:"~{m} min read", catDist:"Category breakdown", topStories:"Top stories",
     footer:"PAT-HOT · physics / astronomy / photonics hot-topic stats (AIHOT methodology) · public data, for reference only · open source on GitHub" }
 };
 let LANG = "zh";
@@ -581,7 +634,11 @@ function hotSub(){ return LANG==="en" ? "Event-level heat: each independent sour
 function dailyPage(){ return chn()+(LANG==="en"?" Daily":"日报"); }
 function dailySub(){ return LANG==="en" ? "Auto-generated per collection day (with archive)" : "按采集日自动生成（含历史归档）"; }
 function searchPh(){ return T.search+chn()+(LANG==="en"?" news…":"资讯 / 关键词…"); }
-const state = { q:"", cat:"全部", sort:"score", dailyDate:"", hotSort:"heat", unreadOnly:false, calMonth:"", feedDay:"", calJumpDay:"" };
+const ALL_FILTER_KEY = "pat-all-filter";
+function loadAllFilter(){ try{ const o=JSON.parse(localStorage.getItem(ALL_FILTER_KEY)||"{}"); return {cats:Array.isArray(o.cats)?o.cats:[],minScore:Number(o.minScore)||0,unread:!!o.unread}; }catch(e){ return {cats:[],minScore:0,unread:false}; } }
+function saveAllFilter(){ try{ localStorage.setItem(ALL_FILTER_KEY, JSON.stringify({cats:state.cats,minScore:state.minScore,unread:state.allUnread})); }catch(e){} }
+const _af = loadAllFilter();
+const state = { q:"", cat:"全部", cats:_af.cats, minScore:_af.minScore, allUnread:_af.unread, filterOpen:false, sort:"score", dailyDate:"", dailyMode:"daily", hotSort:"heat", unreadOnly:false, calMonth:"", feedDay:"", calJumpDay:"", storyId:"", storySort:"desc", storyOfficial:false };
 // 非科研分类：采集端 category_weights 降权的对象；前端「只看科研」开关过滤的对象。两处保持一致。
 const NON_SCI_CATS = ["其他","产业与资本"];
 const SCI_KEY = "pat-sci-only";
@@ -850,6 +907,17 @@ function sciToggle(){ setSciOnly(!sciOnly()); state.allShown=ALL_PAGE; contentRe
 function setNav(v){ $$("#tabbar a").forEach(a=>a.classList.toggle("on",a.dataset.v===v)); $$("#dnav a").forEach(a=>a.classList.toggle("on",a.dataset.v===v)); $$(".seg a").forEach(a=>a.classList.toggle("on",a.dataset.seg===v)); }
 function router(){
   const h=(location.hash||"#/").replace("#",""); const name=h.split("?")[0]||"/";
+  if(name.startsWith("/story/")){
+    state.storyId=decodeURIComponent(name.slice(7));
+    if(LAST_VIEW && RENDERED.has(LAST_VIEW)) SCROLL[LAST_VIEW]=Math.round(window.scrollY);
+    LAST_VIEW="story";
+    setNav("hot");
+    $$(".view").forEach(x=>x.classList.remove("on"));
+    const el=$("#view-story"); if(!el) return;
+    el.classList.add("on");
+    renderStory(); RENDERED.add("story"); window.scrollTo(0,0);
+    return;
+  }
   const map={"/":"feed","/all":"all","/hot":"hot","/daily":"daily","/cal":"cal","/topics":"topics","/trends":"trends","/data":"data","/fav":"fav","/agent":"agent","/more":"more","/account":"account"};
   const v=map[name]||"feed";
   // 先记下旧视图的位置：下面一改 class，旧视图就 display:none，文档高度塌了，
@@ -954,7 +1022,10 @@ let allCtx=null;
 function allQuery(){
   let its=sciFilter(C.items.slice());
   if(state.q){ const q=state.q.toLowerCase(); its=its.filter(i=>(i.title+" "+(i.zh_full||i.llm_summary||i.summary||"")+" "+i.source).toLowerCase().includes(q)); }
-  if(state.cat!=="全部") its=its.filter(i=>i.category===state.cat);
+  if(state.cats&&state.cats.length){ its=its.filter(i=>state.cats.indexOf(i.category)>=0); }
+  else if(state.cat!=="全部"){ its=its.filter(i=>i.category===state.cat); }
+  if(state.minScore>0){ its=its.filter(i=>(Number(i.llm_score||i.score)||0)>=state.minScore); }
+  if(state.allUnread){ its=its.filter(i=>!READ[i.url]); }
   if(state.sort==="score") its.sort((a,b)=>b.score-a.score); else its.sort((a,b)=>b.discovered_at.localeCompare(a.discovered_at));
   return its;
 }
@@ -989,13 +1060,37 @@ function renderAll(){
   const isSearch=!!(state.q&&state.q.trim());
   const title=isSearch?('🔍 "'+state.q.trim()+'"') : T.allPage;
   const sub=isSearch?((LANG==="en"?"Search results · ":"搜索结果 · ")+its.length+(LANG==="en"?"":" 篇")) : (''+its.length);
-  root.innerHTML='<div class="card ph"><h1>'+esc(title)+'</h1><span class="sub">'+esc(sub)+'</span><button class="upill'+(sciOnly()?" on":"")+'" id="sciBtnAll" style="margin-left:8px"><span class="dot"></span>🔬 '+T.sciOnly+'</button><span class="hsort" style="margin-left:auto"><select id="all-cat" aria-label="cat"><option value="全部">'+T.catAll+'</option></select><select id="all-sort" aria-label="sort"><option value="score">'+T.sortScore+'</option><option value="time">'+T.sortTime+'</option></select></span><div class="note">'+esc(threshNote())+'</div></div><div id="all-list">'+(its.length?its.slice(0,shown).map(itemCard).join(""):'<div class="empty">'+T.noMatch+'</div>')+'</div>'+(hasMore?'<div id="all-more" class="card" style="text-align:center;padding:14px;cursor:pointer;color:var(--acd);font-weight:600">'+moreLabel(shown,its.length)+'</div>':"");
   const cats=[...new Set(C.items.map(i=>i.category))];
+  const activeCount=(state.cats&&state.cats.length?state.cats.length:0)+(state.minScore>0?1:0)+(state.allUnread?1:0);
+  const catChips='<button type="button" class="fchip'+(!(state.cats&&state.cats.length)&&state.cat==="全部"?" on":"")+'" data-fcat="">'+esc(T.catAll)+'</button>'
+    +cats.map(c=>'<button type="button" class="fchip'+((state.cats&&state.cats.indexOf(c)>=0)?" on":"")+'" data-fcat="'+esc(c)+'">'+esc(catName(c))+'</button>').join("");
+  const scorePresets=[0,55,65,75].map(n=>'<button type="button" class="fchip'+(state.minScore===n?" on":"")+'" data-fscore="'+n+'">'+(n===0?esc(T.anyScore):n+'+')+'</button>').join("");
+  const fpanel='<div class="fpanel'+(state.filterOpen?"":" hide")+'" id="fpanel">'
+    +'<div class="frow"><span class="flbl">'+esc(T.catMulti)+'</span>'+catChips+'</div>'
+    +'<div class="frow"><span class="flbl">'+esc(T.minScore)+'</span>'+scorePresets+'<input class="fnum" id="fscoreCustom" type="number" min="0" max="100" value="'+(state.minScore||"")+'" placeholder="0-100" aria-label="min score"></div>'
+    +'<div class="frow"><span class="flbl">'+esc(T.unreadOnly)+'</span><button type="button" class="fchip'+(state.allUnread?" on":"")+'" id="fUnread">'+esc(T.unreadOnly)+'</button><button type="button" class="fchip" id="fReset" style="margin-left:auto">'+esc(T.resetFilter)+'</button></div>'
+    +'</div>';
+  root.innerHTML='<div class="card ph"><h1>'+esc(title)+'</h1><span class="sub">'+esc(sub)+'</span>'
+    +'<div class="fbar"><button class="upill'+(sciOnly()?" on":"")+'" id="sciBtnAll"><span class="dot"></span>'+T.sciOnly+'</button>'
+    +'<button class="upill'+(state.filterOpen||activeCount?" on":"")+'" id="filterToggle" type="button">'+esc(T.filterBtn)+(activeCount?' ('+activeCount+')':'')+'</button>'
+    +'<span class="hsort" style="margin-left:auto"><select id="all-cat" aria-label="cat"><option value="全部">'+T.catAll+'</option></select><select id="all-sort" aria-label="sort"><option value="score">'+T.sortScore+'</option><option value="time">'+T.sortTime+'</option></select></span></div>'
+    +fpanel+'<div class="note">'+esc(threshNote())+'</div></div><div id="all-list">'+(its.length?its.slice(0,shown).map(itemCard).join(""):'<div class="empty">'+T.noMatch+'</div>')+'</div>'+(hasMore?'<div id="all-more" class="card" style="text-align:center;padding:14px;cursor:pointer;color:var(--acd);font-weight:600">'+moreLabel(shown,its.length)+'</div>':"");
   const sel=$("#all-cat"); for(const c of cats){ const o=document.createElement("option"); o.value=c; o.textContent=catName(c); if(c===state.cat) o.selected=true; sel.appendChild(o); }
   $("#all-sort").value=state.sort;
-  sel.onchange=e=>{ state.cat=e.target.value; state.allShown=ALL_PAGE; contentReset("all"); };
+  sel.onchange=e=>{ state.cats=[]; saveAllFilter(); state.cat=e.target.value; state.allShown=ALL_PAGE; contentReset("all"); };
   const sba=$("#sciBtnAll"); if(sba) sba.onclick=sciToggle;
   $("#all-sort").onchange=e=>{ state.sort=e.target.value; state.allShown=ALL_PAGE; contentReset("all"); };
+  $("#filterToggle").onclick=()=>{ state.filterOpen=!state.filterOpen; $("#fpanel").classList.toggle("hide",!state.filterOpen); };
+  $$("[data-fcat]",root).forEach(b=>b.onclick=()=>{
+    const c=b.dataset.fcat;
+    if(!c){ state.cats=[]; state.cat="全部"; }
+    else { state.cat="全部"; const i=state.cats.indexOf(c); if(i>=0) state.cats.splice(i,1); else state.cats.push(c); }
+    saveAllFilter(); state.allShown=ALL_PAGE; state.filterOpen=true; contentReset("all");
+  });
+  $$("[data-fscore]",root).forEach(b=>b.onclick=()=>{ state.minScore=Number(b.dataset.fscore)||0; saveAllFilter(); state.allShown=ALL_PAGE; state.filterOpen=true; contentReset("all"); });
+  const fc=$("#fscoreCustom"); if(fc) fc.onchange=()=>{ const v=Math.max(0,Math.min(100,parseInt(fc.value,10)||0)); state.minScore=v; saveAllFilter(); state.allShown=ALL_PAGE; state.filterOpen=true; contentReset("all"); };
+  const fu=$("#fUnread"); if(fu) fu.onclick=()=>{ state.allUnread=!state.allUnread; saveAllFilter(); state.allShown=ALL_PAGE; state.filterOpen=true; contentReset("all"); };
+  const fr=$("#fReset"); if(fr) fr.onclick=()=>{ state.cats=[]; state.cat="全部"; state.minScore=0; state.allUnread=false; saveAllFilter(); state.allShown=ALL_PAGE; state.filterOpen=true; contentReset("all"); };
   observeMore();
 }
 function hotExpand(t){ const rep=t.representative||{}; const it={id:"t-"+t.id, zh_full:rep.zh_full, llm_summary:rep.llm_summary, summary:rep.summary, url:rep.url||((t.links||[])[0]||{}).url};
@@ -1051,8 +1146,8 @@ function renderHot(){
     const flinks=(t.links||[]).map(l=>'<a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.title)+'<span class="fs">'+esc(l.source)+'</span></a>').join("");
     const fold=(t.folded_count>0&&flinks)?'<details class="fold"><summary><span>'+T.repMore.replace("{n}",t.folded_count)+'</span><span>›</span></summary><div class="fl">'+flinks+'</div></details>':"";
     const bar='<div class="hbar"><i style="width:'+Math.max(4,Math.round((t.heat||t.score)/maxHeat*100))+'%"></i></div>';
-    return '<div class="hrow r'+(i+1)+'"><div class="hrank">'+(i+1)+'</div><div class="hmain"><div class="htitle"><a href="'+esc(rurl)+'" target="_blank" rel="noopener" data-read="'+esc(rurl)+'">'+esc(shownTitle)+'</a> '+flag+mflag+'</div>'
-      +'<div class="hmeta"><span>'+esc(rep.source||((t.sources||[])[0]||""))+'</span><span>'+fmtRel(t.latest_at)+'</span><span>'+t.source_count+' '+T.sources+' · '+t.signal_count+' '+T.signals+'</span><span class="mono" style="font-weight:700;color:var(--acd)">'+Math.round(t.heat||t.score)+'</span></div>'
+    return '<div class="hrow r'+(i+1)+'"><div class="hrank">'+(i+1)+'</div><div class="hmain"><div class="htitle"><a href="#/story/'+encodeURIComponent(t.id||"")+'">'+esc(shownTitle)+'</a> '+flag+mflag+'</div>'
+      +'<div class="hmeta"><span>'+esc(rep.source||((t.sources||[])[0]||""))+'</span><span>'+fmtRel(t.latest_at)+'</span><span>'+t.source_count+' '+T.sources+' · '+t.signal_count+' '+T.signals+'</span><span class="mono" style="font-weight:700;color:var(--acd)">'+Math.round(t.heat||t.score)+'</span><a class="hdetail-link" href="#/story/'+encodeURIComponent(t.id||"")+'">'+esc(T.storyDetail)+'</a></div>'
       +reason+(t.image?'<img class="himg" src="'+esc(t.image)+'" alt="" loading="lazy">':"")+(dg||(rsum?'<div class="isum">'+esc(rsum.length>200?rsum.slice(0,200)+"…":rsum)+'</div>':""))+hotExpand(t)+bar+'<div class="chips">'+chips+'</div>'+fold+'</div></div>';
   }).join("")+'</div>';
   $$("[data-hs]",root).forEach(b=>b.onclick=()=>{ state.hotSort=b.dataset.hs; contentReset("hot"); });
@@ -1064,10 +1159,84 @@ function dailyArticle(a){
   return '<div class="dpick"><div class="t"><a href="'+esc(a.url)+'" target="_blank" rel="noopener" data-read="'+esc(a.url)+'">'+esc(a.title)+'</a></div>'
     +'<div class="m"><span>'+esc(a.source)+'</span><span>'+esc(pubLabel(a))+'</span>'+densBadge(a.density)+'</div>'+reason+(a.summary?'<div class="isum">'+esc(a.summary.length>160?a.summary.slice(0,160)+"…":a.summary)+'</div>':"")+expandBtn(it)+expandBody(it)+'</div>';
 }
+function renderStory(){
+  const root=$("#view-story");
+  const t=(C.topics||[]).find(x=>String(x.id)===String(state.storyId));
+  if(!t){ root.innerHTML='<div class="card ph"><a class="story-back" href="#/hot">'+esc(T.storyBack)+'</a><div class="empty">'+esc(T.storyMissing)+'</div></div>'; return; }
+  const rep=t.representative||{};
+  const s=t.status; const flag=s==="爆"?'<span class="flag f-hot">'+statusName(s)+'</span>':(s==="发酵中"?'<span class="flag f-warm">'+statusName(s)+'</span>':'<span class="flag f-watch">'+statusName(s)+'</span>');
+  const mflag=movementFlag(t);
+  let links=(t.links||[]).slice();
+  if(!links.length && rep.url) links=[{title:rep.title||t.title,url:rep.url,source:rep.source||"",score:rep.score||t.score,published_at:rep.published_at}];
+  const officialSrcs=new Set(C.items.filter(i=>i.tier==="official").map(i=>i.source));
+  if(state.storyOfficial) links=links.filter(l=>officialSrcs.has(l.source));
+  links.sort((a,b)=>{ const ta=String(a.published_at||""), tb=String(b.published_at||""); return state.storySort==="asc"?ta.localeCompare(tb):tb.localeCompare(ta); });
+  const dayCnt={}; (t.links||[]).forEach(l=>{ const d=(l.published_at||t.latest_at||"").slice(0,10); if(d) dayCnt[d]=(dayCnt[d]||0)+1; });
+  const ds=Object.keys(dayCnt).sort();
+  const maxC=Math.max(1,...Object.values(dayCnt));
+  const bw=ds.length?Math.max(18,Math.min(54,Math.floor(520/ds.length)-8)):30;
+  const chartSvg=ds.length?'<svg viewBox="0 0 580 120" role="img" aria-label="'+esc(T.storyChartTitle)+'">'
+    +'<line x1="28" y1="92" x2="564" y2="92" stroke="var(--line2)" stroke-width="1"/>'
+    +ds.map((d,i)=>{ const h=Math.max(8,Math.round(dayCnt[d]/maxC*68)); const x=36+i*(bw+10); const y=92-h;
+      return '<rect x="'+x+'" y="'+y+'" width="'+bw+'" height="'+h+'" rx="4" fill="var(--ac)" opacity="0.88"><title>'+d+': '+dayCnt[d]+'</title></rect>'
+        +'<text x="'+(x+bw/2)+'" y="'+(y-4)+'" text-anchor="middle" font-size="10" fill="var(--ink2)" font-family="monospace">'+dayCnt[d]+'</text>'
+        +'<text x="'+(x+bw/2)+'" y="108" text-anchor="middle" font-size="9.5" fill="var(--ink4)" font-family="monospace">'+d.slice(5)+'</text>'; }).join("")
+    +'</svg>':"";
+  const shownTitle=t.digestTitle||t.title;
+  const chips=(cleanTopTerms(t.top_terms,shownTitle).map(x=>'<span class="chip term">'+esc(x)+'</span>').join(""))+((t.sources||[]).map(x=>'<span class="chip">'+esc(x)+'</span>').join(""));
+  root.innerHTML='<div class="card story-hd"><a class="story-back" href="#/hot">'+esc(T.storyBack)+'</a>'
+    +'<div class="story-title">'+esc(shownTitle)+' '+flag+mflag+'</div>'
+    +'<div class="story-meta"><span class="mono" style="font-weight:700;color:var(--acd)">'+Math.round(t.heat||t.score)+' '+esc(T.heatVal)+'</span><span>'+t.source_count+' '+esc(T.sources)+'</span><span>'+t.signal_count+' '+esc(T.signals)+'</span><span>'+esc(fmtRel(t.latest_at))+'</span></div>'
+    +(t.digest?'<div class="hdigest" style="margin-top:10px"><b>'+esc(T.digestLabel)+'</b>'+esc(t.digest)+'</div>':(rep.summary?'<div class="isum" style="margin-top:10px">'+esc(rep.summary)+'</div>':""))
+    +(rep.llm_reason?'<div class="ireason" style="margin-top:8px"><b>'+esc(T.reason)+T.colon+'</b>'+esc(rep.llm_reason)+'</div>':"")
+    +(chartSvg?'<div class="story-chart"><div style="font-size:11.5px;color:var(--ink3);margin-bottom:4px;font-weight:600">'+esc(T.storyChartTitle)+'</div>'+chartSvg+'</div>':"")
+    +'<div class="chips" style="margin-top:10px">'+chips+'</div>'
+    +'<div class="story-act"><button type="button" class="fchip'+(state.storySort==="desc"?" on":"")+'" data-stsort="desc">'+esc(T.sortLatest)+'</button>'
+    +'<button type="button" class="fchip'+(state.storySort==="asc"?" on":"")+'" data-stsort="asc">'+esc(T.sortEarliest)+'</button>'
+    +'<button type="button" class="fchip'+(state.storyOfficial?" on":"")+'" id="stOfficial">'+esc(T.officialOnly)+'</button>'
+    +'<button type="button" class="fchip" id="stCopy" style="margin-left:auto">'+esc(T.copyLink)+'</button></div></div>'
+    +'<div class="card story-tl"><h3 style="font-size:13px;color:var(--ink3);margin:8px 0 4px">'+esc(T.storyTimeline)+' ('+links.length+')</h3>'
+    +(links.length?links.map(l=>'<div class="story-row"><div class="st"><a href="'+esc(l.url)+'" target="_blank" rel="noopener" data-read="'+esc(l.url)+'">'+esc(l.title)+'</a></div><div class="sm"><span>'+esc(l.source)+'</span>'+(l.published_at?'<span class="mono">'+esc(l.published_at.slice(0,16).replace("T"," "))+'</span>':"")+'<span class="mono">'+Math.round(l.score||0)+'</span></div></div>').join(""):'<div class="empty">'+esc(T.noMatch)+'</div>')
+    +'</div>';
+  $$("[data-stsort]",root).forEach(b=>b.onclick=()=>{ state.storySort=b.dataset.stsort; renderStory(); });
+  const so=$("#stOfficial",root); if(so) so.onclick=()=>{ state.storyOfficial=!state.storyOfficial; renderStory(); };
+  const sc=$("#stCopy",root); if(sc) sc.onclick=()=>{ try{ navigator.clipboard.writeText(location.href); sc.textContent=T.copied; setTimeout(()=>sc.textContent=T.copyLink,1500); }catch(e){} };
+}
+function renderDailyRollup(mode, dates){
+  const curMonth=(state.dailyDate||dates[0]||todayCN()).slice(0,7);
+  const subset=mode==="weekly"?dates.slice(0,7):dates.filter(x=>x.slice(0,7)===curMonth);
+  const arts=[]; const seen=new Set(); const catCnt={};
+  for(const dk of subset){
+    const r=C.dailies[dk]; if(!r) continue;
+    const pool=[r.headline].concat(r.picks||[]).concat(r.flash||[]).filter(Boolean);
+    for(const a of pool){
+      const key=a.url||a.title; if(seen.has(key)) continue; seen.add(key); arts.push(Object.assign({_day:dk},a));
+    }
+    (r.sections||[]).forEach(s=>{ catCnt[s.category]=(catCnt[s.category]||0)+((s.articles||[]).length); });
+  }
+  arts.sort((a,b)=>(Number(b.score)||0)-(Number(a.score)||0));
+  const estMin=Math.max(1,Math.round(arts.slice(0,18).reduce((s,a)=>s+((a.summary||"").length),0)/300));
+  const cats=Object.entries(catCnt).sort((a,b)=>b[1]-a[1]);
+  const maxCat=Math.max(1,...cats.map(x=>x[1]));
+  const lbl=mode==="weekly"?T.wkLabel:T.moLabel.replace("{m}",curMonth);
+  return '<div class="card" style="padding:18px 20px"><div class="deye">'+BRAND()+' '+mode.toUpperCase()+' · '+esc(chn().toUpperCase())+'</div><div class="dtitle">'+esc(lbl)+'</div>'
+    +'<div class="dagg-grid"><div class="dagg-kpi"><b>'+subset.length+'</b><span>'+esc(T.issuesCount)+'</span></div><div class="dagg-kpi"><b>'+arts.length+'</b><span>'+esc(T.totalArts)+'</span></div><div class="dagg-kpi"><b>'+esc(T.estRead.replace("{m}",estMin))+'</b><span>'+esc(subset[subset.length-1]||"")+' ~ '+esc(subset[0]||"")+'</span></div></div>'
+    +(cats.length?'<div class="dsec-t">'+esc(T.catDist)+'</div>'+cats.map(([c,n])=>'<div class="dagg-bar"><span class="lbl">'+esc(catName(c))+'</span><span class="trk"><i style="width:'+Math.round(n/maxCat*100)+'%"></i></span><span class="num">'+n+'</span></div>').join(""):"")
+    +'<div class="dsec-t" style="margin-top:14px">'+esc(T.topStories)+'</div>'
+    +arts.slice(0,15).map(a=>'<div class="story-row"><div class="st"><a href="'+esc(a.url)+'" target="_blank" rel="noopener" data-read="'+esc(a.url)+'">'+esc(a.title)+'</a></div><div class="sm"><span>'+esc(a.source)+'</span><span class="mono">'+esc(a._day)+'</span><span class="mono">'+Math.round(a.score||0)+'</span></div></div>').join("")
+    +'</div>';
+}
 function renderDaily(){
   const root=$("#view-daily"); const dates=Object.keys(C.dailies||{}).sort().reverse();
   const d=state.dailyDate&&C.dailies[state.dailyDate]?state.dailyDate:(dates[0]||todayCN()); state.dailyDate=d;
   const rep=C.dailies[d];
+  const mode=state.dailyMode||"daily";
+  const modeBar='<div class="dmode" role="tablist"><button type="button" data-dm="daily" class="'+(mode==="daily"?"on":"")+'">'+esc(T.dModeDaily)+'</button><button type="button" data-dm="weekly" class="'+(mode==="weekly"?"on":"")+'">'+esc(T.dModeWeekly)+'</button><button type="button" data-dm="monthly" class="'+(mode==="monthly"?"on":"")+'">'+esc(T.dModeMonthly)+'</button></div>';
+  if(mode!=="daily"){
+    root.innerHTML='<div class="card ph"><h1>'+esc(dailyPage())+'</h1><span class="sub">'+esc(dailySub())+'</span><br>'+modeBar+'</div>'+renderDailyRollup(mode,dates);
+    $$("[data-dm]",root).forEach(b=>b.onclick=()=>{ state.dailyMode=b.dataset.dm; renderDaily(); });
+    return;
+  }
   let side='<aside class="dside"><div class="card"><h3>'+T.archive+'（'+dates.length+'）</h3>';
   const latestM=(dates[0]||"").slice(0,7), col=state.arcCollapsed||(state.arcCollapsed={});
   const mcount={}; dates.forEach(x=>{const k=x.slice(0,7); mcount[k]=(mcount[k]||0)+1;});
@@ -1095,7 +1264,8 @@ function renderDaily(){
     if(secs.length){ body+='<div class="dsec-t">'+T.moreK+'</div>'+secs.map(s=>'<div class="dpick"><div class="t" style="font-size:13.5px;color:var(--acd)">'+esc(catName(s.category))+' · '+s.articles.length+'</div>'+s.articles.slice(0,5).map(a=>'<div style="font-size:13px;padding:3px 0"><a href="'+esc(a.url)+'" target="_blank" rel="noopener" data-read="'+esc(a.url)+'">'+esc(a.title)+'</a></div>').join("")+'</div>').join(""); }
   } else { body+='<div class="empty">-</div>'; }
   body+='</div>';
-  root.innerHTML='<div class="card ph"><h1>'+esc(dailyPage())+'</h1><span class="sub">'+esc(dailySub())+'</span></div><div class="dshell">'+side+body+'</div>';
+  root.innerHTML='<div class="card ph"><h1>'+esc(dailyPage())+'</h1><span class="sub">'+esc(dailySub())+'</span><br>'+modeBar+'</div><div class="dshell">'+side+body+'</div>';
+  $$("[data-dm]",root).forEach(b=>b.onclick=()=>{ state.dailyMode=b.dataset.dm; renderDaily(); });
   $$(".dday", root).forEach(el=>el.onclick=()=>{ state.dailyDate=el.dataset.d; contentReset("daily"); });
   // 月份折叠只是收起归档列表，正文没换，位置必须保持——不能走 contentReset
   $$(".amonth", root).forEach(el=>el.onclick=()=>{ const m=el.dataset.m; col[m]=mOpen(m); renderDaily(); });
@@ -1429,7 +1599,7 @@ function renderAccount(){
   if(bindCodeFromHash()&&PROFILE.logged&&ACC.bindTried!==bindCodeFromHash()) redeemBind(false);
 }
 function BRAND(){ return "PAT-HOT"; }
-renderers.feed=renderFeed; renderers.all=renderAll; renderers.hot=renderHot; renderers.daily=renderDaily; renderers.cal=renderCal; renderers.topics=renderTopics; renderers.data=renderData; renderers.trends=renderTrends; renderers.fav=renderFav; renderers.agent=renderAgent; renderers.more=renderMore; renderers.account=renderAccount;
+renderers.feed=renderFeed; renderers.all=renderAll; renderers.hot=renderHot; renderers.story=renderStory; renderers.daily=renderDaily; renderers.cal=renderCal; renderers.topics=renderTopics; renderers.data=renderData; renderers.trends=renderTrends; renderers.fav=renderFav; renderers.agent=renderAgent; renderers.more=renderMore; renderers.account=renderAccount;
 function bind(){
   const q=$("#q");
   let qTimer=null;
