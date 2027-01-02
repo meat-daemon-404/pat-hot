@@ -1,30 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T14:03:06.212621+00:00",
-  "weekStart": "2026-12-27",
+  "generatedAt": "2027-01-02T16:56:58.839575+00:00",
+  "weekStart": "2026-12-28",
   "windowDays": 7,
-  "windowStart": "2026-12-27",
-  "windowEnd": "2027-01-02",
-  "prevStart": "2026-12-20",
-  "prevEnd": "2026-12-26",
+  "windowStart": "2026-12-28",
+  "windowEnd": "2027-01-03",
+  "prevStart": "2026-12-21",
+  "prevEnd": "2026-12-27",
   "categoryDelta": [
     {
       "category": "其他",
-      "thisWeek": 618.9,
-      "lastWeek": 1359.4,
-      "deltaPct": -54.5
+      "thisWeek": 435.3,
+      "lastWeek": 1375.5,
+      "deltaPct": -68.4
     },
     {
       "category": "凝聚态物理",
-      "thisWeek": 131.9,
+      "thisWeek": 183.4,
       "lastWeek": 477.1,
-      "deltaPct": -72.4
-    },
-    {
-      "category": "科研进展",
-      "thisWeek": 103.0,
-      "lastWeek": 1677.6,
-      "deltaPct": -93.9
+      "deltaPct": -61.6
     },
     {
       "category": "高能与粒子物理",
@@ -33,7 +27,13 @@
       "deltaPct": 18.7
     },
     {
-      "category": "等离子体",
+      "category": "科研进展",
+      "thisWeek": 45.5,
+      "lastWeek": 1525.6,
+      "deltaPct": -97.0
+    },
+    {
+      "category": "统计物理与软物质",
       "thisWeek": 0,
       "lastWeek": 50.7,
       "deltaPct": -100.0
@@ -45,7 +45,7 @@
       "deltaPct": -100.0
     },
     {
-      "category": "统计物理与软物质",
+      "category": "等离子体",
       "thisWeek": 0,
       "lastWeek": 50.7,
       "deltaPct": -100.0
@@ -68,12 +68,6 @@
       "topic_id": "976d602e8e7a",
       "title": "Observation of quantum entanglement between free electrons and photons",
       "score": 60.3,
-      "days": 1
-    },
-    {
-      "topic_id": "5601ba2f2e1a",
-      "title": "OpenAI称证明千禧年难题BSD猜想，突破口竟在六十多年前的实验？",
-      "score": 57.5,
       "days": 1
     },
     {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T14:03:06.212621+00:00",
-  "count": 108,
+  "generatedAt": "2027-01-02T16:56:58.839575+00:00",
+  "count": 109,
   "dailies": {
     "2026-07-21": {
       "date": "2026-07-21",
@@ -27973,6 +27973,51 @@
       "tocCount": 2,
       "readMinutes": 1,
       "amended": 0
+    },
+    "2027-01-02": {
+      "date": "2027-01-02",
+      "weekday": "周六",
+      "label": "2027年1月2日",
+      "headline": {
+        "title": "Atom-scale maps reveal how electrons pair up in a superconductor",
+        "url": "https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html",
+        "source": "Phys.org 物理新闻",
+        "summary": "普通电缆输电会因发热损失电能，超导体因电子成对运动而能无损耗输电，但需极低温工作；部分超导体可在较高温度下工作，其电子配对机制仍是物理学界争论的问题。",
+        "zh_full": "普通电力电缆在输电过程中会因发热而损失一部分电能。超导体则能在没有这种损耗的情况下输送电流，原因在于其中的电子以成对方式运动，但超导体只有在保持极低温度时才能工作。有些超导体可以在较高温度下工作，物理学家仍在争论这些超导体中的电子是如何配对的。",
+        "reason": "超导电子配对机制是核心物理问题",
+        "density": "中",
+        "score": 51.5,
+        "role": "科研",
+        "published_at": "2027-01-02T15:40:01+00:00",
+        "topic_id": null,
+        "topic_title": null
+      },
+      "picks": [],
+      "flash": [],
+      "sections": [
+        {
+          "category": "凝聚态物理",
+          "articles": [
+            {
+              "title": "Atom-scale maps reveal how electrons pair up in a superconductor",
+              "url": "https://phys.org/news/2026-12-atom-scale-reveal-electrons-pair.html",
+              "source": "Phys.org 物理新闻",
+              "summary": "普通电缆输电会因发热损失电能，超导体因电子成对运动而能无损耗输电，但需极低温工作；部分超导体可在较高温度下工作，其电子配对机制仍是物理学界争论的问题。",
+              "zh_full": "普通电力电缆在输电过程中会因发热而损失一部分电能。超导体则能在没有这种损耗的情况下输送电流，原因在于其中的电子以成对方式运动，但超导体只有在保持极低温度时才能工作。有些超导体可以在较高温度下工作，物理学家仍在争论这些超导体中的电子是如何配对的。",
+              "reason": "超导电子配对机制是核心物理问题",
+              "density": "中",
+              "score": 51.5,
+              "role": "科研",
+              "published_at": "2027-01-02T15:40:01+00:00",
+              "topic_id": null,
+              "topic_title": null
+            }
+          ]
+        }
+      ],
+      "topic_ids": [],
+      "tocCount": 1,
+      "readMinutes": 1
     }
   }
 }
