@@ -1,6 +1,6 @@
 # PAT-HOT · 物理 日报（2026-12-31）
 
-> 生成时间: 2027-01-01T18:13:47.763024+00:00 | 频道: `physics` | 期数: `108`
+> 生成时间: 2027-01-02T02:43:01.516514+00:00 | 频道: `physics` | 期数: `108`
 
 ## 头条
 - [Experiment finds first evidence of solar neutrino absorption on argon](https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html) — Phys.org 物理新闻 (60.8)
