@@ -2371,6 +2371,73 @@ def _csv_rows(items):
     return buf.getvalue()
 
 
+def _render_daily_md(ch_id, dailies, generated):
+    """Render latest daily digest issue as clean Markdown for LLMs/Agents."""
+    name = CHANNELS[ch_id]["name"]["zh"]
+    dates = sorted((d for d in (dailies or {}) if isinstance(dailies.get(d), dict)), reverse=True)
+    if not dates:
+        return f"# PAT-HOT · {name} 日报\n\n暂无归档。\n"
+    d = dates[0]
+    rep = dailies[d]
+    lines = [
+        f"# PAT-HOT · {name} 日报（{d}）",
+        "",
+        f"> 生成时间: {generated.isoformat()} | 频道: `{ch_id}` | 期数: `{len(dates)}`",
+        "",
+    ]
+    hl = rep.get("headline")
+    if isinstance(hl, dict):
+        lines += [
+            "## 头条",
+            f"- [{hl.get('title', '')}]({hl.get('url', '')}) — {hl.get('source', '')} ({hl.get('score', 0)})",
+        ]
+        if hl.get("summary"):
+            lines.append(f"  > {hl['summary']}")
+        lines.append("")
+    picks = rep.get("picks") or []
+    if picks:
+        lines.append("## 今日看点")
+        for a in picks:
+            lines.append(f"- [{a.get('title', '')}]({a.get('url', '')}) — {a.get('source', '')} ({a.get('score', 0)})")
+            if a.get("summary"):
+                lines.append(f"  > {a['summary']}")
+        lines.append("")
+    flash = rep.get("flash") or []
+    if flash:
+        lines.append("## 快讯")
+        for a in flash:
+            lines.append(f"- [{a.get('title', '')}]({a.get('url', '')}) — {a.get('source', '')}")
+        lines.append("")
+    return "\n".join(lines).rstrip() + "\n"
+
+
+def _render_hot_md(ch_id, topics, generated, limit=15):
+    """Render top hot topic clusters as clean Markdown for LLMs/Agents."""
+    name = CHANNELS[ch_id]["name"]["zh"]
+    lines = [
+        f"# PAT-HOT · {name} 热点榜（Top {min(limit, len(topics or []))}）",
+        "",
+        f"> 生成时间: {generated.isoformat()} | 频道: `{ch_id}` | 48h 独立来源去重热度",
+        "",
+    ]
+    for idx, t in enumerate((topics or [])[:limit], 1):
+        rep = t.get("representative") or {}
+        url = rep.get("url") or ((t.get("links") or [{}])[0].get("url") or "")
+        title = t.get("digestTitle") or t.get("title") or ""
+        heat = round(float(t.get("heat") or t.get("score") or 0))
+        lines.append(
+            f"{idx}. [{title}]({url}) — 热度 `{heat}` · `{t.get('source_count', 0)}` 信源 · `{t.get('signal_count', 0)}` 信号"
+        )
+        if t.get("digest"):
+            lines.append(f"   > {t['digest']}")
+        elif rep.get("summary"):
+            lines.append(f"   > {str(rep['summary'])[:200]}")
+        terms = t.get("top_terms") or []
+        if terms:
+            lines.append(f"   - 关键词: `{'` `'.join(terms[:5])}`")
+    return "\n".join(lines).rstrip() + "\n"
+
+
 def write_outputs(channel_results, generated):
     """多频道输出：
     - data/<ch>/{items,hot-topics,daily,dailies,trends,report}.json+csv，data/channels.json
@@ -2655,6 +2722,22 @@ def write_outputs(channel_results, generated):
     with open(os.path.join(api_v1, "openapi.json"), "w", encoding="utf-8") as f:
         json.dump(build_openapi(generated), f, ensure_ascii=False, indent=2)
 
+    # ---- Markdown 镜像（.md，AIHOT 风格 Agent 直读） ----
+    for ch_id, (_items, ch_topics, _daily, ch_dailies, _trends) in channel_results.items():
+        ch_api_dir = os.path.join(api_v1, ch_id)
+        os.makedirs(ch_api_dir, exist_ok=True)
+        dmd = _render_daily_md(ch_id, ch_dailies or {}, generated)
+        hmd = _render_hot_md(ch_id, ch_topics or [], generated)
+        with open(os.path.join(ch_api_dir, "daily.md"), "w", encoding="utf-8") as f:
+            f.write(dmd)
+        with open(os.path.join(ch_api_dir, "hot.md"), "w", encoding="utf-8") as f:
+            f.write(hmd)
+        if ch_id == ("tech" if "tech" in channel_results else next(iter(channel_results))):
+            with open(os.path.join(DIST_DIR, "daily.md"), "w", encoding="utf-8") as f:
+                f.write(dmd)
+            with open(os.path.join(DIST_DIR, "hot.md"), "w", encoding="utf-8") as f:
+                f.write(hmd)
+
     # ---- llms.txt ----
     ch_lines = "\n".join(
         "- %s（%s）: {base}/api/v1/%s/items.json , {base}/api/v1/%s/hot-topics.json , {base}/api/v1/%s/dailies.json , {base}/api/v1/%s/papers-index.json"
@@ -2675,6 +2758,12 @@ def write_outputs(channel_results, generated):
 ## 兼容地址（重构前的扁平路径，仍可用，内容为 T 光电频道）
 - {base}/api/v1/items.json , {base}/api/v1/hot-topics.json , {base}/api/v1/dailies.json
 - {base}/api/v1/daily.json , {base}/api/v1/stories.json , {base}/api/v1/trends.json
+
+## Markdown 直读与只读 MCP（AIHOT v2 模式）
+- 最新日报（默认光电频道）: {base}/daily.md
+- 最新热点榜（默认光电频道）: {base}/hot.md
+- 按频道直读: {base}/api/v1/<频道>/daily.md , {base}/api/v1/<频道>/hot.md
+- 只读 Remote MCP（Cloudflare Pages）: POST https://pat-hot.pages.dev/api/mcp （tools: `pat_latest`, `pat_hot_topics`, `pat_daily_digest`, `pat_search`）
 
 ## RSS 订阅（阅读器 / Agent）
 - 主 feed（T 光电）: {base}/feed.xml

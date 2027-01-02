@@ -16,6 +16,12 @@
 - https://sun-zihang.github.io/pat-hot/api/v1/items.json , https://sun-zihang.github.io/pat-hot/api/v1/hot-topics.json , https://sun-zihang.github.io/pat-hot/api/v1/dailies.json
 - https://sun-zihang.github.io/pat-hot/api/v1/daily.json , https://sun-zihang.github.io/pat-hot/api/v1/stories.json , https://sun-zihang.github.io/pat-hot/api/v1/trends.json
 
+## Markdown 直读与只读 MCP（AIHOT v2 模式）
+- 最新日报（默认光电频道）: https://sun-zihang.github.io/pat-hot/daily.md
+- 最新热点榜（默认光电频道）: https://sun-zihang.github.io/pat-hot/hot.md
+- 按频道直读: https://sun-zihang.github.io/pat-hot/api/v1/<频道>/daily.md , https://sun-zihang.github.io/pat-hot/api/v1/<频道>/hot.md
+- 只读 Remote MCP（Cloudflare Pages）: POST https://pat-hot.pages.dev/api/mcp （tools: `pat_latest`, `pat_hot_topics`, `pat_daily_digest`, `pat_search`）
+
 ## RSS 订阅（阅读器 / Agent）
 - 主 feed（T 光电）: https://sun-zihang.github.io/pat-hot/feed.xml
 - 分类: https://sun-zihang.github.io/pat-hot/feed/<频道>/category/<slug>.xml
