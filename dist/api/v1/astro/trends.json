@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T02:43:01.516514+00:00",
+  "generatedAt": "2027-01-02T14:03:06.212621+00:00",
   "weekStart": "2026-12-27",
   "windowDays": 7,
   "windowStart": "2026-12-27",
@@ -10,21 +10,21 @@
   "categoryDelta": [
     {
       "category": "其他",
-      "thisWeek": 1288.0,
+      "thisWeek": 1379.5,
       "lastWeek": 1041.0,
-      "deltaPct": 23.7
+      "deltaPct": 32.5
     },
     {
       "category": "深空探测",
-      "thisWeek": 1146.2,
+      "thisWeek": 1150.6,
       "lastWeek": 1836.1,
-      "deltaPct": -37.6
+      "deltaPct": -37.3
     },
     {
       "category": "科研进展",
-      "thisWeek": 751.1,
+      "thisWeek": 1000.0,
       "lastWeek": 1121.7,
-      "deltaPct": -33.0
+      "deltaPct": -10.8
     },
     {
       "category": "恒星与星际介质",
@@ -33,16 +33,16 @@
       "deltaPct": 0.6
     },
     {
-      "category": "太阳与空间物理",
-      "thisWeek": 219.1,
-      "lastWeek": 274.6,
-      "deltaPct": -20.2
+      "category": "星系与宇宙学",
+      "thisWeek": 219.2,
+      "lastWeek": 501.4,
+      "deltaPct": -56.3
     },
     {
-      "category": "星系与宇宙学",
-      "thisWeek": 163.0,
-      "lastWeek": 501.4,
-      "deltaPct": -67.5
+      "category": "太阳与空间物理",
+      "thisWeek": 218.8,
+      "lastWeek": 274.6,
+      "deltaPct": -20.3
     },
     {
       "category": "系外行星",
@@ -59,6 +59,12 @@
   ],
   "newTopics": [
     {
+      "topic_id": "bd7b5362d164",
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "score": 369.1,
+      "days": 2
+    },
+    {
       "topic_id": "49c5bcd55a80",
       "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
       "score": 203.1,
@@ -69,12 +75,6 @@
       "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
       "score": 174.8,
       "days": 1
-    },
-    {
-      "topic_id": "4b448720f551",
-      "title": "2027 Full Moon calendar: When to see the Full Moon and phases",
-      "score": 172.2,
-      "days": 2
     },
     {
       "topic_id": "c6bb89de5a0b",
@@ -101,6 +101,12 @@
       "days": 1
     },
     {
+      "topic_id": "76eeb7b1af06",
+      "title": "Jan. 2, 1959: Luna 1 launches",
+      "score": 69.0,
+      "days": 2
+    },
+    {
       "topic_id": "beb7673c6d22",
       "title": "Vega C opens launch week after Starship double catch",
       "score": 65.1,
@@ -110,12 +116,6 @@
       "topic_id": "62759fee358e",
       "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
       "score": 63.8,
-      "days": 1
-    },
-    {
-      "topic_id": "0cf8226e6d5f",
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "score": 61.7,
       "days": 1
     }
   ],

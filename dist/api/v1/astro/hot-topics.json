@@ -1,181 +1,115 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T02:43:01.516514+00:00",
+  "generatedAt": "2027-01-02T14:03:06.212621+00:00",
   "count": 10,
   "items": [
     {
       "terms": [
         "another",
+        "apod",
+        "atlas",
         "banner",
         "calendar",
-        "december",
-        "distant",
+        "catch",
         "europa",
-        "find",
         "friday",
         "full",
         "hemisphere",
         "january",
+        "jumping",
         "moon",
+        "nasa",
         "phases",
         "races",
+        "saturday",
         "shadow",
+        "skywatching",
         "southern",
         "space",
         "spectaculars",
+        "star",
+        "summer",
         "team",
-        "thursday",
+        "tips",
         "today",
-        "uranus",
         "when"
       ],
-      "source_count": 2,
-      "signal_count": 5,
+      "source_count": 3,
+      "signal_count": 7,
       "sources": [
         "Astronomy Magazine",
+        "NASA 快讯",
         "Phys.org 太空新闻"
       ],
-      "score": 24.5,
-      "latest_at": "2027-01-02T02:43:01.516514+00:00",
+      "score": 42.3,
+      "latest_at": "2027-01-02T14:03:06.212621+00:00",
       "representative": {
-        "title": "2027 Full Moon calendar: When to see the Full Moon and phases",
-        "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
-        "source": "Astronomy Magazine",
-        "published_at": "2027-01-01T16:55:51+00:00",
-        "score": 66.9,
-        "summary": "The phenomenon of a Full Moon arises when our planet, Earth, is precisely sandwiched between the Sun and the Moon. This alignment ensures the entire side of the Moon that faces us gleams under sunlight. Thanks to the Moon’s orbit around Ear",
-        "zh_full": "满月现象出现在地球恰好位于太阳与月球之间时。这种排列使月球朝向我们的整个半球都在阳光下闪耀。由于月球绕地球运行，阳光照射到月面并反射回地球的角度会不断变化，从而形成月相。本文是《2027年满月日历：何时观看满月及各月相》，介绍2027年满月出现的时间及各月相。",
-        "llm_summary": "文章介绍满月的成因：地球位于太阳与月球之间时，月球朝向地球的整个半球被阳光照亮；由于月球绕地球运行，阳光照射月面并反射回地球的角度不断变化，形成月相。文章主题是2027年满月日历，说明何时能看到满月及各月相。",
-        "llm_reason": "满月成因与2027年观测日历",
+        "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+        "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+        "source": "NASA 快讯",
+        "published_at": "2027-01-01T05:05:00+00:00",
+        "score": 72.6,
+        "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinatin",
+        "zh_full": "这是 NASA 天文每日一图（APOD）2027年1月1日的条目，标题为《南半球夏季星空图集》（An Atlas of the Southern Summer Sky）。页面摘要仅包含 APOD 网站的通用导航与栏目文字（如今日 APOD、存档、投稿、搜索、日历、RSS、教育、关于、讨论等），以及 APOD 的固定介绍：每天展示一张不同的宇宙图像或照片，并附有专业天文学家撰写的简短说明。材料中未给出该图的具体内容、拍摄对象或说明文字，因此无法提供更多细节。",
+        "llm_summary": "NASA 天文每日一图（APOD）2027年1月1日的条目，标题为《南半球夏季星空图集》。材料仅含 APOD 网站的通用导航文字和栏目介绍，未提供该图的具体内容或说明。",
+        "llm_reason": "APOD 每日一图，但材料无实质内容",
         "density": "低",
-        "llm_score": 13.0
+        "llm_score": 10.0
       },
-      "folded_count": 1,
-      "title": "2027 Full Moon calendar: When to see the Full Moon and phases",
-      "id": "4b448720f551",
+      "folded_count": 2,
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "id": "bd7b5362d164",
       "links": [
+        {
+          "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+          "source": "NASA 快讯",
+          "score": 72.6,
+          "published_at": "2027-01-01T05:05:00+00:00"
+        },
+        {
+          "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+          "source": "NASA 快讯",
+          "score": 72.2,
+          "published_at": "2026-12-31T17:00:05+00:00"
+        },
         {
           "title": "2027 Full Moon calendar: When to see the Full Moon and phases",
           "url": "https://www.astronomy.com/observing/full-moon-calendar-dates-times-types/",
           "source": "Astronomy Magazine",
-          "score": 66.9,
+          "score": 65.6,
           "published_at": "2027-01-01T16:55:51+00:00"
         },
         {
           "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
           "url": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html",
           "source": "Phys.org 太空新闻",
-          "score": 64.3,
+          "score": 63.3,
           "published_at": "2026-12-28T20:40:01+00:00"
         },
         {
-          "title": "The Sky Today on Friday, January 1: Io races Europa’s shadow",
-          "url": "https://www.astronomy.com/observing/the-sky-today-friday-january-1-2027/",
+          "title": "The Sky Today on Saturday, January 2: Catch the Jumping Star",
+          "url": "https://www.astronomy.com/observing/the-sky-today-saturday-january-2-2027/",
           "source": "Astronomy Magazine",
-          "score": 40.0,
-          "published_at": "2027-01-01T09:00:00+00:00"
-        },
-        {
-          "title": "January 2027: What’s in the sky this month?",
-          "url": "https://www.astronomy.com/observing/sky-this-month-january-2027/",
-          "source": "Astronomy Magazine",
-          "score": 40.0,
-          "published_at": "2027-01-01T06:01:00+00:00"
-        },
-        {
-          "title": "January 2027: What’s in the Southern Hemisphere sky this month?",
-          "url": "https://www.astronomy.com/observing/january-2027-whats-in-the-southern-hemisphere-sky-this-month/",
-          "source": "Astronomy Magazine",
-          "score": 40.0,
-          "published_at": "2027-01-01T06:00:00+00:00"
+          "score": 44.0,
+          "published_at": "2027-01-02T09:00:00+00:00"
         }
       ],
       "top_terms": [
-        "sky",
         "january",
+        "sky",
         "moon",
-        "today",
-        "full"
+        "southern",
+        "today"
       ],
-      "digest": "天文媒体发布2027年满月日历，说明满月发生在太阳、地球、月球排成一线时，月球朝向地球的一面被阳光照亮。\n\nPhys.org称，2027年月球与太阳将再次带来一系列天象。\n\n同期月度观星指南列出1月可见行星：火星在午夜前升起，与狮子座中的木星同现；水星、土星和海王星出现在更早时段，其中水星仅适合在暮光中观测。南半球指南称，年初傍晚唯一肉眼可见的行星是土星，位于鲸鱼座西北部、靠近双鱼座边界，亮度为0.7等。",
-      "digestTitle": "2027年满月与日月天象日历发布",
+      "digest": "NASA发布2027年1月观星提示，列出当月可观测的天象：超级月亮、象限仪座流星雨和恩克彗星。NASA称，可在蛾眉月附近找到金星，观测象限仪座流星雨，并观察当年最近满月上的两个环形山，随后寻找恩克彗星。\n\n同期，Astronomy Magazine发布2027年满月日历，解释满月形成于地球位于太阳与月球之间、月球朝向地球的一面被阳光照亮时。Phys.org则报道称，2027年月球与太阳将再次带来一系列太空天象。\n\n此外，Astronomy Magazine的1月2日天空提示称，大犬座τ星（Tau Canis Majoris）约在当地时间晚8点升起，10点30分时高度接近20°，位于东南方。",
       "rank": 1,
       "trend": "new",
       "trendPct": null,
       "badges": [],
-      "heat": 24.5,
-      "status": "关注中"
-    },
-    {
-      "terms": [
-        "antihelium",
-        "baryon",
-        "cosmic",
-        "dark",
-        "matter",
-        "meets",
-        "missing",
-        "more",
-        "number",
-        "piece",
-        "puzzle",
-        "suggests",
-        "than"
-      ],
-      "source_count": 2,
-      "signal_count": 1,
-      "sources": [
-        "Astronomy Magazine",
-        "Phys.org 太空新闻"
-      ],
-      "score": 21.0,
-      "latest_at": "2027-01-02T02:43:01.516514+00:00",
-      "representative": {
-        "title": "Dark matter: More than meets the eye",
-        "url": "https://www.astronomy.com/science/dark-matter-more-than-meets-the-eye/",
-        "source": "Astronomy Magazine",
-        "published_at": "2026-12-31T14:00:00+00:00",
-        "score": 36.1,
-        "summary": "Walking back from Caltech’s computer center, I felt uneasy. The universe wasn’t behaving as advertised, and I had believed the advertisements. It was the early 1970s, and I was an astronomy graduate student. Dave Rogstad (my thesis advisor)",
-        "zh_full": "文章以第一人称回忆开头：作者从加州理工学院计算机中心走回时感到不安，因为宇宙的表现与人们所宣称的不符，而作者曾相信那些说法。那是20世纪70年代初，作者还是一名天文学研究生。作者与论文导师Dave Rogstad使用一对射电望远镜，绘制若干天区中氢气体的分布图。文章标题为《暗物质：不止眼前所见》，由Astronomy Magazine刊发。",
-        "llm_summary": "这是一篇回忆性文章的开头：20世纪70年代初，作者作为天文学研究生，与导师Dave Rogstad用一对射电望远镜绘制若干天区氢气体分布图，并感到宇宙的表现与人们所宣称的不符。标题为《暗物质：不止眼前所见》。",
-        "llm_reason": "暗物质观测史的第一人称回忆",
-        "density": "低"
-      },
-      "folded_count": 1,
-      "title": "Dark matter: More than meets the eye",
-      "id": "b68644ec9335",
-      "links": [
-        {
-          "title": "Dark matter: More than meets the eye",
-          "url": "https://www.astronomy.com/science/dark-matter-more-than-meets-the-eye/",
-          "source": "Astronomy Magazine",
-          "score": 36.1,
-          "published_at": "2026-12-31T14:00:00+00:00"
-        },
-        {
-          "title": "Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests",
-          "url": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html",
-          "source": "Phys.org 太空新闻",
-          "score": 33.3,
-          "published_at": "2026-12-24T15:40:01+00:00"
-        }
-      ],
-      "top_terms": [
-        "dark",
-        "matter",
-        "baryon",
-        "number",
-        "missing"
-      ],
-      "digest": "一项发表于《物理评论快报》的研究提出一类暗物质模型：暗物质湮灭时产生携带重子数的粒子，以此解释 AMS-02 实验暂定探测到的异常反物质原子核。\n\n报道称，该模型可能为宇宙反氦之谜提供解释，但 AMS-02 的探测结果本身仍属暂定，报道未给出已证实的效果。",
-      "digestTitle": "暗物质研究提出反氦核新解释",
-      "rank": 2,
-      "trend": "new",
-      "trendPct": null,
-      "badges": [],
-      "heat": 21.0,
-      "status": "关注中"
+      "heat": 42.3,
+      "status": "发酵中"
     },
     {
       "terms": [
@@ -192,13 +126,13 @@
         "Universe Today"
       ],
       "score": 21.0,
-      "latest_at": "2027-01-02T02:43:01.516514+00:00",
+      "latest_at": "2027-01-02T14:03:06.212621+00:00",
       "representative": {
         "title": "Life on Mars, together",
         "url": "https://news.mit.edu/2024/life-on-mars-together-0313",
         "source": "MIT News 太空探索",
         "published_at": "2024-03-13T21:00:00+00:00",
-        "score": 41.2,
+        "score": 37.1,
         "summary": "With Project MADMEN, two MIT students experience the challenges and bonding associated with a Mars analog mission.",
         "zh_full": "（无摘要，仅标题）",
         "llm_summary": "（无摘要，仅标题）",
@@ -212,14 +146,14 @@
           "title": "5 Survival Strategies for Life on Mars",
           "url": "https://www.universetoday.com/articles/5-survival-strategies-for-life-on-mars",
           "source": "Universe Today",
-          "score": 61.1,
-          "published_at": "2027-01-02T01:52:25+00:00"
+          "score": 60.7,
+          "published_at": "2027-01-01T21:37:00+00:00"
         },
         {
           "title": "Life on Mars, together",
           "url": "https://news.mit.edu/2024/life-on-mars-together-0313",
           "source": "MIT News 太空探索",
-          "score": 41.2,
+          "score": 37.1,
           "published_at": "2024-03-13T21:00:00+00:00"
         }
       ],
@@ -230,11 +164,11 @@
         "strategies",
         "together"
       ],
-      "digest": "天体生物学家提出，生命形式在火星严酷条件下生存可采用五种适应策略，并描述了一种能结合其中多种策略的假想微生物。\n\n麻省理工学院的两名学生通过 Project MADMEN 火星模拟任务，体验了相关挑战与团队协作。",
-      "digestTitle": "火星生命生存策略与模拟任务体验",
-      "rank": 3,
-      "trend": "new",
-      "trendPct": null,
+      "digest": "天体生物学家提出，生命形式可能采用五种适应策略在火星严酷条件下生存，并描述了一种能结合其中多种策略的假想微生物。\n\n麻省理工学院的“MADMEN”项目让两名学生参与火星模拟任务，体验其中的挑战与团队协作。",
+      "digestTitle": "火星生命适应策略与模拟任务体验",
+      "rank": 2,
+      "trend": "flat",
+      "trendPct": 0.0,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -259,7 +193,7 @@
         "Universe Today"
       ],
       "score": 21.0,
-      "latest_at": "2027-01-02T02:43:01.516514+00:00",
+      "latest_at": "2027-01-02T14:03:06.212621+00:00",
       "representative": {
         "title": "Euclid breaks own quasar record by 40 million years",
         "url": "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-breaks-own-quasar-record-by-40-million-years",
@@ -280,7 +214,7 @@
           "title": "Curiosity Hits 5,112 Sols, Breaks Mars Surface Record",
           "url": "https://www.universetoday.com/articles/curiosity-hits-5112-sols-breaks-mars-surface-record",
           "source": "Universe Today",
-          "score": 60.4,
+          "score": 60.1,
           "published_at": "2027-01-01T00:14:58+00:00"
         },
         {
@@ -298,9 +232,9 @@
         "curiosity",
         "hits"
       ],
-      "digest": "欧洲航天局称，欧几里得空间望远镜发现了迄今最遥远的类星体：一个质量约为3.6亿个太阳的星系核心，出现在大爆炸后约6.3亿年。这一发现将欧几里得此前保持的类星体距离纪录向前推进了4000万年。\n\n报道称，该天体是宇宙早期罕见的大质量星系核心，为研究早期宇宙提供了新的观测对象。",
+      "digest": "欧洲航天局称，欧几里得空间望远镜发现迄今最遥远的类星体：一个质量约为3.6亿个太阳的星系核心，出现在大爆炸后约6.3亿年。这一发现将欧几里得此前保持的类星体距离纪录提前了约4000万年。\n\n该发现由欧几里得望远镜完成，欧洲航天局公布了这一结果。",
       "digestTitle": "欧几里得望远镜发现迄今最遥远类星体",
-      "rank": 4,
+      "rank": 3,
       "trend": "flat",
       "trendPct": 0.0,
       "badges": [],
@@ -326,7 +260,7 @@
         "Universe Today"
       ],
       "score": 21.0,
-      "latest_at": "2027-01-02T02:43:01.516514+00:00",
+      "latest_at": "2027-01-02T14:03:06.212621+00:00",
       "representative": {
         "title": "Supporting mission-driven space innovation, for Earth and beyond",
         "url": "https://news.mit.edu/2025/supporting-mission-driven-space-innovation-aurelia-institute-0710",
@@ -347,7 +281,7 @@
           "title": "NASA's MAGGIE Mission Enters Phase II Development",
           "url": "https://www.universetoday.com/articles/nasas-maggie-mission-enters-phase-ii-development",
           "source": "Universe Today",
-          "score": 36.2,
+          "score": 36.0,
           "published_at": "2026-12-31T22:00:34+00:00"
         },
         {
@@ -365,8 +299,75 @@
         "enters",
         "supporting"
       ],
-      "digest": "美国国家航空航天局（NASA）的火星空中与地面全球智能探索器（MAGGIE）概念已进入2026年NAIC第二阶段研发。MAGGIE是一种紧凑型、固定翼、太阳能供电的电动垂直起降飞行器，用于火星探索。\n\n报道未说明第二阶段研发的具体任务、时间表或资金安排。",
-      "digestTitle": "NASA火星飞行器MAGGIE概念进入第二阶段研发",
+      "digest": "美国国家航空航天局（NASA）的火星空中与地面全球智能探索器（MAGGIE）概念已进入2026年NAIC第二阶段开发。该概念是一种紧凑型、固定翼、太阳能供电、电动的垂直起降飞行器，用于火星空中与地面探索。\n\n报道未披露第二阶段的具体任务、时间表或资金安排。",
+      "digestTitle": "NASA火星飞行器MAGGIE概念进入NAIC第二阶段开发",
+      "rank": 4,
+      "trend": "flat",
+      "trendPct": 0.0,
+      "badges": [],
+      "heat": 21.0,
+      "status": "关注中"
+    },
+    {
+      "terms": [
+        "applauds",
+        "authorization",
+        "bipartisan",
+        "nasa",
+        "president",
+        "signing",
+        "trump",
+        "vanishing"
+      ],
+      "source_count": 2,
+      "signal_count": 1,
+      "sources": [
+        "NASA 快讯",
+        "Nature 天文和天体物理"
+      ],
+      "score": 21.0,
+      "latest_at": "2027-01-02T14:03:06.212621+00:00",
+      "representative": {
+        "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+        "url": "https://www.nasa.gov/news-release/nasa/",
+        "source": "NASA 快讯",
+        "published_at": "2027-01-01T03:02:03+00:00",
+        "score": 60.2,
+        "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leader",
+        "zh_full": "12月30日，美国总统唐纳德·J·特朗普签署了2026年两党NASA授权法案，使其成为法律。该法案为NASA提供立法指导，并授权该机构2027财年的资金水平。法案旨在推进美国在太空探索、科学、航空和空间技术领域的领导地位，并直接支持国家太空政策优先事项，其中包括让美国宇航员返回……（摘要在此处截断）。",
+        "llm_summary": "12月30日，美国总统特朗普签署2026年两党NASA授权法案，为NASA提供立法指导并授权2027财年资金水平，旨在推进美国在太空探索、科学、航空和空间技术领域的领导地位，支持国家太空政策优先事项，包括让美国宇航员返回（摘要截断）。",
+        "llm_reason": "NASA授权法案签署，涉及2027财年资金与政策方向",
+        "density": "中",
+        "llm_score": 58.0
+      },
+      "folded_count": 1,
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "id": "fa71ca833fe0",
+      "links": [
+        {
+          "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+          "url": "https://www.nasa.gov/news-release/nasa/",
+          "source": "NASA 快讯",
+          "score": 60.2,
+          "published_at": "2027-01-01T03:02:03+00:00"
+        },
+        {
+          "title": "A vanishing act",
+          "url": "https://www.nature.com/articles/s41550-026-03053-8",
+          "source": "Nature 天文和天体物理",
+          "score": 43.3,
+          "published_at": "2026-12-14T00:00:00+00:00"
+        }
+      ],
+      "top_terms": [
+        "act",
+        "nasa",
+        "applauds",
+        "president",
+        "trump"
+      ],
+      "digest": "美国总统特朗普于12月30日签署两党《2026年NASA授权法案》，使其成为法律。该法案为NASA提供立法指导，并授权其2027财年的资金水平。\n\nNASA称，该法案推进了美国在相关领域的领先地位。",
+      "digestTitle": "特朗普签署2026年NASA授权法案",
       "rank": 5,
       "trend": "new",
       "trendPct": null,
@@ -376,67 +377,75 @@
     },
     {
       "terms": [
-        "aitken",
-        "birth",
-        "planetary",
-        "rebirth",
-        "robert"
+        "apod",
+        "bepicolombo",
+        "december",
+        "galaxies",
+        "january",
+        "launches",
+        "orbiters",
+        "separate",
+        "space"
       ],
       "source_count": 2,
       "signal_count": 1,
       "sources": [
-        "Astronomy Magazine",
-        "Nature 天文和天体物理"
+        "ESA 空间科学",
+        "NASA 快讯"
       ],
       "score": 21.0,
-      "latest_at": "2027-01-02T02:43:01.516514+00:00",
+      "latest_at": "2027-01-02T14:03:06.212621+00:00",
       "representative": {
-        "title": "The birth and rebirth of planetary systems",
-        "url": "https://www.nature.com/articles/s41550-026-03058-3",
-        "source": "Nature 天文和天体物理",
-        "published_at": "2026-12-14T00:00:00+00:00",
-        "score": 48.4,
-        "summary": "",
-        "zh_full": "（无摘要，仅标题）《自然》杂志刊出关于行星系统诞生与再生的研究文章，探讨行星系统形成与演化的过程。",
-        "refs": {
-          "doi": "10.1038/s41550-026-03058-3",
-          "via": "self_meta",
-          "confidence": "verified"
-        },
-        "llm_summary": "《自然》文章讨论行星系统的诞生与再生。",
-        "density": "低"
+        "title": "APOD: 2027 January 2 – Galaxies in Space",
+        "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+        "source": "NASA 快讯",
+        "published_at": "2027-01-02T05:05:00+00:00",
+        "score": 62.4,
+        "summary": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating u",
+        "zh_full": "这是 NASA 天文每日一图（APOD）2027年1月2日的条目，标题为《太空中的星系》（Galaxies in Space）。页面摘要仅包含 APOD 网站的通用导航与栏目文字（如今日 APOD、存档、投稿、搜索、日历、RSS、教育、关于、讨论等），以及 APOD 的固定介绍：每天展示一张不同的宇宙图像或照片，并附有专业天文学家撰写的简短说明。材料中未给出该图的具体内容、拍摄对象或说明文字，因此无法提供更多细节。",
+        "llm_summary": "NASA 天文每日一图（APOD）2027年1月2日的条目，标题为《太空中的星系》。材料仅含 APOD 网站的通用导航文字和栏目介绍，未提供该图的具体内容或说明。",
+        "llm_reason": "APOD 每日一图，但材料无实质内容",
+        "density": "低",
+        "llm_score": 11.5
       },
       "folded_count": 1,
-      "title": "The birth and rebirth of planetary systems",
-      "id": "0784035f668d",
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "id": "96554e2bdb45",
       "links": [
         {
-          "title": "The birth and rebirth of planetary systems",
-          "url": "https://www.nature.com/articles/s41550-026-03058-3",
-          "source": "Nature 天文和天体物理",
-          "score": 48.4,
-          "published_at": "2026-12-14T00:00:00+00:00"
+          "title": "APOD: 2027 January 2 – Galaxies in Space",
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+          "source": "NASA 快讯",
+          "score": 62.4,
+          "published_at": "2027-01-02T05:05:00+00:00"
         },
         {
-          "title": "Dec. 31, 1864: The birth of Robert Aitken",
-          "url": "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-31-1864-the-birth-of-robert-aitken/",
-          "source": "Astronomy Magazine",
-          "score": 36.1,
-          "published_at": "2026-12-31T14:00:00+00:00"
+          "title": "APOD: 2026 December 31 – A Year of Launches",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+          "source": "NASA 快讯",
+          "score": 61.1,
+          "published_at": "2026-12-31T05:05:00+00:00"
+        },
+        {
+          "title": "BepiColombo orbiters to separate on 9–10 December",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+          "source": "ESA 空间科学",
+          "score": 43.2,
+          "published_at": "2026-12-04T08:05:56+00:00"
         }
       ],
       "top_terms": [
-        "birth",
-        "planetary",
-        "dec",
-        "robert",
-        "aitken"
+        "apod",
+        "december",
+        "january",
+        "galaxies",
+        "space"
       ],
-      "digest": "1864年12月31日，罗伯特·艾特肯出生于加利福尼亚。他幼年体弱，严重耳部感染最终导致进行性耳聋，健康问题使他的教育推迟到九岁才开始。\n\n艾特肯后来成为天文学家，以双星研究著称。报道未提供其具体研究成果或后续影响。",
-      "digestTitle": "罗伯特·艾特肯出生：天文学家与双星研究先驱",
+      "digest": "欧洲航天局与日本宇宙航空研究开发机构（ESA/JAXA）的贝皮科伦坡号水星探测器，在作为单一组合航天器飞行八年后，将于12月9日至10日夜间分离为两个探测器：欧洲航天局的水星行星轨道器（MPO）和日本的水星磁层轨道器。\n\n分离后，两个轨道器将分别进入各自的水星轨道，开展对水星表面和磁层的探测。",
+      "digestTitle": "贝皮科伦坡号水星探测器将于12月9日至10日分离",
       "rank": 6,
-      "trend": "flat",
-      "trendPct": 0.0,
+      "trend": "new",
+      "trendPct": null,
       "badges": [],
       "heat": 21.0,
       "status": "关注中"
@@ -461,13 +470,13 @@
         "New Scientist 太空"
       ],
       "score": 21.0,
-      "latest_at": "2027-01-02T02:43:01.516514+00:00",
+      "latest_at": "2027-01-02T14:03:06.212621+00:00",
       "representative": {
         "title": "The Sky This Week from January 1 to 8: The Quadrantid meteor shower peaks",
         "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-january-1-to-8-2027/",
         "source": "Astronomy Magazine",
         "published_at": "2027-01-01T06:00:00+00:00",
-        "score": 36.4,
+        "score": 36.2,
         "summary": "Friday, January 1Mercury reaches superior conjunction at noon EST, rendering the planet invisible for now. Mars is growing larger in the eyepiece as it approaches its best early this year. The Red Planet currently rises around 9:30 P.M. loc",
         "zh_full": "这是《Astronomy Magazine》的“本周天空”栏目，覆盖1月1日至8日，标题指出象限仪座流星雨将迎来极大。摘要给出1月1日星期五的信息：水星于美国东部时间中午到达上合，目前不可见；火星在目镜中逐渐变大，正接近其今年早些时候的最佳观测期，目前当地时间约21:30从狮子座升起，亮度为-0.1等，位于更亮的木星以东14°。原文在此处截断，后续内容需继续阅读。",
         "llm_summary": "《Astronomy Magazine》“本周天空”栏目覆盖1月1日至8日，标题指出象限仪座流星雨将迎来极大。摘要给出1月1日信息：水星于美国东部时间中午到达上合，目前不可见；火星在目镜中逐渐变大，正接近其今年早些时候的最佳观测期，当地时间约21:30从狮子座升起，亮度-0.1等，位于更亮的木星以东14°。",
@@ -482,14 +491,14 @@
           "title": "The Sky This Week from January 1 to 8: The Quadrantid meteor shower peaks",
           "url": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-january-1-to-8-2027/",
           "source": "Astronomy Magazine",
-          "score": 36.4,
+          "score": 36.2,
           "published_at": "2027-01-01T06:00:00+00:00"
         },
         {
           "title": "Spectacular Geminid meteor shower will peak in intensity this weekend",
           "url": "https://www.newscientist.com/article/2603658-spectacular-geminid-meteor-shower-will-peak-in-intensity-this-weekend/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
           "source": "New Scientist 太空",
-          "score": 28.0,
+          "score": 25.0,
           "published_at": "2026-12-11T06:00:00+00:00"
         }
       ],
@@ -500,8 +509,8 @@
         "january",
         "quadrantid"
       ],
-      "digest": "象限仪座流星雨将于1月4日迎来极大，北半球观测者可在3日夜间至4日黎明前观测。\n\n该流星雨以短促明亮的火流星著称，但极大期通常仅持续数小时，且1月4日恰逢满月，月光会明显削弱观测效果。\n\n作为对比，12月双子座流星雨极大时恰逢新月，观测条件更佳。",
-      "digestTitle": "象限仪座流星雨1月4日迎来极大",
+      "digest": "象限仪座流星雨于1月1日至8日这一周迎来极大，是本周最值得关注的天象。与此同时，水星在1月1日中午（美国东部时间）到达上合，暂时不可见；火星正逐渐接近其今年早些时候的最佳观测期，目前约在晚上9:30升起。\n\n报道还提到，双子座流星雨将在本周末达到最强，届时渐盈的蛾眉月会减少光污染，提升观测效果。",
+      "digestTitle": "象限仪座流星雨迎来极大",
       "rank": 7,
       "trend": "flat",
       "trendPct": 0.0,
@@ -530,13 +539,13 @@
         "Universe Today"
       ],
       "score": 0.0,
-      "latest_at": "2027-01-02T02:43:01.516514+00:00",
+      "latest_at": "2027-01-02T14:03:06.212621+00:00",
       "representative": {
         "title": "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
         "url": "https://www.universetoday.com/articles/nasa-wants-to-swap-out-astronauts-cellular-batteries-to-survive-mars",
         "source": "Universe Today",
         "published_at": "2026-12-30T13:32:35+00:00",
-        "score": 59.5,
+        "score": 59.2,
         "summary": "Traveling to Mars is hard on human bodies. Outside of Earth’s protective magnetosphere, astronauts are constantly subjected to solar storms and galactic cosmic rays that can tear apart their tissue in a way that looks remarkably similar to ",
         "zh_full": "前往火星对人体是严峻的考验。在地球磁层之外，宇航员持续遭受太阳风暴和银河宇宙射线的照射，这些辐射会损伤人体组织，其表现与加速衰老极为相似。为此，NASA 计划测试一种听起来像科幻情节的医学方案——通过为受辐射损伤的宇航员提供新的健康线粒体，来修复他们的细胞。",
         "llm_summary": "NASA 计划测试一种医学方案：为受辐射损伤的宇航员提供新的健康线粒体，以修复细胞损伤。该方案针对火星旅行中太阳风暴和银河宇宙射线造成的组织损伤，其表现类似加速衰老。",
@@ -552,26 +561,26 @@
           "title": "NASA Wants to Swap Out Astronauts’ Cellular Batteries to Survive Mars",
           "url": "https://www.universetoday.com/articles/nasa-wants-to-swap-out-astronauts-cellular-batteries-to-survive-mars",
           "source": "Universe Today",
-          "score": 59.5,
+          "score": 59.2,
           "published_at": "2026-12-30T13:32:35+00:00"
         },
         {
           "title": "How life could survive Mars' harsh conditions",
           "url": "https://phys.org/news/2026-12-life-survive-mars-harsh-conditions.html",
           "source": "Phys.org 太空新闻",
-          "score": 59.4,
+          "score": 59.1,
           "published_at": "2026-12-30T12:00:08+00:00"
         }
       ],
       "top_terms": [
         "mars",
         "survive",
-        "life",
-        "harsh",
-        "conditions"
+        "nasa",
+        "wants",
+        "swap"
       ],
-      "digest": "美国国家航空航天局（NASA）提出一项设想：在宇航员前往火星途中，用替换细胞“电池”的方式帮助人体抵御辐射损伤。报道称，离开地球磁层保护后，宇航员会持续受到太阳风暴和银河宇宙射线影响，这些辐射会破坏人体组织，其损伤方式与细胞能量代谢受损相似。\n\n与此同时，火星任务已探测到有机化合物，这提高了火星过去或现在存在生命的可能性，但其生物来源尚未得到确认。一篇发表于 PNAS Nexus 的观点文章探讨了生命在火星严酷条件下可能采取的多种适应方式。",
-      "digestTitle": "NASA拟用细胞“电池”替换方案应对火星辐射",
+      "digest": "NASA提出一项设想：在宇航员前往火星前，用实验室培育的细胞替换其体内受损的线粒体，以应对深空辐射对组织的破坏。报道称，离开地球磁层后，宇航员持续暴露于太阳风暴和银河宇宙射线，这些辐射会撕裂人体组织，其损伤方式与线粒体受损相似。\n\n该方案目前仍处于设想阶段，报道未给出已实施或已验证的效果。\n\n相关背景是，近期火星任务探测到有机化合物，使火星过去甚至现在存在生命的可能性上升，但其生物来源尚未得到确认。",
+      "digestTitle": "NASA拟用细胞“电池”替换宇航员线粒体以应对火星辐射",
       "rank": 8,
       "trend": "new",
       "trendPct": null,
@@ -605,13 +614,13 @@
         "Phys.org 太空新闻"
       ],
       "score": 0.0,
-      "latest_at": "2027-01-02T02:43:01.516514+00:00",
+      "latest_at": "2027-01-02T14:03:06.212621+00:00",
       "representative": {
         "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
         "url": "https://news.mit.edu/2026/polar-weather-jupiter-saturn-hints-planets-interior-details-0119",
         "source": "MIT News 太空探索",
         "published_at": "2026-01-19T20:00:00+00:00",
-        "score": 41.2,
+        "score": 37.1,
         "summary": "New research may explain the striking differences between the two planets’ polar vortex patterns.",
         "zh_full": "（无摘要，仅标题）",
         "llm_summary": "（无摘要，仅标题）",
@@ -625,14 +634,14 @@
           "title": "How solar radiation affects the Earth's upper atmosphere and satellite movement",
           "url": "https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html",
           "source": "Phys.org 太空新闻",
-          "score": 58.8,
+          "score": 58.5,
           "published_at": "2026-12-29T15:00:06+00:00"
         },
         {
           "title": "Polar weather on Jupiter and Saturn hints at the planets’ interior details",
           "url": "https://news.mit.edu/2026/polar-weather-jupiter-saturn-hints-planets-interior-details-0119",
           "source": "MIT News 太空探索",
-          "score": 41.2,
+          "score": 37.1,
           "published_at": "2026-01-19T20:00:00+00:00"
         }
       ],
@@ -643,7 +652,7 @@
         "earth",
         "upper"
       ],
-      "digest": "东京科学大学的研究人员称，他们利用常规卫星导航（GNSS）测量数据研究地球高层大气的变化，认为这是一种有前景的空间天气监测方法。\n\n麻省理工学院的研究则关注木星和土星的极区天气：新研究可能解释两颗行星极区涡旋形态为何存在显著差异，并由此推测其内部结构。\n\n两项研究分别涉及地球高层大气监测和巨行星极区天气，彼此没有直接关联。",
+      "digest": "东京科学大学的研究团队称，利用常规卫星导航（GNSS）数据研究地球高层大气变化，是改进空间天气监测的一条有前景的途径。该团队分析了GNSS测量数据，但报道摘录未给出具体结论。\n\n麻省理工学院新闻的报道称，新研究可能解释木星与土星极地涡旋形态的显著差异，并暗示这些差异与两颗行星的内部结构有关。",
       "rank": 9,
       "trend": "new",
       "trendPct": null,
@@ -672,20 +681,15 @@
         "Phys.org 太空新闻"
       ],
       "score": 0.0,
-      "latest_at": "2027-01-02T02:43:01.516514+00:00",
+      "latest_at": "2027-01-02T14:03:06.212621+00:00",
       "representative": {
         "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
         "url": "https://www.nature.com/articles/d41586-026-03857-8",
         "source": "Nature 天文和天体物理",
         "published_at": "2026-12-16T00:00:00+00:00",
-        "score": 49.8,
+        "score": 44.5,
         "summary": "",
         "zh_full": "（无摘要，仅标题）一项研究提出，从‘外星人视角’观测地球，可能有助于寻找其他宜居行星。",
-        "refs": {
-          "doi": "10.1038/d41586-026-03857-8",
-          "via": "self_meta",
-          "confidence": "verified"
-        },
         "llm_summary": "（无摘要，仅标题）该研究提出，以‘外星人视角’观测地球，或可帮助寻找其他宜居行星。",
         "llm_reason": "标题信息有限，仅提示研究方向",
         "density": "低"
@@ -698,26 +702,26 @@
           "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
           "url": "https://www.nature.com/articles/d41586-026-03857-8",
           "source": "Nature 天文和天体物理",
-          "score": 49.8,
+          "score": 44.5,
           "published_at": "2026-12-16T00:00:00+00:00"
         },
         {
           "title": "Alien rings could be brighter than their own planets",
           "url": "https://phys.org/news/2026-12-alien-brighter-planets.html",
           "source": "Phys.org 太空新闻",
-          "score": 35.3,
+          "score": 35.1,
           "published_at": "2026-12-29T13:00:06+00:00"
         }
       ],
       "top_terms": [
         "alien",
         "planets",
-        "rings",
-        "brighter",
-        "than"
+        "eye",
+        "view",
+        "earth"
       ],
-      "digest": "研究人员提出，可以从“外星视角”观测地球，利用地球的光谱特征来寻找其他宜居行星。Phys.org 的报道称，NASA 的宜居世界天文台（HWO）距离发射还有十多年，但其拟定的任务目标，尤其是寻找系外行星生物标志物，正在为研究人员提供大量科学问题。\n\n相关研究还提出，外星环可能比其行星本身更亮，这可能影响对行星的观测和识别。",
-      "digestTitle": "研究提出用“外星视角”地球光谱寻找宜居行星",
+      "digest": "研究人员提出，可把从外星视角观测地球所得到的特征，作为寻找其他宜居行星的参照。相关报道称，这一思路有助于识别系外行星上的生命迹象。\n\n报道同时提到，NASA的宜居世界天文台（HWO）距离发射还有十多年，其拟定的任务目标，尤其是搜寻系外行星生物标志物，正为研究人员提供科学依据。\n\n另一篇报道称，外星环可能比其行星本身更亮，这可能影响对行星的观测与识别。",
+      "digestTitle": "研究提出用“外星视角”地球特征搜寻宜居行星",
       "rank": 10,
       "trend": "new",
       "trendPct": null,
