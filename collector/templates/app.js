@@ -101,6 +101,11 @@ const I18N = {
     mdDefaultDaily:"默认（T 光电）最新日报 Markdown", mdDefaultHot:"默认（T 光电）热点榜 Markdown", mdChanDaily:"当前频道日报 Markdown", mdChanHot:"当前频道热点榜 Markdown",
     copyBtn:"复制", copiedBtn:"已复制", copyUrl:"复制链接", copyCurl:"复制 curl",
     topicTimeline14:"近 14 天报道时间轴", topicTopEvents:"高热事件 / 重点条目", topicKeySources:"主要信源", topicBrowseAll:"去全部页筛选 →", topicExpand:"展开时间线", topicCollapse:"收起", topicNoEvents:"近 14 天暂无归类事件",
+    qmPlaceholder:"快速搜索条目、热点事件、历史日报… (Ctrl+K / /)", qmCount:"命中 {n} 条 · {ch}", qmEmpty:"未找到匹配结果，按下方按钮去「全部动态」搜索",
+    qmFoot:"↑↓ 选择 · Enter 打开 · Esc 关闭", qmViewAll:"在全部页查看 →",
+    qmGrpTopic:"热点事件", qmGrpDaily:"日报", qmGrpItem:"资讯条目", qmKindTopic:"事件", qmKindDaily:"日报", qmKindItem:"资讯",
+    hlTitle:"实时数据源与 MCP 健康状态", hlSub:"读取当前三频道数据快照（HTTP 下自动刷新 api/v1/<ch>/daily.json）并实测线上 MCP。",
+    hlRefresh:"刷新状态", hlTestMcp:"测试 /api/mcp", hlTesting:"正在探测 /api/mcp…", hlSources:"个活跃信源", hlItems:"条", hlSnapMode:"内嵌快照", hlLiveMode:"实时 JSON", hlMcpReady:"点击按钮向 /api/mcp 发送 tools/list 探针",
     footer:"PAT-HOT · 物理·天文·光电热点统计（AIHOT 方法论）· 数据来自公开网络，仅供参考，不构成投资建议 · GitHub 开源" },
   en: { feed:"Selected", all:"All", hot:"Hot", daily:"Daily", trends:"Trends", more:"More",
     allPage:"All Items", hotPage:"Hot Ranking", topics:"Topics", data:"Data", agent:"Agent API",
@@ -157,6 +162,11 @@ const I18N = {
     mdDefaultDaily:"Default (T Photonics) daily digest Markdown", mdDefaultHot:"Default (T Photonics) hot ranking Markdown", mdChanDaily:"Current channel daily Markdown", mdChanHot:"Current channel hot ranking Markdown",
     copyBtn:"Copy", copiedBtn:"Copied", copyUrl:"Copy URL", copyCurl:"Copy curl",
     topicTimeline14:"Recent 14-day timeline", topicTopEvents:"Top events", topicKeySources:"Key sources", topicBrowseAll:"Filter in All →", topicExpand:"Timeline", topicCollapse:"Collapse", topicNoEvents:"No categorized events in window",
+    qmPlaceholder:"Quick search items, hot topics, dailies… (Ctrl+K / /)", qmCount:"{n} matches · {ch}", qmEmpty:"No matches here — try full search in All Items",
+    qmFoot:"↑↓ Navigate · Enter Open · Esc Close", qmViewAll:"Search all items →",
+    qmGrpTopic:"Hot Topics", qmGrpDaily:"Daily Issues", qmGrpItem:"Articles", qmKindTopic:"Topic", qmKindDaily:"Daily", qmKindItem:"Item",
+    hlTitle:"Live Source & MCP Health", hlSub:"Three-channel snapshot stats (auto-refreshes api/v1/<ch>/daily.json over HTTP) and live /api/mcp probe.",
+    hlRefresh:"Refresh", hlTestMcp:"Test /api/mcp", hlTesting:"Probing /api/mcp…", hlSources:"sources", hlItems:"items", hlSnapMode:"Snapshot", hlLiveMode:"Live JSON", hlMcpReady:"Click to send a live tools/list JSON-RPC probe to /api/mcp",
     footer:"PAT-HOT · physics / astronomy / photonics hot-topic stats (AIHOT methodology) · public data, for reference only · open source on GitHub" }
 };
 let LANG = "zh";
@@ -1037,13 +1047,80 @@ function renderAgent(){
     .concat(catFeeds.map(([f,cat])=>'<tr><td class="mono">'+f+'</td><td>'+esc(catName(cat))+'</td><td><a href="'+base+f+'" target="_blank" rel="noopener">'+T.open+' ↗</a></td></tr>')).join("");
   const moreRows='<tr><td class="mono">api/v1/openapi.json</td><td>OpenAPI 3.1</td><td><a href="'+base+'api/v1/openapi.json" target="_blank" rel="noopener">'+T.open+' ↗</a></td></tr><tr><td class="mono">llms.txt</td><td>'+T.llmsEntry+'</td><td><a href="'+base+'llms.txt" target="_blank" rel="noopener">'+T.open+' ↗</a></td></tr>';
 
+  const healthStats=(chId, live)=>{
+    const chObj=S.channels[chId]||{};
+    const d=(live||chObj.daily)||{};
+    return {
+      id:chId,
+      name:LANG==="en"?(chObj.name&&chObj.name.en||chId):(chObj.name&&chObj.name.zh||chId),
+      letter:(chObj.letter||chId[0]||"").toUpperCase(),
+      total:Number(d.total||(chObj.items||[]).length||0),
+      last24h:Number(d.last24h||0),
+      sources:Array.isArray(d.bySource)?d.bySource.length:0,
+      gen:d.generatedAt||chObj.generatedAt||"",
+      live:!!live
+    };
+  };
+  const renderHealthBoxes=(liveMap)=>{
+    const box=$("#hl-grid",root); if(!box) return;
+    box.innerHTML=(META.channels||[]).map(c=>{
+      const st=healthStats(c.id, liveMap[c.id]);
+      return '<div class="hl-box" data-hl-ch="'+esc(st.id)+'">'
+        +'<div class="hl-ch"><span>'+esc(st.letter+" · "+st.name)+'</span><span class="bdg '+(st.live?"b-tier":"b-cat")+'">'+esc(st.live?T.hlLiveMode:T.hlSnapMode)+'</span></div>'
+        +'<div class="hl-num mono">'+st.total+' '+esc(T.hlItems)+' · +'+st.last24h+' (24h) · '+st.sources+' '+esc(T.hlSources)+'</div>'
+        +'<div class="hl-time mono">'+esc(fmtRel(st.gen)||st.gen.slice(0,16).replace("T"," "))+'</div>'
+        +'</div>';
+    }).join("");
+  };
+  const healthCard='<div class="ag-card" id="ag-health"><div class="ag-hd"><h3>'+ico("radar")+'<span>'+esc(T.hlTitle)+'</span></h3>'
+    +'<button type="button" class="copybtn" id="health-refresh-btn">'+esc(T.hlRefresh)+'</button></div>'
+    +'<p class="anote" style="margin-top:0">'+esc(T.hlSub)+'</p>'
+    +'<div class="hl-grid" id="hl-grid"></div>'
+    +'<div class="hl-bar"><button type="button" class="tjump" id="mcp-test-btn">'+ico("mcp")+'<span>'+esc(T.hlTestMcp)+'</span></button>'
+    +'<span class="hl-status mono" id="mcp-test-status">'+esc(T.hlMcpReady)+'</span></div></div>';
+
   root.innerHTML='<div class="card ph"><h1>'+T.agentPage+'</h1><span class="sub">'+T.agentSub+'</span></div>'
-    +'<div class="ag-grid">'+mcpCard+mdCard+'</div>'
+    +'<div class="ag-grid">'+healthCard+mcpCard+mdCard+'</div>'
     +'<div class="card" style="padding:16px 18px"><h3 style="font-size:15px;margin-bottom:4px;display:flex;align-items:center;gap:6px">'+ico("bot")+'<span>'+T.apiTitle+'</span></h3><p class="anote">'+T.apiDesc+'</p><p class="anote">'+T.base+T.colon+'<span class="mono">'+esc(base)+'</span></p><div class="tw wide"><table style="margin-top:10px"><thead><tr><th>'+T.endpoint+'</th><th>'+T.desc+'</th><th></th></tr></thead><tbody>'+rows+moreRows+'</tbody></table></div></div>'
     +'<div class="card" style="padding:16px 18px;margin-top:14px"><h3 style="font-size:15px;margin-bottom:4px">RSS</h3><div class="tw wide"><table style="margin-top:8px"><tbody>'+feedRows+'</tbody></table></div></div>'
     +'<div class="ag-card" style="margin-top:14px"><div class="ag-hd"><h3>'+ico("term")+'<span>'+T.curl+'</span></h3>'
     +'<button type="button" class="copybtn" data-copy-idx="2" data-label="'+esc(T.copyCurl)+'">'+ico("copy")+'<span>'+esc(T.copyCurl)+'</span></button></div>'
     +'<pre>'+esc(curl)+'</pre><p class="anote">'+T.llmsNote+'</p></div>';
+
+  const liveMap={};
+  renderHealthBoxes(liveMap);
+  const probeChannels=async()=>{
+    if(!/^https?:$/i.test(location.protocol)) return;
+    await Promise.all((META.channels||[]).map(async c=>{
+      try{
+        const r=await fetch(base+"api/v1/"+c.id+"/daily.json",{cache:"no-store"});
+        if(r.ok){ liveMap[c.id]=await r.json(); }
+      }catch(e){}
+    }));
+    renderHealthBoxes(liveMap);
+  };
+  probeChannels();
+  const hrb=$("#health-refresh-btn",root);
+  if(hrb) hrb.onclick=()=>probeChannels();
+  const mtb=$("#mcp-test-btn",root), mst=$("#mcp-test-status",root);
+  if(mtb && mst) mtb.onclick=async()=>{
+    const ep=/(^|\.)pages\.dev$/i.test(location.hostname)?"/api/mcp":mcpUrl;
+    mtb.disabled=true; mst.className="hl-status mono"; mst.textContent=T.hlTesting;
+    const t0=performance.now();
+    try{
+      const r=await fetch(ep,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({jsonrpc:"2.0",id:1,method:"tools/list"})});
+      const dt=Math.round(performance.now()-t0);
+      if(!r.ok) throw new Error("HTTP "+r.status);
+      const j=await r.json();
+      const tools=(j.result&&j.result.tools)||[];
+      mst.className="hl-status mono ok";
+      mst.textContent="HTTP "+r.status+" · "+tools.length+" tools · "+dt+" ms ("+tools.map(x=>x.name).join(", ")+")";
+    }catch(err){
+      const dt=Math.round(performance.now()-t0);
+      mst.className="hl-status mono bad";
+      mst.textContent="Offline / CORS fallback ("+dt+" ms): "+String((err&&err.message)||err);
+    }finally{ mtb.disabled=false; }
+  };
 
   $$("[data-copy-idx]", root).forEach(btn=>{
     btn.onclick=()=>{ const idx=Number(btn.dataset.copyIdx); const txt=copyPayloads[idx]; if(txt!=null) copyText(txt, btn); };
@@ -1250,6 +1327,109 @@ function renderAccount(){
 }
 function BRAND(){ return "PAT-HOT"; }
 renderers.feed=renderFeed; renderers.all=renderAll; renderers.hot=renderHot; renderers.story=renderStory; renderers.daily=renderDaily; renderers.cal=renderCal; renderers.topics=renderTopics; renderers.data=renderData; renderers.trends=renderTrends; renderers.fav=renderFav; renderers.agent=renderAgent; renderers.more=renderMore; renderers.account=renderAccount;
+function escHighlight(text, q){
+  const raw=String(text==null?"":text);
+  const needle=(q||"").trim();
+  if(!needle) return esc(raw);
+  const low=raw.toLowerCase(), nl=needle.toLowerCase();
+  let out="", pos=0, idx;
+  while((idx=low.indexOf(nl,pos))!==-1){
+    out+=esc(raw.slice(pos,idx))+'<mark class="qm-hl">'+esc(raw.slice(idx,idx+nl.length))+'</mark>';
+    pos=idx+nl.length;
+  }
+  return out+esc(raw.slice(pos));
+}
+let QM_ITEMS=[], QM_IDX=0, QM_LAST_FOCUS=null;
+function qmSearch(rawQ){
+  const q=(rawQ||"").trim().toLowerCase();
+  const out=[];
+  const topics=(C.topics||[]);
+  const dailies=C.dailies||{};
+  const items=(C.items||[]);
+  if(!q){
+    topics.slice(0,3).forEach(t=>out.push({kind:"topic",id:t.id,title:t.digestTitle||t.title,sub:(t.source_count||0)+" "+T.sources+" · "+Math.round(t.heat||t.score||0)}));
+    Object.keys(dailies).sort().reverse().slice(0,2).forEach(d=>{
+      const r=dailies[d]||{};
+      const hl=(r.headline&&r.headline.title)||"";
+      out.push({kind:"daily",date:d,title:fmtDay(d)+" · "+wdCN(d),sub:hl});
+    });
+    items.slice(0,4).forEach(it=>out.push({kind:"item",url:it.url,title:it.title,sub:(it.source||"")+" · "+Math.round(it.llm_score||it.score||0)}));
+    return out;
+  }
+  const tHits=[];
+  for(const t of topics){
+    const title=t.digestTitle||t.title||"";
+    const hay=(title+" "+(t.digest||"")+" "+(t.top_terms||[]).join(" ")+" "+(t.sources||[]).join(" ")).toLowerCase();
+    if(hay.includes(q)) tHits.push({kind:"topic",id:t.id,title,sub:(t.source_count||0)+" "+T.sources+" · "+Math.round(t.heat||t.score||0),exact:title.toLowerCase().includes(q)?1:0});
+  }
+  tHits.sort((a,b)=>b.exact-a.exact).slice(0,4).forEach(x=>out.push(x));
+  const dHits=[];
+  for(const d of Object.keys(dailies).sort().reverse()){
+    const r=dailies[d]||{};
+    const hl=(r.headline&&r.headline.title)||"";
+    const hay=(d+" "+(r.label||"")+" "+hl).toLowerCase();
+    if(hay.includes(q)) dHits.push({kind:"daily",date:d,title:fmtDay(d)+" · "+wdCN(d),sub:hl});
+  }
+  dHits.slice(0,3).forEach(x=>out.push(x));
+  const iHits=[];
+  for(const it of items){
+    const hay=(it.title+" "+(it.zh_full||it.llm_summary||it.summary||"")+" "+(it.source||"")+" "+(it.category||"")).toLowerCase();
+    if(hay.includes(q)) iHits.push({kind:"item",url:it.url,title:it.title,sub:(it.source||"")+" · "+catName(it.category||""),exact:String(it.title||"").toLowerCase().includes(q)?1:0,score:Number(it.llm_score||it.score)||0});
+  }
+  iHits.sort((a,b)=>b.exact-a.exact||b.score-a.score).slice(0,8).forEach(x=>out.push(x));
+  return out;
+}
+function qmRender(){
+  const inp=$("#qm-input"), list=$("#qm-list"), meta=$("#qm-title"), foot=$("#qm-foot");
+  if(!inp||!list) return;
+  const q=inp.value||"";
+  QM_ITEMS=qmSearch(q);
+  if(QM_IDX>=QM_ITEMS.length) QM_IDX=Math.max(0,QM_ITEMS.length-1);
+  if(meta) meta.textContent=T.qmCount.replace("{n}",String(QM_ITEMS.length)).replace("{ch}",chn());
+  if(!QM_ITEMS.length){
+    list.innerHTML='<div class="empty">'+esc(T.qmEmpty)+'</div>';
+  } else {
+    const grpLabel={topic:T.qmGrpTopic,daily:T.qmGrpDaily,item:T.qmGrpItem};
+    const kindLabel={topic:T.qmKindTopic,daily:T.qmKindDaily,item:T.qmKindItem};
+    let lastG="", html="";
+    QM_ITEMS.forEach((it,i)=>{
+      if(it.kind!==lastG){ lastG=it.kind; html+='<div class="qm-grp">'+esc(grpLabel[it.kind]||"")+'</div>'; }
+      html+='<div class="qm-item'+(i===QM_IDX?" on":"")+'" role="option" aria-selected="'+(i===QM_IDX?"true":"false")+'" data-qm-idx="'+i+'">'
+        +'<span class="qm-k">'+esc(kindLabel[it.kind]||"")+'</span>'
+        +'<div class="qm-main"><div class="qm-t">'+escHighlight(it.title,q)+'</div>'
+        +(it.sub?'<div class="qm-s"><span>'+escHighlight(it.sub,q)+'</span></div>':"")+'</div></div>';
+    });
+    list.innerHTML=html;
+    $$(".qm-item",list).forEach(el=>el.onclick=()=>{ QM_IDX=Number(el.dataset.qmIdx)||0; qmActivate(QM_ITEMS[QM_IDX]); });
+    const act=$(".qm-item.on",list); if(act&&act.scrollIntoView) act.scrollIntoView({block:"nearest"});
+  }
+  if(foot){
+    foot.innerHTML='<span>'+esc(T.qmFoot)+'</span><button type="button" class="qm-all" id="qm-view-all">'+esc(T.qmViewAll)+'</button>';
+    const va=$("#qm-view-all",foot);
+    if(va) va.onclick=()=>{ const cur=(inp.value||"").trim(); closeQuickModal(); state.q=cur; $("#q").value=cur; state.allShown=ALL_PAGE; contentReset("all"); location.hash="#/all"; };
+  }
+}
+function qmActivate(it){
+  if(!it) return;
+  closeQuickModal();
+  if(it.kind==="topic"){ location.hash="#/story/"+encodeURIComponent(it.id||""); return; }
+  if(it.kind==="daily"){ state.dailyMode="daily"; state.dailyDate=it.date; contentReset("daily"); location.hash="#/daily"; return; }
+  if(it.kind==="item"&&it.url){ markRead(it.url); window.open(it.url,"_blank","noopener"); }
+}
+function openQuickModal(){
+  const m=$("#qmodal"), inp=$("#qm-input"); if(!m||!inp) return;
+  QM_LAST_FOCUS=document.activeElement;
+  m.hidden=false; m.setAttribute("aria-hidden","false");
+  inp.placeholder=T.qmPlaceholder;
+  QM_IDX=0;
+  qmRender();
+  inp.focus(); inp.select();
+}
+function closeQuickModal(){
+  const m=$("#qmodal"); if(!m||m.hidden) return;
+  m.hidden=true; m.setAttribute("aria-hidden","true");
+  if(QM_LAST_FOCUS&&typeof QM_LAST_FOCUS.focus==="function"){ try{ QM_LAST_FOCUS.focus(); }catch(e){} }
+}
 function bind(){
   const q=$("#q");
   let qTimer=null;
@@ -1259,6 +1439,17 @@ function bind(){
   const gotoAll=()=>{ state.allShown=ALL_PAGE; contentReset("all"); if(!/#\/all/.test(location.hash)) location.hash="#/all"; };
   q.addEventListener("input",e=>{ state.q=e.target.value; clearTimeout(qTimer); qTimer=setTimeout(gotoAll,250); });
   q.addEventListener("keydown",e=>{ if(e.key==="Enter"){ clearTimeout(qTimer); gotoAll(); } });
+  const qmInp=$("#qm-input"), qmBg=$("#qm-close-bg");
+  if(qmBg) qmBg.onclick=closeQuickModal;
+  if(qmInp){
+    qmInp.addEventListener("input",()=>{ QM_IDX=0; qmRender(); });
+    qmInp.addEventListener("keydown",e=>{
+      if(e.key==="Escape"){ e.preventDefault(); closeQuickModal(); return; }
+      if(e.key==="ArrowDown"){ e.preventDefault(); if(QM_ITEMS.length){ QM_IDX=(QM_IDX+1)%QM_ITEMS.length; qmRender(); } return; }
+      if(e.key==="ArrowUp"){ e.preventDefault(); if(QM_ITEMS.length){ QM_IDX=(QM_IDX-1+QM_ITEMS.length)%QM_ITEMS.length; qmRender(); } return; }
+      if(e.key==="Enter"){ e.preventDefault(); if(QM_ITEMS[QM_IDX]) qmActivate(QM_ITEMS[QM_IDX]); }
+    });
+  }
   $("#sbtn").onclick=()=>{ const w=$("#swrap"); w.classList.toggle("open"); if(w.classList.contains("open")) q.focus(); };
   $("#theme").onclick=()=>{ setTheme(themeNow()==="dark"?"light":"dark"); };
   $("#lang").onclick=()=>{ LANG=LANG==="zh"?"en":"zh"; try{localStorage.setItem("pat-lang",LANG);}catch(e){} location.reload(); };
@@ -1295,7 +1486,15 @@ function bind(){
     const a=e.target.closest('a[href^="#/"],a[href="#/"]');
     if(a && a.getAttribute("href")===location.hash) router();
   });
-  document.addEventListener("keydown",e=>{ if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k"){ e.preventDefault(); $("#swrap").classList.add("open"); q.focus(); } });
+  document.addEventListener("keydown",e=>{
+    const m=$("#qmodal");
+    if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==="k"){ e.preventDefault(); if(m&&!m.hidden) closeQuickModal(); else openQuickModal(); return; }
+    if(!e.ctrlKey&&!e.metaKey&&!e.altKey&&e.key==="/"){
+      const tag=(e.target&&e.target.tagName)||"";
+      if(tag!=="INPUT"&&tag!=="TEXTAREA"&&tag!=="SELECT"&&!(e.target&&e.target.isContentEditable)){ e.preventDefault(); openQuickModal(); return; }
+    }
+    if(e.key==="Escape"&&m&&!m.hidden){ e.preventDefault(); closeQuickModal(); }
+  });
   renderChSeg(); setTheme(themeNow()); tr(); router();
   maybeProbe();   // 兴趣重排的探测启动点：门在函数体内（localStorage ph_logged_in=1 才发请求）
 }
